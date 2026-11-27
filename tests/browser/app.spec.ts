@@ -102,7 +102,9 @@ async function mockList01Images(page: Page) {
       ],
     })),
   };
-  await page.route("**/data/list01.json", (r) => r.fulfill({ json: populated }));
+  await page.route("**/data/list01.json", (r) =>
+    r.fulfill({ json: populated }),
+  );
   await page.route("**/images/list01/*.webp", (r) =>
     r.fulfill({ contentType: "image/webp", body: FIXTURE_2100X900_WEBP }),
   );
@@ -148,11 +150,13 @@ test("CET-4 vocabulary lists load and both illustrated and non-illustrated words
   }
 
   await page.getByRole("button", { name: "List 02", exact: false }).click();
-  await expect(page.locator(".card")).toHaveCount(29);
+  await expect(page.locator(".card")).toHaveCount(list02Data.items.length);
   await expect(page.locator(".word-content h2").first()).toContainText(
     "worthwhile",
   );
-  await expect(page.locator(".word-content h2").last()).toContainText("hatred");
+  await expect(page.locator(".word-content h2").last()).toContainText(
+    list02Data.items.at(-1)!.word,
+  );
   await expect(page.locator(".picture img")).toHaveCount(list02WithImg);
   await expect(page.locator(".empty-image")).toHaveCount(list02Empty);
   expect(pageErrors).toEqual([]);
@@ -448,12 +452,14 @@ test("lists, modes, search and read-only hosted controls", async ({ page }) => {
   );
   await page.getByRole("button", { name: "List 02", exact: false }).click();
   await expect(page.locator("h1")).toContainText("List 02");
-  await expect(page.locator(".card")).toHaveCount(29);
+  await expect(page.locator(".card")).toHaveCount(list02Data.items.length);
   await page.getByRole("button", { name: "纯文字", exact: true }).click();
   await expect(page.locator(".image-area")).toHaveCount(0);
   await page.getByRole("button", { name: "纯图片", exact: true }).click();
   await expect(page.locator(".word-content")).toHaveCount(0);
-  await expect(page.locator(".image-area")).toHaveCount(29);
+  await expect(page.locator(".image-area")).toHaveCount(
+    list02Data.items.length,
+  );
   await page.getByRole("button", { name: "图文", exact: true }).click();
 
   // This webServer runs Vite without --mode edit: project writing
@@ -489,7 +495,7 @@ for (const [name, width, height] of [
       await page.getByRole("button", { name: "切换列表菜单" }).click();
       await expect(page.locator(".sidebar")).toHaveClass(/open/);
       await page.getByRole("button", { name: "List 02", exact: false }).click();
-      await expect(page.locator(".card")).toHaveCount(29);
+      await expect(page.locator(".card")).toHaveCount(list02Data.items.length);
     }
   });
 }

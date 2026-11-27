@@ -26,6 +26,7 @@ export interface Settings {
   gap: number;
   itemGap: number;
   loop: boolean;
+  allLists: boolean;
   currentOnly: boolean;
   autoScroll: boolean;
   scrollPosition: ScrollLogicalPosition;
@@ -66,6 +67,7 @@ export const defaults: Settings = {
   gap: 300,
   itemGap: 500,
   loop: false,
+  allLists: false,
   currentOnly: false,
   autoScroll: true,
   scrollPosition: "center",
@@ -95,7 +97,7 @@ export const useStore = create<{
     }),
     {
       name: "cet4-settings-v1",
-      version: 5,
+      version: 6,
       // Upgrade the former default without replacing a custom reading order.
       migrate: (persisted, version) => {
         const state = persisted as { settings?: Partial<Settings> };

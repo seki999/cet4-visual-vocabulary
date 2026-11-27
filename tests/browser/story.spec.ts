@@ -1,8 +1,12 @@
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
+import type { List } from "../../src/types";
 import type { Story } from "../../src/story/types";
 const story: Story = JSON.parse(
   readFileSync("public/stories/list01.story.json", "utf8"),
+);
+const list02Data: List = JSON.parse(
+  readFileSync("public/data/list02.json", "utf8"),
 );
 const FIXTURE_WEBP = Buffer.from(
   "UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAwA0JaQAA3AA/vuUAAA=",
@@ -127,10 +131,13 @@ test("story review navigation, role voices, images, pause and mutual exclusion",
   await expect(page.locator(".player-bar")).toBeVisible();
   await review.getByRole("button", { name: "播放故事", exact: true }).click();
   await page
-    .getByRole("button", { name: "02 List 02 29 个词条", exact: true })
+    .getByRole("button", {
+      name: `02 List 02 ${list02Data.items.length} 个词条`,
+      exact: true,
+    })
     .click();
   await expect(page.locator(".story-review")).toHaveCount(0);
-  await expect(page.locator(".card")).toHaveCount(29);
+  await expect(page.locator(".card")).toHaveCount(list02Data.items.length);
   expect(requested.some((url) => url.includes("list02.story"))).toBe(false);
 });
 for (const [name, width, height] of [

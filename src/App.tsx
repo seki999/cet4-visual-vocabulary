@@ -235,6 +235,12 @@ function Reader() {
   const refs = useRef<Record<string, HTMLElement | null>>({});
   const addingImages = useRef(new Set<string>());
   const player = useRef<SpeechPlayer | null>(null);
+  const playbackItems = useRef<{ listId: string; index: number }[]>([]);
+  const automaticList = useRef<string | undefined>(undefined);
+  const playbackNavigate = useRef(navigate);
+  useEffect(() => {
+    playbackNavigate.current = navigate;
+  }, [navigate]);
   const list = lists.find((l) => l.id === listId);
   const index = Math.min(
     positions[listId] ?? 0,
@@ -243,8 +249,9 @@ function Reader() {
   const current = list?.items[index];
   // Preserve newly published images when an older browser draft overrides a word.
   // A draft may predate image additions in public/data/listXX.json.
-  const merged =
-    list?.items.map((w) => {
+  const mergedLists = lists.map((entry) => ({
+    ...entry,
+    items: entry.items.map((w) => {
       const draft = drafts.find((d) => d.id === w.id);
       if (!draft) return w;
       // Draft images often have UUID/WebP names while the same published
@@ -255,7 +262,9 @@ function Reader() {
         ...draft,
         images: draft.images.length > 0 ? draft.images : w.images,
       };
-    }) ?? [];
+    }),
+  }));
+  const merged = mergedLists.find((entry) => entry.id === listId)?.items ?? [];
   useEffect(() => {
     let alive = true;
     Promise.all([
@@ -301,14 +310,23 @@ function Reader() {
     player.current = new SpeechPlayer(
       synth,
       setStatus,
-      (n) => setPosition(useStore.getState().listId, n),
+      (n) => {
+        const item = playbackItems.current[n];
+        if (!item) return;
+        setPosition(item.listId, item.index);
+        if (item.listId !== useStore.getState().listId) {
+          automaticList.current = item.listId;
+          setList(item.listId);
+          playbackNavigate.current(`/list/${item.listId}`);
+        }
+      },
       setError,
     );
     return () => {
       player.current?.stop();
       synth.removeEventListener("voiceschanged", refresh);
     };
-  }, [setPosition]);
+  }, [setPosition, setList]);
   // Changing speech speed must not stop playback. Other playback settings
   // continue to reset the player, as they may alter its reading sequence.
   const previousPlaybackSettings = useRef({ listId, settings: c });
@@ -320,9 +338,14 @@ function Reader() {
         key !== "zhRate" &&
         previous.settings[key] !== c[key],
     );
-    if (previous.listId !== listId || changedOtherSettings) {
+    const changedList = previous.listId !== listId;
+    if (
+      changedOtherSettings ||
+      (changedList && automaticList.current !== listId)
+    ) {
       player.current?.stop();
     }
+    if (changedList) automaticList.current = undefined;
     previousPlaybackSettings.current = { listId, settings: c };
   }, [listId, c]);
   useEffect(() => {
@@ -484,7 +507,23 @@ function Reader() {
   });
   function play(n = index) {
     setFollowing(true);
-    player.current?.play(merged, n, c);
+    const queue = (
+      c.allLists && !c.currentOnly
+        ? mergedLists
+        : [{ id: listId, items: merged }]
+    ).flatMap((entry) =>
+      entry.items.map((word, index) => ({ listId: entry.id, index, word })),
+    );
+    const start = queue.findIndex(
+      (item) => item.listId === listId && item.index === n,
+    );
+    playbackItems.current = queue;
+    automaticList.current = undefined;
+    player.current?.play(
+      queue.map((item) => item.word),
+      Math.max(0, start),
+      c,
+    );
     if (n === index && c.autoScroll && current) scrollToWord(current.id);
   }
   function jump(n: number) {
@@ -964,6 +1003,15 @@ function Reader() {
                   ))}
                 </div>
                 <div className="checks">
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={c.allLists}
+                      disabled={c.currentOnly}
+                      onChange={(e) => set({ allLists: e.target.checked })}
+                    />
+                    跨 List 连续播放
+                  </label>
                   {(["loop", "currentOnly", "wake"] as const).map((k) => (
                     <label key={k}>
                       <input
@@ -981,6 +1029,11 @@ function Reader() {
                     </label>
                   ))}
                 </div>
+                <p className="hint">
+                  跨 List
+                  连续播放会按列表顺序自动切换；同时勾选循环播放后，最后一个
+                  List 播完会回到 List 01。只播放当前词汇时，按当前词条播放。
+                </p>
                 <p className="hint">
                   播放时默认保持屏幕常亮，暂停或停止后释放；切到其他应用时可能自动释放。可取消勾选关闭此功能。浏览器和手机省电策略可能限制屏幕常亮，锁屏后的连续朗读仍由系统决定。
                 </p>
