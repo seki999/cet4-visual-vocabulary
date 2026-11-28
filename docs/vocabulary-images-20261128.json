@@ -1,0 +1,769 @@
+{
+  "source": "英语单词_英美音标_释义_固定搭配_例句_第十六组.xlsx",
+  "generator": "built-in image_gen",
+  "format": "2100x900, WebP quality 85, sRGB",
+  "jobs": [
+    {
+      "id": "v000148",
+      "listId": "list03",
+      "word": "stool",
+      "meaning": "凳子；无靠背座椅",
+      "example": "He sat on a bar stool while waiting for his friend.",
+      "output": "public/images/list03/v000148.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He sat on a bar stool while waiting for his friend.\". Target word \"stool\", intended sense \"凳子；无靠背座椅\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000149",
+      "listId": "list03",
+      "word": "stool",
+      "meaning": "粪便（医学用语）",
+      "example": "The doctor asked the patient to provide a stool sample.",
+      "output": "public/images/list03/v000149.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The doctor asked the patient to provide a stool sample.\". Target word \"stool\", intended sense \"粪便（医学用语）\". A doctor hands a fully clothed adult patient a clean sealed opaque medical specimen container and explains a laboratory collection request at a clinic desk. No biological material visible. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000150",
+      "listId": "list03",
+      "word": "naked",
+      "meaning": "裸体的；无遮盖的",
+      "example": "This bacterium cannot be seen with the naked eye.",
+      "output": "public/images/list03/v000150.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"This bacterium cannot be seen with the naked eye.\". Target word \"naked\", intended sense \"裸体的；无遮盖的\". A laboratory scientist looks at an ordinary clear sample with unaided eyes, then points to a bacterium visible only in the nearby microscope monitor. Show the microscopic scale without a bacterium floating in the room. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000151",
+      "listId": "list04",
+      "word": "infant",
+      "meaning": "婴儿；幼儿",
+      "example": "Medical advances have reduced infant mortality.",
+      "output": "public/images/list04/v000151.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Medical advances have reduced infant mortality.\". Target word \"infant\", intended sense \"婴儿；幼儿\". A healthy clothed newborn safely resting in a modern neonatal incubator, a pediatric specialist and relieved parents nearby, modern monitoring equipment conveys life-saving medical advances. Respectful reassuring clinical photograph. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000152",
+      "listId": "list04",
+      "word": "ancestor",
+      "meaning": "祖先；祖宗",
+      "example": "The two species may share a common ancestor.",
+      "output": "public/images/list04/v000152.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The two species may share a common ancestor.\". Target word \"ancestor\", intended sense \"祖先；祖宗\". In a natural-history museum a guide compares two related fossil species and an authentic branching evolutionary family-tree display with a shared ancestral fossil at its root. Scientific museum photograph. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000153",
+      "listId": "list04",
+      "word": "extinguish",
+      "meaning": "扑灭；熄灭",
+      "example": "Firefighters quickly extinguished the fire.",
+      "output": "public/images/list04/v000153.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Firefighters quickly extinguished the fire.\". Target word \"extinguish\", intended sense \"扑灭；熄灭\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000154",
+      "listId": "list04",
+      "word": "heir",
+      "meaning": "继承人；后嗣",
+      "example": "He is regarded as the heir to the family business.",
+      "output": "public/images/list04/v000154.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He is regarded as the heir to the family business.\". Target word \"heir\", intended sense \"继承人；后嗣\". A senior family business owner hands a young adult son the workshop's keys in front of employees, family portraits and their established business workshop visible. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000155",
+      "listId": "list04",
+      "word": "vanish",
+      "meaning": "消失；突然不见",
+      "example": "The small boat soon vanished into the fog.",
+      "output": "public/images/list04/v000155.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The small boat soon vanished into the fog.\". Target word \"vanish\", intended sense \"消失；突然不见\". A tiny distant boat almost disappears into thick pale fog on calm water, faint hull visible, a clear visual sense of vanishing. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000156",
+      "listId": "list04",
+      "word": "scout",
+      "meaning": "侦察员；童子军；物色人才者",
+      "example": "A talent scout spotted him during the match.",
+      "output": "public/images/list04/v000156.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"A talent scout spotted him during the match.\". Target word \"scout\", intended sense \"侦察员；童子军；物色人才者\". A sports talent scout makes notes in the stands while closely watching a promising young adult male footballer playing on the pitch. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000157",
+      "listId": "list04",
+      "word": "scout",
+      "meaning": "侦察；物色",
+      "example": "The company is scouting for engineers nationwide.",
+      "output": "public/images/list04/v000157.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The company is scouting for engineers nationwide.\". Target word \"scout\", intended sense \"侦察；物色\". Engineering recruiters interviewing adult candidates at a busy national technology careers fair, a map of nationwide office locations naturally displayed on a booth. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000158",
+      "listId": "list04",
+      "word": "boredom",
+      "meaning": "无聊；厌倦",
+      "example": "He started sorting old photos out of boredom.",
+      "output": "public/images/list04/v000158.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He started sorting old photos out of boredom.\". Target word \"boredom\", intended sense \"无聊；厌倦\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000159",
+      "listId": "list04",
+      "word": "tame",
+      "meaning": "驯服的；温顺的",
+      "example": "The bird has become very tame.",
+      "output": "public/images/list04/v000159.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The bird has become very tame.\". Target word \"tame\", intended sense \"驯服的；温顺的\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000160",
+      "listId": "list04",
+      "word": "tame",
+      "meaning": "驯服；控制",
+      "example": "The government hopes to tame inflation with new policies.",
+      "output": "public/images/list04/v000160.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The government hopes to tame inflation with new policies.\". Target word \"tame\", intended sense \"驯服；控制\". Economic policymakers review inflation charts and new policy papers in a meeting, a simple chart visibly trends down following a policy intervention. Fictional figures, no real politician. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000161",
+      "listId": "list04",
+      "word": "tedious",
+      "meaning": "冗长乏味的；繁琐的",
+      "example": "Entering all the data manually is a tedious task.",
+      "output": "public/images/list04/v000161.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Entering all the data manually is a tedious task.\". Target word \"tedious\", intended sense \"冗长乏味的；繁琐的\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000162",
+      "listId": "list04",
+      "word": "supreme",
+      "meaning": "最高的；至高无上的",
+      "example": "The Supreme Court has supreme authority on the legal issue.",
+      "output": "public/images/list04/v000162.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The Supreme Court has supreme authority on the legal issue.\". Target word \"supreme\", intended sense \"最高的；至高无上的\". A solemn supreme court bench with senior judges in robes, a presiding judge delivers a final legal decision in a dignified courtroom. Fictional people. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000163",
+      "listId": "list04",
+      "word": "coronary",
+      "meaning": "冠状动脉的",
+      "example": "The doctor examined his coronary arteries.",
+      "output": "public/images/list04/v000163.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The doctor examined his coronary arteries.\". Target word \"coronary\", intended sense \"冠状动脉的\". A cardiologist in a consultation shows a seated adult patient a medically plausible coronary angiogram on a monitor, tracing the vessels around a heart on an anatomical model. Non-graphic. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000164",
+      "listId": "list04",
+      "word": "coronary",
+      "meaning": "冠状动脉疾病；心脏病发作（非正式）",
+      "example": "He was taken to hospital after suffering a coronary.",
+      "output": "public/images/list04/v000164.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He was taken to hospital after suffering a coronary.\". Target word \"coronary\", intended sense \"冠状动脉疾病；心脏病发作（非正式）\". Paramedics carefully wheel an alert adult male patient on a stretcher into a hospital emergency entrance, ECG monitor and oxygen mask, no blood. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000165",
+      "listId": "list04",
+      "word": "decisive",
+      "meaning": "决定性的；果断的",
+      "example": "Management took decisive action to solve the problem.",
+      "output": "public/images/list04/v000165.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Management took decisive action to solve the problem.\". Target word \"decisive\", intended sense \"决定性的；果断的\". A factory manager firmly coordinates an immediate response to a stopped production line, assigning a technician to repair while a colleague redirects workflow. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000166",
+      "listId": "list04",
+      "word": "ash",
+      "meaning": "灰；灰烬",
+      "example": "Volcanic ash covered the nearby villages.",
+      "output": "public/images/list04/v000166.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Volcanic ash covered the nearby villages.\". Target word \"ash\", intended sense \"灰；灰烬\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000167",
+      "listId": "list04",
+      "word": "ash",
+      "meaning": "白蜡树",
+      "example": "Several ash trees grow in the park.",
+      "output": "public/images/list04/v000167.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Several ash trees grow in the park.\". Target word \"ash\", intended sense \"白蜡树\". A botanical park with several mature European ash trees, pinnate compound leaves and winged samara seeds clearly recognizable in a foreground branch, natural botanical photography. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000168",
+      "listId": "list04",
+      "word": "mop",
+      "meaning": "拖把",
+      "example": "I cleaned the kitchen floor with a mop.",
+      "output": "public/images/list04/v000168.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"I cleaned the kitchen floor with a mop.\". Target word \"mop\", intended sense \"拖把\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000169",
+      "listId": "list04",
+      "word": "mop",
+      "meaning": "拖地；擦拭",
+      "example": "Please mop the corridor floor.",
+      "output": "public/images/list04/v000169.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Please mop the corridor floor.\". Target word \"mop\", intended sense \"拖地；擦拭\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000170",
+      "listId": "list04",
+      "word": "petty",
+      "meaning": "琐碎的；小气的",
+      "example": "Do not get into petty arguments over small matters.",
+      "output": "public/images/list04/v000170.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Do not get into petty arguments over small matters.\". Target word \"petty\", intended sense \"琐碎的；小气的\". Two office colleagues catch themselves disagreeing over a misplaced stapler, a calm coworker gestures for them to set the trivial matter aside. Everyday low-stakes nonviolent scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000171",
+      "listId": "list04",
+      "word": "trifle",
+      "meaning": "小事；琐事",
+      "example": "For him, it was a mere trifle.",
+      "output": "public/images/list04/v000171.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"For him, it was a mere trifle.\". Target word \"trifle\", intended sense \"小事；琐事\". A relaxed man easily fixes a tiny loose button on a jacket while a friend looks relieved, his reassuring shrug makes the minor task feel trivial. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000172",
+      "listId": "list04",
+      "word": "trifle",
+      "meaning": "轻视；戏弄",
+      "example": "Do not trifle with safety issues.",
+      "output": "public/images/list04/v000172.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Do not trifle with safety issues.\". Target word \"trifle\", intended sense \"轻视；戏弄\". A workshop supervisor firmly stops a coworker about to reach near moving machinery, pointing to a protective guard and handing over eye protection. Emphasize taking safety seriously, no injury. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000173",
+      "listId": "list04",
+      "word": "vacuum",
+      "meaning": "真空",
+      "example": "Sound cannot travel in a vacuum.",
+      "output": "public/images/list04/v000173.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Sound cannot travel in a vacuum.\". Target word \"vacuum\", intended sense \"真空\". A physics classroom bell-jar vacuum experiment, an electric bell remains visibly powered inside the sealed glass jar connected to a vacuum pump while students listen without hearing it. Actual plausible laboratory apparatus, no drawn sound waves. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000174",
+      "listId": "list04",
+      "word": "vacuum",
+      "meaning": "真空吸尘器",
+      "example": "This vacuum cleaner has strong suction.",
+      "output": "public/images/list04/v000174.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"This vacuum cleaner has strong suction.\". Target word \"vacuum\", intended sense \"真空吸尘器\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000175",
+      "listId": "list04",
+      "word": "vacuum",
+      "meaning": "用吸尘器清扫",
+      "example": "I vacuum the carpet every week.",
+      "output": "public/images/list04/v000175.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"I vacuum the carpet every week.\". Target word \"vacuum\", intended sense \"用吸尘器清扫\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000176",
+      "listId": "list04",
+      "word": "soak",
+      "meaning": "浸泡；浸湿",
+      "example": "Soak the beans in water overnight.",
+      "output": "public/images/list04/v000176.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Soak the beans in water overnight.\". Target word \"soak\", intended sense \"浸泡；浸湿\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000177",
+      "listId": "list04",
+      "word": "soak",
+      "meaning": "浸泡",
+      "example": "He had a long soak after a busy day.",
+      "output": "public/images/list04/v000177.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He had a long soak after a busy day.\". Target word \"soak\", intended sense \"浸泡\". An adult man resting comfortably in a warm bubble bath after work, framed from shoulders up with the tub rim and opaque bubbles concealing his body, business jacket draped on a distant chair. Nonsexual everyday relaxation. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000178",
+      "listId": "list04",
+      "word": "chew",
+      "meaning": "咀嚼",
+      "example": "Chew your food thoroughly when eating.",
+      "output": "public/images/list04/v000178.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Chew your food thoroughly when eating.\". Target word \"chew\", intended sense \"咀嚼\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000179",
+      "listId": "list04",
+      "word": "axe",
+      "meaning": "斧头",
+      "example": "He chopped the wood with an axe.",
+      "output": "public/images/list04/v000179.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He chopped the wood with an axe.\". Target word \"axe\", intended sense \"斧头\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000180",
+      "listId": "list04",
+      "word": "axe",
+      "meaning": "取消；裁减（非正式）",
+      "example": "The company axed the project because of budget constraints.",
+      "output": "public/images/list04/v000180.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The company axed the project because of budget constraints.\". Target word \"axe\", intended sense \"取消；裁减（非正式）\". Managers put a project folder aside next to budget shortfall documents, prototype covered on a shelf, a natural note on folder reads 'Cancelled'. No literal axe. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000181",
+      "listId": "list04",
+      "word": "barrel",
+      "meaning": "桶；大木桶",
+      "example": "Oil prices are quoted per barrel.",
+      "output": "public/images/list04/v000181.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Oil prices are quoted per barrel.\". Target word \"barrel\", intended sense \"桶；大木桶\". Oil trading scene with standardized steel oil drums at a terminal and a trader reviewing an oil-per-barrel quotation on a tablet. No whiskey barrel. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000182",
+      "listId": "list04",
+      "word": "barrel",
+      "meaning": "高速冲；飞奔",
+      "example": "The truck came barreling down the highway.",
+      "output": "public/images/list04/v000182.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The truck came barreling down the highway.\". Target word \"barrel\", intended sense \"高速冲；飞奔\". A heavy truck moving fast along a highway, safe distant roadside camera angle, motion blur in wheels and background, truck fully within its lane. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000183",
+      "listId": "list04",
+      "word": "blade",
+      "meaning": "刀刃；叶片",
+      "example": "Be extra careful when using a sharp blade.",
+      "output": "public/images/list04/v000183.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Be extra careful when using a sharp blade.\". Target word \"blade\", intended sense \"刀刃；叶片\". Close view of an adult carefully using a sharp craft blade on a cutting mat, safe hand placement away from the edge, precision focus on the sharp metal. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000184",
+      "listId": "list04",
+      "word": "bolt",
+      "meaning": "螺栓",
+      "example": "Please tighten this bolt a little more.",
+      "output": "public/images/list04/v000184.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Please tighten this bolt a little more.\". Target word \"bolt\", intended sense \"螺栓\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000185",
+      "listId": "list04",
+      "word": "bolt",
+      "meaning": "突然逃跑；猛冲",
+      "example": "The horse bolted after being startled.",
+      "output": "public/images/list04/v000185.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The horse bolted after being startled.\". Target word \"bolt\", intended sense \"突然逃跑；猛冲\". A startled horse suddenly galloping away across an enclosed paddock, ears alert, harmless flapping cloth behind it; no distressed rider or injuries. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000186",
+      "listId": "list04",
+      "word": "glue",
+      "meaning": "胶水；粘合剂",
+      "example": "This strong glue is suitable for bonding wood.",
+      "output": "public/images/list04/v000186.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"This strong glue is suitable for bonding wood.\". Target word \"glue\", intended sense \"胶水；粘合剂\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000187",
+      "listId": "list04",
+      "word": "glue",
+      "meaning": "粘合",
+      "example": "Glue the two parts together.",
+      "output": "public/images/list04/v000187.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Glue the two parts together.\". Target word \"glue\", intended sense \"粘合\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000188",
+      "listId": "list04",
+      "word": "grind",
+      "meaning": "磨碎；研磨",
+      "example": "I grind coffee beans fresh every morning.",
+      "output": "public/images/list04/v000188.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"I grind coffee beans fresh every morning.\". Target word \"grind\", intended sense \"磨碎；研磨\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000189",
+      "listId": "list04",
+      "word": "grind",
+      "meaning": "磨损；摩擦",
+      "example": "The metal parts are grinding against each other.",
+      "output": "public/images/list04/v000189.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The metal parts are grinding against each other.\". Target word \"grind\", intended sense \"磨损；摩擦\". Close-up of two worn metal machine components rubbing at a contact point, bright scuff marks and small metal filings visibly illustrate friction, guard opened for a stopped-machine inspection. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000190",
+      "listId": "list04",
+      "word": "grind",
+      "meaning": "苦差事；单调繁重的工作",
+      "example": "He is tired of the daily grind.",
+      "output": "public/images/list04/v000190.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He is tired of the daily grind.\". Target word \"grind\", intended sense \"苦差事；单调繁重的工作\". An exhausted office worker faces a large stack of identical paper forms and repetitive data entry, late-afternoon fluorescent office, weary posture. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000191",
+      "listId": "list04",
+      "word": "harness",
+      "meaning": "挽具；安全带",
+      "example": "You must wear a safety harness when working at height.",
+      "output": "public/images/list04/v000191.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"You must wear a safety harness when working at height.\". Target word \"harness\", intended sense \"挽具；安全带\". A construction worker at height wears a correctly fitted full-body safety harness, lanyard securely clipped to an overhead certified anchor, protected work platform. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000192",
+      "listId": "list04",
+      "word": "harness",
+      "meaning": "利用；驾驭",
+      "example": "The technology can harness solar energy to generate electricity.",
+      "output": "public/images/list04/v000192.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The technology can harness solar energy to generate electricity.\". Target word \"harness\", intended sense \"利用；驾驭\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000193",
+      "listId": "list04",
+      "word": "spade",
+      "meaning": "铁锹；铲子",
+      "example": "He dug the soil in the garden with a spade.",
+      "output": "public/images/list04/v000193.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He dug the soil in the garden with a spade.\". Target word \"spade\", intended sense \"铁锹；铲子\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000194",
+      "listId": "list04",
+      "word": "mould",
+      "meaning": "霉；霉菌（英式拼写）",
+      "example": "Damp conditions encourage mould growth.",
+      "output": "public/images/list04/v000194.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Damp conditions encourage mould growth.\". Target word \"mould\", intended sense \"霉；霉菌（英式拼写）\". Detailed natural photograph of mould growing on a damp wall near a leaking window, condensation and patchy fuzzy colonies, no person touching it. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000195",
+      "listId": "list04",
+      "word": "mould",
+      "meaning": "模具（英式拼写）",
+      "example": "Pour the melted material into a mould.",
+      "output": "public/images/list04/v000195.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Pour the melted material into a mould.\". Target word \"mould\", intended sense \"模具（英式拼写）\". A craftsperson pours melted wax into a shaped silicone mould on a protected workbench, heat-safe gloves, real wax casting process. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000196",
+      "listId": "list04",
+      "word": "mould",
+      "meaning": "塑造；使成形",
+      "example": "The craftsman moulded the clay into a bowl.",
+      "output": "public/images/list04/v000196.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The craftsman moulded the clay into a bowl.\". Target word \"mould\", intended sense \"塑造；使成形\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000197",
+      "listId": "list04",
+      "word": "render",
+      "meaning": "使成为；致使",
+      "example": "The failure rendered the equipment useless.",
+      "output": "public/images/list04/v000197.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The failure rendered the equipment useless.\". Target word \"render\", intended sense \"使成为；致使\". A technician examines a failed industrial control unit with dark display, disconnected power and a clear natural 'Out of service' tag, equipment visibly unusable. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000198",
+      "listId": "list04",
+      "word": "render",
+      "meaning": "提供；给予",
+      "example": "The rescue workers rendered assistance immediately.",
+      "output": "public/images/list04/v000198.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The rescue workers rendered assistance immediately.\". Target word \"render\", intended sense \"提供；给予\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000199",
+      "listId": "list04",
+      "word": "render",
+      "meaning": "渲染（计算机图形）",
+      "example": "The graphics card can render complex images in real time.",
+      "output": "public/images/list04/v000199.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The graphics card can render complex images in real time.\". Target word \"render\", intended sense \"渲染（计算机图形）\". A graphics artist demonstrates a complex rendered 3D city on a high-resolution computer display while a desktop workstation with a visible GPU sits nearby. Photograph the real workspace. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000200",
+      "listId": "list04",
+      "word": "loophole",
+      "meaning": "漏洞；法律空子",
+      "example": "Some companies exploit legal loopholes to reduce taxes.",
+      "output": "public/images/list04/v000200.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Some companies exploit legal loopholes to reduce taxes.\". Target word \"loophole\", intended sense \"漏洞；法律空子\". Corporate tax advisers studying a dense legal code and tax calculations, one highlights a narrow exception while another compares alternative company tax bills. Fictional noninstructional scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000201",
+      "listId": "list05",
+      "word": "cornerstone",
+      "meaning": "基石；基础",
+      "example": "Trust is the cornerstone of a good working relationship.",
+      "output": "public/images/list05/v000201.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Trust is the cornerstone of a good working relationship.\". Target word \"cornerstone\", intended sense \"基石；基础\". Two coworkers confidently entrust each other with a critical shared project handover, one hands the other keys and plans, mutual trust expressed naturally. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000202",
+      "listId": "list05",
+      "word": "forestry",
+      "meaning": "林业；森林管理",
+      "example": "The forestry industry is important to the local economy.",
+      "output": "public/images/list05/v000202.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The forestry industry is important to the local economy.\". Target word \"forestry\", intended sense \"林业；森林管理\". Forestry workers managing a sustainable timber operation near a small forest town, marked mature trees and stacked harvested timber beside a local sawmill. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000203",
+      "listId": "list05",
+      "word": "paddy",
+      "meaning": "稻田；稻谷",
+      "example": "The paddy fields are bright green in summer.",
+      "output": "public/images/list05/v000203.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The paddy fields are bright green in summer.\". Target word \"paddy\", intended sense \"稻田；稻谷\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000204",
+      "listId": "list05",
+      "word": "rotten",
+      "meaning": "腐烂的；变质的",
+      "example": "The fruit has gone rotten.",
+      "output": "public/images/list05/v000204.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The fruit has gone rotten.\". Target word \"rotten\", intended sense \"腐烂的；变质的\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000205",
+      "listId": "list05",
+      "word": "rotten",
+      "meaning": "糟糕的；恶劣的（非正式）",
+      "example": "He had rotten luck today.",
+      "output": "public/images/list05/v000205.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He had rotten luck today.\". Target word \"rotten\", intended sense \"糟糕的；恶劣的（非正式）\". An adult man with a broken umbrella standing beside a parked car with a flat tire in the rain, dismayed expression shows a day of bad luck. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000206",
+      "listId": "list05",
+      "word": "sew",
+      "meaning": "缝；缝制",
+      "example": "She is sewing a cloth bag by hand.",
+      "output": "public/images/list05/v000206.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"She is sewing a cloth bag by hand.\". Target word \"sew\", intended sense \"缝；缝制\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000207",
+      "listId": "list05",
+      "word": "federation",
+      "meaning": "联邦；联合会",
+      "example": "The international sports federation announced new rules.",
+      "output": "public/images/list05/v000207.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The international sports federation announced new rules.\". Target word \"federation\", intended sense \"联邦；联合会\". Representatives of an international sports federation announce updated rules at a conference, referees and athletes listen, multiple unbranded country flags in background, fictional organization. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000208",
+      "listId": "list05",
+      "word": "imperial",
+      "meaning": "帝国的；皇帝的",
+      "example": "Many tourists visited the imperial palace.",
+      "output": "public/images/list05/v000208.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Many tourists visited the imperial palace.\". Target word \"imperial\", intended sense \"帝国的；皇帝的\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000209",
+      "listId": "list05",
+      "word": "hormone",
+      "meaning": "激素；荷尔蒙",
+      "example": "Stress can affect hormone levels in the body.",
+      "output": "public/images/list05/v000209.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Stress can affect hormone levels in the body.\". Target word \"hormone\", intended sense \"激素；荷尔蒙\". A stressed fully clothed adult at an endocrinology consultation, doctor shows hormone blood-test results alongside a simple anatomical endocrine model, non-graphic clinical photograph. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000210",
+      "listId": "list05",
+      "word": "haunt",
+      "meaning": "萦绕；困扰",
+      "example": "He was haunted by the failure for years.",
+      "output": "public/images/list05/v000210.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He was haunted by the failure for years.\". Target word \"haunt\", intended sense \"萦绕；困扰\". A middle-aged man troubled by an old professional failure sits at his desk looking at an aged rejected project report and faded team photograph, reflective regret, no supernatural ghosts. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000211",
+      "listId": "list05",
+      "word": "haunt",
+      "meaning": "常去的地方",
+      "example": "The cafe is a favorite haunt of local students.",
+      "output": "public/images/list05/v000211.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The cafe is a favorite haunt of local students.\". Target word \"haunt\", intended sense \"常去的地方\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000212",
+      "listId": "list05",
+      "word": "notion",
+      "meaning": "观念；想法",
+      "example": "We need to rethink our notion of success.",
+      "output": "public/images/list05/v000212.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"We need to rethink our notion of success.\". Target word \"notion\", intended sense \"观念；想法\". A team reflecting on what success means, prestigious awards set aside while colleagues discuss a balanced project with community benefit and personal wellbeing, real planning workshop. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000213",
+      "listId": "list05",
+      "word": "wit",
+      "meaning": "机智；风趣",
+      "example": "He is known for his quick wit and humor.",
+      "output": "public/images/list05/v000213.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"He is known for his quick wit and humor.\". Target word \"wit\", intended sense \"机智；风趣\". A witty man improvises a funny remark over lunch with adult friends, lively expressive face, friends laughing spontaneously. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000214",
+      "listId": "list05",
+      "word": "wit",
+      "meaning": "理智；头脑",
+      "example": "After several failures, he was at his wits' end.",
+      "output": "public/images/list05/v000214.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"After several failures, he was at his wits' end.\". Target word \"wit\", intended sense \"理智；头脑\". A frustrated repair technician surrounded by several failed prototype parts and unsuccessful test sheets, elbows on desk and hands at temples, visibly out of ideas. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000215",
+      "listId": "list05",
+      "word": "fraction",
+      "meaning": "分数；小部分",
+      "example": "The repair cost was only a fraction of the replacement cost.",
+      "output": "public/images/list05/v000215.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The repair cost was only a fraction of the replacement cost.\". Target word \"fraction\", intended sense \"分数；小部分\". A repair technician shows a customer a modest repair quote beside a much larger replacement quote for the same appliance. Natural legible amounts 'Repair $60' and 'Replace $600'. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000216",
+      "listId": "list05",
+      "word": "crude",
+      "meaning": "粗糙的；简陋的",
+      "example": "They first built a prototype using a crude method.",
+      "output": "public/images/list05/v000216.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"They first built a prototype using a crude method.\". Target word \"crude\", intended sense \"粗糙的；简陋的\". Engineers making a rough prototype from cardboard, wooden scraps, tape and basic hand tools on a workbench, visibly rudimentary construction. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000217",
+      "listId": "list05",
+      "word": "crude",
+      "meaning": "原油",
+      "example": "International crude oil prices rose again.",
+      "output": "public/images/list05/v000217.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"International crude oil prices rose again.\". Target word \"crude\", intended sense \"原油\". Oil market analyst reviews a clearly rising crude-oil price chart on a tablet at a refinery overlooking oil storage tanks. Fictional prices, avoid giant numbers or headlines. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000218",
+      "listId": "list05",
+      "word": "decay",
+      "meaning": "腐烂；衰败",
+      "example": "Eating sweets frequently increases the risk of tooth decay.",
+      "output": "public/images/list05/v000218.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Eating sweets frequently increases the risk of tooth decay.\". Target word \"decay\", intended sense \"腐烂；衰败\". A dentist uses a dental mirror to show a patient a small cavity on an anatomical tooth model, a bowl of sugary sweets visible on a health-education desk. No graphic close-up inside the mouth. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000219",
+      "listId": "list05",
+      "word": "decay",
+      "meaning": "腐烂；衰退",
+      "example": "Wood will gradually decay if it remains damp.",
+      "output": "public/images/list05/v000219.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Wood will gradually decay if it remains damp.\". Target word \"decay\", intended sense \"腐烂；衰退\". An outdoor wooden beam in a damp shed shows deep fungal rot, soft crumbling grain and water stains, wood in various stages of decay visible naturally. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000220",
+      "listId": "list05",
+      "word": "frost",
+      "meaning": "霜；霜冻",
+      "example": "The heavy frost overnight damaged the crops.",
+      "output": "public/images/list05/v000220.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The heavy frost overnight damaged the crops.\". Target word \"frost\", intended sense \"霜；霜冻\". Farmer examining wilted crop leaves coated in thick overnight frost at sunrise, rows of frost-damaged crops in the background. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000221",
+      "listId": "list05",
+      "word": "habitat",
+      "meaning": "栖息地",
+      "example": "Forests are the natural habitat of many wild animals.",
+      "output": "public/images/list05/v000221.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"Forests are the natural habitat of many wild animals.\". Target word \"habitat\", intended sense \"栖息地\". Healthy temperate woodland with deer, a squirrel and small native birds in their natural forest habitat, plausible natural wildlife photograph. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000222",
+      "listId": "list05",
+      "word": "marsh",
+      "meaning": "沼泽；湿地",
+      "example": "This bird often lives in coastal salt marshes.",
+      "output": "public/images/list05/v000222.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"This bird often lives in coastal salt marshes.\". Target word \"marsh\", intended sense \"沼泽；湿地\". A saltmarsh bird such as a redshank wading among coastal saltmarsh grasses and tidal creeks, low tide estuary landscape, accurate wading-bird anatomy. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    },
+    {
+      "id": "v000223",
+      "listId": "list05",
+      "word": "ridge",
+      "meaning": "山脊；脊状部分",
+      "example": "The hikers continued along the mountain ridge.",
+      "output": "public/images/list05/v000223.webp",
+      "prompt": "Use case: photorealistic-natural. Asset: independent vocabulary flashcard photograph. Illustrate the exact English sentence \"The hikers continued along the mountain ridge.\". Target word \"ridge\", intended sense \"山脊；脊状部分\". Show the precise subject, action and environment from this sentence in one immediately understandable real-world scene. High-quality natural editorial photography, realistic anatomy, authentic materials and lighting, clear primary subject, ultra-wide 21:9 landscape. Keep important subjects, hands and heads comfortably inside the frame and central 80%. No captions, added lettering, watermarks, collages, cartoon effects or decorative borders. Natural signs or documents may contain brief text if essential to the described scene.",
+      "status": "completed"
+    }
+  ],
+  "completedCount": 76,
+  "pendingCount": 0
+}

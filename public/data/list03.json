@@ -1694,6 +1694,114 @@
       "tags": [],
       "notes": "",
       "sourceKey": "9f808585e2b8887daa1c50a5066e5430a571bb3125460b233e1618c379e0467a"
+    },
+    {
+      "word": "stool",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/stuːl/",
+        "us": "/stuːl/"
+      },
+      "meaning": "凳子；无靠背座椅",
+      "collocation": {
+        "en": "bar stool",
+        "zh": "吧台凳"
+      },
+      "example": {
+        "en": "He sat on a bar stool while waiting for his friend.",
+        "zh": "他坐在吧台凳上等朋友。"
+      },
+      "id": "v000148",
+      "images": [
+        {
+          "id": "generated-v000148",
+          "src": "images/list03/v000148.webp",
+          "alt": "stool: He sat on a bar stool while waiting for his friend.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "232a7749513387772b1430d4e1e3168a42707eca60fbd913f90d0cfc008aab56"
+    },
+    {
+      "word": "stool",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/stuːl/",
+        "us": "/stuːl/"
+      },
+      "meaning": "粪便（医学用语）",
+      "collocation": {
+        "en": "stool sample",
+        "zh": "粪便样本"
+      },
+      "example": {
+        "en": "The doctor asked the patient to provide a stool sample.",
+        "zh": "医生要求患者提供粪便样本。"
+      },
+      "id": "v000149",
+      "images": [
+        {
+          "id": "generated-v000149",
+          "src": "images/list03/v000149.webp",
+          "alt": "stool: The doctor asked the patient to provide a stool sample.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1445e47223ec807efd055c0220ea8941285d369eb806433d061ca5404cc86ef3"
+    },
+    {
+      "word": "naked",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈneɪkɪd/",
+        "us": "/ˈneɪkɪd/"
+      },
+      "meaning": "裸体的；无遮盖的",
+      "collocation": {
+        "en": "naked eye",
+        "zh": "肉眼"
+      },
+      "example": {
+        "en": "This bacterium cannot be seen with the naked eye.",
+        "zh": "这种细菌用肉眼看不见。"
+      },
+      "id": "v000150",
+      "images": [
+        {
+          "id": "generated-v000150",
+          "src": "images/list03/v000150.webp",
+          "alt": "naked: This bacterium cannot be seen with the naked eye.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6becd46017e0a529522623a1b71548a483c3c13228515d86b0472a3ad86eaa39"
     }
   ]
 }
