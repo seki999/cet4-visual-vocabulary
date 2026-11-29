@@ -1,10 +1,10 @@
 # CET-4 Visual Vocabulary（大学英语四级可视化词汇学习网站）
 
-基于 React 19、TypeScript、Vite 构建的纯静态大学英语四级（CET-4）可视化词汇学习网站。支持图文记忆、纯文字/纯图片模式、看图猜词、Web Speech API 系统双语朗读、循环播放、全列表搜索、图片与词条在线/本地编辑、IndexedDB 草稿与进度持久化、ZIP 导出，以及 Story Review 场景故事复习。
+基于 React 19、TypeScript、Vite 构建的纯静态大学英语四级（CET-4）可视化词汇学习网站。支持图文记忆、纯文字/纯图片模式、看图猜词、Web Speech API 系统双语朗读、循环播放、全列表搜索、图片与词条在线/本地编辑、IndexedDB 草稿与进度持久化、ZIP 导出。
 
 - **项目仓库**：`seki999/cet4-visual-vocabulary`
 - **目标部署地址**：https://seki999.github.io/cet4-visual-vocabulary/
-- **本地存储隔离**：使用独立的 LocalStorage（`cet4-settings-v1`、`cet4-story-settings-v1`）与 IndexedDB（`cet4-drafts`）命名空间，默认开发端口为 `5174`，与原 `toeic-visual-vocabulary` 网站完全隔离、互不影响。
+- **本地存储隔离**：使用独立的 LocalStorage（`cet4-settings-v1`）与 IndexedDB（`cet4-drafts`）命名空间，默认开发端口为 `5174`，与原 `toeic-visual-vocabulary` 网站完全隔离、互不影响。
 
 ---
 
@@ -20,7 +20,7 @@
 3. **每条记录包含字段**：
    - 英语单词（`word`）、词性（`partOfSpeech`）、英式与美式音标（`ipa.uk` / `ipa.us`）、中文释义（`meaning`）、英语搭配与中文释义（`collocation.en` / `collocation.zh`）、英语例句与中文翻译（`example.en` / `example.zh`）、图片列表（`images`）、笔记（`notes`）和标签（`tags`）。
 4. **词库缺口记录与后续扩充方式**：
-   - 目标规模约为 **4,500 词**（约 90 个 List，每 List 50 词）。遵循「不编造虚假词条、以真实可靠数据逐步扩充」原则，当前版本已完成首批 79 条真实记录与 List 01 完整 Story Review（覆盖 50/50 词条），缺口约 4,421 条。
+   - 目标规模约为 **4,500 词**（约 90 个 List，每 List 50 词）。遵循「不编造虚假词条、以真实可靠数据逐步扩充」原则，当前版本已完成首批 79 条真实记录，缺口约 4,421 条。
    - 后续只需将新增九列词汇表放入 `data-source/` 并执行 `python scripts/append_vocabulary.py "data-source/新批次.xlsx"`，即可自动补满 `list02.json`（剩余 21 条空位）并继续生成 `list03.json` ～ `list90.json` 及更新 `public/data/manifest.json`，已有词条 ID、图片和笔记完全保留。
 
 ---
@@ -50,8 +50,6 @@ npm run test:browser
 python scripts/test_import.py
 python scripts/test_append.py
 python scripts/validate_data.py
-python scripts/test_story.py
-npm run story:validate
 npm run build
 ```
 
@@ -98,7 +96,6 @@ npm run build
 - 支持图片添加、更换、删除、宽度/固定高度/比例（原图、4:3、1:1、16:9）切换、缩放、旋转、铺满/完整显示、位置调整、大图预览（适应屏幕/放大细节）及导出。
 - 批量生成提示词规范见 [CET-4 英语词汇图片批量生成模式 — 全局规则](docs/cet4-image-generation-batch-rules.md)。
 - 词汇配图批次清单与状态记录见 [docs/vocabulary-images-20261115.json](docs/vocabulary-images-20261115.json)。
-- Story Review 维护说明与场景提示词见 [Story Review 维护说明](docs/story-review.md) 与 [Story Review 场景图片提示词](docs/story-image-prompts.md)。
 
 ---
 
@@ -107,7 +104,7 @@ npm run build
 1. 在 GitHub 上确保仓库名称为 `seki999/cet4-visual-vocabulary`。
 2. 进入仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**。
 3. 推送代码到 `main` 分支后，`.github/workflows/deploy.yml` 会自动执行：
-   - Python 数据导入/追加/完整性/故事校验（`test_import.py`、`test_append.py`、`validate_data.py`、`test_story.py`、`story:validate`）
+   - Python 数据导入/追加/完整性校验（`test_import.py`、`test_append.py`、`validate_data.py`）
    - TypeScript 类型检查（`pnpm typecheck`）
    - ESLint 代码检查（`pnpm lint`）
    - Vitest 单元测试（`pnpm test`）

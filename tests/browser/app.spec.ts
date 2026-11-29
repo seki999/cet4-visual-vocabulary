@@ -115,6 +115,10 @@ test("CET-4 vocabulary lists load and both illustrated and non-illustrated words
 }) => {
   const pageErrors: string[] = [];
   page.on("pageerror", (e) => pageErrors.push(String(e)));
+  const storyRequests: string[] = [];
+  page.on("request", (request) => {
+    if (request.url().includes("/stories/")) storyRequests.push(request.url());
+  });
 
   const list01WithImg = list01Data.items.filter(
     (w) => w.images.length > 0,
@@ -128,6 +132,7 @@ test("CET-4 vocabulary lists load and both illustrated and non-illustrated words
   await page.goto("/");
   await expect(page.locator(".brand")).toContainText("CET-4");
   await expect(page.locator(".card")).toHaveCount(50);
+  await expect(page.locator(".story-review")).toHaveCount(0);
   await expect(page.locator(".word-content h2").first()).toContainText(
     "strive",
   );
@@ -160,6 +165,7 @@ test("CET-4 vocabulary lists load and both illustrated and non-illustrated words
   await expect(page.locator(".picture img")).toHaveCount(list02WithImg);
   await expect(page.locator(".empty-image")).toHaveCount(list02Empty);
   expect(pageErrors).toEqual([]);
+  expect(storyRequests).toEqual([]);
 });
 
 test("narrow portrait controls fit and can be hidden while reading text", async ({
