@@ -1,0 +1,115 @@
+{
+  "id": "list07",
+  "title": "List 07",
+  "description": "CET-4 Vocabulary",
+  "items": [
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "纯粹的；完全的",
+      "collocation": {
+        "en": "sheer luck",
+        "zh": "纯属运气"
+      },
+      "example": {
+        "en": "Finishing on time was partly sheer luck.",
+        "zh": "我们能够按时完成，某种程度上纯属运气。"
+      },
+      "id": "v000301",
+      "images": [
+        {
+          "id": "generated-v000301",
+          "src": "images/list07/v000301.webp",
+          "alt": "sheer: Finishing on time was partly sheer luck.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6ec0a64bd7e13a3262ceeb8242292e3a337a0b3b0c5bb10eb1c7064423868d02"
+    },
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "陡峭的；垂直的",
+      "collocation": {
+        "en": "sheer cliff",
+        "zh": "陡峭悬崖"
+      },
+      "example": {
+        "en": "The path runs along a sheer cliff.",
+        "zh": "小路沿着陡峭的悬崖延伸。"
+      },
+      "id": "v000302",
+      "images": [
+        {
+          "id": "generated-v000302",
+          "src": "images/list07/v000302.webp",
+          "alt": "sheer: The path runs along a sheer cliff.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "894fb5f364402ae40998ac0e6bbcb68562c263197689f48e5765e2c842d64e3c"
+    },
+    {
+      "word": "sheer",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ʃɪə(r)/",
+        "us": "/ʃɪr/"
+      },
+      "meaning": "轻薄透明的",
+      "collocation": {
+        "en": "sheer fabric",
+        "zh": "轻薄透明的布料"
+      },
+      "example": {
+        "en": "The curtain is made of sheer fabric.",
+        "zh": "这件窗帘是用轻薄透明的布料做的。"
+      },
+      "id": "v000303",
+      "images": [
+        {
+          "id": "generated-v000303",
+          "src": "images/list07/v000303.webp",
+          "alt": "sheer: The curtain is made of sheer fabric.",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3716288ffea67ac038c6a375de10ecc2d04bad97bf851453719e23581c390317"
+    }
+  ]
+}
