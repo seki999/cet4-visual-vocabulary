@@ -12,6 +12,7 @@ import { dialoguePrompt, dialogueTypes, parseDialogue } from "./dialogueFormat";
 import { Dashboard, LearningReport } from "./Dashboard";
 import { Speaking } from "./Speaking";
 import { ScenarioLearning } from "./Scenarios";
+import { parseScenarios, scenarioPrompt, scenarioTypes } from "./scenarioFormat";
 import { ToeicPractice } from "./Toeic";
 import "./learning.css";
 
@@ -51,8 +52,14 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
   });
   const [error, setError] = useState("");
   const settings = useLearningProgress((state) => state.settings);
-  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings) : mode === "dialogue" ? parseDialogue(text, settings) : undefined, [mode, text, settings]);
+  const scenes = useMemo(() => mode === "scenarios" ? parseScenarios(text, settings) : undefined, [mode, text, settings]);
+  const [sceneFilter, setSceneFilter] = useState(0);
+  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings) : mode === "dialogue" ? parseDialogue(text, settings) : scenes, [mode, text, settings, scenes]);
   const queue = useMemo(() => {
+    if (scenes && sceneFilter) {
+      const ids = new Set(scenes.words.flatMap(word => word.scenes.filter(scene => scene.number === sceneFilter).flatMap(scene => scene.ids)));
+      return scenes.items.filter(item => ids.has(item.id));
+    }
     if (parsed) return parsed.items;
     let speaker: "1" | "2" = "1";
     return text.split(/\r?\n/).flatMap((raw, index) => {
@@ -66,7 +73,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         ipa ? "ipaUK" : zh ? "customZh" : "customEn", settings, undefined,
         match || /^\s*Speaker/i.test(text) ? speaker : zh ? "2" : "1")];
     });
-  }, [text, settings, parsed]);
+  }, [text, settings, parsed, scenes, sceneFilter]);
   const control = useLearningPlayer(queue, listId + ":" + mode);
   function change(value: string) {
     control.stop();
@@ -76,11 +83,11 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
   }
   return <>
     <section className="learning-card" hidden={settings.hiddenText}>
-      {(mode === "listening" || mode === "roots" || mode === "dialogue") && <details>
-        <summary>{mode === "roots" ? "词根词缀记忆" : mode === "dialogue" ? "对话记忆" : "声音背单词"} · AI 内容生成提示词</summary>
-        <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : listeningPrompt}</pre>
+      {(mode === "listening" || mode === "roots" || mode === "dialogue" || mode === "scenarios") && <details>
+        <summary>{mode === "roots" ? "词根词缀记忆" : mode === "dialogue" ? "对话记忆" : mode === "scenarios" ? "七场景记忆" : "声音背单词"} · AI 内容生成提示词</summary>
+        <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : mode === "scenarios" ? scenarioPrompt : listeningPrompt}</pre>
         <button onClick={async () => {
-          try { await navigator.clipboard.writeText((mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : listeningPrompt) + "\n\n本次单词：\n" + words.join("\n")); setError(""); }
+          try { await navigator.clipboard.writeText((mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : mode === "scenarios" ? scenarioPrompt : listeningPrompt) + "\n\n本次单词：\n" + words.join("\n")); setError(""); }
           catch { setError("复制失败，请手动复制提示词。"); }
         }}>复制提示词和当前 List 单词</button>
       </details>}
@@ -94,8 +101,28 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         }}>清空</button>
         <small>支持 Speaker 1 / Speaker 2 格式；内容按 List 和学习模式保存在当前浏览器。</small>
       </div>
-      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : mode === "dialogue" ? "八行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : mode === "dialogue" ? "音标仅显示，单词固定朗读3次；搭配和问答分别播放。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
+      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : mode === "dialogue" ? "八行" : mode === "scenarios" ? "30行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : mode === "dialogue" ? "音标仅显示，单词固定朗读3次；搭配和问答分别播放。" : mode === "scenarios" ? "每组7个场景，英文例句前后各朗读1次。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
       {parsed && "longAnswers" in parsed && Number(parsed.longAnswers) > 0 && <p role="status">有 {Number(parsed.longAnswers)} 组英文回答超过7词，请检查生成内容。</p>}
+      {scenes && <p><Link to={"/learn/" + listId + "/scenarios-legacy"}>查看原有图文场景与理解测试</Link></p>}
+      {scenes && text.trim() && <>
+        <p>完整场景：{scenes.groups * 7}；英文重复不一致：{scenes.mismatches}；未标注 TOEIC 的单词组：{scenes.missingToeic}。</p>
+        <p>当前 List 完整覆盖：{new Set(scenes.words.map(w => w.word.toLowerCase()).filter(w => words.some(target => target.toLowerCase() === w))).size} / {new Set(words.map(w => w.toLowerCase())).size}</p>
+        <label>场景播放范围
+          <select value={sceneFilter} onChange={event => { control.stop(); setSceneFilter(Number(event.target.value)); }}>
+            <option value={0}>全部场景与基础讲解</option>
+            {Array.from({ length: 7 }, (_, i) => <option key={i} value={i + 1}>仅各单词的场景 {i + 1}</option>)}
+          </select>
+        </label>
+        {scenes.words.length > 0 && <details><summary>按单词和场景快速定位</summary>
+          {scenes.words.map(word => <section key={word.group}>
+            <h3>{word.word}</h3>
+            {word.scenes.map(scene => <button key={scene.number} disabled={!control.queue.some(item => scene.ids.includes(item.id))}
+              onClick={() => { const i = control.queue.findIndex(item => scene.ids.includes(item.id)); if (i >= 0) control.play(i); }}>
+              {scene.name}
+            </button>)}
+          </section>)}
+        </details>}
+      </>}
       {error && <p role="alert">{error}</p>}
       {queue.map((item) => <p key={item.id} id={"learning-" + item.id}
         className={control.state !== "idle" && control.active?.id === item.id ? "reading" : ""}>
@@ -106,7 +133,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         {" Speaker " + item.speaker + ": " + item.displayText}
       </p>)}
     </section>
-    <PlayerPanel control={control} types={mode === "listening" ? listeningTypes : mode === "roots" ? rootsTypes : mode === "dialogue" ? dialogueTypes : ["customEn", "customZh", "ipaUK"]} />
+    <PlayerPanel control={control} types={mode === "listening" ? listeningTypes : mode === "roots" ? rootsTypes : mode === "dialogue" ? dialogueTypes : mode === "scenarios" ? scenarioTypes : ["customEn", "customZh", "ipaUK"]} />
   </>;
 }
 
@@ -221,6 +248,8 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "dialogue" ? (
           <CustomText listId={list.id} mode="dialogue" words={[...new Set(list.items.map(word => word.word))]} />
         ) : mode === "scenarios" ? (
+          <CustomText listId={list.id} mode="scenarios" words={[...new Set(list.items.map(word => word.word))]} />
+        ) : mode === "scenarios-legacy" ? (
           <ScenarioLearning list={list} data={loaded.data} />
         ) : mode === "toeic" ? (
           <ToeicPractice list={list} data={loaded.data} />

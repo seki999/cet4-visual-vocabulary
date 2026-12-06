@@ -370,3 +370,28 @@ test("eight-line dialogue recognizes senses, skips IPA and filters question and 
   await page.reload();
   await expect(editor).toHaveValue(block + "\n" + block);
 });
+
+test("seven scenarios accept 30 lines, retain both English readings and filter scenes", async ({ page }) => {
+  await speech(page);
+  await page.goto("/#/learn/list06/scenarios");
+  const editor = page.getByLabel("学习内容", { exact: true });
+  await expect(editor).toHaveValue("");
+  const rows = ['Speaker 1: "volcano"', "Speaker 2: 名词，火山。"];
+  for (let i = 1; i <= 7; i++) {
+    rows.push("Speaker 2: 场景" + i + "：" + (i === 7 ? "TOEIC通知" : "情景"),
+      "Speaker 1: We visited a volcano.", "Speaker 2: 我们参观了火山。",
+      "Speaker 1: We visited a volcano.");
+  }
+  await editor.fill(rows.join("\n"));
+  await expect(page.getByText(/已识别 1 组30行内容/)).toBeVisible();
+  await page.getByLabel("场景播放范围").selectOption("7");
+  await expect(page.getByText(/0 \/ 4|1 \/ 4/).last()).toBeVisible();
+  await page.getByText("朗读与过滤设置", { exact: true }).click();
+  await page.getByLabel("中文场景描述", { exact: true }).uncheck();
+  await page.getByLabel("英文例句第一次", { exact: true }).uncheck();
+  await page.getByLabel("例句中文翻译", { exact: true }).uncheck();
+  await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("We visited a volcano.");
+  await page.reload();
+  await expect(editor).toHaveValue(rows.join("\n"));
+});

@@ -4,6 +4,12 @@ import { useLearningProgress } from "./progress";
 import type { AudioItem, PlaybackSettings, PlayerState } from "./types";
 
 export const contentLabels: Record<string, string> = {
+  sceneWord: "场景目标单词",
+  sceneMeaning: "基础中文释义",
+  sceneContext: "中文场景描述",
+  sceneFirstEn: "英文例句第一次",
+  sceneTranslation: "例句中文翻译",
+  sceneSecondEn: "英文例句第二次",
   dialogueWord3: "对话单词 × 3",
   dialogueMeaning: "中文词性与核心词义",
   dialogueCollocationZh: "中文搭配",
