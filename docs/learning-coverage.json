@@ -1,0 +1,5113 @@
+{
+  "schemaVersion": 1,
+  "lists": [
+    {
+      "listId": "list01",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000001",
+          "word": "strive",
+          "meaning": "努力；奋斗",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            },
+            {
+              "id": "list01-scene07",
+              "title": "Opening evening / 开幕之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000002",
+          "word": "tonne",
+          "meaning": "公吨（1000千克）",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000003",
+          "word": "peculiar",
+          "meaning": "奇怪的；独特的",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000004",
+          "word": "farm",
+          "meaning": "农场",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000005",
+          "word": "farm",
+          "meaning": "耕种；养殖",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000006",
+          "word": "bay",
+          "meaning": "海湾",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000007",
+          "word": "bay",
+          "meaning": "隔间；机位；装卸区",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000008",
+          "word": "gulf",
+          "meaning": "海湾",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000009",
+          "word": "gulf",
+          "meaning": "巨大差距；鸿沟",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000010",
+          "word": "spray",
+          "meaning": "喷雾；喷剂",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000011",
+          "word": "spray",
+          "meaning": "喷洒；喷射",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000012",
+          "word": "submerge",
+          "meaning": "浸没；潜入水中",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000013",
+          "word": "bait",
+          "meaning": "诱饵；鱼饵",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000014",
+          "word": "bait",
+          "meaning": "装饵；故意激怒",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000015",
+          "word": "shell",
+          "meaning": "壳；外壳",
+          "scenes": [
+            {
+              "id": "list01-scene03",
+              "title": "The history corner / 历史展角",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000016",
+          "word": "shell",
+          "meaning": "炮弹",
+          "scenes": [
+            {
+              "id": "list01-scene03",
+              "title": "The history corner / 历史展角",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000017",
+          "word": "shell",
+          "meaning": "去壳；炮击",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000018",
+          "word": "imitate",
+          "meaning": "模仿；仿效",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000019",
+          "word": "berry",
+          "meaning": "浆果",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000020",
+          "word": "cereal",
+          "meaning": "谷类食品；早餐麦片",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000021",
+          "word": "chop",
+          "meaning": "切碎；砍",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000022",
+          "word": "chop",
+          "meaning": "排骨；肉排",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000023",
+          "word": "crust",
+          "meaning": "面包皮；外壳",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000024",
+          "word": "crust",
+          "meaning": "地壳",
+          "scenes": [
+            {
+              "id": "list01-scene03",
+              "title": "The history corner / 历史展角",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000025",
+          "word": "flour",
+          "meaning": "面粉",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000026",
+          "word": "garlic",
+          "meaning": "大蒜",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000027",
+          "word": "grain",
+          "meaning": "谷物；粮食",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000028",
+          "word": "grain",
+          "meaning": "颗粒；纹理",
+          "scenes": [
+            {
+              "id": "list01-scene03",
+              "title": "The history corner / 历史展角",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000029",
+          "word": "lamb",
+          "meaning": "羔羊；羊羔肉",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000030",
+          "word": "loaf",
+          "meaning": "一条面包",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000031",
+          "word": "pea",
+          "meaning": "豌豆",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000032",
+          "word": "pepper",
+          "meaning": "胡椒；辣椒",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000033",
+          "word": "sausage",
+          "meaning": "香肠",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000034",
+          "word": "vinegar",
+          "meaning": "醋",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000035",
+          "word": "sympathetic",
+          "meaning": "同情的；体谅的",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000036",
+          "word": "expressway",
+          "meaning": "高速公路",
+          "scenes": [
+            {
+              "id": "list01-scene01",
+              "title": "The delivery arrives / 货物抵达",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000037",
+          "word": "aquaculture",
+          "meaning": "水产养殖",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000038",
+          "word": "salmon",
+          "meaning": "鲑鱼；三文鱼",
+          "scenes": [
+            {
+              "id": "list01-scene02",
+              "title": "A lesson beside the tanks / 养殖池旁的演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000039",
+          "word": "clash",
+          "meaning": "冲突；争执",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000040",
+          "word": "clash",
+          "meaning": "冲突；不协调",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000041",
+          "word": "dull",
+          "meaning": "乏味的；无聊的",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000042",
+          "word": "dull",
+          "meaning": "钝的；不锋利的",
+          "scenes": [
+            {
+              "id": "list01-scene04",
+              "title": "Lunch for the volunteers / 志愿者午餐",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000043",
+          "word": "hollow",
+          "meaning": "空心的；中空的",
+          "scenes": [
+            {
+              "id": "list01-scene03",
+              "title": "The history corner / 历史展角",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000044",
+          "word": "hollow",
+          "meaning": "空洞的；虚伪的",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000045",
+          "word": "overhear",
+          "meaning": "无意中听到",
+          "scenes": [
+            {
+              "id": "list01-scene05",
+              "title": "A difficult meeting / 一场艰难会议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000046",
+          "word": "pitch",
+          "meaning": "投球；球场",
+          "scenes": [
+            {
+              "id": "list01-scene06",
+              "title": "Practice on the pitch / 球场上的排练",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000047",
+          "word": "pitch",
+          "meaning": "推销说辞；提案",
+          "scenes": [
+            {
+              "id": "list01-scene06",
+              "title": "Practice on the pitch / 球场上的排练",
+              "count": 3
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000048",
+          "word": "pitch",
+          "meaning": "投掷；推销",
+          "scenes": [
+            {
+              "id": "list01-scene06",
+              "title": "Practice on the pitch / 球场上的排练",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000049",
+          "word": "roar",
+          "meaning": "吼叫；轰鸣",
+          "scenes": [
+            {
+              "id": "list01-scene07",
+              "title": "Opening evening / 开幕之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000050",
+          "word": "roar",
+          "meaning": "吼声；轰鸣声",
+          "scenes": [
+            {
+              "id": "list01-scene07",
+              "title": "Opening evening / 开幕之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list02",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000051",
+          "word": "worthwhile",
+          "meaning": "值得的；有价值的",
+          "scenes": [
+            {
+              "id": "list02-scene01",
+              "title": "A worthwhile detour / 值得绕行",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000052",
+          "word": "mill",
+          "meaning": "磨坊；工厂",
+          "scenes": [
+            {
+              "id": "list02-scene01",
+              "title": "A worthwhile detour / 值得绕行",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000053",
+          "word": "mill",
+          "meaning": "碾磨；磨碎",
+          "scenes": [
+            {
+              "id": "list02-scene01",
+              "title": "A worthwhile detour / 值得绕行",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000054",
+          "word": "brake",
+          "meaning": "刹车；制动器",
+          "scenes": [
+            {
+              "id": "list02-scene01",
+              "title": "A worthwhile detour / 值得绕行",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000055",
+          "word": "brake",
+          "meaning": "刹车；制动",
+          "scenes": [
+            {
+              "id": "list02-scene01",
+              "title": "A worthwhile detour / 值得绕行",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000056",
+          "word": "deck",
+          "meaning": "甲板",
+          "scenes": [
+            {
+              "id": "list02-scene02",
+              "title": "The ferry plan / 渡轮计划",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000057",
+          "word": "deck",
+          "meaning": "装饰",
+          "scenes": [
+            {
+              "id": "list02-scene02",
+              "title": "The ferry plan / 渡轮计划",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000058",
+          "word": "hatch",
+          "meaning": "舱口；小门",
+          "scenes": [
+            {
+              "id": "list02-scene02",
+              "title": "The ferry plan / 渡轮计划",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000059",
+          "word": "hatch",
+          "meaning": "孵化",
+          "scenes": [
+            {
+              "id": "list02-scene02",
+              "title": "The ferry plan / 渡轮计划",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000060",
+          "word": "hatch",
+          "meaning": "策划；密谋",
+          "scenes": [
+            {
+              "id": "list02-scene02",
+              "title": "The ferry plan / 渡轮计划",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000061",
+          "word": "saddle",
+          "meaning": "马鞍；车座",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000062",
+          "word": "saddle",
+          "meaning": "使承担（责任、债务）",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000063",
+          "word": "trunk",
+          "meaning": "树干",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000064",
+          "word": "trunk",
+          "meaning": "汽车后备箱（美）",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000065",
+          "word": "trunk",
+          "meaning": "象鼻",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000066",
+          "word": "tyre",
+          "meaning": "轮胎（英式拼写）",
+          "scenes": [
+            {
+              "id": "list02-scene03",
+              "title": "At the animal centre / 动物中心",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000067",
+          "word": "cope",
+          "meaning": "应付；处理",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000068",
+          "word": "beam",
+          "meaning": "梁；横梁",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000069",
+          "word": "beam",
+          "meaning": "光束",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000070",
+          "word": "beam",
+          "meaning": "喜笑颜开；传送",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000071",
+          "word": "grin",
+          "meaning": "咧嘴笑",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000072",
+          "word": "grin",
+          "meaning": "咧嘴笑；露齿笑",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000073",
+          "word": "madden",
+          "meaning": "使非常生气；使发狂",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000074",
+          "word": "weep",
+          "meaning": "哭泣；流泪",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000075",
+          "word": "yell",
+          "meaning": "大喊；吼叫",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000076",
+          "word": "yell",
+          "meaning": "喊叫声",
+          "scenes": [
+            {
+              "id": "list02-scene04",
+              "title": "Keeping the team together / 稳住团队",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000077",
+          "word": "frown",
+          "meaning": "皱眉",
+          "scenes": [
+            {
+              "id": "list02-scene05",
+              "title": "A small disagreement / 一个小分歧",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000078",
+          "word": "frown",
+          "meaning": "皱眉的表情",
+          "scenes": [
+            {
+              "id": "list02-scene05",
+              "title": "A small disagreement / 一个小分歧",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000079",
+          "word": "hatred",
+          "meaning": "仇恨；憎恶",
+          "scenes": [
+            {
+              "id": "list02-scene05",
+              "title": "A small disagreement / 一个小分歧",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000080",
+          "word": "spite",
+          "meaning": "恶意；怨恨",
+          "scenes": [
+            {
+              "id": "list02-scene05",
+              "title": "A small disagreement / 一个小分歧",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000081",
+          "word": "spite",
+          "meaning": "故意刁难；使恼怒",
+          "scenes": [
+            {
+              "id": "list02-scene05",
+              "title": "A small disagreement / 一个小分歧",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000082",
+          "word": "clap",
+          "meaning": "鼓掌；拍手",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000083",
+          "word": "clap",
+          "meaning": "拍手声；掌声",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000084",
+          "word": "clown",
+          "meaning": "小丑；滑稽的人",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000085",
+          "word": "principal",
+          "meaning": "校长；负责人",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000086",
+          "word": "principal",
+          "meaning": "主要的；最重要的",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000087",
+          "word": "pace",
+          "meaning": "步速；速度；节奏",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000088",
+          "word": "pace",
+          "meaning": "来回踱步；调整节奏",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000089",
+          "word": "canteen",
+          "meaning": "食堂；餐厅",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000090",
+          "word": "diploma",
+          "meaning": "毕业文凭；证书",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000091",
+          "word": "dorm",
+          "meaning": "宿舍（非正式）",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000092",
+          "word": "dropout",
+          "meaning": "辍学者；退出者",
+          "scenes": [
+            {
+              "id": "list02-scene06",
+              "title": "The campus welcome / 校园欢迎会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000093",
+          "word": "gymnasium",
+          "meaning": "体育馆；健身房",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000094",
+          "word": "recite",
+          "meaning": "背诵；朗诵",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000095",
+          "word": "semester",
+          "meaning": "学期",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000096",
+          "word": "bound",
+          "meaning": "一定会；必然的",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000097",
+          "word": "bound",
+          "meaning": "开往……的",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000098",
+          "word": "bound",
+          "meaning": "跳跃；快速前进",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000099",
+          "word": "undertake",
+          "meaning": "承担；着手做",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000100",
+          "word": "bachelor",
+          "meaning": "单身男子；学士",
+          "scenes": [
+            {
+              "id": "list02-scene07",
+              "title": "A new beginning / 新的开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list03",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000101",
+          "word": "blonde",
+          "meaning": "金发的",
+          "scenes": [
+            {
+              "id": "list03-scene01",
+              "title": "Meeting the volunteers / 认识志愿者",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000102",
+          "word": "blonde",
+          "meaning": "金发女子",
+          "scenes": [
+            {
+              "id": "list03-scene01",
+              "title": "Meeting the volunteers / 认识志愿者",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000103",
+          "word": "gang",
+          "meaning": "帮派；一群人",
+          "scenes": [
+            {
+              "id": "list03-scene01",
+              "title": "Meeting the volunteers / 认识志愿者",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000104",
+          "word": "heroine",
+          "meaning": "女英雄；女主角",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000105",
+          "word": "lad",
+          "meaning": "男孩；小伙子（非正式）",
+          "scenes": [
+            {
+              "id": "list03-scene01",
+              "title": "Meeting the volunteers / 认识志愿者",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000106",
+          "word": "lass",
+          "meaning": "女孩；姑娘（苏格兰/北英格兰用法）",
+          "scenes": [
+            {
+              "id": "list03-scene01",
+              "title": "Meeting the volunteers / 认识志愿者",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000107",
+          "word": "maiden",
+          "meaning": "少女；未婚女子（文学/旧式）",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000108",
+          "word": "maiden",
+          "meaning": "首次的；处女的",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000109",
+          "word": "widow",
+          "meaning": "寡妇；遗孀",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000110",
+          "word": "interpersonal",
+          "meaning": "人际的",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000111",
+          "word": "deficient",
+          "meaning": "不足的；缺乏的",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000112",
+          "word": "bang",
+          "meaning": "砰的一声；巨响",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000113",
+          "word": "bang",
+          "meaning": "猛敲；砰地撞",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000114",
+          "word": "parade",
+          "meaning": "游行；阅兵",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000115",
+          "word": "parade",
+          "meaning": "列队行进；展示",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000116",
+          "word": "procession",
+          "meaning": "行列；游行队伍",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000117",
+          "word": "riot",
+          "meaning": "暴乱；骚乱",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000118",
+          "word": "riot",
+          "meaning": "参与骚乱",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000119",
+          "word": "siege",
+          "meaning": "围攻；包围",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000120",
+          "word": "acute",
+          "meaning": "急性的；严重的",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000121",
+          "word": "acute",
+          "meaning": "敏锐的；敏感的",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000122",
+          "word": "fraudster",
+          "meaning": "骗子；诈骗犯",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000123",
+          "word": "villa",
+          "meaning": "别墅；度假屋",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000124",
+          "word": "brag",
+          "meaning": "吹嘘；炫耀",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000125",
+          "word": "prevail",
+          "meaning": "获胜；占上风",
+          "scenes": [
+            {
+              "id": "list03-scene07",
+              "title": "An agreement at last / 终于达成协议",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000126",
+          "word": "prevail",
+          "meaning": "盛行；普遍存在",
+          "scenes": [
+            {
+              "id": "list03-scene07",
+              "title": "An agreement at last / 终于达成协议",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000127",
+          "word": "cognitive",
+          "meaning": "认知的",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000128",
+          "word": "Confucian",
+          "meaning": "儒家的；孔子学说的",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000129",
+          "word": "Confucian",
+          "meaning": "儒家学者；儒家信奉者",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000130",
+          "word": "fable",
+          "meaning": "寓言；寓言故事",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000131",
+          "word": "fairy",
+          "meaning": "仙女；小精灵",
+          "scenes": [
+            {
+              "id": "list03-scene02",
+              "title": "The school's story stage / 学校的故事舞台",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000132",
+          "word": "delicate",
+          "meaning": "脆弱的；易碎的",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000133",
+          "word": "delicate",
+          "meaning": "微妙的；棘手的",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000134",
+          "word": "attorney",
+          "meaning": "律师；代理人（尤指美式法律用语）",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000135",
+          "word": "broker",
+          "meaning": "经纪人；中间商",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000136",
+          "word": "broker",
+          "meaning": "促成；斡旋",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000137",
+          "word": "dean",
+          "meaning": "院长；系主任",
+          "scenes": [
+            {
+              "id": "list03-scene04",
+              "title": "The suspicious donation / 可疑捐款",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000138",
+          "word": "deputy",
+          "meaning": "副职；代理人",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000139",
+          "word": "deputy",
+          "meaning": "副的；代理的",
+          "scenes": [
+            {
+              "id": "list03-scene03",
+              "title": "Planning the procession / 安排行列",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000140",
+          "word": "hence",
+          "meaning": "因此；由此",
+          "scenes": [
+            {
+              "id": "list03-scene07",
+              "title": "An agreement at last / 终于达成协议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000141",
+          "word": "equitable",
+          "meaning": "公平的；公正合理的",
+          "scenes": [
+            {
+              "id": "list03-scene07",
+              "title": "An agreement at last / 终于达成协议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000142",
+          "word": "kettle",
+          "meaning": "水壶",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000143",
+          "word": "lid",
+          "meaning": "盖子；盖",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000144",
+          "word": "memorandum",
+          "meaning": "备忘录；书面说明",
+          "scenes": [
+            {
+              "id": "list03-scene07",
+              "title": "An agreement at last / 终于达成协议",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000145",
+          "word": "mug",
+          "meaning": "大杯；马克杯",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000146",
+          "word": "mug",
+          "meaning": "抢劫（街头）",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000147",
+          "word": "rug",
+          "meaning": "小地毯；地垫",
+          "scenes": [
+            {
+              "id": "list03-scene06",
+              "title": "Ready to open / 开门准备",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000148",
+          "word": "stool",
+          "meaning": "凳子；无靠背座椅",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000149",
+          "word": "stool",
+          "meaning": "粪便（医学用语）",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000150",
+          "word": "naked",
+          "meaning": "裸体的；无遮盖的",
+          "scenes": [
+            {
+              "id": "list03-scene05",
+              "title": "The health demonstration / 健康演示",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list04",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000151",
+          "word": "infant",
+          "meaning": "婴儿；幼儿",
+          "scenes": [
+            {
+              "id": "list04-scene01",
+              "title": "From ancestors to modern care / 从祖先到现代医疗",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000152",
+          "word": "ancestor",
+          "meaning": "祖先；祖宗",
+          "scenes": [
+            {
+              "id": "list04-scene01",
+              "title": "From ancestors to modern care / 从祖先到现代医疗",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000153",
+          "word": "extinguish",
+          "meaning": "扑灭；熄灭",
+          "scenes": [
+            {
+              "id": "list04-scene02",
+              "title": "Smoke in the loading room / 装卸间的烟",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000154",
+          "word": "heir",
+          "meaning": "继承人；后嗣",
+          "scenes": [
+            {
+              "id": "list04-scene02",
+              "title": "Smoke in the loading room / 装卸间的烟",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000155",
+          "word": "vanish",
+          "meaning": "消失；突然不见",
+          "scenes": [
+            {
+              "id": "list04-scene02",
+              "title": "Smoke in the loading room / 装卸间的烟",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000156",
+          "word": "scout",
+          "meaning": "侦察员；童子军；物色人才者",
+          "scenes": [
+            {
+              "id": "list04-scene02",
+              "title": "Smoke in the loading room / 装卸间的烟",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000157",
+          "word": "scout",
+          "meaning": "侦察；物色",
+          "scenes": [
+            {
+              "id": "list04-scene02",
+              "title": "Smoke in the loading room / 装卸间的烟",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000158",
+          "word": "boredom",
+          "meaning": "无聊；厌倦",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000159",
+          "word": "tame",
+          "meaning": "驯服的；温顺的",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000160",
+          "word": "tame",
+          "meaning": "驯服；控制",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000161",
+          "word": "tedious",
+          "meaning": "冗长乏味的；繁琐的",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000162",
+          "word": "supreme",
+          "meaning": "最高的；至高无上的",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000163",
+          "word": "coronary",
+          "meaning": "冠状动脉的",
+          "scenes": [
+            {
+              "id": "list04-scene01",
+              "title": "From ancestors to modern care / 从祖先到现代医疗",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000164",
+          "word": "coronary",
+          "meaning": "冠状动脉疾病；心脏病发作（非正式）",
+          "scenes": [
+            {
+              "id": "list04-scene01",
+              "title": "From ancestors to modern care / 从祖先到现代医疗",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000165",
+          "word": "decisive",
+          "meaning": "决定性的；果断的",
+          "scenes": [
+            {
+              "id": "list04-scene01",
+              "title": "From ancestors to modern care / 从祖先到现代医疗",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000166",
+          "word": "ash",
+          "meaning": "灰；灰烬",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000167",
+          "word": "ash",
+          "meaning": "白蜡树",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000168",
+          "word": "mop",
+          "meaning": "拖把",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000169",
+          "word": "mop",
+          "meaning": "拖地；擦拭",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000170",
+          "word": "petty",
+          "meaning": "琐碎的；小气的",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000171",
+          "word": "trifle",
+          "meaning": "小事；琐事",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000172",
+          "word": "trifle",
+          "meaning": "轻视；戏弄",
+          "scenes": [
+            {
+              "id": "list04-scene03",
+              "title": "A patient afternoon / 耐心的下午",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000173",
+          "word": "vacuum",
+          "meaning": "真空",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000174",
+          "word": "vacuum",
+          "meaning": "真空吸尘器",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000175",
+          "word": "vacuum",
+          "meaning": "用吸尘器清扫",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000176",
+          "word": "soak",
+          "meaning": "浸泡；浸湿",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000177",
+          "word": "soak",
+          "meaning": "浸泡",
+          "scenes": [
+            {
+              "id": "list04-scene04",
+              "title": "Cleaning the exhibits / 清洁展项",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000178",
+          "word": "chew",
+          "meaning": "咀嚼",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000179",
+          "word": "axe",
+          "meaning": "斧头",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000180",
+          "word": "axe",
+          "meaning": "取消；裁减（非正式）",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000181",
+          "word": "barrel",
+          "meaning": "桶；大木桶",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000182",
+          "word": "barrel",
+          "meaning": "高速冲；飞奔",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000183",
+          "word": "blade",
+          "meaning": "刀刃；叶片",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000184",
+          "word": "bolt",
+          "meaning": "螺栓",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000185",
+          "word": "bolt",
+          "meaning": "突然逃跑；猛冲",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000186",
+          "word": "glue",
+          "meaning": "胶水；粘合剂",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000187",
+          "word": "glue",
+          "meaning": "粘合",
+          "scenes": [
+            {
+              "id": "list04-scene05",
+              "title": "Materials and moving parts / 材料与零件",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000188",
+          "word": "grind",
+          "meaning": "磨碎；研磨",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000189",
+          "word": "grind",
+          "meaning": "磨损；摩擦",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000190",
+          "word": "grind",
+          "meaning": "苦差事；单调繁重的工作",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000191",
+          "word": "harness",
+          "meaning": "挽具；安全带",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000192",
+          "word": "harness",
+          "meaning": "利用；驾驭",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000193",
+          "word": "spade",
+          "meaning": "铁锹；铲子",
+          "scenes": [
+            {
+              "id": "list04-scene06",
+              "title": "Power for the opening / 开幕所需能源",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000194",
+          "word": "mould",
+          "meaning": "霉；霉菌（英式拼写）",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 3
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000195",
+          "word": "mould",
+          "meaning": "模具（英式拼写）",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 3
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000196",
+          "word": "mould",
+          "meaning": "塑造；使成形",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 3
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000197",
+          "word": "render",
+          "meaning": "使成为；致使",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000198",
+          "word": "render",
+          "meaning": "提供；给予",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000199",
+          "word": "render",
+          "meaning": "渲染（计算机图形）",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000200",
+          "word": "loophole",
+          "meaning": "漏洞；法律空子",
+          "scenes": [
+            {
+              "id": "list04-scene07",
+              "title": "The final inspection / 最后检查",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list05",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000201",
+          "word": "cornerstone",
+          "meaning": "基石；基础",
+          "scenes": [
+            {
+              "id": "list05-scene01",
+              "title": "A partnership in the forest / 森林里的合作",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000202",
+          "word": "forestry",
+          "meaning": "林业；森林管理",
+          "scenes": [
+            {
+              "id": "list05-scene01",
+              "title": "A partnership in the forest / 森林里的合作",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000203",
+          "word": "paddy",
+          "meaning": "稻田；稻谷",
+          "scenes": [
+            {
+              "id": "list05-scene01",
+              "title": "A partnership in the forest / 森林里的合作",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000204",
+          "word": "rotten",
+          "meaning": "腐烂的；变质的",
+          "scenes": [
+            {
+              "id": "list05-scene01",
+              "title": "A partnership in the forest / 森林里的合作",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000205",
+          "word": "rotten",
+          "meaning": "糟糕的；恶劣的（非正式）",
+          "scenes": [
+            {
+              "id": "list05-scene01",
+              "title": "A partnership in the forest / 森林里的合作",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000206",
+          "word": "sew",
+          "meaning": "缝；缝制",
+          "scenes": [
+            {
+              "id": "list05-scene02",
+              "title": "Repairing the field kit / 修理野外用品",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000207",
+          "word": "federation",
+          "meaning": "联邦；联合会",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000208",
+          "word": "imperial",
+          "meaning": "帝国的；皇帝的",
+          "scenes": [
+            {
+              "id": "list05-scene03",
+              "title": "The history gallery / 历史展厅",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000209",
+          "word": "hormone",
+          "meaning": "激素；荷尔蒙",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000210",
+          "word": "haunt",
+          "meaning": "萦绕；困扰",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000211",
+          "word": "haunt",
+          "meaning": "常去的地方",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000212",
+          "word": "notion",
+          "meaning": "观念；想法",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000213",
+          "word": "wit",
+          "meaning": "机智；风趣",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000214",
+          "word": "wit",
+          "meaning": "理智；头脑",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000215",
+          "word": "fraction",
+          "meaning": "分数；小部分",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000216",
+          "word": "crude",
+          "meaning": "粗糙的；简陋的",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000217",
+          "word": "crude",
+          "meaning": "原油",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000218",
+          "word": "decay",
+          "meaning": "腐烂；衰败",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000219",
+          "word": "decay",
+          "meaning": "腐烂；衰退",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000220",
+          "word": "frost",
+          "meaning": "霜；霜冻",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000221",
+          "word": "habitat",
+          "meaning": "栖息地",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000222",
+          "word": "marsh",
+          "meaning": "沼泽；湿地",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000223",
+          "word": "ridge",
+          "meaning": "山脊；脊状部分",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000224",
+          "word": "volcano",
+          "meaning": "火山",
+          "scenes": [
+            {
+              "id": "list05-scene04",
+              "title": "A landscape under pressure / 面临压力的景观",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000225",
+          "word": "chorus",
+          "meaning": "合唱；副歌",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000226",
+          "word": "chorus",
+          "meaning": "齐声说；齐声唱",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000227",
+          "word": "holy",
+          "meaning": "神圣的；圣洁的",
+          "scenes": [
+            {
+              "id": "list05-scene03",
+              "title": "The history gallery / 历史展厅",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000228",
+          "word": "Marxist",
+          "meaning": "马克思主义的",
+          "scenes": [
+            {
+              "id": "list05-scene03",
+              "title": "The history gallery / 历史展厅",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000229",
+          "word": "Marxist",
+          "meaning": "马克思主义者",
+          "scenes": [
+            {
+              "id": "list05-scene03",
+              "title": "The history gallery / 历史展厅",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000230",
+          "word": "saint",
+          "meaning": "圣人；圣徒",
+          "scenes": [
+            {
+              "id": "list05-scene03",
+              "title": "The history gallery / 历史展厅",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000231",
+          "word": "bulb",
+          "meaning": "灯泡",
+          "scenes": [
+            {
+              "id": "list05-scene02",
+              "title": "Repairing the field kit / 修理野外用品",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000232",
+          "word": "bulb",
+          "meaning": "球茎",
+          "scenes": [
+            {
+              "id": "list05-scene02",
+              "title": "Repairing the field kit / 修理野外用品",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000233",
+          "word": "coil",
+          "meaning": "线圈；盘管",
+          "scenes": [
+            {
+              "id": "list05-scene02",
+              "title": "Repairing the field kit / 修理野外用品",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000234",
+          "word": "coil",
+          "meaning": "盘绕；卷起",
+          "scenes": [
+            {
+              "id": "list05-scene02",
+              "title": "Repairing the field kit / 修理野外用品",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000235",
+          "word": "pole",
+          "meaning": "杆；柱",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000236",
+          "word": "pole",
+          "meaning": "地极",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000237",
+          "word": "badminton",
+          "meaning": "羽毛球运动",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000238",
+          "word": "leap",
+          "meaning": "跳跃；猛冲",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000239",
+          "word": "leap",
+          "meaning": "飞跃；大幅增长",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000240",
+          "word": "twist",
+          "meaning": "扭；拧；扭曲",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000241",
+          "word": "twist",
+          "meaning": "转折；意外变化",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000242",
+          "word": "reap",
+          "meaning": "收割；获得",
+          "scenes": [
+            {
+              "id": "list05-scene05",
+              "title": "The student exhibition / 学生展览",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000243",
+          "word": "auxiliary",
+          "meaning": "辅助的；备用的",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000244",
+          "word": "auxiliary",
+          "meaning": "辅助人员；辅助设备",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000245",
+          "word": "thereby",
+          "meaning": "从而；因此",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000246",
+          "word": "therefore",
+          "meaning": "因此；所以",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000247",
+          "word": "inn",
+          "meaning": "小旅馆；客栈",
+          "scenes": [
+            {
+              "id": "list05-scene06",
+              "title": "A storm and a backup / 风暴与备用系统",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000248",
+          "word": "deviance",
+          "meaning": "偏差；越轨行为",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000249",
+          "word": "bail",
+          "meaning": "保释；保释金",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000250",
+          "word": "bail",
+          "meaning": "保释；帮助脱困",
+          "scenes": [
+            {
+              "id": "list05-scene07",
+              "title": "An evening indoors / 室内之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list06",
+      "words": 50,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 50,
+      "vocabulary": [
+        {
+          "wordId": "v000251",
+          "word": "gaol",
+          "meaning": "监狱（英式旧拼写）",
+          "scenes": [
+            {
+              "id": "list06-scene01",
+              "title": "A building with a history / 一栋有历史的建筑",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000252",
+          "word": "sin",
+          "meaning": "罪；罪恶",
+          "scenes": [
+            {
+              "id": "list06-scene01",
+              "title": "A building with a history / 一栋有历史的建筑",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000253",
+          "word": "sin",
+          "meaning": "犯罪；犯过错",
+          "scenes": [
+            {
+              "id": "list06-scene01",
+              "title": "A building with a history / 一栋有历史的建筑",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000254",
+          "word": "buckle",
+          "meaning": "扣环；搭扣",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000255",
+          "word": "buckle",
+          "meaning": "扣紧；弯曲变形",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000256",
+          "word": "costume",
+          "meaning": "服装；戏服",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000257",
+          "word": "gorgeous",
+          "meaning": "华丽的；极漂亮的",
+          "scenes": [
+            {
+              "id": "list06-scene07",
+              "title": "Opening the doors / 重新开门",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000258",
+          "word": "gown",
+          "meaning": "长袍；礼服",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000259",
+          "word": "pants",
+          "meaning": "裤子（美式）；内裤（英式）",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000260",
+          "word": "rag",
+          "meaning": "破布；抹布",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000261",
+          "word": "ribbon",
+          "meaning": "丝带；缎带",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 3,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000262",
+          "word": "sleeve",
+          "meaning": "袖子",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000263",
+          "word": "stain",
+          "meaning": "污渍；斑点",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000264",
+          "word": "stain",
+          "meaning": "弄脏；染色",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000265",
+          "word": "stocking",
+          "meaning": "长袜；长筒袜",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000266",
+          "word": "stripe",
+          "meaning": "条纹；条带",
+          "scenes": [
+            {
+              "id": "list06-scene02",
+              "title": "The costume workshop / 戏服工作间",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000267",
+          "word": "humble",
+          "meaning": "谦逊的；普通的",
+          "scenes": [
+            {
+              "id": "list06-scene07",
+              "title": "Opening the doors / 重新开门",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000268",
+          "word": "humble",
+          "meaning": "使谦逊；使受挫",
+          "scenes": [
+            {
+              "id": "list06-scene07",
+              "title": "Opening the doors / 重新开门",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000269",
+          "word": "cherish",
+          "meaning": "珍爱；珍惜",
+          "scenes": [
+            {
+              "id": "list06-scene07",
+              "title": "Opening the doors / 重新开门",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000270",
+          "word": "rough",
+          "meaning": "粗糙的；不平的",
+          "scenes": [
+            {
+              "id": "list06-scene03",
+              "title": "A careful estimate / 谨慎估算",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000271",
+          "word": "rough",
+          "meaning": "艰难的；恶劣的",
+          "scenes": [
+            {
+              "id": "list06-scene03",
+              "title": "A careful estimate / 谨慎估算",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000272",
+          "word": "rough",
+          "meaning": "粗略的；大致的",
+          "scenes": [
+            {
+              "id": "list06-scene01",
+              "title": "A building with a history / 一栋有历史的建筑",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000273",
+          "word": "plural",
+          "meaning": "复数形式",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000274",
+          "word": "plural",
+          "meaning": "复数的",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000275",
+          "word": "reckon",
+          "meaning": "认为；估计",
+          "scenes": [
+            {
+              "id": "list06-scene03",
+              "title": "A careful estimate / 谨慎估算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000276",
+          "word": "reckon",
+          "meaning": "计算；估算",
+          "scenes": [
+            {
+              "id": "list06-scene01",
+              "title": "A building with a history / 一栋有历史的建筑",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000277",
+          "word": "raid",
+          "meaning": "突袭；搜查",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000278",
+          "word": "raid",
+          "meaning": "突袭；抢劫",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000279",
+          "word": "hedge",
+          "meaning": "树篱；篱笆",
+          "scenes": [
+            {
+              "id": "list06-scene03",
+              "title": "A careful estimate / 谨慎估算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000280",
+          "word": "hedge",
+          "meaning": "规避风险；对冲",
+          "scenes": [
+            {
+              "id": "list06-scene03",
+              "title": "A careful estimate / 谨慎估算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000281",
+          "word": "swollen",
+          "meaning": "肿胀的；膨胀的",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000282",
+          "word": "pop",
+          "meaning": "突然出现；砰地打开",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000283",
+          "word": "pop",
+          "meaning": "流行音乐",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000284",
+          "word": "pop",
+          "meaning": "砰的一声",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000285",
+          "word": "slip",
+          "meaning": "滑倒；滑落",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000286",
+          "word": "slip",
+          "meaning": "小错误；疏忽",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000287",
+          "word": "slip",
+          "meaning": "纸条；单据",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000288",
+          "word": "disintegrate",
+          "meaning": "碎裂；解体",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000289",
+          "word": "doom",
+          "meaning": "厄运；毁灭",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000290",
+          "word": "doom",
+          "meaning": "使注定失败；使毁灭",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000291",
+          "word": "presumably",
+          "meaning": "大概；想必",
+          "scenes": [
+            {
+              "id": "list06-scene04",
+              "title": "An interruption at dawn / 黎明时的打断",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000292",
+          "word": "cosmos",
+          "meaning": "宇宙；有序世界",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000293",
+          "word": "exterior",
+          "meaning": "外部；外表",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000294",
+          "word": "exterior",
+          "meaning": "外部的；外面的",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000295",
+          "word": "sphere",
+          "meaning": "球体；球形",
+          "scenes": [
+            {
+              "id": "list06-scene05",
+              "title": "The science performance / 科学主题演出",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000296",
+          "word": "sphere",
+          "meaning": "领域；范围",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000297",
+          "word": "ridicule",
+          "meaning": "嘲笑；奚落",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000298",
+          "word": "ridicule",
+          "meaning": "嘲笑；奚落",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000299",
+          "word": "veto",
+          "meaning": "否决；否决权",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000300",
+          "word": "veto",
+          "meaning": "否决",
+          "scenes": [
+            {
+              "id": "list06-scene06",
+              "title": "A difficult board meeting / 艰难的董事会",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list07",
+      "words": 3,
+      "scenarios": 7,
+      "reviewedRoots": 3,
+      "basicRootCards": 3,
+      "dialogueCovered": 3,
+      "scenarioCovered": 3,
+      "testedCovered": 3,
+      "questions": 9,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 0,
+      "vocabulary": [
+        {
+          "wordId": "v000301",
+          "word": "sheer",
+          "meaning": "纯粹的；完全的",
+          "scenes": [
+            {
+              "id": "list07-scene01",
+              "title": "The delivery deadline / 交付期限",
+              "count": 2
+            },
+            {
+              "id": "list07-scene02",
+              "title": "A walk above the sea / 海边步道",
+              "count": 1
+            },
+            {
+              "id": "list07-scene03",
+              "title": "Testing the light / 测试光线",
+              "count": 1
+            },
+            {
+              "id": "list07-scene04",
+              "title": "The drone survey / 无人机勘测",
+              "count": 1
+            },
+            {
+              "id": "list07-scene05",
+              "title": "A change in the weather / 天气突变",
+              "count": 2
+            },
+            {
+              "id": "list07-scene06",
+              "title": "Before the curtain rises / 开幕前夕",
+              "count": 1
+            },
+            {
+              "id": "list07-scene07",
+              "title": "The opening evening / 开幕之夜",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 7,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": true
+        },
+        {
+          "wordId": "v000302",
+          "word": "sheer",
+          "meaning": "陡峭的；垂直的",
+          "scenes": [
+            {
+              "id": "list07-scene01",
+              "title": "The delivery deadline / 交付期限",
+              "count": 2
+            },
+            {
+              "id": "list07-scene02",
+              "title": "A walk above the sea / 海边步道",
+              "count": 1
+            },
+            {
+              "id": "list07-scene03",
+              "title": "Testing the light / 测试光线",
+              "count": 1
+            },
+            {
+              "id": "list07-scene04",
+              "title": "The drone survey / 无人机勘测",
+              "count": 1
+            },
+            {
+              "id": "list07-scene05",
+              "title": "A change in the weather / 天气突变",
+              "count": 1
+            },
+            {
+              "id": "list07-scene06",
+              "title": "Before the curtain rises / 开幕前夕",
+              "count": 1
+            },
+            {
+              "id": "list07-scene07",
+              "title": "The opening evening / 开幕之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 7,
+          "mentionedQuestions": 5,
+          "testedQuestions": 2,
+          "reviewedEtymology": true
+        },
+        {
+          "wordId": "v000303",
+          "word": "sheer",
+          "meaning": "轻薄透明的",
+          "scenes": [
+            {
+              "id": "list07-scene01",
+              "title": "The delivery deadline / 交付期限",
+              "count": 1
+            },
+            {
+              "id": "list07-scene02",
+              "title": "A walk above the sea / 海边步道",
+              "count": 1
+            },
+            {
+              "id": "list07-scene03",
+              "title": "Testing the light / 测试光线",
+              "count": 1
+            },
+            {
+              "id": "list07-scene04",
+              "title": "The drone survey / 无人机勘测",
+              "count": 1
+            },
+            {
+              "id": "list07-scene05",
+              "title": "A change in the weather / 天气突变",
+              "count": 2
+            },
+            {
+              "id": "list07-scene06",
+              "title": "Before the curtain rises / 开幕前夕",
+              "count": 1
+            },
+            {
+              "id": "list07-scene07",
+              "title": "The opening evening / 开幕之夜",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 7,
+          "mentionedQuestions": 6,
+          "testedQuestions": 4,
+          "reviewedEtymology": true
+        }
+      ]
+    }
+  ],
+  "totalWords": 303,
+  "etymologyPending": 300,
+  "errors": [],
+  "counting": "wordId-aware English-body matching with common inflections. Repeated homographs in a tagged line share lexical occurrence counts. TOEIC tested IDs are counted separately from related mentions."
+}

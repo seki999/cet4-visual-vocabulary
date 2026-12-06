@@ -1,0 +1,95 @@
+[
+  {
+    "wordId": "v000301",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sheer",
+        "kind": "whole",
+        "meaning": "纯粹的、完全的"
+      }
+    ],
+    "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+    "mnemonic": "把“sheer luck”与完全靠运气的瞬间联系，记住强调纯粹程度的用法。",
+    "relatives": [
+      "sheerly",
+      "sheerness"
+    ],
+    "synonyms": [
+      "pure",
+      "utter"
+    ],
+    "antonyms": [
+      "partial",
+      "mixed"
+    ],
+    "sources": [
+      {
+        "title": "American Heritage Dictionary · sheer",
+        "url": "https://ahdictionary.com/word/search.html?q=sheer"
+      }
+    ]
+  },
+  {
+    "wordId": "v000302",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sheer",
+        "kind": "whole",
+        "meaning": "几乎垂直的、陡峭的"
+      }
+    ],
+    "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+    "mnemonic": "想象从顶端直落而没有平缓过渡的崖面，把 sheer cliff 与垂直视觉联系。",
+    "relatives": [
+      "sheerly",
+      "sheerness"
+    ],
+    "synonyms": [
+      "steep",
+      "precipitous"
+    ],
+    "antonyms": [
+      "gentle",
+      "gradual"
+    ],
+    "sources": [
+      {
+        "title": "American Heritage Dictionary · sheer",
+        "url": "https://ahdictionary.com/word/search.html?q=sheer"
+      }
+    ]
+  },
+  {
+    "wordId": "v000303",
+    "reviewed": true,
+    "parts": [
+      {
+        "text": "sheer",
+        "kind": "whole",
+        "meaning": "轻薄透明的"
+      }
+    ],
+    "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+    "mnemonic": "把窗帘透过的光与 sheer fabric 联系，记住布料轻薄透光的用法。",
+    "relatives": [
+      "sheerly",
+      "sheerness"
+    ],
+    "synonyms": [
+      "translucent",
+      "diaphanous"
+    ],
+    "antonyms": [
+      "opaque",
+      "thick"
+    ],
+    "sources": [
+      {
+        "title": "American Heritage Dictionary · sheer",
+        "url": "https://ahdictionary.com/word/search.html?q=sheer"
+      }
+    ]
+  }
+]

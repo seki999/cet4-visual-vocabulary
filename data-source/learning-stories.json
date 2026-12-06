@@ -1,0 +1,2282 @@
+{
+  "list01": {
+    "title": "The Bay Market Opens / 海湾市集开张",
+    "setting": "Anna 负责海湾农场市集，Ben 负责物流。两人要把一次有分歧的筹备会变成让邻里满意的开幕活动。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Anna",
+        "role": "市集策划人"
+      },
+      {
+        "speaker": "2",
+        "name": "Ben",
+        "role": "农场物流负责人"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "The delivery arrives / 货物抵达",
+        "kind": "TOEIC 商务物流",
+        "image": 7,
+        "lines": [
+          [
+            "We must strive to unload a tonne of produce before the expressway closes for maintenance.",
+            "高速公路封路检修前，我们必须努力卸下一公吨农产品。",
+            [
+              1,
+              2,
+              36
+            ]
+          ],
+          [
+            "My family has farmed here for years, but the farm has never handled an event this large.",
+            "我家在这里耕作多年，但农场从未承办过这么大的活动。",
+            [
+              4,
+              5
+            ]
+          ],
+          [
+            "The loading bay is clear. Beyond our little bay, the fishing boats are already crossing the gulf.",
+            "装卸区空出来了。在我们的小海湾外，渔船已经穿行于大海湾之中。",
+            [
+              6,
+              7,
+              8
+            ]
+          ],
+          [
+            "The gulf between the older growers and the students worries me. Our bowl-sharing custom is peculiar to this village.",
+            "老种植户与学生之间的观念鸿沟让我担心；共用食物碗的习俗又是这个村子特有的。",
+            [
+              3,
+              9
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why is unloading urgent?",
+          "options": [
+            "The expressway will close for maintenance.",
+            "The farm is being sold.",
+            "The fishing boats have no fuel."
+          ],
+          "answer": 0,
+          "explanation": "两人必须赶在高速公路封路检修前卸货。"
+        }
+      },
+      {
+        "title": "A lesson beside the tanks / 养殖池旁的演示",
+        "kind": "农业与科技",
+        "image": 37,
+        "lines": [
+          [
+            "The aquaculture team has brought salmon for the demonstration. Please do not submerge the electric pump.",
+            "水产养殖团队带来了演示用的鲑鱼。请不要把电泵浸入水中。",
+            [
+              12,
+              37,
+              38
+            ]
+          ],
+          [
+            "I will spray the seedlings first. Is this fine spray gentle enough for the youngest plants?",
+            "我先给幼苗喷水。这种细密的水雾对最小的幼苗够温和吗？",
+            [
+              10,
+              11
+            ]
+          ],
+          [
+            "Yes. Later the fishing instructor will bait a hook, and the children can imitate his hand movements with string.",
+            "够温和。稍后钓鱼老师会给鱼钩上饵，孩子们可以用绳子模仿他的手部动作。",
+            [
+              14,
+              18
+            ]
+          ],
+          [
+            "Then I will label the bait box and keep the hooks away from the food tables.",
+            "那我就给鱼饵盒贴标签，并把鱼钩放在远离食品桌的地方。",
+            [
+              13
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What must stay out of the water?",
+          "options": [
+            "The seedlings.",
+            "The electric pump.",
+            "The string."
+          ],
+          "answer": 1,
+          "explanation": "Anna 明确提醒不要将电泵浸入水中。"
+        }
+      },
+      {
+        "title": "The history corner / 历史展角",
+        "kind": "科学与地方历史",
+        "image": 24,
+        "lines": [
+          [
+            "The museum has lent us a sea shell and a rock sample to explain the Earth's crust.",
+            "博物馆借给我们一枚贝壳和一块岩石样本，用来讲解地壳。",
+            [
+              15,
+              24
+            ]
+          ],
+          [
+            "This empty artillery shell is for the separate history display. The curator has checked that it is safe.",
+            "这枚空炮弹壳用于另一个历史展区，馆员已检查过它的安全性。",
+            [
+              16
+            ]
+          ],
+          [
+            "The stand is made from wood with a beautiful grain, and this hollow metal tube supports the sign.",
+            "展架的木材纹理很漂亮，这根空心金属管用来支撑标牌。",
+            [
+              28,
+              43
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What is the hollow tube used for?",
+          "options": [
+            "Cooking the food.",
+            "Holding bait.",
+            "Supporting a sign."
+          ],
+          "answer": 2,
+          "explanation": "空心金属管是标牌支架的一部分。"
+        }
+      },
+      {
+        "title": "Lunch for the volunteers / 志愿者午餐",
+        "kind": "生活与烹饪",
+        "image": 29,
+        "lines": [
+          [
+            "I will shell the peas while you chop the garlic. This knife is too dull for the hard vegetables.",
+            "你切大蒜时，我来剥豌豆。这把刀太钝，切不了硬蔬菜。",
+            [
+              17,
+              21,
+              26,
+              31,
+              42
+            ]
+          ],
+          [
+            "Use the other knife. The lamb is ready, and I have saved one chop for the cook.",
+            "用另一把刀吧。羊肉已经做好，我给厨师留了一块带骨肉排。",
+            [
+              22,
+              29
+            ]
+          ],
+          [
+            "We also need flour for a fresh loaf. Leave its crisp crust intact until the guests arrive.",
+            "我们还需要面粉来烤一条新面包。客人到之前，先别破坏它酥脆的面包皮。",
+            [
+              23,
+              25,
+              30
+            ]
+          ],
+          [
+            "The breakfast cereal is made from whole grain. A few berries will make each bowl more inviting.",
+            "早餐麦片由全谷物制成。加几颗浆果，每碗看起来都会更诱人。",
+            [
+              19,
+              20,
+              27
+            ]
+          ],
+          [
+            "Season the sausage with pepper, then add a little vinegar to the salad.",
+            "香肠用胡椒调味，再往沙拉里加一点醋。",
+            [
+              32,
+              33,
+              34
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why do they switch knives?",
+          "options": [
+            "The first knife is too dull.",
+            "They have finished cooking.",
+            "The second knife is decorative."
+          ],
+          "answer": 0,
+          "explanation": "第一把刀太钝，因此需要换刀。"
+        }
+      },
+      {
+        "title": "A difficult meeting / 一场艰难会议",
+        "kind": "职场沟通",
+        "image": 39,
+        "lines": [
+          [
+            "I overhear another clash over the budget. The older growers say the new banner clashes with the hall's wallpaper.",
+            "我无意中听到大家又为预算起了争执。老种植户还说新横幅与会堂墙纸不协调。",
+            [
+              39,
+              40,
+              45
+            ]
+          ],
+          [
+            "I am sympathetic to their concerns, but a dull presentation will not help us reach an agreement.",
+            "我理解他们的担忧，但乏味的演示也无助于我们达成一致。",
+            [
+              35,
+              41
+            ]
+          ],
+          [
+            "Agreed. Let us replace hollow promises with a simple list of costs and responsibilities.",
+            "同意。我们用一份简单的成本与责任清单，来代替空洞的承诺吧。",
+            [
+              44
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "How will they improve the discussion?",
+          "options": [
+            "By cancelling the event.",
+            "By listing costs and responsibilities.",
+            "By hiding the budget."
+          ],
+          "answer": 1,
+          "explanation": "两人决定用具体清单代替空洞承诺。"
+        }
+      },
+      {
+        "title": "Practice on the pitch / 球场上的排练",
+        "kind": "体育与提案",
+        "image": 46,
+        "lines": [
+          [
+            "The children can practise on the football pitch while we rehearse the sales pitch.",
+            "我们排练推销说辞时，孩子们可以在足球场上训练。",
+            [
+              46,
+              47
+            ]
+          ],
+          [
+            "I will pitch the shared-delivery idea first. If it works, both generations can save time.",
+            "我先推介共同配送的想法。如果可行，两代人都能节省时间。",
+            [
+              48
+            ]
+          ],
+          [
+            "That is a clearer pitch than yesterday's speech, and it answers the growers' main question.",
+            "这比昨天的发言更有说服力，也回答了种植户最关心的问题。",
+            [
+              47
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What idea will Ben present?",
+          "options": [
+            "Shared delivery.",
+            "A new football team.",
+            "Closing the farm."
+          ],
+          "answer": 0,
+          "explanation": "Ben 准备推介共同配送方案。"
+        }
+      },
+      {
+        "title": "Opening evening / 开幕之夜",
+        "kind": "社区与庆祝",
+        "image": 49,
+        "lines": [
+          [
+            "Listen to the roar of traffic outside. I hope our guests can hear the welcome speech.",
+            "听外面车流的轰鸣声，希望客人能听清欢迎辞。",
+            [
+              50
+            ]
+          ],
+          [
+            "They can, and that little joke has made the whole front row roar with laughter.",
+            "他们能听清，而且那个小笑话让前排所有人都放声大笑了。",
+            [
+              49
+            ]
+          ],
+          [
+            "Then our efforts to strive for a friendlier market have paid off. Let us invite the growers to speak.",
+            "看来，我们努力营造更友好市集的付出得到了回报。请种植户们上来发言吧。",
+            [
+              1
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What suggests the opening is going well?",
+          "options": [
+            "The audience is laughing warmly.",
+            "No growers have arrived.",
+            "The welcome speech has been cancelled."
+          ],
+          "answer": 0,
+          "explanation": "观众放声大笑，表现出积极热情的反应。"
+        }
+      }
+    ]
+  },
+  "list02": {
+    "title": "The College Open-Day Journey / 开放日之旅",
+    "setting": "Mia 策划学院开放日，Tom 开车带志愿者参观港口遗产区和校园。途中小故障与误会不断，他们最终把开放日办成一场互相支持的活动。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Mia",
+        "role": "学院活动策划人"
+      },
+      {
+        "speaker": "2",
+        "name": "Tom",
+        "role": "学生志愿者与司机"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "A worthwhile detour / 值得绕行",
+        "kind": "TOEIC 商务与行程",
+        "image": 52,
+        "lines": [
+          [
+            "A visit to the old steel mill is a worthwhile addition to our college open day.",
+            "参观旧钢铁厂是学院开放日一项值得增加的活动。",
+            [
+              51,
+              52
+            ]
+          ],
+          [
+            "The guide will show how a waterwheel once helped workers mill grain beside the river.",
+            "导游会展示水轮当年如何帮助工人在河边磨谷物。",
+            [
+              53
+            ]
+          ],
+          [
+            "Please check the brake before we leave. I had to brake sharply at the crossing yesterday.",
+            "出发前请检查一下刹车。昨天到路口时我不得不急刹车。",
+            [
+              54,
+              55
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What will the guide explain?",
+          "options": [
+            "How grain was milled.",
+            "How to apply for a diploma.",
+            "How to train an elephant."
+          ],
+          "answer": 0,
+          "explanation": "参观包括水轮磨谷物的历史演示。"
+        }
+      },
+      {
+        "title": "The ferry plan / 渡轮计划",
+        "kind": "旅游与安全",
+        "image": 56,
+        "lines": [
+          [
+            "The ferry's upper deck offers a good view, and the hall on shore is decked out for the festival.",
+            "渡轮上层甲板视野很好，岸上的会堂也为节庆装饰好了。",
+            [
+              56,
+              57
+            ]
+          ],
+          [
+            "Before boarding, note the emergency hatch. Its sign must remain visible throughout the trip.",
+            "登船前请留意应急舱口，航程中标志必须始终清楚可见。",
+            [
+              58
+            ]
+          ],
+          [
+            "The farm stop is where the chicks hatch, but we still need to hatch a plan for getting everyone back on time.",
+            "农场站是小鸡孵化的地方，但我们还得想个办法让大家准时回来。",
+            [
+              59,
+              60
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Which sign must remain visible?",
+          "options": [
+            "The café menu.",
+            "The emergency hatch sign.",
+            "The hall's decoration notice."
+          ],
+          "answer": 1,
+          "explanation": "Tom 提醒应急舱口的标志不能被遮挡。"
+        }
+      },
+      {
+        "title": "At the animal centre / 动物中心",
+        "kind": "自然与生活",
+        "image": 65,
+        "lines": [
+          [
+            "The riding instructor will check the saddle, then saddle the calmest pony for the demonstration.",
+            "骑术老师会先检查马鞍，再给最温顺的小马备鞍做演示。",
+            [
+              61,
+              62
+            ]
+          ],
+          [
+            "Our bags are in the car trunk beneath that old tree. Look at the width of its trunk.",
+            "行李在那棵老树下面的汽车后备箱里。你看树干有多粗。",
+            [
+              63,
+              64
+            ]
+          ],
+          [
+            "The rescued elephant can lift fruit with its trunk. We can watch while the mechanic changes our damaged tyre.",
+            "获救的大象能用鼻子卷起水果。修理工更换我们受损的轮胎时，我们可以在旁边观看。",
+            [
+              65,
+              66
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why are they waiting at the centre?",
+          "options": [
+            "A mechanic is changing their tyre.",
+            "The ferry has disappeared.",
+            "The pony has no name."
+          ],
+          "answer": 0,
+          "explanation": "车辆轮胎受损，大家在等待更换。"
+        }
+      },
+      {
+        "title": "Keeping the team together / 稳住团队",
+        "kind": "人际与情绪",
+        "image": 70,
+        "lines": [
+          [
+            "Can you cope with the delay? It is maddening the students who have been waiting in the rain.",
+            "你能应对这次延误吗？那些一直在雨中等待的学生快被急坏了。",
+            [
+              67,
+              73
+            ]
+          ],
+          [
+            "I will point out the sunbeam and the roof beam while they shelter here. One student has already begun to beam at the elephant.",
+            "避雨时我给他们指出那束阳光和屋顶横梁。已有一名学生看见大象后喜笑颜开了。",
+            [
+              68,
+              69,
+              70
+            ]
+          ],
+          [
+            "Your grin helps. Please grin for the group photograph before anyone begins to weep over the schedule.",
+            "你的笑容真有帮助。大家还没为行程难过落泪之前，请先对合影镜头笑一笑。",
+            [
+              71,
+              72,
+              74
+            ]
+          ],
+          [
+            "I will not yell at anyone. A yell would only make the delay feel worse.",
+            "我不会对任何人吼叫。大喊一声只会让这次延误更难受。",
+            [
+              75,
+              76
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "How does Tom try to improve morale?",
+          "options": [
+            "By shouting at the students.",
+            "By offering interesting things to notice.",
+            "By blaming the guide."
+          ],
+          "answer": 1,
+          "explanation": "Tom 用眼前有趣的事物转移大家对延误的注意。"
+        }
+      },
+      {
+        "title": "A small disagreement / 一个小分歧",
+        "kind": "同伴沟通",
+        "image": 81,
+        "lines": [
+          [
+            "I can see you frown at that message. Is the frown about the timetable or yesterday's argument?",
+            "我看到你看着消息皱眉。是因为时间表，还是昨天的争执？",
+            [
+              77,
+              78
+            ]
+          ],
+          [
+            "The argument left some hatred in the group. I do not want spite to spoil the open day.",
+            "昨天的争执让团队中出现了一些怨恨。我不想让恶意毁掉开放日。",
+            [
+              79,
+              80
+            ]
+          ],
+          [
+            "Then do not change the seating just to spite your classmate. Let us ask everyone what would help.",
+            "那就别为了故意气同学而调换座位。我们问问大家需要什么帮助吧。",
+            [
+              81
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What does Mia discourage?",
+          "options": [
+            "A change made purely to annoy someone.",
+            "Asking classmates for help.",
+            "Sharing the timetable."
+          ],
+          "answer": 0,
+          "explanation": "她反对仅为了气别人而采取行动。"
+        }
+      },
+      {
+        "title": "The campus welcome / 校园欢迎会",
+        "kind": "教育与活动",
+        "image": 93,
+        "lines": [
+          [
+            "Please clap for the clown. His final bow should receive one cheerful clap from each child.",
+            "请给小丑鼓掌。他最后鞠躬时，希望每个孩子都高高兴兴拍一下手。",
+            [
+              82,
+              83,
+              84
+            ]
+          ],
+          [
+            "The principal says the principal aim today is to welcome students who might otherwise leave education.",
+            "校长说，今天最主要的目标是欢迎那些可能离开教育体系的学生。",
+            [
+              85,
+              86
+            ]
+          ],
+          [
+            "At this pace we can still eat in the canteen. Stop pacing outside the office and come with me.",
+            "照这个速度，我们还来得及去食堂吃饭。别在办公室外来回踱步了，跟我来。",
+            [
+              87,
+              88,
+              89
+            ]
+          ],
+          [
+            "A student who left school early will receive a diploma here. Another dropout is returning next term and will stay in the dorm.",
+            "一位曾提前离校的学生将在这里获得文凭；另一位辍学者下学期也会回来，住进宿舍。",
+            [
+              90,
+              91,
+              92
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What is the principal aim of the open day?",
+          "options": [
+            "To sell the ferry.",
+            "To welcome potential students.",
+            "To replace the canteen."
+          ],
+          "answer": 1,
+          "explanation": "校长强调开放日的主要目标是欢迎学生。"
+        }
+      },
+      {
+        "title": "A new beginning / 新的开始",
+        "kind": "校园与未来规划",
+        "image": 94,
+        "lines": [
+          [
+            "The gymnasium is ready, and a student will recite a short poem before the semester welcome talk.",
+            "体育馆已经准备好，一名学生会在学期欢迎致辞前背诵一首短诗。",
+            [
+              93,
+              94,
+              95
+            ]
+          ],
+          [
+            "With support, they are bound to improve. Afterward I must catch the Tokyo-bound train.",
+            "有支持，他们一定会进步。活动结束后，我还得赶开往东京的列车。",
+            [
+              96,
+              97
+            ]
+          ],
+          [
+            "Then do not bound up the stairs with all those bags. We still need to undertake the visitor survey.",
+            "那就别提着那么多包蹦着上楼了。我们还得承担来访者调查工作。",
+            [
+              98,
+              99
+            ]
+          ],
+          [
+            "I will help. As a bachelor of engineering, I ought to be able to organize a simple survey without losing the results.",
+            "我来帮忙。作为工学学士，我应该能组织一次简单调查，还不把结果弄丢。",
+            [
+              100
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What do they still need to undertake?",
+          "options": [
+            "A visitor survey.",
+            "A new railway.",
+            "A medical operation."
+          ],
+          "answer": 0,
+          "explanation": "两人最后还要完成来访者调查。"
+        }
+      }
+    ]
+  },
+  "list03": {
+    "title": "The Community Clinic Festival / 社区诊所节",
+    "setting": "Emma 为社区健康节写报道，Leo 负责即将开放的法律与健康服务中心。两人要协调校园节目、街头活动和诊所说明会，并查清一笔可疑捐款。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Emma",
+        "role": "社区记者"
+      },
+      {
+        "speaker": "2",
+        "name": "Leo",
+        "role": "法律与健康中心协调员"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "Meeting the volunteers / 认识志愿者",
+        "kind": "社区与人物",
+        "image": 103,
+        "lines": [
+          [
+            "The blonde woman at the door is our first volunteer. Her blonde hair makes her easy to spot in the crowd.",
+            "门口的金发女子是第一位志愿者，她的金发让人在群众中很容易认出她。",
+            [
+              101,
+              102
+            ]
+          ],
+          [
+            "That young lad has offered to carry the boxes, and the lass from the local shop has brought extra tea.",
+            "那位小伙子主动提出搬箱子，当地商店的姑娘还带来了额外的茶。",
+            [
+              105,
+              106
+            ]
+          ],
+          [
+            "They say a gang has been troubling the neighbourhood. We should ask the police about safety before the festival.",
+            "他们说有个帮派最近在社区惹麻烦，节庆前我们应该向警方询问安全事宜。",
+            [
+              103
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why will they consult the police?",
+          "options": [
+            "To arrange a poem.",
+            "Because of neighbourhood safety concerns.",
+            "To order tea."
+          ],
+          "answer": 1,
+          "explanation": "志愿者提到了帮派问题，因此需要确认安全安排。"
+        }
+      },
+      {
+        "title": "The school's story stage / 学校的故事舞台",
+        "kind": "文学与历史",
+        "image": 130,
+        "lines": [
+          [
+            "The school play follows a brave maiden, the heroine of a village adventure. It is her maiden appearance on this stage.",
+            "学校戏剧讲述一位勇敢少女的乡村冒险，她就是故事的女主角。这也是她第一次登上这个舞台。",
+            [
+              104,
+              107,
+              108
+            ]
+          ],
+          [
+            "One scene comes from a fable, and another sounds almost like a fairy tale.",
+            "其中一幕来自寓言，另一幕听起来简直像童话。",
+            [
+              130,
+              131
+            ]
+          ],
+          [
+            "The teacher has asked a Confucian scholar to explain the Confucian values behind the final act.",
+            "老师邀请了一位儒家学者，解释最后一幕所体现的儒家价值观。",
+            [
+              128,
+              129
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Who will explain the play's values?",
+          "options": [
+            "A Confucian scholar.",
+            "An airline pilot.",
+            "A bank cashier."
+          ],
+          "answer": 0,
+          "explanation": "学校请儒家学者讲解剧中价值观。"
+        }
+      },
+      {
+        "title": "Planning the procession / 安排行列",
+        "kind": "城市活动与新闻",
+        "image": 114,
+        "lines": [
+          [
+            "The deputy manager is here. Our deputy director will chair the planning meeting before the parade.",
+            "副经理到了。游行前，副主任会主持策划会议。",
+            [
+              138,
+              139,
+              114
+            ]
+          ],
+          [
+            "We will parade through the main street, but the funeral procession must pass first.",
+            "我们会沿主街列队经过，但必须先让送葬队伍通过。",
+            [
+              115,
+              116
+            ]
+          ],
+          [
+            "After last month's riot, some residents fear people may riot again. The centre felt under siege for days.",
+            "上个月发生骚乱后，一些居民担心人们再度闹事。服务中心连着几天都像被围困一样。",
+            [
+              117,
+              118,
+              119
+            ]
+          ],
+          [
+            "A peaceful timetable and good interpersonal skills will matter more than a noisy speech.",
+            "平和的时间安排和良好的人际沟通，会比喧闹的演讲更重要。",
+            [
+              110
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Which group will pass first?",
+          "options": [
+            "The school parade.",
+            "The funeral procession.",
+            "The reporters."
+          ],
+          "answer": 1,
+          "explanation": "为尊重送葬安排，他们让送葬队伍先行。"
+        }
+      },
+      {
+        "title": "The suspicious donation / 可疑捐款",
+        "kind": "TOEIC 商务与法律",
+        "image": 136,
+        "lines": [
+          [
+            "Our attorney is examining the donation. A broker offered to broker a deal that sounded unusually generous.",
+            "我们的律师正在审查捐款。一位经纪人曾主动斡旋一笔交易，条件好得出奇。",
+            [
+              134,
+              135,
+              136
+            ]
+          ],
+          [
+            "The police now suspect an online fraudster. The donor also likes to brag about a luxury villa.",
+            "警方现在怀疑对方是网络诈骗者。那位捐赠者还喜欢吹嘘自己的豪华别墅。",
+            [
+              122,
+              123,
+              124
+            ]
+          ],
+          [
+            "This is a delicate issue, so the dean has asked for written evidence before the college signs anything.",
+            "这是个敏感问题，因此院长要求在学院签署任何文件前先提供书面证据。",
+            [
+              133,
+              137
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What must be obtained before signing?",
+          "options": [
+            "A larger villa.",
+            "Written evidence.",
+            "A street performance."
+          ],
+          "answer": 1,
+          "explanation": "院长要求先核实书面证据。"
+        }
+      },
+      {
+        "title": "The health demonstration / 健康演示",
+        "kind": "医疗与科学",
+        "image": 149,
+        "lines": [
+          [
+            "A widow has brought her family to the clinic. The doctor is checking acute chest pain in another room.",
+            "一位遗孀带家人来到了诊所。医生正在另一个房间检查一名急性胸痛患者。",
+            [
+              109,
+              120
+            ]
+          ],
+          [
+            "The nutrition display shows why that limited diet is deficient in vitamins, and why sleep affects cognitive ability.",
+            "营养展板说明了单一饮食为何缺乏维生素，以及睡眠为何影响认知能力。",
+            [
+              111,
+              127
+            ]
+          ],
+          [
+            "Please bring a stool for the demonstration. The sealed container is for a stool sample, which the doctor will explain privately.",
+            "请搬一张凳子供演示用。那个密封容器是粪便取样用的，医生会单独说明。",
+            [
+              148,
+              149
+            ]
+          ],
+          [
+            "The laboratory display also explains why bacteria cannot be seen with the naked eye.",
+            "实验室展示还解释了细菌为什么不能用肉眼看见。",
+            [
+              150
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What does the sealed container hold or collect?",
+          "options": [
+            "A watercolour sample.",
+            "A medical stool sample.",
+            "A street map."
+          ],
+          "answer": 1,
+          "explanation": "容器用于医学取样，两种 stool 的含义需要区分。"
+        }
+      },
+      {
+        "title": "Ready to open / 开门准备",
+        "kind": "生活与物品",
+        "image": 144,
+        "lines": [
+          [
+            "A sudden bang came from the kitchen. Someone had let the door bang shut while carrying a kettle.",
+            "厨房突然传来砰的一声。有人提水壶时让门砰地关上了。",
+            [
+              112,
+              113,
+              142
+            ]
+          ],
+          [
+            "The lid is safe, but keep the coffee mug away from the delicate measuring equipment.",
+            "盖子没事，但请把马克杯放得离精密测量设备远一些。",
+            [
+              132,
+              143,
+              145
+            ]
+          ],
+          [
+            "I will move the rug. The neighbourhood notice says someone tried to mug a visitor near the station yesterday.",
+            "我来挪地毯。社区公告说昨天车站附近有人试图抢劫来访者。",
+            [
+              146,
+              147
+            ]
+          ],
+          [
+            "Then our acute awareness of security risks must lead to practical action, not fear.",
+            "那我们对安全风险的敏锐意识，就该转化为实际行动，而不是恐惧。",
+            [
+              121
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What should be kept away from the measuring equipment?",
+          "options": [
+            "The coffee mug.",
+            "The parade permit.",
+            "The play script."
+          ],
+          "answer": 0,
+          "explanation": "杯子可能泼洒液体，因此要远离精密设备。"
+        }
+      },
+      {
+        "title": "An agreement at last / 终于达成协议",
+        "kind": "协作与公平",
+        "image": 143,
+        "lines": [
+          [
+            "Reason must prevail over anger today. The old practice that used to prevail here is no longer fair.",
+            "今天必须让理性战胜怒气。这里过去盛行的老做法已经不公平了。",
+            [
+              125,
+              126
+            ]
+          ],
+          [
+            "Our funds are limited, hence the need for an equitable distribution among the clinic and school activities.",
+            "我们的资金有限，因此需要在诊所与学校活动之间公平分配。",
+            [
+              140,
+              141
+            ]
+          ],
+          [
+            "Both organisations have now signed the memorandum of understanding. We can publish the festival programme.",
+            "两个机构现在都签署了谅解备忘录，我们可以公布节庆日程了。",
+            [
+              144
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What allows the programme to be published?",
+          "options": [
+            "A signed memorandum of understanding.",
+            "A cancelled clinic.",
+            "An anonymous promise."
+          ],
+          "answer": 0,
+          "explanation": "双方签署谅解备忘录后，合作安排才最终确定。"
+        }
+      }
+    ]
+  },
+  "list04": {
+    "title": "The Science Hall Rescue / 科学展厅抢修",
+    "setting": "Alex 是展厅工程师，Sara 是社区科学展策展人。开幕前一场小火和设备故障打乱了计划，他们要保护展品、修复设备并守住安全底线。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Alex",
+        "role": "展厅工程师"
+      },
+      {
+        "speaker": "2",
+        "name": "Sara",
+        "role": "科学展策展人"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "From ancestors to modern care / 从祖先到现代医疗",
+        "kind": "科学与医学",
+        "image": 151,
+        "lines": [
+          [
+            "Our first display compares two species that share an ancestor. The next explains how medical advances help an infant survive.",
+            "第一个展项比较拥有共同祖先的两个物种，下一个则解释医疗进步如何帮助婴儿存活。",
+            [
+              151,
+              152
+            ]
+          ],
+          [
+            "The coronary exhibit shows the arteries around the heart. Yesterday a visitor suffering a coronary needed help at the entrance.",
+            "冠状动脉展项展示心脏周围的血管。昨天入口处还有一位心脏病发作的来访者需要帮助。",
+            [
+              163,
+              164
+            ]
+          ],
+          [
+            "Then our decisive action today should be to check the emergency equipment before any visitors arrive.",
+            "那我们今天应该果断采取行动，在来访者抵达前检查应急设备。",
+            [
+              165
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What will they check before opening?",
+          "options": [
+            "Emergency equipment.",
+            "Ticket colours only.",
+            "The café's music."
+          ],
+          "answer": 0,
+          "explanation": "昨天的事件让两人意识到应急设备检查的重要性。"
+        }
+      },
+      {
+        "title": "Smoke in the loading room / 装卸间的烟",
+        "kind": "紧急情况与协作",
+        "image": 153,
+        "lines": [
+          [
+            "The firefighters managed to extinguish the small fire, but the sponsor's heir has just arrived and looks worried.",
+            "消防员已经扑灭小火，但赞助人的继承人刚到，看起来很担心。",
+            [
+              153,
+              154
+            ]
+          ],
+          [
+            "The smoke will vanish once the room is ventilated. Our scout should inspect the route before we move the exhibits.",
+            "房间通风后烟会散去。我们派去查看情况的人应该先检查路线，再搬展品。",
+            [
+              155,
+              156
+            ]
+          ],
+          [
+            "I will scout for another entrance and keep the team away from the closed corridor.",
+            "我会寻找另一个入口，并让团队远离封闭的走廊。",
+            [
+              157
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why is another entrance needed?",
+          "options": [
+            "The closed corridor is unsafe.",
+            "The exhibits are too small.",
+            "The sponsor has cancelled."
+          ],
+          "answer": 0,
+          "explanation": "火情之后，原通道被封闭，需要先确认安全路线。"
+        }
+      },
+      {
+        "title": "A patient afternoon / 耐心的下午",
+        "kind": "工作与情绪",
+        "image": 161,
+        "lines": [
+          [
+            "The repeated inventory checks are tedious, and the waiting volunteers are close to boredom.",
+            "反复盘点很繁琐，等待的志愿者们已经快无聊透了。",
+            [
+              158,
+              161
+            ]
+          ],
+          [
+            "Let them meet the tame bird in the education room. A calm activity may help tame their frustration.",
+            "让他们去教育室看看那只温顺的鸟吧。平静的活动也许能抑制他们的烦躁。",
+            [
+              159,
+              160
+            ]
+          ],
+          [
+            "We must avoid petty arguments. Moving one sign is a trifle, but we cannot trifle with fire safety.",
+            "我们必须避免为小事争执。挪一块标牌只是小事，但消防安全不能儿戏。",
+            [
+              170,
+              171,
+              172
+            ]
+          ],
+          [
+            "The safety officer has supreme authority over reopening the room, even if that delays our schedule.",
+            "安全官对房间能否重新开放拥有最终权威，即使这会耽误日程。",
+            [
+              162
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Who decides whether the room reopens?",
+          "options": [
+            "The sponsor's driver.",
+            "The safety officer.",
+            "The visitors."
+          ],
+          "answer": 1,
+          "explanation": "安全官对重新开放具有最终决定权。"
+        }
+      },
+      {
+        "title": "Cleaning the exhibits / 清洁展项",
+        "kind": "生活与实验",
+        "image": 173,
+        "lines": [
+          [
+            "The volcano display is covered in ash, and an ash branch from the park has fallen across its label.",
+            "火山展项上落满了灰，公园里一根白蜡树枝还压住了标签。",
+            [
+              166,
+              167
+            ]
+          ],
+          [
+            "I have a mop for the floor. Please mop the wet patch before we test the vacuum experiment.",
+            "我拿了拖把。测试真空实验前，请先把湿的那一块拖干。",
+            [
+              168,
+              169
+            ]
+          ],
+          [
+            "The vacuum cleaner is ready. I will vacuum the carpet while you check the bell inside the glass chamber.",
+            "吸尘器准备好了。你检查玻璃罩里的铃时，我来吸地毯。",
+            [
+              173,
+              174,
+              175
+            ]
+          ],
+          [
+            "Soak the stained cloths in water. After this long day, a hot soak will sound wonderful.",
+            "把脏布浸在水里。忙完这么长的一天，泡个热水澡一定很舒服。",
+            [
+              176,
+              177
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What is inside the glass chamber?",
+          "options": [
+            "A branch.",
+            "A bell.",
+            "A mop."
+          ],
+          "answer": 1,
+          "explanation": "玻璃罩里的铃用于真空与声音传播实验。"
+        }
+      },
+      {
+        "title": "Materials and moving parts / 材料与零件",
+        "kind": "工程与手工",
+        "image": 184,
+        "lines": [
+          [
+            "Take time to chew your lunch. We still need the axe demonstration, unless the director decides to axe that activity.",
+            "午饭要慢慢咀嚼。我们还要做斧头演示，除非主任决定取消那个环节。",
+            [
+              178,
+              179,
+              180
+            ]
+          ],
+          [
+            "The barrel exhibit is safely tied down. No one should barrel through this narrow work area with a trolley.",
+            "桶的展项已经牢牢固定。在这狭窄的作业区里，任何人都不该推着小车猛冲。",
+            [
+              181,
+              182
+            ]
+          ],
+          [
+            "I will cover the blade and tighten the bolt. The museum's horse outside may bolt if it hears another crash.",
+            "我来套住刀刃并拧紧螺栓。外面博物馆养的马要是再听见撞击声，可能会突然跑开。",
+            [
+              183,
+              184,
+              185
+            ]
+          ],
+          [
+            "The glue is on the bench. Glue those two wooden parts together after the surfaces are dry.",
+            "胶水在工作台上。表面干燥后，把那两块木件粘起来。",
+            [
+              186,
+              187
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "When should the wooden parts be glued?",
+          "options": [
+            "Before the surfaces dry.",
+            "After the surfaces dry.",
+            "While they are submerged."
+          ],
+          "answer": 1,
+          "explanation": "必须等木件表面干燥后再粘合。"
+        }
+      },
+      {
+        "title": "Power for the opening / 开幕所需能源",
+        "kind": "科技与环境",
+        "image": 192,
+        "lines": [
+          [
+            "The café can grind coffee again, but two metal parts in its old machine still grind against each other.",
+            "咖啡馆又能磨咖啡了，不过旧机器里两个金属件还在互相摩擦。",
+            [
+              188,
+              189
+            ]
+          ],
+          [
+            "This repair work feels like the daily grind. Still, the new panels can harness enough sunlight for the small display.",
+            "修理工作真像没完没了的日常苦差事。不过新面板可以利用足够的阳光，供小展项用电。",
+            [
+              190,
+              192
+            ]
+          ],
+          [
+            "Wear a safety harness on the platform. I will use the spade to clear the cable trench at ground level.",
+            "上平台时要穿安全带。我会在地面用铁锹清理电缆沟。",
+            [
+              191,
+              193
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What protects the worker on the platform?",
+          "options": [
+            "A safety harness.",
+            "A coffee grinder.",
+            "A paper map."
+          ],
+          "answer": 0,
+          "explanation": "高处作业需要安全带。"
+        }
+      },
+      {
+        "title": "The final inspection / 最后检查",
+        "kind": "TOEIC 商务与质量控制",
+        "image": 196,
+        "lines": [
+          [
+            "Damp storage has caused mould, but the casting mould is clean. The artist can still mould the clay into a bowl.",
+            "潮湿储存环境滋生了霉菌，但铸造模具是干净的。艺术家仍可把黏土塑成碗。",
+            [
+              194,
+              195,
+              196
+            ]
+          ],
+          [
+            "The failure may render the old projector useless. Can you render the new images on the graphics workstation instead?",
+            "故障可能会使旧投影仪无法使用。你能改用图形工作站渲染新图像吗？",
+            [
+              197,
+              199
+            ]
+          ],
+          [
+            "Yes, and the support crew will render assistance immediately. We will not use a contractual loophole to avoid the safety checks.",
+            "可以，而且支持团队会立刻提供帮助。我们不会钻合同漏洞来逃避安全检查。",
+            [
+              198,
+              200
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What will they refuse to do?",
+          "options": [
+            "Use the graphics workstation.",
+            "Seek help.",
+            "Exploit a loophole to avoid safety checks."
+          ],
+          "answer": 2,
+          "explanation": "他们坚持安全检查，不以合同漏洞逃避责任。"
+        }
+      }
+    ]
+  },
+  "list05": {
+    "title": "The Forest Heritage Visit / 森林遗产参访",
+    "setting": "Claire 带学生考察森林与地方遗产，Dan 负责展馆和乡村旅馆的安排。他们要在天气和设备突发状况中完成环保项目参访。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Claire",
+        "role": "林业技术项目负责人"
+      },
+      {
+        "speaker": "2",
+        "name": "Dan",
+        "role": "遗产展馆导览员"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "A partnership in the forest / 森林里的合作",
+        "kind": "TOEIC 商务与环境",
+        "image": 202,
+        "lines": [
+          [
+            "Trust is the cornerstone of our partnership. The forestry team has agreed to show us how it manages the land.",
+            "信任是我们合作关系的基石。林业团队同意展示他们如何管理土地。",
+            [
+              201,
+              202
+            ]
+          ],
+          [
+            "We will pass the bright green paddy fields first. Please tell the group not to pick fruit that looks rotten.",
+            "我们会先经过翠绿的稻田。请提醒大家不要采摘看起来已经腐烂的水果。",
+            [
+              203,
+              204
+            ]
+          ],
+          [
+            "I hope our rotten luck with the weather ends soon. The students have worked hard for this visit.",
+            "希望天气方面的坏运气快点结束，学生们为这次参访准备了很久。",
+            [
+              205
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Which activity will the forestry team offer?",
+          "options": [
+            "A land-management visit.",
+            "A car race.",
+            "A stock-market lesson."
+          ],
+          "answer": 0,
+          "explanation": "林业团队将介绍土地管理工作。"
+        }
+      },
+      {
+        "title": "Repairing the field kit / 修理野外用品",
+        "kind": "手工与生活",
+        "image": 206,
+        "lines": [
+          [
+            "Could you sew the torn strap while I find a new bulb for the exhibition lamp?",
+            "我去找展灯的新灯泡时，你能把撕裂的带子缝好吗？",
+            [
+              206,
+              231
+            ]
+          ],
+          [
+            "Yes. After that, the gardener will show how to plant a tulip bulb beside the visitor centre.",
+            "可以。之后园丁会演示如何在游客中心旁种下郁金香球茎。",
+            [
+              232
+            ]
+          ],
+          [
+            "The heating coil has failed. Please coil the spare cable neatly so that no one trips over it.",
+            "加热线圈坏了。请把备用电缆整齐盘好，免得有人绊倒。",
+            [
+              233,
+              234
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why should the cable be coiled neatly?",
+          "options": [
+            "To make it hotter.",
+            "To reduce the chance of tripping.",
+            "To plant it."
+          ],
+          "answer": 1,
+          "explanation": "整齐收纳电缆是为了避免绊倒。"
+        }
+      },
+      {
+        "title": "The history gallery / 历史展厅",
+        "kind": "历史与文化",
+        "image": 208,
+        "lines": [
+          [
+            "The imperial gallery describes the old palace, and the next room explains why this temple is considered holy.",
+            "帝国展厅介绍旧皇宫，旁边的房间则解释这座寺庙为何被视为圣地。",
+            [
+              208,
+              227
+            ]
+          ],
+          [
+            "Our guest lecturer studies Marxist theory. The retired scholar beside him was a Marxist when he was young.",
+            "客座讲师研究马克思主义理论，他旁边的退休学者年轻时也是一位马克思主义者。",
+            [
+              228,
+              229
+            ]
+          ],
+          [
+            "The church display names the local patron saint. It is a useful chance to compare different historical traditions respectfully.",
+            "教堂展项介绍当地的守护圣人，正好让大家尊重地比较不同历史传统。",
+            [
+              230
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What does the gallery encourage visitors to do?",
+          "options": [
+            "Compare historical traditions respectfully.",
+            "Ignore all cultural context.",
+            "Choose a political party."
+          ],
+          "answer": 0,
+          "explanation": "参访的目标是理解历史文化。"
+        }
+      },
+      {
+        "title": "A landscape under pressure / 面临压力的景观",
+        "kind": "自然与生态",
+        "image": 224,
+        "lines": [
+          [
+            "The ridge overlooks a volcano. Down below, the marsh and forest provide habitat for several birds.",
+            "山脊俯瞰着一座火山，下面的沼泽和森林为几种鸟类提供栖息地。",
+            [
+              221,
+              222,
+              223,
+              224
+            ]
+          ],
+          [
+            "Heavy frost has damaged the nursery, and damp wood will decay if we leave it under that leaking roof.",
+            "严重霜冻损坏了苗圃，潮湿木材继续放在漏雨屋顶下就会腐朽。",
+            [
+              219,
+              220
+            ]
+          ],
+          [
+            "The dental-health poster uses tooth decay as another example of gradual damage. We should make that distinction clear.",
+            "口腔健康海报把蛀牙也作为逐渐受损的例子，我们应该把这种区别讲清楚。",
+            [
+              218
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why must the wood be moved?",
+          "options": [
+            "It is becoming damp under a leaking roof.",
+            "The birds need a stage.",
+            "It has already become stone."
+          ],
+          "answer": 0,
+          "explanation": "潮湿会促使木材腐朽。"
+        }
+      },
+      {
+        "title": "The student exhibition / 学生展览",
+        "kind": "科技与学习",
+        "image": 216,
+        "lines": [
+          [
+            "The students first used a crude method to build the model. Their new design is a major leap in performance.",
+            "学生们最初用简陋的方法搭建模型，新设计的性能则实现了重大飞跃。",
+            [
+              216,
+              239
+            ]
+          ],
+          [
+            "They can now reap the benefits of that work. Only a fraction of the old material is needed for each model.",
+            "他们现在开始收获这项工作的好处，每个模型只需以前一小部分的材料。",
+            [
+              215,
+              242
+            ]
+          ],
+          [
+            "We must rethink the notion of success, though. Rising crude prices remind us that efficient design also matters.",
+            "不过，我们得重新思考成功的概念。原油价格上涨提醒我们，设计效率同样重要。",
+            [
+              212,
+              217
+            ]
+          ],
+          [
+            "Your quick wit may help explain it to the group; I was at my wits' end when the first model broke.",
+            "你的机智也许有助于向大家解释。第一个模型坏掉时，我都束手无策了。",
+            [
+              213,
+              214
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What improved in the new model?",
+          "options": [
+            "Performance and material use.",
+            "The number of leaks.",
+            "The cost of crude oil."
+          ],
+          "answer": 0,
+          "explanation": "新模型性能提升，并且用料减少。"
+        }
+      },
+      {
+        "title": "A storm and a backup / 风暴与备用系统",
+        "kind": "科技与旅行",
+        "image": 243,
+        "lines": [
+          [
+            "The storm has knocked down a utility pole. Our auxiliary power supply should keep the hall lights on.",
+            "风暴刮倒了一根电线杆，辅助电源应该能让会堂继续有照明。",
+            [
+              235,
+              243
+            ]
+          ],
+          [
+            "An auxiliary unit is already running. The system was automated, thereby reducing the chance of a manual error.",
+            "一个辅助装置已经运行起来。系统实现自动化，从而减少了人工出错的可能。",
+            [
+              244,
+              245
+            ]
+          ],
+          [
+            "The main server has failed, therefore the booking page is unavailable. I will call the country inn instead.",
+            "主服务器坏了，因此预订网页无法使用。我改打电话给乡村旅馆。",
+            [
+              246,
+              247
+            ]
+          ],
+          [
+            "The expedition display is about the North Pole. At least the visitors can stay indoors while the rain passes.",
+            "探险展项讲的是北极。至少雨停之前，来访者可以待在室内。",
+            [
+              236
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "How do they handle the unavailable booking page?",
+          "options": [
+            "They call the inn.",
+            "They approach the fallen power line.",
+            "They cancel the backup system."
+          ],
+          "answer": 0,
+          "explanation": "网页故障后，Dan 改用电话联系旅馆。"
+        }
+      },
+      {
+        "title": "An evening indoors / 室内之夜",
+        "kind": "运动、新闻与音乐",
+        "image": 225,
+        "lines": [
+          [
+            "The sports federation has postponed the outdoor match, so we can play badminton in the hall.",
+            "体育联合会推迟了室外比赛，我们可以在会堂里打羽毛球。",
+            [
+              207,
+              237
+            ]
+          ],
+          [
+            "The dog tried to leap over the fence earlier, and I nearly twisted my ankle while catching its lead.",
+            "刚才那只狗试图跃过围栏，我抓它的牵引绳时差点扭伤脚踝。",
+            [
+              238,
+              240
+            ]
+          ],
+          [
+            "That sounds like an unexpected twist to our trip. Even the museum's old haunt now feels like a new place.",
+            "这听起来像旅程里出人意料的转折。连博物馆这个老地方，现在都像个新去处。",
+            [
+              241,
+              211
+            ]
+          ],
+          [
+            "The damaged display will not haunt us forever. Let us sing the chorus, then ask the students to chorus the final line.",
+            "损坏的展项不会永远困扰我们。我们先唱副歌，再请学生们齐声唱最后一句。",
+            [
+              210,
+              225,
+              226
+            ]
+          ],
+          [
+            "Tomorrow's seminar on hormone changes and social deviance is still scheduled, and the legal visitor will explain bail and how families bail someone out.",
+            "明天有关激素变化和社会越轨行为的研讨会照常举行，法律志愿者还会解释保释，以及家人如何保释亲人。",
+            [
+              209,
+              248,
+              249,
+              250
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What can they do because the outdoor match is postponed?",
+          "options": [
+            "Play badminton indoors.",
+            "Visit the North Pole immediately.",
+            "Turn off the hall lights."
+          ],
+          "answer": 0,
+          "explanation": "他们改在室内打羽毛球。"
+        }
+      }
+    ]
+  },
+  "list06": {
+    "title": "The Theatre Restoration Deadline / 剧院修复期限",
+    "setting": "Nina 的修复工作室负责旧剧院重新开放，Owen 负责基金会与演出安排。两人需要在预算与设备问题中守住原则，让节目按时上演。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Nina",
+        "role": "剧院修复工作室负责人"
+      },
+      {
+        "speaker": "2",
+        "name": "Owen",
+        "role": "文化基金会项目协调员"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "A building with a history / 一栋有历史的建筑",
+        "kind": "历史与伦理",
+        "image": 251,
+        "lines": [
+          [
+            "The archive uses the old spelling gaol because part of this building once served as a prison.",
+            "档案使用 gaol 这种旧拼写，是因为这栋建筑的一部分曾经被用作监狱。",
+            [
+              251
+            ]
+          ],
+          [
+            "Our opening talk discusses why deception may be called a sin in some traditions. I would feel I had sinned against my principles if we hid the repair costs.",
+            "开场讲座会讨论某些传统为何把欺骗称作罪。我若隐瞒修复费用，就会觉得自己违背了原则。",
+            [
+              252,
+              253
+            ]
+          ],
+          [
+            "Then we should give a rough estimate now and reckon the full cost after the engineer's inspection.",
+            "那我们现在先给出粗略估算，等工程师检查后再计算完整费用。",
+            [
+              272,
+              276
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why is the word gaol in the archive?",
+          "options": [
+            "It is an older spelling linked to the building's prison history.",
+            "It names a computer programme.",
+            "It is a new type of curtain."
+          ],
+          "answer": 0,
+          "explanation": "gaol 是与建筑历史用途相关的旧拼写。"
+        }
+      },
+      {
+        "title": "The costume workshop / 戏服工作间",
+        "kind": "服装与工艺",
+        "image": 261,
+        "lines": [
+          [
+            "The metal buckle is sound, but the bridge outside may buckle in this heat. Keep the costumes inside until we check the route.",
+            "金属扣环没问题，但外面的桥在高温下可能会变形。确认路线之前，先把戏服留在室内。",
+            [
+              254,
+              255,
+              256
+            ]
+          ],
+          [
+            "The evening gown is ready, as are the black pants and the new pair of stockings.",
+            "晚礼服、黑色长裤和那双新长筒袜都准备好了。",
+            [
+              258,
+              259,
+              265
+            ]
+          ],
+          [
+            "This shirt has a long sleeve and a blue stripe. Please tie the gift with that red ribbon when you finish.",
+            "这件衬衫有长袖和一条蓝色条纹。做完以后，请用那条红丝带把礼物系好。",
+            [
+              261,
+              262,
+              266
+            ]
+          ],
+          [
+            "I will use a rag on the worktable. This stain remover should lift the coffee mark before the red wine can stain anything else.",
+            "我会用抹布擦工作台。去渍剂应该能除掉咖啡印，免得红酒再把别的东西染脏。",
+            [
+              260,
+              263,
+              264
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What is the red ribbon for?",
+          "options": [
+            "A gift.",
+            "A server cable.",
+            "A bridge repair."
+          ],
+          "answer": 0,
+          "explanation": "红丝带用来系礼物。"
+        }
+      },
+      {
+        "title": "A careful estimate / 谨慎估算",
+        "kind": "TOEIC 商务与预算",
+        "image": 276,
+        "lines": [
+          [
+            "I reckon the work will take two days. That rough wall still needs sanding, and the company has had a rough year.",
+            "我估计工程需要两天。那面粗糙的墙还需要打磨，公司过去一年也过得很艰难。",
+            [
+              270,
+              271,
+              275
+            ]
+          ],
+          [
+            "The budget is already tight. We can hedge against currency changes with a forward contract for the imported lights.",
+            "预算已经很紧。我们可以为进口灯具签远期合约，来对冲汇率变化。",
+            [
+              280
+            ]
+          ],
+          [
+            "Good. I will ask the gardener to trim the hedge so the delivery team can reach the entrance.",
+            "好。我会请园丁修剪树篱，方便配送团队到达入口。",
+            [
+              279
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why consider a forward contract?",
+          "options": [
+            "To hedge against currency risk.",
+            "To water the hedge.",
+            "To replace the theatre script."
+          ],
+          "answer": 0,
+          "explanation": "远期合约用于对冲进口灯具带来的汇率风险。"
+        }
+      },
+      {
+        "title": "An interruption at dawn / 黎明时的打断",
+        "kind": "悬疑与应急",
+        "image": 277,
+        "lines": [
+          [
+            "The police carried out a raid at dawn and later raided a suspected fraudster's hideout nearby.",
+            "警方在黎明时进行了突击搜查，后来又搜查了附近一名诈骗嫌疑人的藏身处。",
+            [
+              277,
+              278
+            ]
+          ],
+          [
+            "That explains the noise. A warning window also began to pop up on our screen, presumably because the network was overloaded.",
+            "那就解释了噪声。电脑上也开始弹出警告窗口，大概是网络过载了。",
+            [
+              282,
+              291
+            ]
+          ],
+          [
+            "The technician has a swollen ankle after he slipped on the wet floor. We must not ask him to carry the heavy case.",
+            "技术员在湿地板上滑倒后，脚踝肿了起来。我们不能让他再搬那个重箱子。",
+            [
+              281,
+              285
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why should the technician avoid carrying the case?",
+          "options": [
+            "His ankle is swollen after a fall.",
+            "He dislikes pop music.",
+            "The case contains costumes."
+          ],
+          "answer": 0,
+          "explanation": "技术员脚踝受伤，不适合搬运重物。"
+        }
+      },
+      {
+        "title": "The science performance / 科学主题演出",
+        "kind": "科学与语言",
+        "image": 292,
+        "lines": [
+          [
+            "The new show explores the cosmos. Its centrepiece is a model close to a perfect sphere.",
+            "新节目探索宇宙，中心展品是一个接近完美球体的模型。",
+            [
+              292,
+              295
+            ]
+          ],
+          [
+            "One part teaches the plural of child. The plural noun children will replace the incorrect word on the slide.",
+            "其中一段教授 child 的复数。复数名词 children 会替换幻灯片上的错误用词。",
+            [
+              273,
+              274
+            ]
+          ],
+          [
+            "That was my slip of the tongue during rehearsal. I was thinking about the staff's online pay slip.",
+            "排练时那是我的一次口误。我当时在想着员工的在线工资单。",
+            [
+              286,
+              287
+            ]
+          ],
+          [
+            "A balloon should burst with a pop before the pop music starts, but the old backing material may disintegrate if we move it again.",
+            "流行音乐开始前，一个气球应该砰地爆开，但旧背板如果再搬一次，可能会碎裂。",
+            [
+              283,
+              284,
+              288
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What needs correcting on the slide?",
+          "options": [
+            "A plural noun.",
+            "A currency rate.",
+            "The colour of the balloon."
+          ],
+          "answer": 0,
+          "explanation": "老师会用正确的复数名词 children 替换错误用词。"
+        }
+      },
+      {
+        "title": "A difficult board meeting / 艰难的董事会",
+        "kind": "商务与表达",
+        "image": 300,
+        "lines": [
+          [
+            "The building exterior needs work because rain damaged the exterior wall. That news has created a sense of doom among the donors.",
+            "建筑外部需要维修，因为雨水损坏了外墙。这让捐赠者们产生了悲观情绪。",
+            [
+              289,
+              293,
+              294
+            ]
+          ],
+          [
+            "Without funding, the project may be doomed. The board could veto the extra investment, and the chair says a veto is possible.",
+            "没有资金，项目可能注定失败。董事会可能否决追加投资，主席也说否决是有可能的。",
+            [
+              290,
+              299,
+              300
+            ]
+          ],
+          [
+            "We must not ridicule the engineer's idea or expose him to ridicule over his accent. The plan deserves a fair hearing.",
+            "我们不能嘲笑工程师的想法，也不能因为他的口音而让他受到嘲笑。这个方案值得公平讨论。",
+            [
+              297,
+              298
+            ]
+          ],
+          [
+            "A sound partnership could extend our sphere of influence, but we should earn that trust rather than demand it.",
+            "可靠的合作关系可以扩大我们的影响范围，而这份信任应该靠我们的努力赢得。",
+            [
+              296
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What response do they want for the engineer's proposal?",
+          "options": [
+            "A fair hearing.",
+            "Immediate ridicule.",
+            "A decision based on his accent."
+          ],
+          "answer": 0,
+          "explanation": "他们要求就方案本身公平讨论。"
+        }
+      },
+      {
+        "title": "Opening the doors / 重新开门",
+        "kind": "社区与庆祝",
+        "image": 267,
+        "lines": [
+          [
+            "The final view is gorgeous. I will cherish the memory of everyone helping us through the crisis.",
+            "最后的景色真漂亮。我会珍惜大家帮助我们渡过危机的回忆。",
+            [
+              257,
+              269
+            ]
+          ],
+          [
+            "Your success has kept you humble, and I feel humbled by the support we have received.",
+            "你取得成功后依然谦逊，而大家给予的支持也让我深受感动、心怀谦卑。",
+            [
+              267,
+              268
+            ]
+          ],
+          [
+            "Then let the audience in. This restored theatre will belong to everyone who worked for it.",
+            "那就让观众入场吧。这座修复后的剧院属于每一个为它付出的人。",
+            []
+          ]
+        ],
+        "question": {
+          "prompt": "How do the organisers respond to the successful opening?",
+          "options": [
+            "With gratitude and humility.",
+            "By hiding all the costs.",
+            "By mocking the audience."
+          ],
+          "answer": 0,
+          "explanation": "结尾强调感激与谦逊。"
+        }
+      }
+    ]
+  },
+  "list07": {
+    "title": "The Museum on the Cliff / 悬崖博物馆",
+    "setting": "Ruth 策划海岸博物馆的新展，Sam 负责安装。七段连续场景从办公室到海岸步道，再到开幕之夜，反复区分 sheer 的三个形容词义项。",
+    "characters": [
+      {
+        "speaker": "1",
+        "name": "Ruth",
+        "role": "海岸博物馆项目经理"
+      },
+      {
+        "speaker": "2",
+        "name": "Sam",
+        "role": "展览安装师"
+      }
+    ],
+    "scenarios": [
+      {
+        "title": "The delivery deadline / 交付期限",
+        "kind": "TOEIC 商务项目",
+        "image": 301,
+        "lines": [
+          [
+            "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+            "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+            [
+              303
+            ]
+          ],
+          [
+            "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+            "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+            [
+              301,
+              302
+            ]
+          ],
+          [
+            "Then I will confirm the delivery time in writing and keep a safer route ready.",
+            "那我会书面确认交货时间，并准备一条更安全的路线。",
+            []
+          ]
+        ],
+        "question": {
+          "prompt": "What should Ruth confirm in writing?",
+          "options": [
+            "The delivery time.",
+            "The guests' shoe sizes.",
+            "The name of a mountain."
+          ],
+          "answer": 0,
+          "explanation": "Ruth 要书面确认交货时间。"
+        }
+      },
+      {
+        "title": "A walk above the sea / 海边步道",
+        "kind": "旅游与安全",
+        "image": 302,
+        "lines": [
+          [
+            "The path beside the sheer cliff gives visitors a wonderful view, but we must keep them behind the barrier.",
+            "陡峭悬崖旁的小路视野极佳，但我们必须让游客留在护栏以内。",
+            [
+              302
+            ]
+          ],
+          [
+            "Yes. It would be sheer foolishness to move the barrier for a better photograph.",
+            "对。为了拍更好的照片而挪护栏，简直是彻头彻尾的愚蠢。",
+            [
+              301
+            ]
+          ],
+          [
+            "The sheer screen in the information booth will soften the glare without hiding the route map.",
+            "问讯亭里的轻薄遮帘可以柔化强光，又不遮住路线图。",
+            [
+              303
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why must the barrier remain in place?",
+          "options": [
+            "The cliff is very steep.",
+            "The curtain is too dark.",
+            "The map has been sold."
+          ],
+          "answer": 0,
+          "explanation": "sheer cliff 指陡崖，因此护栏是重要的安全设施。"
+        }
+      },
+      {
+        "title": "Testing the light / 测试光线",
+        "kind": "设计与家居",
+        "image": 303,
+        "lines": [
+          [
+            "Hold this sheer fabric against the window. The light passes through it, so the room still feels open.",
+            "把这块轻薄透明的布放到窗前，光能透过它，房间仍显得通透。",
+            [
+              303
+            ]
+          ],
+          [
+            "The photograph of the sheer rock face will hang on the other wall. Its vertical lines contrast with the soft fabric.",
+            "陡峭岩壁的照片会挂在另一面墙上，垂直线条与柔软布料形成对比。",
+            [
+              302
+            ]
+          ],
+          [
+            "Finding both pieces in one afternoon was sheer good fortune, although the design itself took weeks.",
+            "一个下午就找到这两样东西纯属好运，不过设计本身花了好几周。",
+            [
+              301
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What does the sheer fabric allow?",
+          "options": [
+            "Light to pass through.",
+            "The cliff to move.",
+            "The room to become completely dark."
+          ],
+          "answer": 0,
+          "explanation": "表示布料时，sheer 强调轻薄、透光。"
+        }
+      },
+      {
+        "title": "The drone survey / 无人机勘测",
+        "kind": "科技与地理",
+        "image": 199,
+        "lines": [
+          [
+            "The survey drone has recorded the sheer side of the cliff. No worker needs to climb down it.",
+            "勘测无人机已经拍下悬崖陡直的一面，工人不必爬下去。",
+            [
+              302
+            ]
+          ],
+          [
+            "That is a relief. The sheer effort of carrying equipment down there would have delayed us.",
+            "那就让人放心了。光是把设备搬下去所需的大量力气，就会耽误我们。",
+            [
+              301
+            ]
+          ],
+          [
+            "We can project the footage through a sheer display cloth inside the gallery.",
+            "我们可以在展厅里通过轻薄的展示布投射影像。",
+            [
+              303
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "Why is the drone useful?",
+          "options": [
+            "It removes the need for a risky climb.",
+            "It replaces the gallery's doors.",
+            "It makes the curtains opaque."
+          ],
+          "answer": 0,
+          "explanation": "无人机避免工人进行危险攀爬。"
+        }
+      },
+      {
+        "title": "A change in the weather / 天气突变",
+        "kind": "天气与应急",
+        "image": 235,
+        "lines": [
+          [
+            "The storm has hidden the sheer cliff from view. We should move the outdoor talk into the gallery.",
+            "风暴让陡峭悬崖从视野中消失了。我们应该把室外讲解移进展厅。",
+            [
+              302
+            ]
+          ],
+          [
+            "The sheer curtains are secured, but sheer determination will not make that path safe in heavy rain.",
+            "轻薄窗帘已经固定好，但光靠决心可不能让暴雨中的小路变安全。",
+            [
+              301,
+              303
+            ]
+          ],
+          [
+            "Agreed. We will use the survey photographs and explain the closure to the visitors.",
+            "同意。我们会用勘测照片来讲解，并向游客说明封路原因。",
+            []
+          ]
+        ],
+        "question": {
+          "prompt": "Where will the talk take place?",
+          "options": [
+            "Inside the gallery.",
+            "At the edge of the cliff.",
+            "In the delivery van."
+          ],
+          "answer": 0,
+          "explanation": "天气恶化后，讲解活动移入展厅。"
+        }
+      },
+      {
+        "title": "Before the curtain rises / 开幕前夕",
+        "kind": "艺术与舞台",
+        "image": 256,
+        "lines": [
+          [
+            "The actors will stand behind the sheer curtain for the first scene, so their outlines should remain visible.",
+            "第一幕演员会站在轻薄透明的帘幕后，因此仍应看得见他们的轮廓。",
+            [
+              303
+            ]
+          ],
+          [
+            "The painted background shows a sheer drop into the sea. We must make clear that it is only scenery.",
+            "背景画的是直落海面的陡崖，我们必须让人知道那只是布景。",
+            [
+              302
+            ]
+          ],
+          [
+            "The sheer number of last-minute changes is surprising, but the team is still calm.",
+            "最后一刻的改动数量之多令人惊讶，不过团队仍很冷静。",
+            [
+              301
+            ]
+          ]
+        ],
+        "question": {
+          "prompt": "What should remain visible through the curtain?",
+          "options": [
+            "The actors' outlines.",
+            "The supplier's invoice only.",
+            "Nothing at all."
+          ],
+          "answer": 0,
+          "explanation": "轻薄透明的幕布仍能透出演员轮廓。"
+        }
+      },
+      {
+        "title": "The opening evening / 开幕之夜",
+        "kind": "新闻与社区",
+        "image": 49,
+        "lines": [
+          [
+            "The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?",
+            "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？",
+            [
+              302,
+              303
+            ]
+          ],
+          [
+            "I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.",
+            "我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。",
+            [
+              301
+            ]
+          ],
+          [
+            "Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+            "那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+            []
+          ]
+        ],
+        "question": {
+          "prompt": "Why does Sam avoid calling the opening sheer luck?",
+          "options": [
+            "It would ignore the team's preparation.",
+            "The museum never opened.",
+            "The visitors disliked the view."
+          ],
+          "answer": 0,
+          "explanation": "结尾避免把全部成果归为运气。"
+        }
+      }
+    ]
+  }
+}

@@ -1,160 +1,106 @@
 import { fieldText, language, type Word } from "./types";
 import { type Settings } from "./store";
-import { claimSpeech, canCancelSpeech, releaseSpeech } from "./speechChannel";
+import { QueuePlayer } from "./learning/tts";
+import {
+  playbackDefaults,
+  type AudioItem,
+  type PlaybackSettings,
+} from "./learning/types";
 export type Status = "stopped" | "playing" | "paused";
+
+/** Compatibility adapter for the original reader, sharing the structured TTS engine. */
 export class SpeechPlayer {
-  private generation = 0;
-  private timer: ReturnType<typeof setTimeout> | undefined;
-  private pending: (() => void) | undefined;
-  private remaining = 0;
-  private deadline = 0;
-  private utterance: SpeechSynthesisUtterance | undefined;
-  private activeSettings: Settings | undefined;
-  setRate(language: "en" | "zh", rate: number) {
-    if (this.activeSettings) {
-      if (language === "zh") this.activeSettings.zhRate = rate;
-      else this.activeSettings.enRate = rate;
-    }
-  }
   status: Status = "stopped";
+  private player: QueuePlayer;
+  private settings: PlaybackSettings | undefined;
   constructor(
-    private synth: SpeechSynthesis,
-    private changed: (s: Status) => void,
-    private focus: (n: number) => void,
-    private failure: (s: string) => void,
-    private make = () => new SpeechSynthesisUtterance(),
-  ) {}
+    synth: SpeechSynthesis,
+    changed: (s: Status) => void,
+    focus: (n: number) => void,
+    failure: (s: string) => void,
+    make = () => new SpeechSynthesisUtterance(),
+  ) {
+    this.player = new QueuePlayer(
+      synth,
+      (state, _index, message) => {
+        this.status =
+          state === "playing"
+            ? "playing"
+            : state === "paused"
+              ? "paused"
+              : "stopped";
+        changed(this.status);
+        if (message) failure(message);
+      },
+      (item) => {
+        const [index, cycle, field] = item.id.split("-").map(Number);
+        if (cycle === 0 && field === 0) focus(index);
+      },
+      undefined,
+      make,
+    );
+  }
   stop() {
-    this.generation++;
-    clearTimeout(this.timer);
-    this.timer = undefined;
-    this.pending = undefined;
-    this.remaining = 0;
-    this.deadline = 0;
-    if (this.utterance) {
-      this.utterance.onend = null;
-      this.utterance.onerror = null;
-      this.utterance = undefined;
-    }
-    this.status = "stopped";
-    this.activeSettings = undefined;
-    if (canCancelSpeech(this, this.synth)) this.synth.cancel();
-    // cancel() clears queued speech but does not reset the browser's paused flag.
-    // Resume only the now-empty queue so the next play starts a fresh utterance.
-    if (canCancelSpeech(this, this.synth) && this.synth.paused)
-      this.synth.resume();
-    releaseSpeech(this, this.synth);
-    this.changed(this.status);
+    this.player.stop();
+    this.settings = undefined;
   }
   pause() {
-    if (this.status !== "playing") return;
-    this.status = "paused";
-    if (this.timer) {
-      clearTimeout(this.timer);
-      this.timer = undefined;
-      this.remaining = Math.max(0, this.deadline - Date.now());
-    }
-    this.synth.pause();
-    this.changed(this.status);
+    this.player.pause();
   }
   resume() {
-    if (this.status !== "paused") return;
-    this.status = "playing";
-    this.synth.resume();
-    this.changed(this.status);
-    if (this.pending) this.schedule(this.pending, this.remaining);
+    this.player.resume();
   }
-  private schedule(fn: () => void, ms: number) {
-    this.pending = fn;
-    this.remaining = ms;
-    if (this.status === "paused") return;
-    this.deadline = Date.now() + ms;
-    this.timer = setTimeout(() => {
-      this.timer = undefined;
-      this.pending = undefined;
-      fn();
-    }, ms);
+  setRate(language: "en" | "zh", rate: number) {
+    if (!this.settings) return;
+    this.settings.speakers[language === "zh" ? "2" : "1"].rate = rate;
+    this.player.update(this.settings);
   }
   play(items: Word[], start: number, settings: Settings) {
-    this.stop();
-    claimSpeech(this, () => this.stop(), this.synth);
-    const c = { ...settings };
-    this.activeSettings = c;
-    if (!items.length || !c.order.length) return;
-    const token = this.generation;
-    this.status = "playing";
-    this.changed(this.status);
-    let index = start,
-      cycle = 0,
-      field = 0,
-      repeated = 0;
-    const next = () => {
-      if (token !== this.generation) return;
-      const w = items[index];
-      if (!w) {
-        this.stop();
-        return;
-      }
-      if (field === 0 && repeated === 0 && cycle === 0) this.focus(index);
-      if (field >= c.order.length) {
-        field = 0;
-        cycle++;
-        if (cycle >= c.repeat) {
-          cycle = 0;
-          if (!c.currentOnly) index++;
-          if (index >= items.length) {
-            if (c.loop) index = 0;
-            else {
-              this.stop();
-              return;
-            }
-          }
-          if (c.currentOnly && !c.loop) {
-            this.stop();
-            return;
-          }
-          this.schedule(next, c.itemGap);
-        } else this.schedule(next, c.gap);
-        return;
-      }
-      const f = c.order[field],
-        text = fieldText(w, f);
-      if (!text) {
-        field++;
-        next();
-        return;
-      }
-      const u = this.make();
-      this.utterance = u;
-      u.text = text;
-      const zh = language(f) === "zh-CN";
-      u.lang = zh ? "zh-CN" : c.accent;
-      const voices = this.synth.getVoices();
-      u.voice =
-        voices.find((v) => v.voiceURI === (zh ? c.zhVoice : c.enVoice)) ??
-        voices.find((v) => v.lang === u.lang) ??
-        voices.find((v) => v.lang.startsWith(zh ? "zh" : "en")) ??
-        null;
-      u.rate = zh ? c.zhRate : c.enRate;
-      u.pitch = c.pitch;
-      u.volume = c.volume;
-      u.onend = () => {
-        if (token !== this.generation) return;
-        this.utterance = undefined;
-        repeated++;
-        if (repeated >= c.fieldRepeat) {
-          repeated = 0;
-          field++;
-        }
-        this.schedule(next, c.gap);
-      };
-      u.onerror = (e) => {
-        if (token !== this.generation) return;
-        this.stop();
-        this.failure(`朗读中断：${e.error}。请重新点击播放。`);
-      };
-      this.synth.speak(u);
+    const c = settings;
+    this.settings = {
+      ...playbackDefaults,
+      accent: c.accent,
+      pitch: c.pitch,
+      loop: c.loop ? "list" : "none",
+      speakers: {
+        "1": { voice: c.enVoice, rate: c.enRate, volume: c.volume },
+        "2": { voice: c.zhVoice, rate: c.zhRate, volume: c.volume },
+      },
     };
-    next();
+    const queue: AudioItem[] = [];
+    items.forEach((word, index) => {
+      if (c.currentOnly && index !== start) return;
+      const fields = c.order.filter((field) => fieldText(word, field));
+      for (let cycle = 0; cycle < c.repeat; cycle++) {
+        fields.forEach((field, fieldIndex) => {
+          const text = fieldText(word, field),
+            zh = language(field) === "zh-CN";
+          const boundary = fieldIndex === fields.length - 1;
+          const last =
+            cycle === c.repeat - 1 &&
+            (c.currentOnly || index === items.length - 1);
+          const extra =
+            boundary && (!last || c.loop)
+              ? cycle < c.repeat - 1
+                ? c.gap
+                : c.itemGap
+              : 0;
+          queue.push({
+            id: `${index}-${cycle}-${fieldIndex}`,
+            wordId: word.id,
+            speaker: zh ? "2" : "1",
+            language: zh ? "zh-CN" : c.accent,
+            contentType: field,
+            displayText: text,
+            speechText: text,
+            repeatCount: c.fieldRepeat,
+            repeatPauseMs: c.gap,
+            pauseAfterMs: c.gap + extra,
+          });
+        });
+      }
+    });
+    const first = queue.findIndex((item) => item.id === `${start}-0-0`);
+    this.player.play(queue, Math.max(0, first), this.settings);
   }
 }

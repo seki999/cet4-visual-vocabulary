@@ -1,0 +1,1112 @@
+{
+  "schemaVersion": 1,
+  "listId": "list07",
+  "reviewed": true,
+  "roots": [
+    {
+      "wordId": "v000301",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "纯粹的、完全的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+      "mnemonic": "把“sheer luck”与完全靠运气的瞬间联系，记住强调纯粹程度的用法。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "pure",
+        "utter"
+      ],
+      "antonyms": [
+        "partial",
+        "mixed"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    },
+    {
+      "wordId": "v000302",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "几乎垂直的、陡峭的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+      "mnemonic": "想象从顶端直落而没有平缓过渡的崖面，把 sheer cliff 与垂直视觉联系。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "steep",
+        "precipitous"
+      ],
+      "antonyms": [
+        "gentle",
+        "gradual"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    },
+    {
+      "wordId": "v000303",
+      "reviewed": true,
+      "parts": [
+        {
+          "text": "sheer",
+          "kind": "whole",
+          "meaning": "轻薄透明的"
+        }
+      ],
+      "etymology": "词典追溯至表示明亮、清澈的古英语 scīr 等形式。现代词形不作前后缀拆分。",
+      "mnemonic": "把窗帘透过的光与 sheer fabric 联系，记住布料轻薄透光的用法。",
+      "relatives": [
+        "sheerly",
+        "sheerness"
+      ],
+      "synonyms": [
+        "translucent",
+        "diaphanous"
+      ],
+      "antonyms": [
+        "opaque",
+        "thick"
+      ],
+      "sources": [
+        {
+          "title": "American Heritage Dictionary · sheer",
+          "url": "https://ahdictionary.com/word/search.html?q=sheer"
+        }
+      ]
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "list07-dialogue",
+      "title": "The Museum on the Cliff / 悬崖博物馆",
+      "setting": "Ruth 策划海岸博物馆的新展，Sam 负责安装。七段连续场景从办公室到海岸步道，再到开幕之夜，反复区分 sheer 的三个形容词义项。",
+      "characters": [
+        {
+          "speaker": "1",
+          "name": "Ruth",
+          "role": "海岸博物馆项目经理"
+        },
+        {
+          "speaker": "2",
+          "name": "Sam",
+          "role": "展览安装师"
+        }
+      ],
+      "lines": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene02-line00",
+          "speaker": "1",
+          "en": "The path beside the sheer cliff gives visitors a wonderful view, but we must keep them behind the barrier.",
+          "zh": "陡峭悬崖旁的小路视野极佳，但我们必须让游客留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line01",
+          "speaker": "2",
+          "en": "Yes. It would be sheer foolishness to move the barrier for a better photograph.",
+          "zh": "对。为了拍更好的照片而挪护栏，简直是彻头彻尾的愚蠢。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line02",
+          "speaker": "1",
+          "en": "The sheer screen in the information booth will soften the glare without hiding the route map.",
+          "zh": "问讯亭里的轻薄遮帘可以柔化强光，又不遮住路线图。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene03-line00",
+          "speaker": "1",
+          "en": "Hold this sheer fabric against the window. The light passes through it, so the room still feels open.",
+          "zh": "把这块轻薄透明的布放到窗前，光能透过它，房间仍显得通透。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line01",
+          "speaker": "2",
+          "en": "The photograph of the sheer rock face will hang on the other wall. Its vertical lines contrast with the soft fabric.",
+          "zh": "陡峭岩壁的照片会挂在另一面墙上，垂直线条与柔软布料形成对比。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line02",
+          "speaker": "1",
+          "en": "Finding both pieces in one afternoon was sheer good fortune, although the design itself took weeks.",
+          "zh": "一个下午就找到这两样东西纯属好运，不过设计本身花了好几周。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene04-line00",
+          "speaker": "1",
+          "en": "The survey drone has recorded the sheer side of the cliff. No worker needs to climb down it.",
+          "zh": "勘测无人机已经拍下悬崖陡直的一面，工人不必爬下去。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line01",
+          "speaker": "2",
+          "en": "That is a relief. The sheer effort of carrying equipment down there would have delayed us.",
+          "zh": "那就让人放心了。光是把设备搬下去所需的大量力气，就会耽误我们。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line02",
+          "speaker": "1",
+          "en": "We can project the footage through a sheer display cloth inside the gallery.",
+          "zh": "我们可以在展厅里通过轻薄的展示布投射影像。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene05-line00",
+          "speaker": "1",
+          "en": "The storm has hidden the sheer cliff from view. We should move the outdoor talk into the gallery.",
+          "zh": "风暴让陡峭悬崖从视野中消失了。我们应该把室外讲解移进展厅。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line01",
+          "speaker": "2",
+          "en": "The sheer curtains are secured, but sheer determination will not make that path safe in heavy rain.",
+          "zh": "轻薄窗帘已经固定好，但光靠决心可不能让暴雨中的小路变安全。",
+          "wordIds": [
+            "v000301",
+            "v000303"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. We will use the survey photographs and explain the closure to the visitors.",
+          "zh": "同意。我们会用勘测照片来讲解，并向游客说明封路原因。",
+          "wordIds": [],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene06-line00",
+          "speaker": "1",
+          "en": "The actors will stand behind the sheer curtain for the first scene, so their outlines should remain visible.",
+          "zh": "第一幕演员会站在轻薄透明的帘幕后，因此仍应看得见他们的轮廓。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line01",
+          "speaker": "2",
+          "en": "The painted background shows a sheer drop into the sea. We must make clear that it is only scenery.",
+          "zh": "背景画的是直落海面的陡崖，我们必须让人知道那只是布景。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line02",
+          "speaker": "1",
+          "en": "The sheer number of last-minute changes is surprising, but the team is still calm.",
+          "zh": "最后一刻的改动数量之多令人惊讶，不过团队仍很冷静。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene07-line00",
+          "speaker": "1",
+          "en": "The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?",
+          "zh": "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？",
+          "wordIds": [
+            "v000302",
+            "v000303"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line01",
+          "speaker": "2",
+          "en": "I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.",
+          "zh": "我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line02",
+          "speaker": "1",
+          "en": "Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+          "zh": "那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+          "wordIds": [],
+          "scene": "The opening evening / 开幕之夜"
+        }
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "list07-scene01",
+      "title": "The delivery deadline / 交付期限",
+      "kind": "TOEIC 商务项目",
+      "image": "images/list07/v000301.webp",
+      "lines": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should Ruth confirm in writing?",
+          "options": [
+            "The delivery time.",
+            "The guests' shoe sizes.",
+            "The name of a mountain."
+          ],
+          "answer": 0,
+          "explanation": "Ruth 要书面确认交货时间。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene02",
+      "title": "A walk above the sea / 海边步道",
+      "kind": "旅游与安全",
+      "image": "images/list07/v000302.webp",
+      "lines": [
+        {
+          "id": "list07-scene02-line00",
+          "speaker": "1",
+          "en": "The path beside the sheer cliff gives visitors a wonderful view, but we must keep them behind the barrier.",
+          "zh": "陡峭悬崖旁的小路视野极佳，但我们必须让游客留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line01",
+          "speaker": "2",
+          "en": "Yes. It would be sheer foolishness to move the barrier for a better photograph.",
+          "zh": "对。为了拍更好的照片而挪护栏，简直是彻头彻尾的愚蠢。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        },
+        {
+          "id": "list07-scene02-line02",
+          "speaker": "1",
+          "en": "The sheer screen in the information booth will soften the glare without hiding the route map.",
+          "zh": "问讯亭里的轻薄遮帘可以柔化强光，又不遮住路线图。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "A walk above the sea / 海边步道"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why must the barrier remain in place?",
+          "options": [
+            "The cliff is very steep.",
+            "The curtain is too dark.",
+            "The map has been sold."
+          ],
+          "answer": 0,
+          "explanation": "sheer cliff 指陡崖，因此护栏是重要的安全设施。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene03",
+      "title": "Testing the light / 测试光线",
+      "kind": "设计与家居",
+      "image": "images/list07/v000303.webp",
+      "lines": [
+        {
+          "id": "list07-scene03-line00",
+          "speaker": "1",
+          "en": "Hold this sheer fabric against the window. The light passes through it, so the room still feels open.",
+          "zh": "把这块轻薄透明的布放到窗前，光能透过它，房间仍显得通透。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line01",
+          "speaker": "2",
+          "en": "The photograph of the sheer rock face will hang on the other wall. Its vertical lines contrast with the soft fabric.",
+          "zh": "陡峭岩壁的照片会挂在另一面墙上，垂直线条与柔软布料形成对比。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Testing the light / 测试光线"
+        },
+        {
+          "id": "list07-scene03-line02",
+          "speaker": "1",
+          "en": "Finding both pieces in one afternoon was sheer good fortune, although the design itself took weeks.",
+          "zh": "一个下午就找到这两样东西纯属好运，不过设计本身花了好几周。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Testing the light / 测试光线"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What does the sheer fabric allow?",
+          "options": [
+            "Light to pass through.",
+            "The cliff to move.",
+            "The room to become completely dark."
+          ],
+          "answer": 0,
+          "explanation": "表示布料时，sheer 强调轻薄、透光。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene04",
+      "title": "The drone survey / 无人机勘测",
+      "kind": "科技与地理",
+      "image": "images/list04/v000199.webp",
+      "lines": [
+        {
+          "id": "list07-scene04-line00",
+          "speaker": "1",
+          "en": "The survey drone has recorded the sheer side of the cliff. No worker needs to climb down it.",
+          "zh": "勘测无人机已经拍下悬崖陡直的一面，工人不必爬下去。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line01",
+          "speaker": "2",
+          "en": "That is a relief. The sheer effort of carrying equipment down there would have delayed us.",
+          "zh": "那就让人放心了。光是把设备搬下去所需的大量力气，就会耽误我们。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        },
+        {
+          "id": "list07-scene04-line02",
+          "speaker": "1",
+          "en": "We can project the footage through a sheer display cloth inside the gallery.",
+          "zh": "我们可以在展厅里通过轻薄的展示布投射影像。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The drone survey / 无人机勘测"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why is the drone useful?",
+          "options": [
+            "It removes the need for a risky climb.",
+            "It replaces the gallery's doors.",
+            "It makes the curtains opaque."
+          ],
+          "answer": 0,
+          "explanation": "无人机避免工人进行危险攀爬。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene05",
+      "title": "A change in the weather / 天气突变",
+      "kind": "天气与应急",
+      "image": "images/list05/v000235.webp",
+      "lines": [
+        {
+          "id": "list07-scene05-line00",
+          "speaker": "1",
+          "en": "The storm has hidden the sheer cliff from view. We should move the outdoor talk into the gallery.",
+          "zh": "风暴让陡峭悬崖从视野中消失了。我们应该把室外讲解移进展厅。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line01",
+          "speaker": "2",
+          "en": "The sheer curtains are secured, but sheer determination will not make that path safe in heavy rain.",
+          "zh": "轻薄窗帘已经固定好，但光靠决心可不能让暴雨中的小路变安全。",
+          "wordIds": [
+            "v000301",
+            "v000303"
+          ],
+          "scene": "A change in the weather / 天气突变"
+        },
+        {
+          "id": "list07-scene05-line02",
+          "speaker": "1",
+          "en": "Agreed. We will use the survey photographs and explain the closure to the visitors.",
+          "zh": "同意。我们会用勘测照片来讲解，并向游客说明封路原因。",
+          "wordIds": [],
+          "scene": "A change in the weather / 天气突变"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Where will the talk take place?",
+          "options": [
+            "Inside the gallery.",
+            "At the edge of the cliff.",
+            "In the delivery van."
+          ],
+          "answer": 0,
+          "explanation": "天气恶化后，讲解活动移入展厅。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene06",
+      "title": "Before the curtain rises / 开幕前夕",
+      "kind": "艺术与舞台",
+      "image": "images/list06/v000256.webp",
+      "lines": [
+        {
+          "id": "list07-scene06-line00",
+          "speaker": "1",
+          "en": "The actors will stand behind the sheer curtain for the first scene, so their outlines should remain visible.",
+          "zh": "第一幕演员会站在轻薄透明的帘幕后，因此仍应看得见他们的轮廓。",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line01",
+          "speaker": "2",
+          "en": "The painted background shows a sheer drop into the sea. We must make clear that it is only scenery.",
+          "zh": "背景画的是直落海面的陡崖，我们必须让人知道那只是布景。",
+          "wordIds": [
+            "v000302"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        },
+        {
+          "id": "list07-scene06-line02",
+          "speaker": "1",
+          "en": "The sheer number of last-minute changes is surprising, but the team is still calm.",
+          "zh": "最后一刻的改动数量之多令人惊讶，不过团队仍很冷静。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "Before the curtain rises / 开幕前夕"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "What should remain visible through the curtain?",
+          "options": [
+            "The actors' outlines.",
+            "The supplier's invoice only.",
+            "Nothing at all."
+          ],
+          "answer": 0,
+          "explanation": "轻薄透明的幕布仍能透出演员轮廓。"
+        }
+      ]
+    },
+    {
+      "id": "list07-scene07",
+      "title": "The opening evening / 开幕之夜",
+      "kind": "新闻与社区",
+      "image": "images/list01/v000049.webp",
+      "lines": [
+        {
+          "id": "list07-scene07-line00",
+          "speaker": "1",
+          "en": "The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?",
+          "zh": "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？",
+          "wordIds": [
+            "v000302",
+            "v000303"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line01",
+          "speaker": "2",
+          "en": "I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.",
+          "zh": "我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。",
+          "wordIds": [
+            "v000301"
+          ],
+          "scene": "The opening evening / 开幕之夜"
+        },
+        {
+          "id": "list07-scene07-line02",
+          "speaker": "1",
+          "en": "Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+          "zh": "那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+          "wordIds": [],
+          "scene": "The opening evening / 开幕之夜"
+        }
+      ],
+      "notes": [
+        {
+          "wordId": "v000302",
+          "text": "陡峭的；垂直的。常用搭配 sheer cliff，对应 陡峭悬崖。"
+        },
+        {
+          "wordId": "v000303",
+          "text": "轻薄透明的。常用搭配 sheer fabric，对应 轻薄透明的布料。"
+        },
+        {
+          "wordId": "v000301",
+          "text": "纯粹的；完全的。常用搭配 sheer luck，对应 纯属运气。"
+        }
+      ],
+      "questions": [
+        {
+          "prompt": "Why does Sam avoid calling the opening sheer luck?",
+          "options": [
+            "It would ignore the team's preparation.",
+            "The museum never opened.",
+            "The visitors disliked the view."
+          ],
+          "answer": 0,
+          "explanation": "结尾避免把全部成果归为运气。"
+        }
+      ]
+    }
+  ],
+  "toeic": [
+    {
+      "id": "v000301-p5",
+      "part": 5,
+      "prompt": "Finishing on time was partly ____ luck.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "appointment",
+        "negotiate",
+        "carefully",
+        "sheer"
+      ],
+      "answer": 3,
+      "translation": "我们能够按时完成，某种程度上纯属运气。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，纯粹的；完全的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000301"
+      ],
+      "testedWordIds": [
+        "v000301"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，纯粹的；完全的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "v000302-p5",
+      "part": 5,
+      "prompt": "The path runs along a ____ cliff.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "negotiate",
+        "carefully",
+        "sheer",
+        "appointment"
+      ],
+      "answer": 2,
+      "translation": "小路沿着陡峭的悬崖延伸。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，陡峭的；垂直的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000302"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，陡峭的；垂直的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "v000303-p5",
+      "part": 5,
+      "prompt": "The curtain is made of ____ fabric.",
+      "transcript": [],
+      "passage": "",
+      "options": [
+        "carefully",
+        "sheer",
+        "appointment",
+        "negotiate"
+      ],
+      "answer": 1,
+      "translation": "这件窗帘是用轻薄透明的布料做的。",
+      "explanation": "原句中的 sheer 对应 sheer（adj.，轻薄透明的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "原句中的 sheer 对应 sheer（adj.，轻薄透明的）。结合句法位置和句意选择，其他选项的词性或语义不符合此处。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list07-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A woman is touching a sheer curtain.",
+          "zh": "",
+          "wordIds": [
+            "v000303"
+          ]
+        },
+        {
+          "id": "list07-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A person is climbing a rock face.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-photo-audio-2",
+          "speaker": "1",
+          "en": "C. The window has no covering.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A man is repairing a car.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A woman is touching a sheer curtain.",
+        "A person is climbing a rock face.",
+        "The window has no covering.",
+        "A man is repairing a car."
+      ],
+      "answer": 0,
+      "translation": "选择最符合照片的陈述。",
+      "explanation": "照片中的活动与 sheer（轻薄透明的）相符。其他选项描述了画面中没有的主要活动。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "照片中的活动与 sheer（轻薄透明的）相符。其他选项描述了画面中没有的主要活动。",
+      "reviewed": true,
+      "image": "images/list07/v000303.webp"
+    },
+    {
+      "id": "list07-p2",
+      "part": 2,
+      "prompt": "Choose the best response to the spoken question.",
+      "transcript": [
+        {
+          "id": "list07-response-question",
+          "speaker": "1",
+          "en": "Will these sheer curtains let daylight through?",
+          "zh": "这些轻薄窗帘能透过日光吗？",
+          "wordIds": [
+            "v000303"
+          ]
+        },
+        {
+          "id": "list07-response-0",
+          "speaker": "2",
+          "en": "A. Yes, the fabric is translucent.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-response-1",
+          "speaker": "2",
+          "en": "B. The cliff is far away.",
+          "zh": "",
+          "wordIds": []
+        },
+        {
+          "id": "list07-response-2",
+          "speaker": "2",
+          "en": "C. The shipment left yesterday.",
+          "zh": "",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "Yes, the fabric is translucent.",
+        "The cliff is far away.",
+        "The shipment left yesterday."
+      ],
+      "answer": 0,
+      "translation": "这些轻薄窗帘能透过日光吗？",
+      "explanation": "布料义 sheer 表示轻薄透明，故肯定透光的回应正确。",
+      "wordIds": [
+        "v000303"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "布料义 sheer 表示轻薄透明，故肯定透光的回应正确。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p3",
+      "part": 3,
+      "prompt": "What should Ruth confirm in writing?",
+      "transcript": [
+        {
+          "id": "list07-scene01-line00",
+          "speaker": "1",
+          "en": "Our supplier says the sheer curtains will arrive at four. Can the team finish before the guests come?",
+          "zh": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？",
+          "wordIds": [
+            "v000303"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line01",
+          "speaker": "2",
+          "en": "If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.",
+          "zh": "如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。",
+          "wordIds": [
+            "v000301",
+            "v000302"
+          ],
+          "scene": "The delivery deadline / 交付期限"
+        },
+        {
+          "id": "list07-scene01-line02",
+          "speaker": "1",
+          "en": "Then I will confirm the delivery time in writing and keep a safer route ready.",
+          "zh": "那我会书面确认交货时间，并准备一条更安全的路线。",
+          "wordIds": [],
+          "scene": "The delivery deadline / 交付期限"
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The delivery time.",
+        "The guests' shoe sizes.",
+        "The name of a mountain.",
+        "None of these arrangements is mentioned."
+      ],
+      "answer": 0,
+      "translation": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？ 如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。 那我会书面确认交货时间，并准备一条更安全的路线。",
+      "explanation": "Ruth 要书面确认交货时间。",
+      "wordIds": [
+        "v000303",
+        "v000301",
+        "v000302"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "Ruth 要书面确认交货时间。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p4",
+      "part": 4,
+      "prompt": "Why has the outdoor talk moved inside?",
+      "transcript": [
+        {
+          "id": "list07-announcement",
+          "speaker": "1",
+          "en": "Visitor notice. Heavy rain has made the path beside the sheer cliff unsafe. Today's outdoor talk will take place inside the gallery. Please remain behind the barriers.",
+          "zh": "游客通知。暴雨使陡崖旁的小路变得不安全。今天的室外讲解将改在展厅举行，请留在护栏以内。",
+          "wordIds": [
+            "v000302"
+          ]
+        }
+      ],
+      "passage": "",
+      "options": [
+        "The path beside the cliff is unsafe.",
+        "The curtains have been sold.",
+        "The gallery has closed.",
+        "The visitors requested a longer hike."
+      ],
+      "answer": 0,
+      "translation": "游客通知。暴雨使陡崖旁的小路变得不安全。今天的室外讲解将改在展厅举行，请留在护栏以内。",
+      "explanation": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "wordIds": [
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000302"
+      ],
+      "difficulty": "B1",
+      "application": "根据通知中的明确说明选择，注意所给词汇在实际安排中的含义。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p6",
+      "part": 6,
+      "prompt": "Choose the word that completes this meeting record.",
+      "transcript": [],
+      "passage": "Internal meeting record\nRuth: Our supplier says the ____ curtains will arrive at four. Can the team finish before the guests come?\nSam: If the van reaches this sheer coastal road before the storm, we can. Finishing today would be partly sheer luck.\nRuth: Then I will confirm the delivery time in writing and keep a safer route ready.",
+      "options": [
+        "sheer",
+        "appointment",
+        "negotiate",
+        "carefully"
+      ],
+      "answer": 0,
+      "translation": "供应商说轻薄窗帘四点到。团队能在客人到场前完成吗？ 如果货车在风暴前通过这条陡峭的海岸公路，就可以。今天能完工，多少也有纯属运气的成分。 那我会书面确认交货时间，并准备一条更安全的路线。",
+      "explanation": "此处需要 sheer，结合上下文理解 轻薄透明的。",
+      "wordIds": [
+        "v000303",
+        "v000301",
+        "v000302"
+      ],
+      "testedWordIds": [
+        "v000303"
+      ],
+      "difficulty": "B1",
+      "application": "此处需要 sheer，结合上下文理解 轻薄透明的。",
+      "reviewed": true
+    },
+    {
+      "id": "list07-p7",
+      "part": 7,
+      "prompt": "Why does Sam avoid calling the opening sheer luck?",
+      "transcript": [],
+      "passage": "Team chat\nRuth: The guests liked the sheer fabric and the pictures of the sheer cliffs. Which detail will your report lead with?\nSam: I will lead with the team's work. Calling the opening sheer luck would ignore all that planning.\nRuth: Then we have told the story honestly: a little luck, careful preparation, and a view worth protecting.",
+      "options": [
+        "It would ignore the team's preparation.",
+        "The museum never opened.",
+        "The visitors disliked the view.",
+        "The message gives no relevant information."
+      ],
+      "answer": 0,
+      "translation": "客人很喜欢轻薄布料和陡崖照片。你的报道会先写哪个细节？ 我会先写团队的工作。若把开幕说成纯属运气，就忽略了所有筹备。 那我们就如实讲出了故事：一点好运、认真筹备，以及值得保护的景色。",
+      "explanation": "结尾避免把全部成果归为运气。",
+      "wordIds": [
+        "v000302",
+        "v000303",
+        "v000301"
+      ],
+      "testedWordIds": [],
+      "difficulty": "B1",
+      "application": "结尾避免把全部成果归为运气。",
+      "reviewed": true
+    }
+  ],
+  "notes": [
+    "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
+    "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
+    "已核查词源 3/3，其余提供例句联想并明确显示待校审。",
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
+  ]
+}

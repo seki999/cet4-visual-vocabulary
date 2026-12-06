@@ -1,4 +1,11 @@
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import {
+  lazy,
+  Suspense,
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import { useNavigate, useParams, Routes, Route } from "react-router-dom";
 import {
   BookOpen,
@@ -35,6 +42,8 @@ import {
 import { useStore, type Settings } from "./store";
 import { SpeechPlayer, type Status } from "./speech";
 import { ImageOverlayContent } from "./ImageOverlayContent";
+import { LearningEntrances } from "./learning/Entrances";
+const LearningRouter = lazy(() => import("./learning/LearningRouter"));
 import { connectLocalEditor, saveLocalWord } from "./localEditor";
 import {
   saveWord,
@@ -1244,6 +1253,7 @@ function Reader() {
             )}
           </section>
         )}
+        {!query && <LearningEntrances listId={listId} />}
         {query ? (
           <section className="search-results">
             <h2>搜索结果 · {results.length}</h2>
@@ -1951,6 +1961,22 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Reader />} />
       <Route path="/list/:listId" element={<Reader />} />
+      <Route
+        path="/learn/:listId"
+        element={
+          <Suspense fallback={<p>正在加载学习页面…</p>}>
+            <LearningRouter />
+          </Suspense>
+        }
+      />
+      <Route
+        path="/learn/:listId/:mode"
+        element={
+          <Suspense fallback={<p>正在加载学习页面…</p>}>
+            <LearningRouter />
+          </Suspense>
+        }
+      />
       <Route path="*" element={<Reader />} />
     </Routes>
   );

@@ -1,0 +1,327 @@
+import { test, expect, chromium, type Page } from "@playwright/test";
+
+async function speech(page: Page) {
+  await page.addInitScript(() => {
+    const state = window as unknown as { spoken: string[]; finish: () => void };
+    state.spoken = [];
+    let active: SpeechSynthesisUtterance | undefined;
+    state.finish = () =>
+      active?.onend?.call(active, {} as SpeechSynthesisEvent);
+    Object.defineProperty(window, "speechSynthesis", {
+      configurable: true,
+      value: {
+        getVoices: () => [],
+        addEventListener() {},
+        removeEventListener() {},
+        speak(u: SpeechSynthesisUtterance) {
+          active = u;
+          state.spoken.push(u.text);
+        },
+        cancel() {
+          active = undefined;
+        },
+        pause() {},
+        resume() {},
+      },
+    });
+  });
+}
+
+test("all seven dashboards and 42 independent learning routes load without missing assets", async ({
+  page,
+}) => {
+  const failures: string[] = [];
+  page.on("pageerror", (e) => failures.push(e.message));
+  page.on("response", (r) => {
+    if (r.status() >= 400) failures.push(r.url());
+  });
+  const modes = [
+    "listening",
+    "speaking",
+    "roots",
+    "dialogue",
+    "scenarios",
+    "toeic",
+  ];
+  for (let n = 1; n <= 7; n++) {
+    const id = `list0${n}`;
+    await page.goto(`/#/learn/${id}`);
+    await expect(page.locator(".learning-mode-card")).toHaveCount(6);
+    for (const mode of modes) {
+      await page.goto(`/#/learn/${id}/${mode}`);
+      await expect(page.locator(".mode-heading h1")).toBeVisible();
+      await expect(page.locator(".learning-player")).toBeVisible();
+      await expect(page.getByText("正在加载学习内容…")).toHaveCount(0);
+    }
+  }
+  expect(failures).toEqual([]);
+});
+
+test("player pause, continue, active highlight and route cleanup preserve a single voice", async ({
+  page,
+}) => {
+  await speech(page);
+  await page.goto("/#/learn/list07/listening");
+  const player = page.locator(".learning-player");
+  await player.getByRole("button", { name: "播放", exact: true }).click();
+  await expect(
+    player.getByRole("button", { name: "暂停", exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".reading").first()).toBeVisible();
+  await player.getByRole("button", { name: "暂停", exact: true }).click();
+  await expect(
+    player.getByRole("button", { name: "继续", exact: true }),
+  ).toBeVisible();
+  await player.getByRole("button", { name: "继续", exact: true }).click();
+  await page
+    .getByRole("navigation", { name: "切换学习模式" })
+    .getByRole("link", { name: "词根词缀记忆" })
+    .click();
+  await expect(
+    player.getByRole("button", { name: "播放", exact: true }),
+  ).toBeVisible();
+  await player.getByRole("button", { name: "播放", exact: true }).click();
+  await player.getByRole("button", { name: "停止", exact: true }).click();
+  expect(
+    await page.evaluate(
+      () => (window as unknown as { spoken: string[] }).spoken.length,
+    ),
+  ).toBe(2);
+});
+
+test("mobile layout, theme and manually assessed practice survive refresh", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("/#/learn/list07/speaking");
+  await page.getByRole("button", { name: "切换深浅主题" }).click();
+  await page.getByLabel("实际识别结果 / 手动转写").fill("sheer");
+  await page.getByRole("button", { name: "评价手动转写" }).click();
+  await expect(
+    page.getByText("转写匹配度 100%", { exact: false }),
+  ).toBeVisible();
+  await page.reload();
+  await expect(page.getByText("最近练习记录（1）")).toBeVisible();
+  await expect(page.locator(".learning-shell")).toHaveAttribute(
+    "data-theme",
+    "dark",
+  );
+  expect(
+    await page.evaluate(
+      () => document.documentElement.scrollWidth <= innerWidth,
+    ),
+  ).toBe(true);
+});
+
+test("exam hides study answers, restores active session and grades unanswered questions", async ({
+  page,
+}) => {
+  await speech(page);
+  await page.goto("/#/learn/list07/toeic");
+  await page.getByLabel("考试题数").fill("2");
+  await page.getByRole("button", { name: "开始模拟考试" }).click();
+  await expect(page.locator(".exam-panel")).toBeVisible();
+  await expect(page.locator(".answer-explanation")).toHaveCount(0);
+  await page.reload();
+  await expect(page.locator(".exam-panel")).toBeVisible();
+  await page.getByRole("button", { name: "交卷", exact: true }).click();
+  await expect(page.locator(".answer-explanation")).toHaveCount(2);
+  await expect(page.getByText(/0 \/ 2/).first()).toBeVisible();
+  expect(
+    await page.evaluate(() => localStorage.getItem("cet4-active-exam-list07")),
+  ).toBeNull();
+});
+
+test("real MediaRecorder captures a fake microphone, recognition persists and tracks close", async () => {
+  const browser = await chromium.launch({
+    args: [
+      "--use-fake-device-for-media-stream",
+      "--use-fake-ui-for-media-stream",
+    ],
+    executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE,
+  });
+  try {
+    const context = await browser.newContext({ permissions: ["microphone"] });
+    const page = await context.newPage();
+    await page.addInitScript(() => {
+      const state = window as unknown as {
+        streams: MediaStream[];
+        recognitionError?: string;
+      };
+      state.streams = [];
+      const original = navigator.mediaDevices.getUserMedia.bind(
+        navigator.mediaDevices,
+      );
+      navigator.mediaDevices.getUserMedia = async (constraints) => {
+        const stream = await original(constraints);
+        state.streams.push(stream);
+        return stream;
+      };
+      class Recognition {
+        onresult?: (e: unknown) => void;
+        onerror?: (e: unknown) => void;
+        onend?: () => void;
+        timer?: ReturnType<typeof setTimeout>;
+        start() {
+          this.timer = setTimeout(() => {
+            if (state.recognitionError)
+              this.onerror?.({ error: state.recognitionError });
+            else
+              this.onresult?.({
+                results: [
+                  { 0: { transcript: "sheer" }, isFinal: true, length: 1 },
+                ],
+                resultIndex: 0,
+              });
+            this.onend?.();
+          }, 600);
+        }
+        stop() {
+          clearTimeout(this.timer);
+          this.onend?.();
+        }
+        abort() {
+          clearTimeout(this.timer);
+        }
+      }
+      Object.defineProperty(window, "SpeechRecognition", {
+        value: Recognition,
+        configurable: true,
+      });
+    });
+    await page.goto("http://127.0.0.1:5175/#/learn/list07/speaking");
+    await page.getByLabel("我了解并同意使用麦克风及浏览器识别服务").check();
+    await page.getByRole("button", { name: "开始录音与识别" }).click();
+    await expect(page.locator(".assessment-result")).toContainText("100%");
+    await expect(page.getByLabel("本次录音回听")).toHaveAttribute(
+      "src",
+      /^blob:/,
+    );
+    expect(
+      await page.evaluate(() =>
+        (window as unknown as { streams: MediaStream[] }).streams.every((s) =>
+          s.getTracks().every((t) => t.readyState === "ended"),
+        ),
+      ),
+    ).toBe(true);
+    await page.evaluate(() => {
+      (window as unknown as { recognitionError: string }).recognitionError =
+        "network";
+    });
+    await page.getByRole("button", { name: "开始录音与识别" }).click();
+    await expect(page.getByText(/网络/).last()).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: "开始录音与识别" }),
+    ).toBeEnabled();
+    await page.reload();
+    await expect(page.getByText("最近练习记录（1）")).toBeVisible();
+    await page.getByText("最近练习记录（1）").click();
+    await page.getByRole("button", { name: "回听", exact: true }).click();
+    await expect(page.getByLabel("本次录音回听")).toHaveAttribute(
+      "src",
+      /^blob:/,
+    );
+  } finally {
+    await browser.close();
+  }
+});
+
+test("microphone permission refusal leaves a working manual fallback", async ({
+  page,
+}) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator.mediaDevices, "getUserMedia", {
+      value: () =>
+        Promise.reject(new DOMException("denied", "NotAllowedError")),
+    });
+  });
+  await page.goto("/#/learn/list07/speaking");
+  await page.getByLabel("我了解并同意使用麦克风及浏览器识别服务").check();
+  await page.getByRole("button", { name: "开始录音与识别" }).click();
+  await expect(page.getByText(/麦克风权限被拒绝/)).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "开始录音与识别" }),
+  ).toBeEnabled();
+  await page.getByLabel("实际识别结果 / 手动转写").fill("sheer");
+  await page.getByRole("button", { name: "评价手动转写" }).click();
+  await expect(page.locator(".assessment-result")).toContainText("100%");
+});
+
+test("ZIP backup restores favorites and settings after storage is cleared", async ({
+  page,
+}, testInfo) => {
+  await page.goto("/#/learn/list07/listening");
+  await page
+    .getByRole("button", { name: "☆ 收藏", exact: true })
+    .first()
+    .click();
+  await page.getByRole("button", { name: "切换深浅主题" }).click();
+  await page.getByRole("link", { name: "学习报告", exact: true }).click();
+  const downloadEvent = page.waitForEvent("download");
+  await page.getByRole("button", { name: "导出学习备份 ZIP" }).click();
+  const download = await downloadEvent;
+  const path = testInfo.outputPath("learning-backup.zip");
+  await download.saveAs(path);
+  await page.evaluate(() => localStorage.removeItem("cet4-learning-v1"));
+  await page.reload();
+  await expect(page.locator(".learning-shell")).toHaveAttribute(
+    "data-theme",
+    "light",
+  );
+  await page.locator("input[type=file]").setInputFiles(path);
+  await expect(page.getByText(/导入完成/)).toBeVisible();
+  await expect(page.locator(".learning-shell")).toHaveAttribute(
+    "data-theme",
+    "dark",
+  );
+  await page.goto("/#/learn/list07/listening");
+  await expect(
+    page.getByRole("button", { name: "★ 已收藏", exact: true }),
+  ).toHaveCount(1);
+});
+
+test("role-play pauses on the user turn and resumes the other structured speaker", async ({
+  page,
+}) => {
+  await speech(page);
+  await page.goto("/#/learn/list07/dialogue");
+  await page.getByRole("combobox", { name: /^角色扮演/ }).selectOption("1");
+  await page
+    .locator(".learning-player")
+    .getByRole("button", { name: "播放", exact: true })
+    .click();
+  await expect(
+    page.getByRole("button", { name: "手动完成此句，继续对话" }),
+  ).toBeVisible();
+  expect(
+    await page.evaluate(
+      () => (window as unknown as { spoken: string[] }).spoken,
+    ),
+  ).toEqual([]);
+  await page.getByRole("button", { name: "手动完成此句，继续对话" }).click();
+  await expect
+    .poll(() =>
+      page.evaluate(
+        () => (window as unknown as { spoken: string[] }).spoken.length,
+      ),
+    )
+    .toBe(1);
+});
+
+test("expired exam automatically submits after a restored deadline", async ({
+  page,
+}) => {
+  await speech(page);
+  await page.goto("/#/learn/list07/toeic");
+  await page.getByLabel("考试题数").fill("1");
+  await page.getByRole("button", { name: "开始模拟考试" }).click();
+  await expect(page.locator(".exam-panel")).toBeVisible();
+  await page.evaluate(() => {
+    const key = "cet4-active-exam-list07";
+    const exam = JSON.parse(localStorage.getItem(key)!);
+    exam.deadline = Date.now() - 1;
+    localStorage.setItem(key, JSON.stringify(exam));
+  });
+  await page.reload();
+  await expect(page.locator(".exam-result")).toContainText("0 / 1");
+});

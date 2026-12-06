@@ -34,6 +34,7 @@ jobs:
           python scripts/test_import.py
           python scripts/test_append.py
           python scripts/validate_data.py
+          python scripts/validate_learning.py
       - name: Typecheck lint unit test and production build
         run: pnpm typecheck && pnpm lint && pnpm test && pnpm build
       - uses: actions/configure-pages@v5
