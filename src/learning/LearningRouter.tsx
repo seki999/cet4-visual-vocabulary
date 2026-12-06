@@ -45,11 +45,34 @@ async function resources(listId: string) {
   return { lists: merged, data };
 }
 
-function CustomText({ listId, mode, words = [] }: { listId: string; mode: string; words?: string[] }) {
+type MemoryMode = "listening" | "roots" | "dialogue" | "scenarios";
+function CustomText({ listId, mode, words = [] }: { listId: string; mode: MemoryMode; words?: string[] }) {
   const key = "cet4-custom-text:" + listId + ":" + mode;
-  const [text, setText] = useState(() => {
-    try { return localStorage.getItem(key) ?? ""; } catch { return ""; }
+  const [draft, setDraft] = useState<string | null>(() => {
+    try { return localStorage.getItem(key); } catch { return null; }
   });
+  const [published, setPublished] = useState<string | null>(null);
+  const [contentState, setContentState] = useState<"loading" | "available" | "missing" | "error">("loading");
+  const text = draft ?? published ?? "";
+  useEffect(() => {
+    const request = new AbortController();
+    void (async () => {
+      try {
+        const response = await fetch(asset(`data/memory/${listId}/${mode}.txt`), { signal: request.signal });
+        if (request.signal.aborted) return;
+        if (response.status === 404) { setContentState("missing"); return; }
+        if (!response.ok) throw new Error("Cannot load published memory text");
+        const content = await response.text();
+        if (request.signal.aborted) return;
+        if (!/^\s*Speaker\s*1[:：]/i.test(content)) throw new Error("Invalid published memory text");
+        setPublished(content.trim());
+        setContentState("available");
+      } catch {
+        if (!request.signal.aborted) setContentState("error");
+      }
+    })();
+    return () => request.abort();
+  }, [listId, mode]);
   const [error, setError] = useState("");
   const settings = useLearningProgress((state) => state.settings);
   const scenes = useMemo(() => mode === "scenarios" ? parseScenarios(text, settings) : undefined, [mode, text, settings]);
@@ -77,10 +100,17 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
   const control = useLearningPlayer(queue, listId + ":" + mode);
   function change(value: string) {
     control.stop();
-    setText(value);
+    setDraft(value);
     try { localStorage.setItem(key, value); setError(""); }
     catch { setError("浏览器存储失败，请复制内容自行备份。"); }
   }
+  function restorePublished() {
+    if (draft !== null && !window.confirm("恢复网站内容并删除此浏览器的当前修改？")) return;
+    control.stop();
+    try { localStorage.removeItem(key); setDraft(null); setError(""); }
+    catch { setError("浏览器存储失败，不能删除本地修改。"); }
+  }
+  const queueIndex = new Map(control.queue.map((item, index) => [item.id, index]));
   return <>
     <section className="learning-card" hidden={settings.hiddenText}>
       {(mode === "listening" || mode === "roots" || mode === "dialogue" || mode === "scenarios") && <details>
@@ -92,6 +122,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         }}>复制提示词和当前 List 单词</button>
       </details>}
       <label htmlFor="custom-learning-text">学习内容</label>
+      <p>{draft !== null ? "正在使用此浏览器中的自定义内容。" : contentState === "available" ? "正在使用网站内置内容。" : contentState === "loading" ? "正在加载网站内置内容…" : contentState === "missing" ? "该 List 暂无此模式的内置内容，可粘贴自己的内容。" : "暂时无法加载网站内置内容，可刷新重试。"}</p>
       <textarea id="custom-learning-text" value={text} rows={12}
         onChange={(event) => change(event.target.value)}
         style={{ width: "100%", boxSizing: "border-box", resize: "vertical" }} />
@@ -99,7 +130,8 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         <button disabled={!text} onClick={() => {
           if (window.confirm("清空当前页面的学习内容？")) change("");
         }}>清空</button>
-        <small>支持 Speaker 1 / Speaker 2 格式；内容按 List 和学习模式保存在当前浏览器。</small>
+        {published !== null && draft !== null && <button onClick={restorePublished}>恢复网站内容</button>}
+        <small>支持 Speaker 1 / Speaker 2 格式；修改仅保存在当前浏览器，不影响网站内容。</small>
       </div>
       {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : mode === "dialogue" ? "八行" : mode === "scenarios" ? "30行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : mode === "dialogue" ? "音标仅显示，单词固定朗读3次；搭配和问答分别播放。" : mode === "scenarios" ? "每组7个场景，英文例句前后各朗读1次。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
       {parsed && "longAnswers" in parsed && Number(parsed.longAnswers) > 0 && <p role="status">有 {Number(parsed.longAnswers)} 组英文回答超过7词，请检查生成内容。</p>}
@@ -127,9 +159,9 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
       {queue.map((item) => <p key={item.id} id={"learning-" + item.id}
         className={control.state !== "idle" && control.active?.id === item.id ? "reading" : ""}>
         <button onClick={() => {
-          const index = control.queue.findIndex((row) => row.id === item.id);
-          if (index >= 0) control.play(index);
-        }} disabled={!control.queue.some((row) => row.id === item.id)}>▶</button>
+          const index = queueIndex.get(item.id);
+          if (index !== undefined) control.play(index);
+        }} disabled={!queueIndex.has(item.id)}>▶</button>
         {" Speaker " + item.speaker + ": " + item.displayText}
       </p>)}
     </section>
@@ -240,13 +272,13 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "report" ? (
           <LearningReport list={list} lists={loaded.lists} data={loaded.data} />
         ) : mode === "listening" ? (
-          <CustomText listId={list.id} mode="listening" words={[...new Set(list.items.map(word => word.word))]} />
+          <CustomText listId={list.id} mode="listening" words={list.items.map(word => word.word)} />
         ) : mode === "speaking" ? (
           <Speaking list={list} />
         ) : mode === "roots" ? (
           <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} />
         ) : mode === "dialogue" ? (
-          <CustomText listId={list.id} mode="dialogue" words={[...new Set(list.items.map(word => word.word))]} />
+          <CustomText listId={list.id} mode="dialogue" words={list.items.map(word => word.word)} />
         ) : mode === "scenarios" ? (
           <CustomText listId={list.id} mode="scenarios" words={[...new Set(list.items.map(word => word.word))]} />
         ) : mode === "scenarios-legacy" ? (

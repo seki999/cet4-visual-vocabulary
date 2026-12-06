@@ -110,3 +110,13 @@ npm run build
    - Vitest 单元测试（`pnpm test`）
    - Vite 生产环境构建（`pnpm build`）并自动发布到 `https://seki999.github.io/cet4-visual-vocabulary/`
 4. 项目使用 `base: './'`、统一 `asset()` 路径解析与 `HashRouter`，确保在 `/cet4-visual-vocabulary/` 子路径下 JSON、图片与路由均正常工作。
+
+## 内置声音、词根、对话与七场景
+
+四个学习页面按 List 读取 `public/data/memory/<listId>/<mode>.txt`。文件沿用各页现有的 Speaker 1 / Speaker 2 解析规则，使用 UTF-8；网站不需要 API 密钥，朗读仍由浏览器的语音功能完成。
+
+- `listening` 六行、`roots` 两行、`dialogue` 八行：保留词库顺序和独立词义记录。
+- `scenarios` 每个不重复的拼写三十行（七个语境）；同一 List 中同形词的义项合在一组，在场景中体现。
+- 现有自定义内容和清空状态继续保留在浏览器中。点「恢复网站内容」会在确认后删除当前模式的本地修改，不会改变其他 List 或模式。
+- `python scripts/generate_memory_listening.py` 可在词表更新后重新生成声音记忆。其余三类按页面现有提示词编写，不应自动覆盖人工稿。
+- `python scripts/validate_memory.py` 核对四类完整覆盖、顺序、行数与播放格式。未来新增 List 可先上线词表，缺少素材的页面仍允许粘贴文本。

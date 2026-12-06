@@ -282,20 +282,35 @@ test("ZIP backup restores favorites and settings after storage is cleared", asyn
   ).toHaveCount(1);
 });
 
-test("custom text starts empty and persists separately by list and mode", async ({ page }) => {
-  for (const mode of ["listening", "roots", "dialogue"]) {
+test("website content and local drafts stay separate across lists and modes", async ({ page }) => {
+  for (const mode of ["listening", "roots", "dialogue", "scenarios"]) {
+    await page.route("**/data/memory/list06/" + mode + ".txt", (route) => route.fulfill({
+      contentType: "text/plain", body: "Speaker 1: Published " + mode,
+    }));
     await page.goto("/#/learn/list06/" + mode);
     const editor = page.getByLabel("学习内容", { exact: true });
-    await expect(editor).toHaveValue("");
-    await expect(page.locator(".learning-player").getByRole("button", { name: "播放", exact: true })).toBeDisabled();
-    await editor.fill("Speaker 1: " + mode + "\nSpeaker 2: 中文");
+    await expect(editor).toHaveValue("Speaker 1: Published " + mode);
+    await expect(page.locator(".learning-player").getByRole("button", { name: "播放", exact: true })).toBeEnabled();
+    await editor.fill("Speaker 1: My " + mode);
     await page.reload();
-    await expect(editor).toHaveValue("Speaker 1: " + mode + "\nSpeaker 2: 中文");
+    await expect(editor).toHaveValue("Speaker 1: My " + mode);
   }
-  await page.goto("/#/learn/list07/dialogue");
+  await page.route("**/data/memory/list07/listening.txt", (route) => route.fulfill({ status: 404 }));
+  await page.goto("/#/learn/list07/listening");
   await expect(page.getByLabel("学习内容", { exact: true })).toHaveValue("");
+  await expect(page.getByText(/暂无此模式的内置内容/)).toBeVisible();
   await page.goto("/#/learn/list06/listening");
-  await expect(page.getByLabel("学习内容", { exact: true })).toHaveValue("Speaker 1: listening\nSpeaker 2: 中文");
+  const editor = page.getByLabel("学习内容", { exact: true });
+  await expect(editor).toHaveValue("Speaker 1: My listening");
+  await expect(page.getByRole("button", { name: "恢复网站内容" })).toBeEnabled();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "清空", exact: true }).click();
+  await page.reload();
+  await expect(editor).toHaveValue("");
+  await expect(page.getByText(/此浏览器中的自定义内容/)).toBeVisible();
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "恢复网站内容" }).click();
+  await expect(editor).toHaveValue("Speaker 1: Published listening");
 });
 
 test("expired exam automatically submits after a restored deadline", async ({
@@ -338,7 +353,6 @@ test("two-line roots format preserves duplicate words and independent playback c
   await speech(page);
   await page.goto("/#/learn/list06/roots");
   const editor = page.getByLabel("学习内容", { exact: true });
-  await expect(editor).toHaveValue("");
   const pair = 'Speaker 1: "predict","predict","predict"\nSpeaker 2: 动词，预测。';
   await editor.fill(pair + "\n" + pair);
   await expect(page.getByText(/已识别 2 组两行内容/)).toBeVisible();
@@ -354,7 +368,6 @@ test("eight-line dialogue recognizes senses, skips IPA and filters question and 
   await speech(page);
   await page.goto("/#/learn/list06/dialogue");
   const editor = page.getByLabel("学习内容", { exact: true });
-  await expect(editor).toHaveValue("");
   const block = ["Speaker 1: [əˈkaʊnt]", "Speaker 1: account, account, account",
     "Speaker 2: 名词, 账户", "Speaker 2: 开设账户；银行账户",
     "Speaker 1: open an account; bank account", "Speaker 2: 我该如何付款？/ 请记在我的账上。",
@@ -375,7 +388,6 @@ test("seven scenarios accept 30 lines, retain both English readings and filter s
   await speech(page);
   await page.goto("/#/learn/list06/scenarios");
   const editor = page.getByLabel("学习内容", { exact: true });
-  await expect(editor).toHaveValue("");
   const rows = ['Speaker 1: "volcano"', "Speaker 2: 名词，火山。"];
   for (let i = 1; i <= 7; i++) {
     rows.push("Speaker 2: 场景" + i + "：" + (i === 7 ? "TOEIC通知" : "情景"),
