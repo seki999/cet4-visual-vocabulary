@@ -315,3 +315,21 @@ test("expired exam automatically submits after a restored deadline", async ({
   await page.reload();
   await expect(page.locator(".exam-result")).toContainText("0 / 1");
 });
+
+test("six-line listening format skips IPA and supports independent fields", async ({ page }) => {
+  await speech(page);
+  await page.goto("/#/learn/list06/listening");
+  await page.getByLabel("学习内容", { exact: true }).fill([
+    "Speaker 1: /ˈtreɪtə/ ,/ˈtreɪtər/",
+    'Speaker 1: "Traitor","Traitor","Traitor"',
+    "Speaker 2: 名词，叛徒。",
+    'Speaker 1: "Traitor","Traitor","Traitor","Traitor","Traitor","Traitor"',
+    "Speaker 2: 他是个叛徒。",
+    "Speaker 1: He is a traitor.",
+  ].join("\n"));
+  await expect(page.getByText(/已识别 1 组六行内容/)).toBeVisible();
+  await page.getByText("朗读与过滤设置", { exact: true }).click();
+  await page.getByLabel("单词 × 3", { exact: true }).uncheck();
+  await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("名词,叛徒。".replace(",", "，"));
+});

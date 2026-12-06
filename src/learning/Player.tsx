@@ -4,6 +4,11 @@ import { useLearningProgress } from "./progress";
 import type { AudioItem, PlaybackSettings, PlayerState } from "./types";
 
 export const contentLabels: Record<string, string> = {
+  listenWord3: "单词 × 3",
+  listenMeaning: "中文词义解释",
+  listenWord6: "单词 × 6",
+  listenExampleZh: "中文例句",
+  listenExampleEn: "英文例句",
   customEn: "输入的英文内容",
   customZh: "输入的中文内容",
   word: "英语单词",

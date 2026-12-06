@@ -6,6 +6,7 @@ import { modes, type LearningData } from "./types";
 import { useLearningProgress } from "./progress";
 import { audioItem, loadLearningData } from "./data";
 import { PlayerPanel, useLearningPlayer } from "./Player";
+import { listeningPrompt, listeningTypes, parseListening } from "./listeningFormat";
 import { Dashboard, LearningReport } from "./Dashboard";
 import { Speaking } from "./Speaking";
 import { ScenarioLearning } from "./Scenarios";
@@ -41,14 +42,16 @@ async function resources(listId: string) {
   return { lists: merged, data };
 }
 
-function CustomText({ listId, mode }: { listId: string; mode: string }) {
+function CustomText({ listId, mode, words = [] }: { listId: string; mode: string; words?: string[] }) {
   const key = "cet4-custom-text:" + listId + ":" + mode;
   const [text, setText] = useState(() => {
     try { return localStorage.getItem(key) ?? ""; } catch { return ""; }
   });
   const [error, setError] = useState("");
   const settings = useLearningProgress((state) => state.settings);
+  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : undefined, [mode, text, settings]);
   const queue = useMemo(() => {
+    if (parsed) return parsed.items;
     let speaker: "1" | "2" = "1";
     return text.split(/\r?\n/).flatMap((raw, index) => {
       const match = raw.match(/^\s*Speaker\s*([12])\s*[:：]\s*/i);
@@ -61,7 +64,7 @@ function CustomText({ listId, mode }: { listId: string; mode: string }) {
         ipa ? "ipaUK" : zh ? "customZh" : "customEn", settings, undefined,
         match || /^\s*Speaker/i.test(text) ? speaker : zh ? "2" : "1")];
     });
-  }, [text, settings]);
+  }, [text, settings, parsed]);
   const control = useLearningPlayer(queue, listId + ":" + mode);
   function change(value: string) {
     control.stop();
@@ -71,6 +74,14 @@ function CustomText({ listId, mode }: { listId: string; mode: string }) {
   }
   return <>
     <section className="learning-card" hidden={settings.hiddenText}>
+      {mode === "listening" && <details>
+        <summary>声音背单词 · AI 内容生成提示词</summary>
+        <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{listeningPrompt}</pre>
+        <button onClick={async () => {
+          try { await navigator.clipboard.writeText(listeningPrompt + "\n\n本次单词：\n" + words.join("\n")); setError(""); }
+          catch { setError("复制失败，请手动复制提示词。"); }
+        }}>复制提示词和当前 List 单词</button>
+      </details>}
       <label htmlFor="custom-learning-text">学习内容</label>
       <textarea id="custom-learning-text" value={text} rows={12}
         onChange={(event) => change(event.target.value)}
@@ -81,6 +92,7 @@ function CustomText({ listId, mode }: { listId: string; mode: string }) {
         }}>清空</button>
         <small>支持 Speaker 1 / Speaker 2 格式；内容按 List 和学习模式保存在当前浏览器。</small>
       </div>
+      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组六行内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。音标仅显示，单词固定朗读3次和6次。</p>}
       {error && <p role="alert">{error}</p>}
       {queue.map((item) => <p key={item.id} id={"learning-" + item.id}
         className={control.state !== "idle" && control.active?.id === item.id ? "reading" : ""}>
@@ -91,7 +103,7 @@ function CustomText({ listId, mode }: { listId: string; mode: string }) {
         {" Speaker " + item.speaker + ": " + item.displayText}
       </p>)}
     </section>
-    <PlayerPanel control={control} types={["customEn", "customZh", "ipaUK"]} />
+    <PlayerPanel control={control} types={mode === "listening" ? listeningTypes : ["customEn", "customZh", "ipaUK"]} />
   </>;
 }
 
@@ -198,7 +210,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "report" ? (
           <LearningReport list={list} lists={loaded.lists} data={loaded.data} />
         ) : mode === "listening" ? (
-          <CustomText listId={list.id} mode="listening" />
+          <CustomText listId={list.id} mode="listening" words={[...new Set(list.items.map(word => word.word))]} />
         ) : mode === "speaking" ? (
           <Speaking list={list} />
         ) : mode === "roots" ? (
