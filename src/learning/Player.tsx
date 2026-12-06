@@ -4,6 +4,8 @@ import { useLearningProgress } from "./progress";
 import type { AudioItem, PlaybackSettings, PlayerState } from "./types";
 
 export const contentLabels: Record<string, string> = {
+  customEn: "输入的英文内容",
+  customZh: "输入的中文内容",
   word: "英语单词",
   ipaUK: "英式音标",
   ipaUS: "美式音标",

@@ -62,6 +62,7 @@ test("player pause, continue, active highlight and route cleanup preserve a sing
 }) => {
   await speech(page);
   await page.goto("/#/learn/list07/listening");
+  await page.getByLabel("学习内容", { exact: true }).fill("Speaker 1: hello");
   const player = page.locator(".learning-player");
   await player.getByRole("button", { name: "播放", exact: true }).click();
   await expect(
@@ -80,6 +81,7 @@ test("player pause, continue, active highlight and route cleanup preserve a sing
   await expect(
     player.getByRole("button", { name: "播放", exact: true }),
   ).toBeVisible();
+  await page.getByLabel("学习内容", { exact: true }).fill("Speaker 1: root");
   await player.getByRole("button", { name: "播放", exact: true }).click();
   await player.getByRole("button", { name: "停止", exact: true }).click();
   expect(
@@ -250,7 +252,7 @@ test("microphone permission refusal leaves a working manual fallback", async ({
 test("ZIP backup restores favorites and settings after storage is cleared", async ({
   page,
 }, testInfo) => {
-  await page.goto("/#/learn/list07/listening");
+  await page.goto("/#/learn/list07/speaking");
   await page
     .getByRole("button", { name: "☆ 收藏", exact: true })
     .first()
@@ -274,38 +276,26 @@ test("ZIP backup restores favorites and settings after storage is cleared", asyn
     "data-theme",
     "dark",
   );
-  await page.goto("/#/learn/list07/listening");
+  await page.goto("/#/learn/list07/speaking");
   await expect(
     page.getByRole("button", { name: "★ 已收藏", exact: true }),
   ).toHaveCount(1);
 });
 
-test("role-play pauses on the user turn and resumes the other structured speaker", async ({
-  page,
-}) => {
-  await speech(page);
+test("custom text starts empty and persists separately by list and mode", async ({ page }) => {
+  for (const mode of ["listening", "roots", "dialogue"]) {
+    await page.goto("/#/learn/list06/" + mode);
+    const editor = page.getByLabel("学习内容", { exact: true });
+    await expect(editor).toHaveValue("");
+    await expect(page.locator(".learning-player").getByRole("button", { name: "播放", exact: true })).toBeDisabled();
+    await editor.fill("Speaker 1: " + mode + "\nSpeaker 2: 中文");
+    await page.reload();
+    await expect(editor).toHaveValue("Speaker 1: " + mode + "\nSpeaker 2: 中文");
+  }
   await page.goto("/#/learn/list07/dialogue");
-  await page.getByRole("combobox", { name: /^角色扮演/ }).selectOption("1");
-  await page
-    .locator(".learning-player")
-    .getByRole("button", { name: "播放", exact: true })
-    .click();
-  await expect(
-    page.getByRole("button", { name: "手动完成此句，继续对话" }),
-  ).toBeVisible();
-  expect(
-    await page.evaluate(
-      () => (window as unknown as { spoken: string[] }).spoken,
-    ),
-  ).toEqual([]);
-  await page.getByRole("button", { name: "手动完成此句，继续对话" }).click();
-  await expect
-    .poll(() =>
-      page.evaluate(
-        () => (window as unknown as { spoken: string[] }).spoken.length,
-      ),
-    )
-    .toBe(1);
+  await expect(page.getByLabel("学习内容", { exact: true })).toHaveValue("");
+  await page.goto("/#/learn/list06/listening");
+  await expect(page.getByLabel("学习内容", { exact: true })).toHaveValue("Speaker 1: listening\nSpeaker 2: 中文");
 });
 
 test("expired exam automatically submits after a restored deadline", async ({

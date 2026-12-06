@@ -1,15 +1,13 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { asset, type List, type Manifest } from "../types";
 import { loadWords } from "../drafts";
 import { modes, type LearningData } from "./types";
 import { useLearningProgress } from "./progress";
-import { loadLearningData } from "./data";
+import { audioItem, loadLearningData } from "./data";
+import { PlayerPanel, useLearningPlayer } from "./Player";
 import { Dashboard, LearningReport } from "./Dashboard";
-import { Listening } from "./Listening";
 import { Speaking } from "./Speaking";
-import { Roots } from "./Roots";
-import { DialogueLearning } from "./Dialogue";
 import { ScenarioLearning } from "./Scenarios";
 import { ToeicPractice } from "./Toeic";
 import "./learning.css";
@@ -42,6 +40,61 @@ async function resources(listId: string) {
   }));
   return { lists: merged, data };
 }
+
+function CustomText({ listId, mode }: { listId: string; mode: string }) {
+  const key = "cet4-custom-text:" + listId + ":" + mode;
+  const [text, setText] = useState(() => {
+    try { return localStorage.getItem(key) ?? ""; } catch { return ""; }
+  });
+  const [error, setError] = useState("");
+  const settings = useLearningProgress((state) => state.settings);
+  const queue = useMemo(() => {
+    let speaker: "1" | "2" = "1";
+    return text.split(/\r?\n/).flatMap((raw, index) => {
+      const match = raw.match(/^\s*Speaker\s*([12])\s*[:：]\s*/i);
+      if (match) speaker = match[1] === "2" ? "2" : "1";
+      const body = raw.slice(match?.[0].length ?? 0).trim();
+      if (!body) return [];
+      const ipa = /^(?:(?:UK|US)\s*)?\/[^/]+\/(?:\s*[,，·]?\s*(?:(?:UK|US)\s*)?\/[^/]+\/)*\s*$/i.test(body);
+      const zh = /\p{Script=Han}/u.test(body);
+      return [audioItem("custom-" + index, body, zh ? "zh-CN" : settings.accent,
+        ipa ? "ipaUK" : zh ? "customZh" : "customEn", settings, undefined,
+        match || /^\s*Speaker/i.test(text) ? speaker : zh ? "2" : "1")];
+    });
+  }, [text, settings]);
+  const control = useLearningPlayer(queue, listId + ":" + mode);
+  function change(value: string) {
+    control.stop();
+    setText(value);
+    try { localStorage.setItem(key, value); setError(""); }
+    catch { setError("浏览器存储失败，请复制内容自行备份。"); }
+  }
+  return <>
+    <section className="learning-card" hidden={settings.hiddenText}>
+      <label htmlFor="custom-learning-text">学习内容</label>
+      <textarea id="custom-learning-text" value={text} rows={12}
+        onChange={(event) => change(event.target.value)}
+        style={{ width: "100%", boxSizing: "border-box", resize: "vertical" }} />
+      <div className="learn-actions">
+        <button disabled={!text} onClick={() => {
+          if (window.confirm("清空当前页面的学习内容？")) change("");
+        }}>清空</button>
+        <small>支持 Speaker 1 / Speaker 2 格式；内容按 List 和学习模式保存在当前浏览器。</small>
+      </div>
+      {error && <p role="alert">{error}</p>}
+      {queue.map((item) => <p key={item.id} id={"learning-" + item.id}
+        className={control.state !== "idle" && control.active?.id === item.id ? "reading" : ""}>
+        <button onClick={() => {
+          const index = control.queue.findIndex((row) => row.id === item.id);
+          if (index >= 0) control.play(index);
+        }} disabled={!control.queue.some((row) => row.id === item.id)}>▶</button>
+        {" Speaker " + item.speaker + ": " + item.displayText}
+      </p>)}
+    </section>
+    <PlayerPanel control={control} types={["customEn", "customZh", "ipaUK"]} />
+  </>;
+}
+
 function Workspace({ listId, mode }: { listId: string; mode: string }) {
   const navigate = useNavigate();
   const { theme, setTheme } = useLearningProgress();
@@ -145,13 +198,13 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "report" ? (
           <LearningReport list={list} lists={loaded.lists} data={loaded.data} />
         ) : mode === "listening" ? (
-          <Listening list={list} />
+          <CustomText listId={list.id} mode="listening" />
         ) : mode === "speaking" ? (
           <Speaking list={list} />
         ) : mode === "roots" ? (
-          <Roots list={list} data={loaded.data} />
+          <CustomText listId={list.id} mode="roots" />
         ) : mode === "dialogue" ? (
-          <DialogueLearning list={list} data={loaded.data} />
+          <CustomText listId={list.id} mode="dialogue" />
         ) : mode === "scenarios" ? (
           <ScenarioLearning list={list} data={loaded.data} />
         ) : mode === "toeic" ? (
