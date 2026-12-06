@@ -333,3 +333,19 @@ test("six-line listening format skips IPA and supports independent fields", asyn
   await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
   await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("名词,叛徒。".replace(",", "，"));
 });
+
+test("two-line roots format preserves duplicate words and independent playback controls", async ({ page }) => {
+  await speech(page);
+  await page.goto("/#/learn/list06/roots");
+  const editor = page.getByLabel("学习内容", { exact: true });
+  await expect(editor).toHaveValue("");
+  const pair = 'Speaker 1: "predict","predict","predict"\nSpeaker 2: 动词，预测。';
+  await editor.fill(pair + "\n" + pair);
+  await expect(page.getByText(/已识别 2 组两行内容/)).toBeVisible();
+  await page.getByText("朗读与过滤设置", { exact: true }).click();
+  await page.getByLabel("词根单词 × 3", { exact: true }).uncheck();
+  await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("动词，预测。");
+  await page.reload();
+  await expect(editor).toHaveValue(pair + "\n" + pair);
+});
