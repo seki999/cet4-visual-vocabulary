@@ -8,6 +8,7 @@ import { audioItem, loadLearningData } from "./data";
 import { PlayerPanel, useLearningPlayer } from "./Player";
 import { listeningPrompt, listeningTypes, parseListening } from "./listeningFormat";
 import { rootsPrompt, rootsTypes, parseRoots } from "./rootsFormat";
+import { dialoguePrompt, dialogueTypes, parseDialogue } from "./dialogueFormat";
 import { Dashboard, LearningReport } from "./Dashboard";
 import { Speaking } from "./Speaking";
 import { ScenarioLearning } from "./Scenarios";
@@ -50,7 +51,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
   });
   const [error, setError] = useState("");
   const settings = useLearningProgress((state) => state.settings);
-  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings) : undefined, [mode, text, settings]);
+  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings) : mode === "dialogue" ? parseDialogue(text, settings) : undefined, [mode, text, settings]);
   const queue = useMemo(() => {
     if (parsed) return parsed.items;
     let speaker: "1" | "2" = "1";
@@ -75,11 +76,11 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
   }
   return <>
     <section className="learning-card" hidden={settings.hiddenText}>
-      {(mode === "listening" || mode === "roots") && <details>
-        <summary>{mode === "roots" ? "词根词缀记忆" : "声音背单词"} · AI 内容生成提示词</summary>
-        <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{mode === "roots" ? rootsPrompt : listeningPrompt}</pre>
+      {(mode === "listening" || mode === "roots" || mode === "dialogue") && <details>
+        <summary>{mode === "roots" ? "词根词缀记忆" : mode === "dialogue" ? "对话记忆" : "声音背单词"} · AI 内容生成提示词</summary>
+        <pre style={{ whiteSpace: "pre-wrap", overflowWrap: "anywhere" }}>{mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : listeningPrompt}</pre>
         <button onClick={async () => {
-          try { await navigator.clipboard.writeText((mode === "roots" ? rootsPrompt : listeningPrompt) + "\n\n本次单词：\n" + words.join("\n")); setError(""); }
+          try { await navigator.clipboard.writeText((mode === "roots" ? rootsPrompt : mode === "dialogue" ? dialoguePrompt : listeningPrompt) + "\n\n本次单词：\n" + words.join("\n")); setError(""); }
           catch { setError("复制失败，请手动复制提示词。"); }
         }}>复制提示词和当前 List 单词</button>
       </details>}
@@ -93,7 +94,8 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         }}>清空</button>
         <small>支持 Speaker 1 / Speaker 2 格式；内容按 List 和学习模式保存在当前浏览器。</small>
       </div>
-      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
+      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : mode === "dialogue" ? "八行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : mode === "dialogue" ? "音标仅显示，单词固定朗读3次；搭配和问答分别播放。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
+      {parsed && "longAnswers" in parsed && Number(parsed.longAnswers) > 0 && <p role="status">有 {Number(parsed.longAnswers)} 组英文回答超过7词，请检查生成内容。</p>}
       {error && <p role="alert">{error}</p>}
       {queue.map((item) => <p key={item.id} id={"learning-" + item.id}
         className={control.state !== "idle" && control.active?.id === item.id ? "reading" : ""}>
@@ -104,7 +106,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: string
         {" Speaker " + item.speaker + ": " + item.displayText}
       </p>)}
     </section>
-    <PlayerPanel control={control} types={mode === "listening" ? listeningTypes : mode === "roots" ? rootsTypes : ["customEn", "customZh", "ipaUK"]} />
+    <PlayerPanel control={control} types={mode === "listening" ? listeningTypes : mode === "roots" ? rootsTypes : mode === "dialogue" ? dialogueTypes : ["customEn", "customZh", "ipaUK"]} />
   </>;
 }
 
@@ -217,7 +219,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "roots" ? (
           <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} />
         ) : mode === "dialogue" ? (
-          <CustomText listId={list.id} mode="dialogue" />
+          <CustomText listId={list.id} mode="dialogue" words={[...new Set(list.items.map(word => word.word))]} />
         ) : mode === "scenarios" ? (
           <ScenarioLearning list={list} data={loaded.data} />
         ) : mode === "toeic" ? (

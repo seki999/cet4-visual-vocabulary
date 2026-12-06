@@ -349,3 +349,24 @@ test("two-line roots format preserves duplicate words and independent playback c
   await page.reload();
   await expect(editor).toHaveValue(pair + "\n" + pair);
 });
+
+test("eight-line dialogue recognizes senses, skips IPA and filters question and answer independently", async ({ page }) => {
+  await speech(page);
+  await page.goto("/#/learn/list06/dialogue");
+  const editor = page.getByLabel("学习内容", { exact: true });
+  await expect(editor).toHaveValue("");
+  const block = ["Speaker 1: [əˈkaʊnt]", "Speaker 1: account, account, account",
+    "Speaker 2: 名词, 账户", "Speaker 2: 开设账户；银行账户",
+    "Speaker 1: open an account; bank account", "Speaker 2: 我该如何付款？/ 请记在我的账上。",
+    "Speaker 1: How can I pay for this?", "Speaker 1: Please charge it to my account."].join("\n");
+  await editor.fill(block + "\n" + block);
+  await expect(page.getByText(/已识别 2 组八行内容/)).toBeVisible();
+  await page.getByText("朗读与过滤设置", { exact: true }).click();
+  for (const label of ["对话单词 × 3", "中文词性与核心词义", "中文搭配", "英文搭配", "中文问答", "英文提问"]) {
+    await page.getByLabel(label, { exact: true }).uncheck();
+  }
+  await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
+  await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("Please charge it to my account.");
+  await page.reload();
+  await expect(editor).toHaveValue(block + "\n" + block);
+});
