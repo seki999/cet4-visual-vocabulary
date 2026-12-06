@@ -62,6 +62,9 @@ export function fieldText(w: Word, f: Field): string {
   const [a, b] = f.split(".") as ["collocation" | "example", "en" | "zh"];
   return w[a][b];
 }
+export function meaningWithPartOfSpeech(w: Word): string {
+  return [w.meaning, w.partOfSpeech].filter(Boolean).join(" ");
+}
 export function language(f: Field) {
   return f === "meaning" || f.endsWith(".zh") ? "zh-CN" : "en-US";
 }

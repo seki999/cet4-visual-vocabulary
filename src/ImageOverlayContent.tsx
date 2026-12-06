@@ -1,4 +1,9 @@
-import { fieldText, type Field, type Word } from "./types";
+import {
+  fieldText,
+  meaningWithPartOfSpeech,
+  type Field,
+  type Word,
+} from "./types";
 
 const rows: Field[][] = [
   ["word", "meaning"],
@@ -34,7 +39,11 @@ export function ImageOverlayContent({
               </span>
             )}
             {selected.includes(field) && (
-              <span data-field={field}>{fieldText(word, field)}</span>
+              <span data-field={field}>
+                {field === "meaning"
+                  ? meaningWithPartOfSpeech(word)
+                  : fieldText(word, field)}
+              </span>
             )}
           </span>
         ))}

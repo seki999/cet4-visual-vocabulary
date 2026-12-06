@@ -25,6 +25,7 @@ import {
   fields,
   labels,
   fieldText,
+  meaningWithPartOfSpeech,
   type List,
   type Word,
   type Picture,
@@ -558,7 +559,9 @@ function Reader() {
     return (
       <div key={f} className={`field field-${f.replace(".", "-")}`}>
         {f !== "word" && <small>{labels[f]}</small>}
-        <span>{fieldText(w, f)}</span>
+        <span>
+          {f === "meaning" ? meaningWithPartOfSpeech(w) : fieldText(w, f)}
+        </span>
       </div>
     );
   }
@@ -1256,7 +1259,7 @@ function Reader() {
                   setQuery("");
                 }}
               >
-                <strong>{w.word}</strong> {w.meaning}
+                <strong>{w.word}</strong> {meaningWithPartOfSpeech(w)}
                 <small>{l.title}</small>
               </button>
             ))}

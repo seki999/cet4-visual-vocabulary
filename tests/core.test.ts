@@ -2,7 +2,14 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import "fake-indexeddb/auto";
 import { SpeechPlayer } from "../src/speech";
 import { defaults } from "../src/store";
-import { asset, language, fieldText, type Word, type List } from "../src/types";
+import {
+  asset,
+  language,
+  fieldText,
+  meaningWithPartOfSpeech,
+  type Word,
+  type List,
+} from "../src/types";
 import {
   saveWord,
   loadWords,
@@ -162,6 +169,9 @@ describe("data paths", () => {
       "/repo/images/list01/a.webp",
     ));
   it("returns content and correct languages", () => {
+    expect(meaningWithPartOfSpeech(word)).toBe("戒除 v.");
+    expect(meaningWithPartOfSpeech({ ...word, partOfSpeech: "" })).toBe("戒除");
+    expect(fieldText(word, "meaning")).toBe("戒除");
     expect(fieldText(word, "example.en")).toBe("He abstains.");
     expect(language("example.zh")).toBe("zh-CN");
     expect(language("word")).toBe("en-US");
