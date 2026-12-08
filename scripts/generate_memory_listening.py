@@ -1,4 +1,4 @@
-"""Build six-line listening scripts from the checked-in paired vocabulary examples."""
+"""Build five-line listening scripts from the checked-in paired vocabulary examples."""
 import json
 from pathlib import Path
 
@@ -28,7 +28,6 @@ def build():
                 f"Speaker 1: {uk} ,{us}",
                 "Speaker 1: " + ",".join([repeated] * 3),
                 f"Speaker 2: {pos}，{record['meaning']}。常见搭配：{coll['en']}，{coll['zh']}。",
-                "Speaker 1: " + ",".join([repeated] * 6),
                 f"Speaker 2: {zh}",
                 f"Speaker 1: {en}",
             ])

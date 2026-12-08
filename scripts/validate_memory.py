@@ -7,7 +7,7 @@ from pathlib import Path
 from generate_learning import pattern
 
 DATA = Path(__file__).resolve().parents[1] / "public/data"
-SEQUENCE = {"listening": "112121", "roots": "12", "dialogue": "11221211", "scenarios": "12" + "2121" * 7}
+SEQUENCE = {"listening": "11221", "roots": "112", "dialogue": "11221211", "scenarios": "12" + "2121" * 7}
 LINE = re.compile(r"^Speaker ([12]): (\S.*)$")
 IPA_PAIR = re.compile(r"^/[^/]+/\s*,\s*/[^/]+/$")
 IPA = re.compile(r"^\[[^\]]+\]$|^/[^/]+/$")
@@ -35,16 +35,18 @@ def check(path, mode, expected):
         who, body = zip(*sl)
         if "".join(who) != seq:
             raise ValueError(f"{word}: wrong speaker sequence in group {n+1}")
-        idx = 1 if mode in ("listening", "dialogue") else 0
+        idx = 1 if mode in ("listening", "roots", "dialogue") else 0
         parts = [x.strip().strip('\"“”') for x in body[idx].split(",")]
-        count = 1 if mode == "scenarios" else 3
+        count = 3 if mode == "listening" else 1
         if parts != [word] * count:
             raise ValueError(f"expected {word} in group {n+1}: {body[idx]}")
         if mode == "listening":
-            if not IPA_PAIR.fullmatch(body[0]) or [x.strip().strip('\"') for x in body[3].split(",")] != [word] * 6:
+            if not IPA_PAIR.fullmatch(body[0]):
                 raise ValueError(f"{word}: wrong listening IPA or repeats")
         if mode in ("listening", "dialogue") and not pattern(word).search(body[-1]):
             raise ValueError(f"{word}: no target word in English example/answer")
+        if mode == "roots" and not IPA.fullmatch(body[0]):
+            raise ValueError(f"{word}: missing root IPA")
         if mode == "dialogue":
             if not IPA.fullmatch(body[0]) or len(re.findall(r"[\w]+(?:['’\-][\w]+)*", body[7])) > 7:
                 raise ValueError(f"{word}: invalid IPA or answer over 7 words")

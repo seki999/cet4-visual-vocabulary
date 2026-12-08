@@ -331,7 +331,7 @@ test("expired exam automatically submits after a restored deadline", async ({
   await expect(page.locator(".exam-result")).toContainText("0 / 1");
 });
 
-test("six-line listening format skips IPA and supports independent fields", async ({ page }) => {
+test("legacy listening skips IPA and the second repeated-word row", async ({ page }) => {
   await speech(page);
   await page.goto("/#/learn/list06/listening");
   await page.getByLabel("学习内容", { exact: true }).fill([
@@ -342,7 +342,7 @@ test("six-line listening format skips IPA and supports independent fields", asyn
     "Speaker 2: 他是个叛徒。",
     "Speaker 1: He is a traitor.",
   ].join("\n"));
-  await expect(page.getByText(/已识别 1 组六行内容/)).toBeVisible();
+  await expect(page.getByText(/已识别 1 组五行内容/)).toBeVisible();
   await page.getByText("朗读与过滤设置", { exact: true }).click();
   await page.getByLabel("单词 × 3", { exact: true }).uncheck();
   await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
@@ -355,9 +355,9 @@ test("two-line roots format preserves duplicate words and independent playback c
   const editor = page.getByLabel("学习内容", { exact: true });
   const pair = 'Speaker 1: "predict","predict","predict"\nSpeaker 2: 动词，预测。';
   await editor.fill(pair + "\n" + pair);
-  await expect(page.getByText(/已识别 2 组两行内容/)).toBeVisible();
+  await expect(page.getByText(/已识别 2 组三行/)).toBeVisible();
   await page.getByText("朗读与过滤设置", { exact: true }).click();
-  await page.getByLabel("词根单词 × 3", { exact: true }).uncheck();
+  await page.getByLabel("词根单词 × 1", { exact: true }).uncheck();
   await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
   await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("动词，预测。");
   await page.reload();
@@ -375,7 +375,7 @@ test("eight-line dialogue recognizes senses, skips IPA and filters question and 
   await editor.fill(block + "\n" + block);
   await expect(page.getByText(/已识别 2 组八行内容/)).toBeVisible();
   await page.getByText("朗读与过滤设置", { exact: true }).click();
-  for (const label of ["对话单词 × 3", "中文词性与核心词义", "中文搭配", "英文搭配", "中文问答", "英文提问"]) {
+  for (const label of ["对话单词 × 1", "中文词性与核心词义", "中文搭配", "英文搭配", "中文问答", "英文提问"]) {
     await page.getByLabel(label, { exact: true }).uncheck();
   }
   await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
@@ -406,4 +406,19 @@ test("seven scenarios accept 30 lines, retain both English readings and filter s
   await expect.poll(() => page.evaluate(() => (window as unknown as { spoken: string[] }).spoken[0])).toBe("We visited a volcano.");
   await page.reload();
   await expect(editor).toHaveValue(rows.join("\n"));
+});
+
+
+test("learning content occupies at least 70 percent on wide desktop screens", async ({ page }) => {
+  for (const width of [1920, 3840]) {
+    await page.setViewportSize({width, height:1080});
+    await page.goto("/#/learn/list06/roots");
+    await expect(page.getByLabel("学习内容", {exact:true})).toContainText("/dʒeɪl/");
+    const main=await page.locator(".learning-main").boundingBox();
+    const card=await page.locator(".learning-main > .learning-card").first().boundingBox();
+    expect(main!.width / width).toBeGreaterThanOrEqual(0.7);
+    expect(card!.width / width).toBeGreaterThanOrEqual(0.7);
+    const value=await page.getByLabel("学习内容",{exact:true}).inputValue();
+    expect(value.split("\n").slice(0,2)).toEqual(['Speaker 1: /dʒeɪl/', 'Speaker 1: "gaol"']);
+  }
 });

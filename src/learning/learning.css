@@ -40,7 +40,7 @@
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  padding: 20px max(24px, calc((100vw - 1180px) / 2));
+  padding: 20px max(24px, 5vw);
   border-bottom: 1px solid var(--learn-line);
   background: var(--learn-paper);
 }
@@ -66,7 +66,8 @@
   text-decoration: none;
 }
 .learning-shell .learning-main {
-  width: min(1180px, 100%);
+  width: 90%;
+  box-sizing: border-box;
   max-width: none;
   margin: 0 auto;
   padding: 28px 24px 190px;
@@ -379,7 +380,8 @@
   bottom: 14px;
   left: 50%;
   transform: translateX(-50%);
-  width: min(1132px, calc(100% - 32px));
+  width: calc(90% - 48px);
+  box-sizing: border-box;
   padding: 14px 20px;
   display: flex;
   justify-content: space-between;

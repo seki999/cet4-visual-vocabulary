@@ -46,7 +46,7 @@ async function resources(listId: string) {
 }
 
 type MemoryMode = "listening" | "roots" | "dialogue" | "scenarios";
-function CustomText({ listId, mode, words = [] }: { listId: string; mode: MemoryMode; words?: string[] }) {
+function CustomText({ listId, mode, words = [], phonetics }: { listId: string; mode: MemoryMode; words?: string[]; phonetics?: Record<string, string> }) {
   const key = "cet4-custom-text:" + listId + ":" + mode;
   const [draft, setDraft] = useState<string | null>(() => {
     try { return localStorage.getItem(key); } catch { return null; }
@@ -77,7 +77,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: Memory
   const settings = useLearningProgress((state) => state.settings);
   const scenes = useMemo(() => mode === "scenarios" ? parseScenarios(text, settings) : undefined, [mode, text, settings]);
   const [sceneFilter, setSceneFilter] = useState(0);
-  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings) : mode === "dialogue" ? parseDialogue(text, settings) : scenes, [mode, text, settings, scenes]);
+  const parsed = useMemo(() => mode === "listening" ? parseListening(text, settings) : mode === "roots" ? parseRoots(text, settings, phonetics) : mode === "dialogue" ? parseDialogue(text, settings) : scenes, [mode, text, settings, scenes, phonetics]);
   const queue = useMemo(() => {
     if (scenes && sceneFilter) {
       const ids = new Set(scenes.words.flatMap(word => word.scenes.filter(scene => scene.number === sceneFilter).flatMap(scene => scene.ids)));
@@ -133,7 +133,7 @@ function CustomText({ listId, mode, words = [] }: { listId: string; mode: Memory
         {published !== null && draft !== null && <button onClick={restorePublished}>恢复网站内容</button>}
         <small>支持 Speaker 1 / Speaker 2 格式；修改仅保存在当前浏览器，不影响网站内容。</small>
       </div>
-      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "两行" : mode === "dialogue" ? "八行" : mode === "scenarios" ? "30行" : "六行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "单词固定朗读3次，中文讲解朗读1次。" : mode === "dialogue" ? "音标仅显示，单词固定朗读3次；搭配和问答分别播放。" : mode === "scenarios" ? "每组7个场景，英文例句前后各朗读1次。" : "音标仅显示，单词固定朗读3次和6次。"}</p>}
+      {parsed && text.trim() && <p role="status">已识别 {parsed.groups} 组{mode === "roots" ? "三行（兼容原两行）" : mode === "dialogue" ? "八行" : mode === "scenarios" ? "30行" : "五行"}内容；{parsed.unmatched} 行非标准格式（按普通文本朗读）。{mode === "roots" ? "音标仅显示，单词和中文讲解各朗读1次。" : mode === "dialogue" ? "音标仅显示，单词朗读1次；搭配和问答分别播放。" : mode === "scenarios" ? "每组7个场景，英文例句前后各朗读1次。" : "音标仅显示，单词朗读3次，不再进行第二组重复。"}</p>}
       {parsed && "longAnswers" in parsed && Number(parsed.longAnswers) > 0 && <p role="status">有 {Number(parsed.longAnswers)} 组英文回答超过7词，请检查生成内容。</p>}
       {scenes && <p><Link to={"/learn/" + listId + "/scenarios-legacy"}>查看原有图文场景与理解测试</Link></p>}
       {scenes && text.trim() && <>
@@ -188,6 +188,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
     };
   }, [listId]);
   const list = loaded?.lists.find((row) => row.id === listId);
+  const phonetics = useMemo(() => Object.fromEntries((list?.items ?? []).map(word => [word.word.toLowerCase(), word.ipa.us])), [list]);
   const selected = modes.find((row) => row.id === mode);
   const index = loaded?.lists.findIndex((row) => row.id === listId) ?? -1;
   const route = (id: string) => `/learn/${id}${mode ? "/" + mode : ""}`;
@@ -276,7 +277,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "speaking" ? (
           <Speaking list={list} />
         ) : mode === "roots" ? (
-          <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} />
+          <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} phonetics={phonetics} />
         ) : mode === "dialogue" ? (
           <CustomText listId={list.id} mode="dialogue" words={list.items.map(word => word.word)} />
         ) : mode === "scenarios" ? (
