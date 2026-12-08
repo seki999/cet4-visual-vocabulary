@@ -105,19 +105,45 @@ export function useLearningPlayer(baseQueue: AudioItem[], key: string) {
     () => prepareQueue(ordered, settings),
     [ordered, settings],
   );
-  const previousQueue = useRef(queue);
   useEffect(() => () => player?.stop(), [player]);
   useEffect(() => {
-    if (previousQueue.current === queue) return;
-    previousQueue.current = queue;
     if (!active || settings.hiddenText) return;
-    const frame = requestAnimationFrame(() =>
-      document
-        .getElementById(`learning-${active.id}`)
-        ?.scrollIntoView({ block: "nearest", behavior: "smooth" }),
-    );
-    return () => cancelAnimationFrame(frame);
-  }, [active, settings.hiddenText]);
+    const line = document.getElementById(`learning-${active.id}`);
+    if (!line) return;
+    const footer = document.querySelector<HTMLElement>(".learning-player");
+    let frame = 0;
+    const center = () => {
+      frame = 0;
+      const viewport = window.visualViewport;
+      const top = viewport?.offsetTop ?? 0;
+      const bottom = Math.min(
+        top + (viewport?.height ?? window.innerHeight),
+        footer?.getBoundingClientRect().top ?? window.innerHeight,
+      );
+      const rect = line.getBoundingClientRect();
+      const delta = rect.top + rect.height / 2 - (top + bottom) / 2;
+      if (Math.abs(delta) > 1) window.scrollBy({ top: delta, behavior: "instant" });
+    };
+    const schedule = () => {
+      if (!frame) frame = requestAnimationFrame(center);
+    };
+    schedule();
+    // Keep the spoken line centered after scrolling, image loads or resizing.
+    const observer = new ResizeObserver(schedule);
+    observer.observe(document.body);
+    observer.observe(line);
+    if (footer) observer.observe(footer);
+    window.addEventListener("resize", schedule);
+    window.visualViewport?.addEventListener("resize", schedule);
+    if (state === "playing") window.addEventListener("scroll", schedule, { passive: true });
+    return () => {
+      cancelAnimationFrame(frame);
+      observer.disconnect();
+      window.removeEventListener("resize", schedule);
+      window.removeEventListener("scroll", schedule);
+      window.visualViewport?.removeEventListener("resize", schedule);
+    };
+  }, [active, settings.hiddenText, state]);
   useEffect(() => {
     const resume = player?.state === "playing";
     const id = active?.id;

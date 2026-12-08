@@ -70,7 +70,7 @@
   box-sizing: border-box;
   max-width: none;
   margin: 0 auto;
-  padding: 28px 24px 190px;
+  padding: 28px 24px max(190px, 50dvh);
   height: auto;
   overflow: visible;
 }
@@ -652,7 +652,7 @@
 }
 @media (max-width: 560px) {
   .learning-shell .learning-main {
-    padding: 18px 16px 210px;
+    padding: 18px 16px max(210px, 50dvh);
   }
   .learning-mode-grid {
     grid-template-columns: 1fr;

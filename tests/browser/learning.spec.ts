@@ -422,3 +422,29 @@ test("learning content occupies at least 70 percent on wide desktop screens", as
     expect(value.split("\n").slice(0,2)).toEqual(['Speaker 1: /dʒeɪl/', 'Speaker 1: "gaol"']);
   }
 });
+
+
+test("spoken rows stay centered above the player through advancement, scroll and resize", async ({page}) => {
+  await speech(page);
+  await page.setViewportSize({width:1440,height:900});
+  await page.goto("/#/learn/list06/roots");
+  await page.getByLabel("学习内容",{exact:true}).fill(Array.from({length:8},(_,i)=>`Speaker 1: "word${i}"\nSpeaker 2: 第${i}条中文讲解。`).join("\n"));
+  const rows=page.locator('.learning-card > p[id^="learning-custom-"]');
+  const assertCentered=async()=>expect.poll(()=>page.evaluate(()=>{
+    const row=document.querySelector('.learning-card > p.reading')!;
+    const rect=row.getBoundingClientRect();
+    const bottom=document.querySelector('.learning-player')!.getBoundingClientRect().top;
+    return Math.abs(rect.top+rect.height/2-bottom/2);
+  })).toBeLessThan(3);
+  await rows.nth(4).getByRole('button').click();
+  await assertCentered();
+  await page.evaluate(()=>window.scrollBy(0,250));
+  await assertCentered();
+  await page.evaluate(()=>(window as unknown as {finish:()=>void}).finish());
+  await expect(rows.nth(5)).toHaveClass('reading');
+  await assertCentered();
+  await page.setViewportSize({width:390,height:844});
+  await assertCentered();
+  await rows.last().getByRole('button').click();
+  await assertCentered();
+});
