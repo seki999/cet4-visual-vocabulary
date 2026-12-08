@@ -1,9 +1,9 @@
 Speaker 1: /straɪv/
 Speaker 1: "strive"
-Speaker 2: 动词，努力；奋斗。按整词记；strive 常带 to do，强调持久的努力，不是轻松试一试。相关词是 strive 的名词性形式 striving，表示努力的过程。想象逆风跑步仍一步步向终点靠近。 这条词义可用 strive to do，也就是努力做……，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，努力；奋斗。按整词记；strive 常带 to do，强调持久的努力，不是轻松试一试。相关词是 strive 的名词性形式 striving，表示努力的过程。想象逆风跑步仍一步步向终点靠近。 这条词义可用 strive to do，也就是努力做……，来复习。
 Speaker 1: /tʌn/
 Speaker 1: "tonne"
-Speaker 2: 名词，公吨（1000千克）。按单位整记。tonne 固定指一千千克；ton 在不同制度中不一定等量。相关词有 kilogram，千克；metric ton，公吨。把装满货物的整托盘与过磅读数联系起来。 这条词义可用 a tonne of，也就是一公吨……，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，公吨（1000千克）。按单位整记。tonne 固定指一千千克；ton 在不同制度中不一定等量。相关词有 kilogram，千克；metric ton，公吨。把装满货物的整托盘与过磅读数联系起来。 这条词义可用 a tonne of，也就是一公吨……，来复习。
 Speaker 1: /pɪˈkjuːliər/
 Speaker 1: "peculiar"
 Speaker 2: 形容词，奇怪的；独特的。形容词可指怪异的，也可指某处或某群体独有的。相关形式 peculiarity 表示奇特之处，peculiarly 表示特别地。看到 to 别急着理解为古怪，可以先想“只在这里才有”。 这条词义可用 peculiar to，也就是为……所特有，来复习。
@@ -21,7 +21,7 @@ Speaker 1: "bay"
 Speaker 2: 名词，隔间；机位；装卸区。按整词记。海湾是海岸向内弯进的水域，建筑里的隔间则是专供某项用途的一块空间。这里用形状和功能帮助联想，不当作词源。相关表达有 harbor，港湾；loading dock，装卸平台。 这条词义可用 loading bay，也就是装卸区，来复习。
 Speaker 1: /ɡʌlf/
 Speaker 1: "gulf"
-Speaker 2: 名词，海湾。先记海岸之间开阔的水面，再想两方观点之间难以跨越的距离。相关词 gap 是差距，chasm 是深沟或巨大分歧。用地图和会议桌两个画面区分地理义与抽象义。 这条词义可用 Persian Gulf，也就是波斯湾，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，海湾。先记海岸之间开阔的水面，再想两方观点之间难以跨越的距离。相关词 gap 是差距，chasm 是深沟或巨大分歧。用地图和会议桌两个画面区分地理义与抽象义。 这条词义可用 Persian Gulf，也就是波斯湾，来复习。
 Speaker 1: /ɡʌlf/
 Speaker 1: "gulf"
 Speaker 2: 名词，巨大差距；鸿沟。先记海岸之间开阔的水面，再想两方观点之间难以跨越的距离。相关词 gap 是差距，chasm 是深沟或巨大分歧。用地图和会议桌两个画面区分地理义与抽象义。 这条词义可用 a gulf between，也就是……之间的巨大差距，来复习。
@@ -33,7 +33,7 @@ Speaker 1: "spray"
 Speaker 2: 动词，喷洒；喷射。按“液体散成细小水滴”记。名词可表示喷雾或喷剂，动词指这种喷洒动作。相关词 sprayer 是喷雾器，mist 是细雾。把喷瓶本身、按压动作和空气中的小水珠分开想。 这条词义可用 spray with，也就是用……喷洒，来复习。
 Speaker 1: /səbˈmɜːrdʒ/
 Speaker 1: "submerge"
-Speaker 2: 动词，浸没；潜入水中。sub 表示在下，merge 在这个词的历史来源中与浸入有关，别拿现代英语 merge 的“合并”硬套。相关形式是 submerged，没入水中的；submersion，浸没。想象潜水艇消失在水面下。 这条词义可用 submerge in water，也就是浸入水中，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，浸没；潜入水中。sub 表示在下，merge 在这个词的历史来源中与浸入有关，别拿现代英语 merge 的“合并”硬套。相关形式是 submerged，没入水中的；submersion，浸没。想象潜水艇消失在水面下。 这条词义可用 submerge in water，也就是浸入水中，来复习。
 Speaker 1: /beɪt/
 Speaker 1: "bait"
 Speaker 2: 名词，诱饵；鱼饵。按“用东西把目标引过来”记。名词叫诱饵，动词可指装饵或设法激怒对方。相关词 lure 是引诱，decoy 是诱饵或诱骗物。先想鱼钩上的饵，再想故意挑起争执的人。 这条词义可用 use as bait，也就是用作诱饵，来复习。
@@ -51,73 +51,73 @@ Speaker 1: "shell"
 Speaker 2: 动词，去壳；炮击。硬壳包在外面是最直观的用法；弹体也是另外一种 shell。动词的意思要看宾语，豌豆对应去壳。相关形式 shelled 可指去壳的，shellfish 指贝类等水产，别把所有语义都套进同一句。 这条词义可用 shell peas，也就是剥豌豆，来复习。
 Speaker 1: /ˈɪmɪteɪt/
 Speaker 1: "imitate"
-Speaker 2: 动词，模仿；仿效。不要按看起来相似的字母硬拆；直接掌握 imitate、imitation 和 imitator：分别是模仿、模仿或仿制品、模仿者。想象孩子用父母的动作和说话方式演小剧场。 这条词义可用 imitate someone's style，也就是模仿某人的风格，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，模仿；仿效。不要按看起来相似的字母硬拆；直接掌握 imitate、imitation 和 imitator：分别是模仿、模仿或仿制品、模仿者。想象孩子用父母的动作和说话方式演小剧场。 这条词义可用 imitate someone's style，也就是模仿某人的风格，来复习。
 Speaker 1: /ˈberi/
 Speaker 1: "berry"
-Speaker 2: 名词，浆果。作为完整词记忆；blueberry 蓝莓、blackberry 黑莓是 berry 参与构成的复合词。先看到灌木上的小果实，再加颜色或来源来记具体品种，别把 berry 等同于所有水果。 这条词义可用 wild berries，也就是野生浆果，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，浆果。作为完整词记忆；blueberry 蓝莓、blackberry 黑莓是 berry 参与构成的复合词。先看到灌木上的小果实，再加颜色或来源来记具体品种，别把 berry 等同于所有水果。 这条词义可用 wild berries，也就是野生浆果，来复习。
 Speaker 1: /ˈsɪriəl/
 Speaker 1: "cereal"
-Speaker 2: 名词，谷类食品；早餐麦片。整词记。可指谷类作物，也可指早餐吃的谷物制品。cereal crop 指谷类作物，cereal bar 是谷物棒。记忆时从农田里的谷穗切换到桌上加牛奶的那碗麦片。 这条词义可用 breakfast cereal，也就是早餐麦片，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，谷类食品；早餐麦片。整词记。可指谷类作物，也可指早餐吃的谷物制品。cereal crop 指谷类作物，cereal bar 是谷物棒。记忆时从农田里的谷穗切换到桌上加牛奶的那碗麦片。 这条词义可用 breakfast cereal，也就是早餐麦片，来复习。
 Speaker 1: /tʃɑːp/
 Speaker 1: "chop"
-Speaker 2: 动词，切碎；砍。动词常让人想到刀起刀落；名词在食物中通常指切好的一块肉排。chopping board 是砧板，chopped vegetables 是切好的蔬菜。用同一个厨房画面区分准备动作和摆到盘里的成品。 这条词义可用 chop vegetables，也就是切蔬菜，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，切碎；砍。动词常让人想到刀起刀落；名词在食物中通常指切好的一块肉排。chopping board 是砧板，chopped vegetables 是切好的蔬菜。用同一个厨房画面区分准备动作和摆到盘里的成品。 这条词义可用 chop vegetables，也就是切蔬菜，来复习。
 Speaker 1: /tʃɑːp/
 Speaker 1: "chop"
-Speaker 2: 名词，排骨；肉排。动词常让人想到刀起刀落；名词在食物中通常指切好的一块肉排。chopping board 是砧板，chopped vegetables 是切好的蔬菜。用同一个厨房画面区分准备动作和摆到盘里的成品。 这条词义可用 lamb chop，也就是羊排，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，排骨；肉排。动词常让人想到刀起刀落；名词在食物中通常指切好的一块肉排。chopping board 是砧板，chopped vegetables 是切好的蔬菜。用同一个厨房画面区分准备动作和摆到盘里的成品。 这条词义可用 lamb chop，也就是羊排，来复习。
 Speaker 1: /krʌst/
 Speaker 1: "crust"
-Speaker 2: 名词，面包皮；外壳。核心画面是较硬的外层。面包外面的硬皮和地球外面的地壳拥有相似的空间关系。crusty 常形容外皮硬脆；mantle 地幔是相关术语，不是同根词。 这条词义可用 bread crust，也就是面包皮，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，面包皮；外壳。核心画面是较硬的外层。面包外面的硬皮和地球外面的地壳拥有相似的空间关系。crusty 常形容外皮硬脆；mantle 地幔是相关术语，不是同根词。 这条词义可用 bread crust，也就是面包皮，来复习。
 Speaker 1: /krʌst/
 Speaker 1: "crust"
-Speaker 2: 名词，地壳。核心画面是较硬的外层。面包外面的硬皮和地球外面的地壳拥有相似的空间关系。crusty 常形容外皮硬脆；mantle 地幔是相关术语，不是同根词。 这条词义可用 Earth's crust，也就是地壳，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，地壳。核心画面是较硬的外层。面包外面的硬皮和地球外面的地壳拥有相似的空间关系。crusty 常形容外皮硬脆；mantle 地幔是相关术语，不是同根词。 这条词义可用 Earth's crust，也就是地壳，来复习。
 Speaker 1: /ˈflaʊər/
 Speaker 1: "flour"
-Speaker 2: 名词，面粉。整词记；flour 是面粉，和 flower 花同音但写法和意思不同。相关词 wholemeal flour 是全麦面粉，dough 是面团。想象把面粉倒进盆里加水，不要让花朵的拼写抢先跳出来。 这条词义可用 wheat flour，也就是小麦面粉，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，面粉。整词记；flour 是面粉，和 flower 花同音但写法和意思不同。相关词 wholemeal flour 是全麦面粉，dough 是面团。想象把面粉倒进盆里加水，不要让花朵的拼写抢先跳出来。 这条词义可用 wheat flour，也就是小麦面粉，来复习。
 Speaker 1: /ˈɡɑːrlɪk/
 Speaker 1: "garlic"
-Speaker 2: 名词，大蒜。整词记；garlic 指大蒜，要数瓣用 clove，完整一头可用 bulb。相关表达 minced garlic 是蒜末，garlic bread 是蒜香面包。记忆时从一整头掰开一瓣，分辨三个词。 这条词义可用 clove of garlic，也就是一瓣大蒜，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，大蒜。整词记；garlic 指大蒜，要数瓣用 clove，完整一头可用 bulb。相关表达 minced garlic 是蒜末，garlic bread 是蒜香面包。记忆时从一整头掰开一瓣，分辨三个词。 这条词义可用 clove of garlic，也就是一瓣大蒜，来复习。
 Speaker 1: /ɡreɪn/
 Speaker 1: "grain"
-Speaker 2: 名词，谷物；粮食。整词记；谷粒、沙粒都能借“一颗小而有形的东西”联系。木材的 grain 则指顺着材料可见的纹理。相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。 这条词义可用 whole grain，也就是全谷物，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，谷物；粮食。整词记；谷粒、沙粒都能借“一颗小而有形的东西”联系。木材的 grain 则指顺着材料可见的纹理。相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。 这条词义可用 whole grain，也就是全谷物，来复习。
 Speaker 1: /ɡreɪn/
 Speaker 1: "grain"
-Speaker 2: 名词，颗粒；纹理。整词记；谷粒、沙粒都能借“一颗小而有形的东西”联系。木材的 grain 则指顺着材料可见的纹理。相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。 这条词义可用 a grain of sand，也就是一粒沙，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，颗粒；纹理。整词记；谷粒、沙粒都能借“一颗小而有形的东西”联系。木材的 grain 则指顺着材料可见的纹理。相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。 这条词义可用 a grain of sand，也就是一粒沙，来复习。
 Speaker 1: /læm/
 Speaker 1: "lamb"
-Speaker 2: 名词，羔羊；羊羔肉。同一个整词可指活的羔羊，也可指供烹调的羊羔肉；mutton 通常是成年羊肉，sheep 是羊这一动物名称。用牧场上的小羊和餐桌上的羊肉两个画面区分。 这条词义可用 roast lamb，也就是烤羊肉，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，羔羊；羊羔肉。同一个整词可指活的羔羊，也可指供烹调的羊羔肉；mutton 通常是成年羊肉，sheep 是羊这一动物名称。用牧场上的小羊和餐桌上的羊肉两个画面区分。 这条词义可用 roast lamb，也就是烤羊肉，来复习。
 Speaker 1: /loʊf/
 Speaker 1: "loaf"
-Speaker 2: 名词，一条面包。名词指一个成形的面包，复数是 loaves。相关词 slice 是一片，bun 是小圆面包。想象把整条面包摆在案板上，再切成一片片，区分计量单位。 这条词义可用 a loaf of bread，也就是一条面包，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，一条面包。名词指一个成形的面包，复数是 loaves。相关词 slice 是一片，bun 是小圆面包。想象把整条面包摆在案板上，再切成一片片，区分计量单位。 这条词义可用 a loaf of bread，也就是一条面包，来复习。
 Speaker 1: /piː/
 Speaker 1: "pea"
-Speaker 2: 名词，豌豆。整词记；pea 是一粒豌豆，peas 是多粒，pea pod 是豌豆荚。相关词 bean 是豆类一般名称之一。把豆荚剥开再指着每一粒说 pea，比只背“豆”更容易记准。 这条词义可用 green peas，也就是青豌豆，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，豌豆。整词记；pea 是一粒豌豆，peas 是多粒，pea pod 是豌豆荚。相关词 bean 是豆类一般名称之一。把豆荚剥开再指着每一粒说 pea，比只背“豆”更容易记准。 这条词义可用 green peas，也就是青豌豆，来复习。
 Speaker 1: /ˈpepər/
 Speaker 1: "pepper"
-Speaker 2: 名词，胡椒；辣椒。同形有调味用胡椒和辣椒等用法。peppercorn 是一粒胡椒，bell pepper 是甜椒，不一定辣。想象餐桌上的磨胡椒器与市场摊位上的彩椒，注意上下文。 这条词义可用 black pepper，也就是黑胡椒，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，胡椒；辣椒。同形有调味用胡椒和辣椒等用法。peppercorn 是一粒胡椒，bell pepper 是甜椒，不一定辣。想象餐桌上的磨胡椒器与市场摊位上的彩椒，注意上下文。 这条词义可用 black pepper，也就是黑胡椒，来复习。
 Speaker 1: /ˈsɔːsɪdʒ/
 Speaker 1: "sausage"
-Speaker 2: 名词，香肠。整词记。相关词 sausage meat 是制作香肠的肉馅，sausage roll 是香肠馅酥卷。用摊位上的一串肠和咬开羊皮纸里的酥卷分别记忆，别以为两者是同一种做法。 这条词义可用 grilled sausage，也就是烤香肠，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，香肠。整词记。相关词 sausage meat 是制作香肠的肉馅，sausage roll 是香肠馅酥卷。用摊位上的一串肠和咬开羊皮纸里的酥卷分别记忆，别以为两者是同一种做法。 这条词义可用 grilled sausage，也就是烤香肠，来复习。
 Speaker 1: /ˈvɪnɪɡər/
 Speaker 1: "vinegar"
-Speaker 2: 名词，醋。整词记，可以把米醋、苹果醋和沙拉里的酸味联起来。相关词 rice vinegar 是米醋，apple cider vinegar 是苹果醋，vinaigrette 是一种油醋汁。不要把这组食材联想当作词源。 这条词义可用 rice vinegar，也就是米醋，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，醋。整词记，可以把米醋、苹果醋和沙拉里的酸味联起来。相关词 rice vinegar 是米醋，apple cider vinegar 是苹果醋，vinaigrette 是一种油醋汁。不要把这组食材联想当作词源。 这条词义可用 rice vinegar，也就是米醋，来复习。
 Speaker 1: /ˌsɪmpəˈθetɪk/
 Speaker 1: "sympathetic"
-Speaker 2: 形容词，同情的；体谅的。可以与 sympathy 同情、sympathize 表示同情一起记。英语 sympathetic 说的是能体谅，并不等于人讨喜。想象朋友讲完难处，你先听完再表达理解。 这条词义可用 be sympathetic to，也就是同情；理解……，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 形容词，同情的；体谅的。可以与 sympathy 同情、sympathize 表示同情一起记。英语 sympathetic 说的是能体谅，并不等于人讨喜。想象朋友讲完难处，你先听完再表达理解。 这条词义可用 be sympathetic to，也就是同情；理解……，来复习。
 Speaker 1: /ɪkˈspresweɪ/
 Speaker 1: "expressway"
-Speaker 2: 名词，高速公路。express 有快行、直达的意思，way 是道路，两部分合成高速公路。可对照 express train 特快列车、motorway 高速公路。记住收费与否要看具体道路，不由单词决定。 这条词义可用 take the expressway，也就是走高速公路，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，高速公路。express 有快行、直达的意思，way 是道路，两部分合成高速公路。可对照 express train 特快列车、motorway 高速公路。记住收费与否要看具体道路，不由单词决定。 这条词义可用 take the expressway，也就是走高速公路，来复习。
 Speaker 1: /ˈækwəkʌltʃər/
 Speaker 1: "aquaculture"
-Speaker 2: 名词，水产养殖。aqua 表示水，culture 在这里指培育，合起来指在水环境中养殖生物。相关词 aquatic 是水生的，agriculture 是农业。想象海湾里的养鱼网箱，别和捕捞野生鱼混淆。 这条词义可用 aquaculture industry，也就是水产养殖业，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，水产养殖。aqua 表示水，culture 在这里指培育，合起来指在水环境中养殖生物。相关词 aquatic 是水生的，agriculture 是农业。想象海湾里的养鱼网箱，别和捕捞野生鱼混淆。 这条词义可用 aquaculture industry，也就是水产养殖业，来复习。
 Speaker 1: /ˈsæmən/
 Speaker 1: "salmon"
-Speaker 2: 名词，鲑鱼；三文鱼。整词记；常见读法不读字母 l。相关表达有 salmon fillet 三文鱼片、salmon roe 鲑鱼卵。记忆时用逆流游回产卵地的鲑鱼和餐桌上的切片串起来。 这条词义可用 smoked salmon，也就是烟熏三文鱼，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，鲑鱼；三文鱼。整词记；常见读法不读字母 l。相关表达有 salmon fillet 三文鱼片、salmon roe 鲑鱼卵。记忆时用逆流游回产卵地的鲑鱼和餐桌上的切片串起来。 这条词义可用 smoked salmon，也就是烟熏三文鱼，来复习。
 Speaker 1: /klæʃ/
 Speaker 1: "clash"
-Speaker 2: 名词，冲突；争执。先记两样东西碰在一起，发出不协调的声响；人或观点冲撞就是冲突，日程重叠也可以 clash。相关词 conflict 指冲突，mismatch 指不相配。把“冲撞”当作记忆图像。 这条词义可用 a clash of opinions，也就是意见冲突，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，冲突；争执。先记两样东西碰在一起，发出不协调的声响；人或观点冲撞就是冲突，日程重叠也可以 clash。相关词 conflict 指冲突，mismatch 指不相配。把“冲撞”当作记忆图像。 这条词义可用 a clash of opinions，也就是意见冲突，来复习。
 Speaker 1: /klæʃ/
 Speaker 1: "clash"
-Speaker 2: 动词，冲突；不协调。先记两样东西碰在一起，发出不协调的声响；人或观点冲撞就是冲突，日程重叠也可以 clash。相关词 conflict 指冲突，mismatch 指不相配。把“冲撞”当作记忆图像。 这条词义可用 clash with，也就是与……冲突/不协调，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，冲突；不协调。先记两样东西碰在一起，发出不协调的声响；人或观点冲撞就是冲突，日程重叠也可以 clash。相关词 conflict 指冲突，mismatch 指不相配。把“冲撞”当作记忆图像。 这条词义可用 clash with，也就是与……冲突/不协调，来复习。
 Speaker 1: /dʌl/
 Speaker 1: "dull"
 Speaker 2: 形容词，乏味的；无聊的。一把刀没有锋芒就钝，一场讲话没有亮点就乏味。相关词 dullness 是沉闷或钝，dullen 是变暗淡或使变得迟钝。记住这是跨语境的联想，不一定是每个义项的词源。 这条词义可用 dull lecture，也就是乏味的讲座，来复习。
@@ -126,22 +126,22 @@ Speaker 1: "dull"
 Speaker 2: 形容词，钝的；不锋利的。一把刀没有锋芒就钝，一场讲话没有亮点就乏味。相关词 dullness 是沉闷或钝，dullen 是变暗淡或使变得迟钝。记住这是跨语境的联想，不一定是每个义项的词源。 这条词义可用 dull knife，也就是钝刀，来复习。
 Speaker 1: /ˈhɑːloʊ/
 Speaker 1: "hollow"
-Speaker 2: 形容词，空心的；中空的。按“外面有形、里面缺东西”记。字面可以是中空管子，比喻可形容没有兑现依据的承诺。相关词 hollow out 是挖空，emptiness 是空虚；后者是相关词。 这条词义可用 hollow tube，也就是空心管，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 形容词，空心的；中空的。按“外面有形、里面缺东西”记。字面可以是中空管子，比喻可形容没有兑现依据的承诺。相关词 hollow out 是挖空，emptiness 是空虚；后者是相关词。 这条词义可用 hollow tube，也就是空心管，来复习。
 Speaker 1: /ˈhɑːloʊ/
 Speaker 1: "hollow"
-Speaker 2: 形容词，空洞的；虚伪的。按“外面有形、里面缺东西”记。字面可以是中空管子，比喻可形容没有兑现依据的承诺。相关词 hollow out 是挖空，emptiness 是空虚；后者是相关词。 这条词义可用 hollow promise，也就是空洞承诺，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 形容词，空洞的；虚伪的。按“外面有形、里面缺东西”记。字面可以是中空管子，比喻可形容没有兑现依据的承诺。相关词 hollow out 是挖空，emptiness 是空虚；后者是相关词。 这条词义可用 hollow promise，也就是空洞承诺，来复习。
 Speaker 1: /ˌoʊvərˈhɪr/
 Speaker 1: "overhear"
-Speaker 2: 动词，无意中听到。hear 是听到，整个词表示偶然听到，不是打听或故意偷听。动词变化是 overheard。对照 eavesdrop，故意偷听；overlook，另一种 over 加动词的组合，含义不必相同。 这条词义可用 overhear a conversation，也就是无意听到谈话，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，无意中听到。hear 是听到，整个词表示偶然听到，不是打听或故意偷听。动词变化是 overheard。对照 eavesdrop，故意偷听；overlook，另一种 over 加动词的组合，含义不必相同。 这条词义可用 overhear a conversation，也就是无意听到谈话，来复习。
 Speaker 1: /pɪtʃ/
 Speaker 1: "pitch"
-Speaker 2: 名词，投球；球场。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 football pitch，也就是足球场，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，投球；球场。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 football pitch，也就是足球场，来复习。
 Speaker 1: /pɪtʃ/
 Speaker 1: "pitch"
-Speaker 2: 名词，推销说辞；提案。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 sales pitch，也就是销售推介，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 名词，推销说辞；提案。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 sales pitch，也就是销售推介，来复习。
 Speaker 1: /pɪtʃ/
 Speaker 1: "pitch"
-Speaker 2: 动词，投掷；推销。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 pitch an idea，也就是推销一个想法，来复习。 复习时先想起这个场景，再试着不看中文说出整组搭配。
+Speaker 2: 动词，投掷；推销。整词有多义，球场、投球和推介要分别联到语境。可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。想象推销员把点子“抛”给听众，这是联想，不是词源证明。 这条词义可用 pitch an idea，也就是推销一个想法，来复习。
 Speaker 1: /rɔːr/
 Speaker 1: "roar"
 Speaker 2: 动词，吼叫；轰鸣。核心是持续而响亮的声音；狮吼、车流轰鸣和放声大笑都可用。相关形式 roaring 是咆哮的或轰鸣的，rumble 是隆隆作响。用耳朵里的声音分辨而不是硬拆拼写。 这条词义可用 roar with laughter，也就是放声大笑，来复习。
