@@ -369,13 +369,13 @@ test("eight-line dialogue recognizes senses, skips IPA and filters question and 
   await page.goto("/#/learn/list06/dialogue");
   const editor = page.getByLabel("学习内容", { exact: true });
   const block = ["Speaker 1: [əˈkaʊnt]", "Speaker 1: account, account, account",
-    "Speaker 2: 名词, 账户", "Speaker 2: 开设账户；银行账户",
+    "Speaker 2: 账户", "Speaker 2: 开设账户；银行账户",
     "Speaker 1: open an account; bank account", "Speaker 2: 我该如何付款？/ 请记在我的账上。",
     "Speaker 1: How can I pay for this?", "Speaker 1: Please charge it to my account."].join("\n");
   await editor.fill(block + "\n" + block);
   await expect(page.getByText(/已识别 2 组八行内容/)).toBeVisible();
   await page.getByText("朗读与过滤设置", { exact: true }).click();
-  for (const label of ["对话单词 × 1", "中文词性与核心词义", "中文搭配", "英文搭配", "中文问答", "英文提问"]) {
+  for (const label of ["对话单词 × 1", "中文核心词义", "中文搭配", "英文搭配", "中文问答", "英文提问"]) {
     await page.getByLabel(label, { exact: true }).uncheck();
   }
   await page.locator(".learning-player").getByRole("button", { name: "播放", exact: true }).click();
@@ -447,4 +447,20 @@ test("spoken rows stay centered above the player through advancement, scroll and
   await assertCentered();
   await rows.last().getByRole('button').click();
   await assertCentered();
+});
+
+
+test("dialogue hides part-of-speech prefixes in the editor, rendered rows and speech", async ({page})=>{
+  await speech(page);
+  await page.goto("/#/learn/list06/dialogue");
+  const editor=page.getByLabel("学习内容",{exact:true});
+  const block=['Speaker 1: /dʒeɪl/','Speaker 1: "gaol"','Speaker 2: n.，监狱','Speaker 2: 被送进监狱；在监狱服刑','Speaker 1: be sent to gaol; serve time in gaol','Speaker 2: 记录写了什么？/ 他被送进了监狱。','Speaker 1: What does it say?','Speaker 1: He was sent to gaol.'].join('\n');
+  await editor.fill(block);
+  await expect(editor).toHaveValue(block.replace('n.，',''));
+  const row=page.locator('#learning-custom-2');
+  await expect(row).toContainText('Speaker 2: 监狱');
+  await row.getByRole('button').click();
+  await expect.poll(()=>page.evaluate(()=>(window as unknown as {spoken:string[]}).spoken[0])).toBe('监狱');
+  await page.reload();
+  await expect(editor).toHaveValue(block.replace('n.，',''));
 });

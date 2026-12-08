@@ -8,7 +8,7 @@ import { audioItem, loadLearningData } from "./data";
 import { PlayerPanel, useLearningPlayer } from "./Player";
 import { listeningPrompt, listeningTypes, parseListening } from "./listeningFormat";
 import { rootsPrompt, rootsTypes, parseRoots } from "./rootsFormat";
-import { dialoguePrompt, dialogueTypes, parseDialogue } from "./dialogueFormat";
+import { dialoguePrompt, dialogueTypes, parseDialogue, normalizeDialogueText } from "./dialogueFormat";
 import { Dashboard, LearningReport } from "./Dashboard";
 import { Speaking } from "./Speaking";
 import { ScenarioLearning } from "./Scenarios";
@@ -53,7 +53,8 @@ function CustomText({ listId, mode, words = [], phonetics }: { listId: string; m
   });
   const [published, setPublished] = useState<string | null>(null);
   const [contentState, setContentState] = useState<"loading" | "available" | "missing" | "error">("loading");
-  const text = draft ?? published ?? "";
+  const sourceText = draft ?? published ?? "";
+  const text = mode === "dialogue" ? normalizeDialogueText(sourceText) : sourceText;
   useEffect(() => {
     const request = new AbortController();
     void (async () => {

@@ -11,7 +11,7 @@ export const contentLabels: Record<string, string> = {
   sceneTranslation: "例句中文翻译",
   sceneSecondEn: "英文例句第二次",
   dialogueWord3: "对话单词 × 1",
-  dialogueMeaning: "中文词性与核心词义",
+  dialogueMeaning: "中文核心词义",
   dialogueCollocationZh: "中文搭配",
   dialogueCollocationEn: "英文搭配",
   dialogueContextZh: "中文问答",
