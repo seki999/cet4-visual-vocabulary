@@ -417,16 +417,26 @@
       "word": "scent",
       "meaning": "闻到；察觉",
       "example": "Animals can quickly scent danger.",
-      "output": "public/images/list07/v000328.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Animals can quickly scent danger.\". Target word \"scent\", intended sense \"闻到；察觉\". A deer raising its head and sniffing the air alertly, a distant indistinct predator at the edge of the forest, no attack or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list07/v000328-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"Animals can quickly scent danger.\" A wild doe in a forest clearing raises its nose and sniffs the wind, ears pointing forward, body tense and ready to turn away. In the mid-distance at the forest edge a small wolf is visible far behind and downwind, separated by ample space. The doe has detected a threatening scent before any attack. Show both its nostrils and ears, plus the distant threat. No chase, violence or injury. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-9d1e5221-290b-4936-a839-a37d7048c271.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-59ba5526-bc53-4554-8df1-efce94b3e613.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 192518,
-      "sha256": "3686ea88b45392e98769c04e578bdf8c76b442c0f083da88720fe98e5d66039c"
+      "bytes": 365746,
+      "sha256": "b1d3deddaa2656e09a14088877d2ae9672a381dfa4669f82f46af36d292732c1",
+      "history": [
+        {
+          "output": "public/images/list07/v000328.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Animals can quickly scent danger.\". Target word \"scent\", intended sense \"闻到；察觉\". A deer raising its head and sniffing the air alertly, a distant indistinct predator at the edge of the forest, no attack or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-9d1e5221-290b-4936-a839-a37d7048c271.png",
+          "sha256": "3686ea88b45392e98769c04e578bdf8c76b442c0f083da88720fe98e5d66039c",
+          "bytes": 192518
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000329",
@@ -757,16 +767,26 @@
       "word": "drum",
       "meaning": "圆桶；滚筒",
       "example": "Several empty oil drums are stored in the warehouse.",
-      "output": "public/images/list07/v000348.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Several empty oil drums are stored in the warehouse.\". Target word \"drum\", intended sense \"圆桶；滚筒\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list07/v000348-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"Several empty oil drums are stored in the warehouse.\" Three clean industrial steel oil drums in a warehouse storage area, with their removable lids standing against them on the floor. Elevated three-quarter camera view looking clearly into the OPEN mouths of ALL THREE drums: each has a visible dry bare metal bottom and contains absolutely no liquid or objects. Metal drum lids and a pallet visible nearby. Do not use sealed barrels, drums filled with oil, overflowing vessels, musical drums or a factory production line. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-636ff2b2-66f0-4226-a088-5808cdd6c64b.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f7f6eb05-c360-46f8-ab84-ef69a8014cc4.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 164060,
-      "sha256": "1b7e242f64c1469f2dee5036fd0ad8076ed7039f23f0ed63961ceb1250b31bd8"
+      "bytes": 187374,
+      "sha256": "a7a932eec8c9f26079707c5d3f4e01b5661804a3dae8ba76c490c3abbfa9c40c",
+      "history": [
+        {
+          "output": "public/images/list07/v000348.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Several empty oil drums are stored in the warehouse.\". Target word \"drum\", intended sense \"圆桶；滚筒\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-636ff2b2-66f0-4226-a088-5808cdd6c64b.png",
+          "sha256": "1b7e242f64c1469f2dee5036fd0ad8076ed7039f23f0ed63961ceb1250b31bd8",
+          "bytes": 164060
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000349",
@@ -808,16 +828,26 @@
       "word": "orchestra",
       "meaning": "管弦乐队",
       "example": "The symphony orchestra will perform at the weekend.",
-      "output": "public/images/list08/v000351.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The symphony orchestra will perform at the weekend.\". Target word \"orchestra\", intended sense \"管弦乐队\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000351-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The symphony orchestra will perform at the weekend.\" A symphony orchestra with strings, woodwinds, brass, percussion and conductor gathered on a concert-hall stage at a weekday rehearsal, with no audience. In the foreground on an actual music stand is a printed performance programme with the short clearly legible natural event text: 'Symphony Concert' and 'Saturday 7 PM'. Instruments and full ensemble remain clear, programme takes no more than one quarter of the image. Communicate preparing for an upcoming weekend concert, not an already occurring audience performance. Avoid added captions. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0e2c7056-7942-42db-984e-caf733c767cc.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-782d190d-f015-402f-a377-b668a0a2fefe.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 260818,
-      "sha256": "66c7d98826132447a89c4a7ea3cb5d09e0a3c3b241756d7d8ac75975e3711fc3"
+      "bytes": 270416,
+      "sha256": "a450c3ba214f01d82b67971d2858d861666977c4e76f7bf31314fa47a814ef08",
+      "history": [
+        {
+          "output": "public/images/list08/v000351.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The symphony orchestra will perform at the weekend.\". Target word \"orchestra\", intended sense \"管弦乐队\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0e2c7056-7942-42db-984e-caf733c767cc.png",
+          "sha256": "66c7d98826132447a89c4a7ea3cb5d09e0a3c3b241756d7d8ac75975e3711fc3",
+          "bytes": 260818
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000352",
@@ -876,16 +906,26 @@
       "word": "prose",
       "meaning": "散文",
       "example": "The writer's prose style is very concise.",
-      "output": "public/images/list08/v000355.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The writer's prose style is very concise.\". Target word \"prose\", intended sense \"散文\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000355-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The writer's prose style is very concise.\" An adult writer at a daylight writing desk, thoughtfully editing one short prose manuscript, camera close enough to read the paper while still showing the writer's face and pen. On the actual page put only this concise paragraph, in ordinary small left-aligned printed body text that wraps naturally as a SINGLE prose paragraph, no verse line breaks, no centred poem or title: 'The rain stopped before dawn. Mara opened the window. The street was empty. She took her coat and left.' A few books and a notebook provide writer context, not a generic business contract. No quotation marks around the text. No artificial text overlay. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-86b98ac1-af5d-4221-b9f8-f6a6b6d29c10.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-df710c98-d9cf-468b-b919-6aa14b72a653.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 151470,
-      "sha256": "0eee1584b0158afa1e88bf36f330a7421fcc62aa91197648f008b5e672126349"
+      "bytes": 252924,
+      "sha256": "013e107be413c7b66e8f3dfca55bbc0f6fb64583716b52530e75a1ec97a490d6",
+      "history": [
+        {
+          "output": "public/images/list08/v000355.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The writer's prose style is very concise.\". Target word \"prose\", intended sense \"散文\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-86b98ac1-af5d-4221-b9f8-f6a6b6d29c10.png",
+          "sha256": "0eee1584b0158afa1e88bf36f330a7421fcc62aa91197648f008b5e672126349",
+          "bytes": 151470
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000356",
@@ -893,16 +933,26 @@
       "word": "stake",
       "meaning": "股份；利益关系",
       "example": "The company acquired a minority stake in the startup.",
-      "output": "public/images/list08/v000356.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company acquired a minority stake in the startup.\". Target word \"stake\", intended sense \"股份；利益关系\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000356-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The company acquired a minority stake in the startup.\" A corporate acquisition signing at a small technology startup office: a company representative and startup founder shake hands after signing. A real share purchase agreement on the foreground desk clearly displays 'Share Purchase Agreement' and 'Stake acquired: 20%' and a simple small ownership pie chart on the paper with one 20-percent slice and the remaining 80-percent slice. Make the 20% term legible and unambiguous, natural document text only. A prototype and a few colleagues in the background establish startup context. No company logos, no full takeover, no cash purchase of an object, no abstract infographic collage. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-09ceaa3e-26c2-4cf4-98b5-7b93cf18d247.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6eafd818-a17e-487a-b98e-f05dc8eb3407.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 149242,
-      "sha256": "04b17264d65284e0d17177182f7c53f1f2abb6c336df4d74755ffc0df13a720a"
+      "bytes": 191050,
+      "sha256": "bbb199fe44e9924ed31a3e7dec2f2d7ccdf33c647ba6c52a8abb78dba79769ab",
+      "history": [
+        {
+          "output": "public/images/list08/v000356.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company acquired a minority stake in the startup.\". Target word \"stake\", intended sense \"股份；利益关系\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-09ceaa3e-26c2-4cf4-98b5-7b93cf18d247.png",
+          "sha256": "04b17264d65284e0d17177182f7c53f1f2abb6c336df4d74755ffc0df13a720a",
+          "bytes": 149242
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000357",
@@ -1352,16 +1402,26 @@
       "word": "miserable",
       "meaning": "痛苦的；悲惨的",
       "example": "The cold made him feel miserable all day.",
-      "output": "public/images/list08/v000383.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The cold made him feel miserable all day.\". Target word \"miserable\", intended sense \"痛苦的；悲惨的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000383-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The cold made him feel miserable all day.\" A tired adult MAN indoors at home during the daytime, clearly suffering from a COMMON COLD rather than cold weather: watery eyes, pink irritated nose, tissues in his hands and a tissue box, mug of warm drink and folded blanket nearby, an ordinary thermometer on the side table. He sits miserably on a sofa while a bright window shows mild weather with green leaves. Show illness and an uncomfortable weary expression, not snow, freezing exposure, ice, winter coat or outdoor scene. No medical claims or text overlays. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4da4e7d3-bc19-4dd0-9531-8fd57e1130f1.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4f39bdf3-462c-4aa8-a3a4-c09c884950c3.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 157564,
-      "sha256": "970cb20a1b52f67bb9ceab2b67cc3702cbdcacdbc85e385696ce830a5ffcaa2e"
+      "bytes": 307194,
+      "sha256": "9dc3c7e723b051491051916367723101fc5e23f26b45229e9a11b74caabf95d7",
+      "history": [
+        {
+          "output": "public/images/list08/v000383.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The cold made him feel miserable all day.\". Target word \"miserable\", intended sense \"痛苦的；悲惨的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4da4e7d3-bc19-4dd0-9531-8fd57e1130f1.png",
+          "sha256": "970cb20a1b52f67bb9ceab2b67cc3702cbdcacdbc85e385696ce830a5ffcaa2e",
+          "bytes": 157564
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000384",
@@ -1369,16 +1429,26 @@
       "word": "miserable",
       "meaning": "糟糕的；少得可怜的",
       "example": "The company offered a miserable amount of compensation.",
-      "output": "public/images/list08/v000384.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company offered a miserable amount of compensation.\". Target word \"miserable\", intended sense \"糟糕的；少得可怜的\". A disappointed former employee receiving a very small compensation envelope at a company HR desk, restrained realistic scene. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000384-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The company offered a miserable amount of compensation.\" A disappointed adult employee at a company HR desk receiving a plainly inadequate compensation offer. An actual letter on the desk, readable as a natural document, shows two short lines 'Compensation offer: $5' and 'Documented loss: $500'. A small FIVE-dollar note lies beside the letter; no stacks of money. The employee points at the tiny offer with a dismayed expression while the HR representative looks apologetic. The main message is a miserably small amount, not merely an unhappy recipient or a generous payment. Fictional generic office, no logos or official seals. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f6efd733-cc69-4027-ab6f-4182ee4e88ef.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-001d6c98-a955-4441-a624-92f5651186ee.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 135990,
-      "sha256": "0065e266d7f55d223a1614f002b891d0912ad2fd82c0ef8fc4a9d59762fe1c7d"
+      "bytes": 197440,
+      "sha256": "6ac71c2c020396e3b42575ec0956261542c6221e3cd27b00a861fc293fe3f682",
+      "history": [
+        {
+          "output": "public/images/list08/v000384.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company offered a miserable amount of compensation.\". Target word \"miserable\", intended sense \"糟糕的；少得可怜的\". A disappointed former employee receiving a very small compensation envelope at a company HR desk, restrained realistic scene. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f6efd733-cc69-4027-ab6f-4182ee4e88ef.png",
+          "sha256": "0065e266d7f55d223a1614f002b891d0912ad2fd82c0ef8fc4a9d59762fe1c7d",
+          "bytes": 135990
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     },
     {
       "id": "v000385",
@@ -1420,18 +1490,28 @@
       "word": "tragedy",
       "meaning": "悲剧；惨剧",
       "example": "The accident was a terrible tragedy for the family.",
-      "output": "public/images/list08/v000387.webp",
-      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The accident was a terrible tragedy for the family.\". Target word \"tragedy\", intended sense \"悲剧；惨剧\". A family comforting one another after receiving tragic news, subdued living room, empathetic non-graphic depiction; no accident scene or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "output": "public/images/list08/v000387-v2.webp",
+      "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The accident was a terrible tragedy for the family.\" A grieving family of four, all fully clothed, gathered close together on chairs in a quiet hospital family waiting room after a serious road accident, supporting one another with tearful expressions. A father holds a simple road-accident incident envelope, and through the broad distant window a visibly damaged unoccupied family car is on a recovery truck near the emergency entrance. Show the car clearly enough to establish the accident cause without dominating the family's grief. No bodies, injuries, blood, crash impact or violent act. Compassionate documentary-style scene, no melodrama, no fake news captions. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6eb6dc1a-50a1-4ecf-bb48-1d2981a54e86.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d73de9d0-ab09-482a-9bcd-4dae00509f58.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 171596,
-      "sha256": "6f23c9be324bfe2d8bdf2b569eedd88b1a905f4c2cc486d27904e1f4f14fb376"
+      "bytes": 256772,
+      "sha256": "d25760ac7f912e7c2e46cceafb3a2527472a4208487a24982fa5dd0479ce7449",
+      "history": [
+        {
+          "output": "public/images/list08/v000387.webp",
+          "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The accident was a terrible tragedy for the family.\". Target word \"tragedy\", intended sense \"悲剧；惨剧\". A family comforting one another after receiving tragic news, subdued living room, empathetic non-graphic depiction; no accident scene or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+          "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6eb6dc1a-50a1-4ecf-bb48-1d2981a54e86.png",
+          "sha256": "6f23c9be324bfe2d8bdf2b569eedd88b1a905f4c2cc486d27904e1f4f14fb376",
+          "bytes": 171596
+        }
+      ],
+      "reviewStatus": "regenerated_reviewed"
     }
   ],
   "complete": 84,
-  "totalBytes": 17939378
+  "totalBytes": 18585036
 }

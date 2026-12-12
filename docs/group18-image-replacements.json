@@ -1,0 +1,66 @@
+[
+  {
+    "id": "v000328",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-59ba5526-bc53-4554-8df1-efce94b3e613.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"Animals can quickly scent danger.\" A wild doe in a forest clearing raises its nose and sniffs the wind, ears pointing forward, body tense and ready to turn away. In the mid-distance at the forest edge a small wolf is visible far behind and downwind, separated by ample space. The doe has detected a threatening scent before any attack. Show both its nostrils and ears, plus the distant threat. No chase, violence or injury. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list07/v000328-v2.webp",
+    "reason": "原图只有抬头的鹿，危险与嗅觉察觉的关系不够明确。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000348",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f7f6eb05-c360-46f8-ab84-ef69a8014cc4.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"Several empty oil drums are stored in the warehouse.\" Three clean industrial steel oil drums in a warehouse storage area, with their removable lids standing against them on the floor. Elevated three-quarter camera view looking clearly into the OPEN mouths of ALL THREE drums: each has a visible dry bare metal bottom and contains absolutely no liquid or objects. Metal drum lids and a pallet visible nearby. Do not use sealed barrels, drums filled with oil, overflowing vessels, musical drums or a factory production line. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list07/v000348-v2.webp",
+    "reason": "原图油桶均封闭，无法看出空桶。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000351",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-782d190d-f015-402f-a377-b668a0a2fefe.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The symphony orchestra will perform at the weekend.\" A symphony orchestra with strings, woodwinds, brass, percussion and conductor gathered on a concert-hall stage at a weekday rehearsal, with no audience. In the foreground on an actual music stand is a printed performance programme with the short clearly legible natural event text: 'Symphony Concert' and 'Saturday 7 PM'. Instruments and full ensemble remain clear, programme takes no more than one quarter of the image. Communicate preparing for an upcoming weekend concert, not an already occurring audience performance. Avoid added captions. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000351-v2.webp",
+    "reason": "原图仅表现正在演奏，没有周末演出安排的线索。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000355",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-df710c98-d9cf-468b-b919-6aa14b72a653.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The writer's prose style is very concise.\" An adult writer at a daylight writing desk, thoughtfully editing one short prose manuscript, camera close enough to read the paper while still showing the writer's face and pen. On the actual page put only this concise paragraph, in ordinary small left-aligned printed body text that wraps naturally as a SINGLE prose paragraph, no verse line breaks, no centred poem or title: 'The rain stopped before dawn. Mara opened the window. The street was empty. She took her coat and left.' A few books and a notebook provide writer context, not a generic business contract. No quotation marks around the text. No artificial text overlay. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000355-v2.webp",
+    "reason": "原图短句按诗行排版，容易把散文误认为诗歌。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000356",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6eafd818-a17e-487a-b98e-f05dc8eb3407.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The company acquired a minority stake in the startup.\" A corporate acquisition signing at a small technology startup office: a company representative and startup founder shake hands after signing. A real share purchase agreement on the foreground desk clearly displays 'Share Purchase Agreement' and 'Stake acquired: 20%' and a simple small ownership pie chart on the paper with one 20-percent slice and the remaining 80-percent slice. Make the 20% term legible and unambiguous, natural document text only. A prototype and a few colleagues in the background establish startup context. No company logos, no full takeover, no cash purchase of an object, no abstract infographic collage. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000356-v2.webp",
+    "reason": "原图是泛化的签约握手，没有少数股权信息。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000383",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4f39bdf3-462c-4aa8-a3a4-c09c884950c3.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The cold made him feel miserable all day.\" A tired adult MAN indoors at home during the daytime, clearly suffering from a COMMON COLD rather than cold weather: watery eyes, pink irritated nose, tissues in his hands and a tissue box, mug of warm drink and folded blanket nearby, an ordinary thermometer on the side table. He sits miserably on a sofa while a bright window shows mild weather with green leaves. Show illness and an uncomfortable weary expression, not snow, freezing exposure, ice, winter coat or outdoor scene. No medical claims or text overlays. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000383-v2.webp",
+    "reason": "原图人在雪地里，容易把 cold 误学为寒冷天气，而非本句的感冒。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000384",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-001d6c98-a955-4441-a624-92f5651186ee.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The company offered a miserable amount of compensation.\" A disappointed adult employee at a company HR desk receiving a plainly inadequate compensation offer. An actual letter on the desk, readable as a natural document, shows two short lines 'Compensation offer: $5' and 'Documented loss: $500'. A small FIVE-dollar note lies beside the letter; no stacks of money. The employee points at the tiny offer with a dismayed expression while the HR representative looks apologetic. The main message is a miserably small amount, not merely an unhappy recipient or a generous payment. Fictional generic office, no logos or official seals. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000384-v2.webp",
+    "reason": "原图金额和应补偿损失没有对比，只能看到失落情绪。",
+    "status": "regenerated_reviewed"
+  },
+  {
+    "id": "v000387",
+    "source": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d73de9d0-ab09-482a-9bcd-4dae00509f58.png",
+    "prompt": "Use case: photorealistic-natural. Generate ONE new independent vocabulary photograph depicting exactly: \"The accident was a terrible tragedy for the family.\" A grieving family of four, all fully clothed, gathered close together on chairs in a quiet hospital family waiting room after a serious road accident, supporting one another with tearful expressions. A father holds a simple road-accident incident envelope, and through the broad distant window a visibly damaged unoccupied family car is on a recovery truck near the emergency entrance. Show the car clearly enough to establish the accident cause without dominating the family's grief. No bodies, injuries, blood, crash impact or violent act. Compassionate documentary-style scene, no melodrama, no fake news captions. High quality realistic editorial camera photography, authentic anatomy and objects, natural lighting, 21:9 ultra-wide landscape with important faces, hands and key objects safely in central 80% for 2100x900 output. No added vocabulary labels, watermarks, borders or collages. Any specified writing must be on a physical object in the scene. No continuity or reference to previous pictures.",
+    "output": "public/images/list08/v000387-v2.webp",
+    "reason": "原图仅有家人难过的情绪，缺少事故这一关键语境。",
+    "status": "regenerated_reviewed"
+  }
+]
