@@ -123,8 +123,8 @@ def build():
         roots = []
         for word in vocab["items"]:
             roots.append(reviewed_roots.get(word["id"], dict(
-                wordId=word["id"], reviewed=False, parts=[dict(text=word["word"], kind="whole", meaning="完整词形，历史拆分尚待核实")],
-                etymology="", mnemonic=f"把 {word['word']} 放回搭配 {word['collocation']['en']}（{word['collocation']['zh']}）和原例句中，配合图片回想 {word['meaning']}，再遮住释义回忆。",
+                wordId=word["id"], reviewed=False, parts=[dict(text=word["word"], kind="whole", meaning="完整词形")],
+                etymology="", mnemonic=f"{word['word']} 表示{word['meaning']}。常用搭配：{word['collocation']['en']}（{word['collocation']['zh']}）。",
                 relatives=[], synonyms=[], antonyms=[], sources=[])))
         qs = [cloze(word) for word in vocab["items"]]
         number, statement, wrong = PHOTO[lid]

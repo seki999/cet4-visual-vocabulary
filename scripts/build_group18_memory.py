@@ -79,7 +79,7 @@ def build():
         for word in json.loads(vocab.read_text(encoding="utf-8"))["items"]:
             if word["id"] in entries:
                 roots.append(dict(wordId=word["id"], reviewed=False,
-                                  parts=[dict(text=word["word"], kind="whole", meaning="整体词形；有依据的现代构词与词形关联见记忆说明")],
+                                  parts=[dict(text=word["word"], kind="whole", meaning="整体词形")],
                                   etymology="", mnemonic=entries[word["id"]]["rootNote"],
                                   relatives=[], synonyms=[], antonyms=[], sources=[]))
     path.write_text(json.dumps(roots, ensure_ascii=False, indent=2), encoding="utf-8")
