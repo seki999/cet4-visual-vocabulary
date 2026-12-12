@@ -16,6 +16,7 @@ def build():
         if len(scenes) != 7:
             raise ValueError(f"{word}: expected seven authored scenes")
     entries = source["entries"]
+    root_lessons = {row['wordId']: row['text'] for row in json.loads((ROOT / 'data-source/roots-lessons.json').read_text(encoding='utf-8'))['lessons']}
     for path in sorted(DATA.glob("list*.json")):
         records = json.loads(path.read_text(encoding="utf-8"))["items"]
         if not any(word["id"] in entries for word in records):
@@ -46,7 +47,7 @@ def build():
                               f"Speaker 2: {zh}", f"Speaker 1: {en}"]
                 elif mode == "roots":
                     lines += [f"Speaker 1: {word['ipa']['us']}", f"Speaker 1: {quoted}",
-                              f"Speaker 2: {word['meaning']}。{entry['rootNote']}"]
+                              f"Speaker 2: {root_lessons[word['id']]}"]
                 elif mode == "dialogue":
                     lines += [f"Speaker 1: {word['ipa']['us']}", f"Speaker 1: {quoted}",
                               f"Speaker 2: {word['meaning']}", f"Speaker 2: {entry['collocations']['zh']}",
@@ -80,7 +81,7 @@ def build():
             if word["id"] in entries:
                 roots.append(dict(wordId=word["id"], reviewed=False,
                                   parts=[dict(text=word["word"], kind="whole", meaning="整体词形")],
-                                  etymology="", mnemonic=entries[word["id"]]["rootNote"],
+                                  etymology="", mnemonic=root_lessons[word['id']],
                                   relatives=[], synonyms=[], antonyms=[], sources=[]))
     path.write_text(json.dumps(roots, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"Built four memory modes for {len(entries)} new sense-specific records.")

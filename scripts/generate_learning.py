@@ -106,6 +106,7 @@ def build():
     words = {w["id"]: w for row in lists for w in row["items"]}
     authored = json.loads((ROOT / "data-source/learning-stories.json").read_text(encoding="utf-8"))
     reviewed_roots = {row["wordId"]: row for row in json.loads((ROOT / "data-source/learning-roots.json").read_text(encoding="utf-8"))}
+    root_lessons = {row['wordId']: row for row in json.loads((ROOT / 'data-source/roots-lessons.json').read_text(encoding='utf-8'))['lessons']}
     outputs = {}
     for vocab in lists:
         lid = vocab["id"]
@@ -126,6 +127,7 @@ def build():
                 wordId=word["id"], reviewed=False, parts=[dict(text=word["word"], kind="whole", meaning="完整词形")],
                 etymology="", mnemonic=f"{word['word']} 表示{word['meaning']}。常用搭配：{word['collocation']['en']}（{word['collocation']['zh']}）。",
                 relatives=[], synonyms=[], antonyms=[], sources=[])))
+            roots[-1]['mnemonic'] = root_lessons[word['id']]['text']
         qs = [cloze(word) for word in vocab["items"]]
         number, statement, wrong = PHOTO[lid]
         options = [statement] + wrong
