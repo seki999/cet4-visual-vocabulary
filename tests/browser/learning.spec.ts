@@ -1,4 +1,8 @@
 import { test, expect, chromium, type Page } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import type { Manifest } from "../../src/types";
+
+const manifest: Manifest = JSON.parse(readFileSync("public/data/manifest.json", "utf8"));
 
 async function speech(page: Page) {
   await page.addInitScript(() => {
@@ -27,7 +31,7 @@ async function speech(page: Page) {
   });
 }
 
-test("all seven dashboards and 42 independent learning routes load without missing assets", async ({
+test("all dashboards and six learning routes per List load without missing assets", async ({
   page,
 }) => {
   const failures: string[] = [];
@@ -43,8 +47,7 @@ test("all seven dashboards and 42 independent learning routes load without missi
     "scenarios",
     "toeic",
   ];
-  for (let n = 1; n <= 7; n++) {
-    const id = `list0${n}`;
+  for (const { id } of manifest.lists) {
     await page.goto(`/#/learn/${id}`);
     await expect(page.locator(".learning-mode-card")).toHaveCount(6);
     for (const mode of modes) {

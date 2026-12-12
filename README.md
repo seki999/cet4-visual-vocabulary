@@ -6,9 +6,11 @@
 - **目标部署地址**：https://seki999.github.io/cet4-visual-vocabulary/
 - **本地存储隔离**：使用独立的 LocalStorage（`cet4-settings-v1`）与 IndexedDB（`cet4-drafts`）命名空间，默认开发端口为 `5174`，与原 `toeic-visual-vocabulary` 网站完全隔离、互不影响。
 
+- **2026-12-12 更新**：第十八组 84 条已追加；当前 8 个 List、387 条词义记录。新增独立例句配图、四种记忆脚本、双语故事与 TOEIC 练习。详见 [第十八组导入报告](docs/group18-import.md)。下方首批词库章节保留最初导入过程说明。
+
 ---
 
-## 一、词库来源、数量与许可说明
+## 一、首批词库来源、数量与许可说明（历史记录）
 
 1. **当前词库来源与许可**：
    - 源数据位于 `data-source/cet4-vocabulary.xlsx`（归档副本 `data-source/英语单词_英美音标_释义_固定搭配_例句_第十四组.xlsx`），为项目自有整理的真实教学词表，许可明确，可公开用于本项目部署与学习，不包含任何原 TOEIC 项目的词条、图片或故事。

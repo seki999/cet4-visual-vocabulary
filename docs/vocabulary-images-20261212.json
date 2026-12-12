@@ -1,0 +1,1437 @@
+{
+  "source": "英语单词_英美音标_释义_固定搭配_例句_第十八组.xlsx",
+  "generator": "built-in image_gen",
+  "format": "2100x900 WebP quality85 sRGB",
+  "jobs": [
+    {
+      "id": "v000304",
+      "listId": "list07",
+      "word": "Mediterranean",
+      "meaning": "地中海的",
+      "example": "The region has a typical Mediterranean climate.",
+      "output": "public/images/list07/v000304.webp",
+      "prompt": "Use case: photorealistic-natural. One independent English vocabulary learning photograph illustrating exactly: \"The region has a typical Mediterranean climate.\" Target sense Mediterranean, 地中海的. A sunlit Mediterranean coastal landscape with olive groves, dry golden hills, terracotta houses and deep blue sea, clear summer sky; realistic geography and natural editorial photography. Ultra-wide 21:9 landscape, composition safe for 2100x900 crop, essentials in central 80%. No overlaid words, labels, watermarks, borders, collages. This is a new independent scene; do not reference any prior image.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3df320b1-3211-4240-8c0a-d21ea7b09583.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 607734,
+      "sha256": "5e9f096a30b5a537fd41597ff043b1d2a97ebfd758e7c642e34fa7b4e98d15b8"
+    },
+    {
+      "id": "v000305",
+      "listId": "list07",
+      "word": "Mediterranean",
+      "meaning": "地中海",
+      "example": "They crossed the Mediterranean by ship.",
+      "output": "public/images/list07/v000305.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"They crossed the Mediterranean by ship.\". Target word \"Mediterranean\", intended sense \"地中海\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-e4c64b6d-ab34-463e-a369-e535bd3915f4.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 245586,
+      "sha256": "f68dd48108dd10031afbdc898b542b206df7e121391553d03259fe6e01cfaae4"
+    },
+    {
+      "id": "v000306",
+      "listId": "list07",
+      "word": "calorie",
+      "meaning": "卡路里；热量单位",
+      "example": "Jogging helps burn calories.",
+      "output": "public/images/list07/v000306.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Jogging helps burn calories.\". Target word \"calorie\", intended sense \"卡路里；热量单位\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-50997f3d-a429-4cec-9d0f-5afd255503e0.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 203370,
+      "sha256": "63e0bc32158d2d746772234c86ddbed645931a19c81d06098d8ee35e4046e66e"
+    },
+    {
+      "id": "v000307",
+      "listId": "list07",
+      "word": "cracker",
+      "meaning": "薄脆饼干",
+      "example": "We prepared cheese and crackers as a snack.",
+      "output": "public/images/list07/v000307.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"We prepared cheese and crackers as a snack.\". Target word \"cracker\", intended sense \"薄脆饼干\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-035b6c93-30a3-4627-9f08-648ec932cc9c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 168254,
+      "sha256": "40e5dde154190fb060182f7a7667944ac55d019d40f44f786c93a728a823f6b8"
+    },
+    {
+      "id": "v000308",
+      "listId": "list07",
+      "word": "cracker",
+      "meaning": "爆竹；鞭炮（英式）",
+      "example": "The children pulled Christmas crackers at dinner.",
+      "output": "public/images/list07/v000308.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The children pulled Christmas crackers at dinner.\". Target word \"cracker\", intended sense \"爆竹；鞭炮（英式）\". Two children pulling opposite ends of one traditional paper Christmas table cracker at a family dinner, festive table setting. Not fireworks or a weapon. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c4b42de8-49f5-4f8b-9e06-32abf614bcf0.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 189016,
+      "sha256": "62aa84658e59e378a77cf23e7e571642f441500f0956042d651664fb630dd2b3"
+    },
+    {
+      "id": "v000309",
+      "listId": "list07",
+      "word": "fry",
+      "meaning": "油炸；煎",
+      "example": "I fried an egg for breakfast.",
+      "output": "public/images/list07/v000309.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"I fried an egg for breakfast.\". Target word \"fry\", intended sense \"油炸；煎\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-eabb6ce7-6260-47ad-baf9-6ca8b0dd0321.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 209026,
+      "sha256": "0e3b56faaa874b5573cfa294d017707ae81addd13677b25db7a194c978c0de3c"
+    },
+    {
+      "id": "v000310",
+      "listId": "list07",
+      "word": "fry",
+      "meaning": "鱼苗；幼鱼",
+      "example": "The farm released a large number of fish fry.",
+      "output": "public/images/list07/v000310.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The farm released a large number of fish fry.\". Target word \"fry\", intended sense \"鱼苗；幼鱼\". A fish farm worker gently releasing many tiny juvenile fish from a bucket into a pond; clear shallow water makes the small fish visible. Not fried food. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4a3d0f7a-5f71-482d-a69d-7e57bedc890c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 258814,
+      "sha256": "e6607a5be951f074160c7a1b1b2a8d83e7d94c504c9f24f70d8fa3ca6ad5a60a"
+    },
+    {
+      "id": "v000311",
+      "listId": "list07",
+      "word": "sour",
+      "meaning": "酸的；酸味的",
+      "example": "This lemon has a very sour taste.",
+      "output": "public/images/list07/v000311.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"This lemon has a very sour taste.\". Target word \"sour\", intended sense \"酸的；酸味的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-eb47405f-79bd-4663-a18a-7168ed1b05dd.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 119130,
+      "sha256": "18d5ce71652bef751e1fee5ffe66485fa179b4e11c4144d3f1ee0644c39e039d"
+    },
+    {
+      "id": "v000312",
+      "listId": "list07",
+      "word": "sour",
+      "meaning": "变坏；恶化",
+      "example": "Relations between the two companies gradually soured.",
+      "output": "public/images/list07/v000312.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Relations between the two companies gradually soured.\". Target word \"sour\", intended sense \"变坏；恶化\". Represent deteriorating business relations through two executives visibly disagreeing at a negotiation, closed folders and disappointed expressions. No food. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-78c32e75-2be9-42a1-84fc-9b4e51974562.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 106764,
+      "sha256": "f4874c3bbdbd907e5e4483c00560aae124c83ac964b6ebe02b122c1cd2445c95"
+    },
+    {
+      "id": "v000313",
+      "listId": "list07",
+      "word": "bamboo",
+      "meaning": "竹子",
+      "example": "There is a bamboo forest at the foot of the mountain.",
+      "output": "public/images/list07/v000313.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"There is a bamboo forest at the foot of the mountain.\". Target word \"bamboo\", intended sense \"竹子\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6ef9ab73-1e09-4a7f-9bd5-3bc1329e17cd.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 545482,
+      "sha256": "c8180536e3598b1dbb2982c76a85b0b4cd11fafac2fc1c47308ad423e52f982a"
+    },
+    {
+      "id": "v000314",
+      "listId": "list07",
+      "word": "bare",
+      "meaning": "裸露的；光秃的",
+      "example": "The children ran on the beach with bare feet.",
+      "output": "public/images/list07/v000314.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The children ran on the beach with bare feet.\". Target word \"bare\", intended sense \"裸露的；光秃的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-a4aaad9b-19f7-4c26-a4c5-82d2748c3c21.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 203620,
+      "sha256": "4f2933dea7faf49cb0b5782ac22ef021f2b5fba8929070bf771edf5efe54c61a"
+    },
+    {
+      "id": "v000315",
+      "listId": "list07",
+      "word": "bare",
+      "meaning": "最基本的；仅有的",
+      "example": "We must meet the bare minimum safety requirements.",
+      "output": "public/images/list07/v000315.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"We must meet the bare minimum safety requirements.\". Target word \"bare\", intended sense \"最基本的；仅有的\". A workplace supervisor checking essential safety equipment including helmets, barrier and fire extinguisher against a clipboard, modest basic compliant setup. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-95a3b4b4-7a11-4576-864d-5612c6d5b75f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 204316,
+      "sha256": "8aa82b277a4f2d933e2470e8989abacfb6de06710d16c867cc9979e90563128b"
+    },
+    {
+      "id": "v000316",
+      "listId": "list07",
+      "word": "bud",
+      "meaning": "花蕾；芽",
+      "example": "New flower buds appeared on the branches in spring.",
+      "output": "public/images/list07/v000316.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"New flower buds appeared on the branches in spring.\". Target word \"bud\", intended sense \"花蕾；芽\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-eda5fddf-d7b9-4c3d-9f09-7a48e246b429.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 223070,
+      "sha256": "15a68d1ba57ebcffa725c24794110dc1100b5e3e54e2ff288dd55b31dfd80810"
+    },
+    {
+      "id": "v000317",
+      "listId": "list07",
+      "word": "bud",
+      "meaning": "发芽",
+      "example": "The trees began to bud as the temperature rose.",
+      "output": "public/images/list07/v000317.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The trees began to bud as the temperature rose.\". Target word \"bud\", intended sense \"发芽\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-1c7fd61f-35c6-4afa-9a59-5cec4601367c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 191132,
+      "sha256": "99c96877c115040a6e4f2579410f3344ff539883992299fce37ee0402cbc6844"
+    },
+    {
+      "id": "v000318",
+      "listId": "list07",
+      "word": "cane",
+      "meaning": "手杖；藤条",
+      "example": "The elderly man uses a walking cane.",
+      "output": "public/images/list07/v000318.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The elderly man uses a walking cane.\". Target word \"cane\", intended sense \"手杖；藤条\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-071a7cc6-c0c6-4dba-a4fc-8e9aa0b36a13.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 259684,
+      "sha256": "ef9ad1f640f3779ff279d1312ae29a8a658e891f324f9b628c8d1e54a96a2c3b"
+    },
+    {
+      "id": "v000319",
+      "listId": "list07",
+      "word": "cane",
+      "meaning": "甘蔗",
+      "example": "Sugar cane is widely grown in this region.",
+      "output": "public/images/list07/v000319.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Sugar cane is widely grown in this region.\". Target word \"cane\", intended sense \"甘蔗\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-cd0b69ab-8e05-45ae-8469-642effedeeab.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 515096,
+      "sha256": "06ba5f7fe5f0c519ff9c1c417078381e60012a4c039ab01d9a0ea0a46afb0237"
+    },
+    {
+      "id": "v000320",
+      "listId": "list07",
+      "word": "hay",
+      "meaning": "干草",
+      "example": "The farmer moved a bale of hay into the barn.",
+      "output": "public/images/list07/v000320.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The farmer moved a bale of hay into the barn.\". Target word \"hay\", intended sense \"干草\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-e34b3da0-18ec-412c-afaa-d3213798875a.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 348814,
+      "sha256": "0ce55f8700d1c3dffd1a34abf8fd61a740938698688e385dc45ae8fb06bbdbbf"
+    },
+    {
+      "id": "v000321",
+      "listId": "list07",
+      "word": "knot",
+      "meaning": "结；绳结",
+      "example": "Please tie a secure knot in the rope.",
+      "output": "public/images/list07/v000321.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Please tie a secure knot in the rope.\". Target word \"knot\", intended sense \"结；绳结\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-659cbe3e-33c9-49e7-8be4-25cc93fa6377.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 172794,
+      "sha256": "6f555c181db870824f23657be5dec5cf8131a18e71559fa6f1ea4d119940e150"
+    },
+    {
+      "id": "v000322",
+      "listId": "list07",
+      "word": "knot",
+      "meaning": "打结；缠结",
+      "example": "He knotted the two ropes together.",
+      "output": "public/images/list07/v000322.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He knotted the two ropes together.\". Target word \"knot\", intended sense \"打结；缠结\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-423fb44f-29df-4527-81a3-ea5a44c19696.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 159690,
+      "sha256": "e3430da0c00b4bb09890d9f1af9efee1b33f7469122c54898b8dcf9d91e5ee63"
+    },
+    {
+      "id": "v000323",
+      "listId": "list07",
+      "word": "lily",
+      "meaning": "百合花",
+      "example": "There are several white lilies in the vase.",
+      "output": "public/images/list07/v000323.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"There are several white lilies in the vase.\". Target word \"lily\", intended sense \"百合花\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-1c85c3f3-e059-452b-b076-b91fcfa81320.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 117586,
+      "sha256": "97b60fab8db6997073ee8557512d70e2a2995d3026519825e47bcde34b4f42bb"
+    },
+    {
+      "id": "v000324",
+      "listId": "list07",
+      "word": "pine",
+      "meaning": "松树",
+      "example": "The hillside is covered with pine trees.",
+      "output": "public/images/list07/v000324.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The hillside is covered with pine trees.\". Target word \"pine\", intended sense \"松树\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-61d8dca9-93c1-4ea4-b391-315cf97a449f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 485938,
+      "sha256": "7a20329f66ba2604d7c7496a675166f3283e72e29e9de78e1db58bdefe45d7f7"
+    },
+    {
+      "id": "v000325",
+      "listId": "list07",
+      "word": "pine",
+      "meaning": "思念；渴望",
+      "example": "He has been pining for his hometown.",
+      "output": "public/images/list07/v000325.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He has been pining for his hometown.\". Target word \"pine\", intended sense \"思念；渴望\". An adult man away from home wistfully looking at a small photograph of his hometown on his desk, distant expression, quiet rented room. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-056a14df-10d9-4ccf-be20-f225df30bf04.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 130642,
+      "sha256": "1cb5b2b861f565c5641542e165699d29150b96a84b0254939648ae99db55aa69"
+    },
+    {
+      "id": "v000326",
+      "listId": "list07",
+      "word": "ripe",
+      "meaning": "成熟的；熟透的",
+      "example": "These peaches are ripe and ready to eat.",
+      "output": "public/images/list07/v000326.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"These peaches are ripe and ready to eat.\". Target word \"ripe\", intended sense \"成熟的；熟透的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-06e30eda-b38f-4422-a52c-1716c6222224.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 270014,
+      "sha256": "f570df6210772be8cb3cc492ffae6b6248c3c8508728b3381f61a526a998b027"
+    },
+    {
+      "id": "v000327",
+      "listId": "list07",
+      "word": "scent",
+      "meaning": "气味；香味",
+      "example": "A pleasant floral scent filled the garden.",
+      "output": "public/images/list07/v000327.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"A pleasant floral scent filled the garden.\". Target word \"scent\", intended sense \"气味；香味\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-18f429d7-bbf5-4fae-b0fc-8fc0a64237ca.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 301240,
+      "sha256": "3d8f30b7b1678d792a372af7bbd9582c9f85ec765934b8fef53561ee2af0c190"
+    },
+    {
+      "id": "v000328",
+      "listId": "list07",
+      "word": "scent",
+      "meaning": "闻到；察觉",
+      "example": "Animals can quickly scent danger.",
+      "output": "public/images/list07/v000328.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Animals can quickly scent danger.\". Target word \"scent\", intended sense \"闻到；察觉\". A deer raising its head and sniffing the air alertly, a distant indistinct predator at the edge of the forest, no attack or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-9d1e5221-290b-4936-a839-a37d7048c271.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 192518,
+      "sha256": "3686ea88b45392e98769c04e578bdf8c76b442c0f083da88720fe98e5d66039c"
+    },
+    {
+      "id": "v000329",
+      "listId": "list07",
+      "word": "sow",
+      "meaning": "播种",
+      "example": "Farmers sow wheat seeds in spring.",
+      "output": "public/images/list07/v000329.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Farmers sow wheat seeds in spring.\". Target word \"sow\", intended sense \"播种\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3d1ef38b-6ab9-452d-a3c4-f155c5f5d883.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 282858,
+      "sha256": "88004d86596c7a19d0be1c0a683cfb4ee4e2ed4ab8e88886f6726e1b0308cd30"
+    },
+    {
+      "id": "v000330",
+      "listId": "list07",
+      "word": "sow",
+      "meaning": "散布；播下（祸根等）",
+      "example": "The rumor sowed doubt within the team.",
+      "output": "public/images/list07/v000330.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The rumor sowed doubt within the team.\". Target word \"sow\", intended sense \"散布；播下（祸根等）\". A staff member quietly spreading a rumor to a colleague while other team members exchange doubtful glances across an office table. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4c727d87-d338-4a87-a722-2b2789f32e4e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 132202,
+      "sha256": "b911eba28d4526366250740086f8a54fc69308966e54e74a48488752239c14b3"
+    },
+    {
+      "id": "v000331",
+      "listId": "list07",
+      "word": "sow",
+      "meaning": "母猪",
+      "example": "The farm keeps several breeding sows.",
+      "output": "public/images/list07/v000331.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The farm keeps several breeding sows.\". Target word \"sow\", intended sense \"母猪\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0e72501d-9f48-4054-ac65-c82f5406a903.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 399946,
+      "sha256": "64abc144c3bf7d100b937390520af3f7696895cb8fe074bb8c5bc7189898b0ae"
+    },
+    {
+      "id": "v000332",
+      "listId": "list07",
+      "word": "stem",
+      "meaning": "茎；梗",
+      "example": "Water moves upward through the plant stem.",
+      "output": "public/images/list07/v000332.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Water moves upward through the plant stem.\". Target word \"stem\", intended sense \"茎；梗\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-e4bf2dff-33b8-4d7c-813b-0a05068fc02d.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 110070,
+      "sha256": "203e88117137229a5e0b0bcce691008dbe817e998456aaffb2b6bd8fa66bbe2a"
+    },
+    {
+      "id": "v000333",
+      "listId": "list07",
+      "word": "stem",
+      "meaning": "阻止；遏制",
+      "example": "The government took measures to stem the spread of the disease.",
+      "output": "public/images/list07/v000333.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The government took measures to stem the spread of the disease.\". Target word \"stem\", intended sense \"阻止；遏制\". A public health team establishing a vaccination and hygiene station to prevent disease transmission, orderly queue, no suffering or invasive procedure. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-541dec6c-9b46-4300-a1a8-5d71c7e412c3.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 216848,
+      "sha256": "2fa7531fb1a306185210c5287a8e5774d9fcd44a3aa974f2a808366e44429066"
+    },
+    {
+      "id": "v000334",
+      "listId": "list07",
+      "word": "straw",
+      "meaning": "稻草；麦秆",
+      "example": "Several straw bales were stacked in the barn.",
+      "output": "public/images/list07/v000334.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Several straw bales were stacked in the barn.\". Target word \"straw\", intended sense \"稻草；麦秆\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-ccba3946-8f9d-48fa-a8df-239e01cdf8c3.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 466190,
+      "sha256": "86ad63dffc576eb709510c47486441981a7fee535026071bb410eaa14c52f3bb"
+    },
+    {
+      "id": "v000335",
+      "listId": "list07",
+      "word": "straw",
+      "meaning": "吸管",
+      "example": "The shop provides paper drinking straws.",
+      "output": "public/images/list07/v000335.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The shop provides paper drinking straws.\". Target word \"straw\", intended sense \"吸管\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-7f216e2e-57f5-45c8-ae11-f02f51122e70.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 162962,
+      "sha256": "e0d98ecab7c728ba952b0ac34a2bc69793bfb0f6035a030c790dcbfb77ce8167"
+    },
+    {
+      "id": "v000336",
+      "listId": "list07",
+      "word": "timber",
+      "meaning": "木材；原木",
+      "example": "The local economy depends on the timber industry.",
+      "output": "public/images/list07/v000336.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The local economy depends on the timber industry.\". Target word \"timber\", intended sense \"木材；原木\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-cbc96db8-2c3a-4761-a7da-d36793e8bcdd.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 521756,
+      "sha256": "f4f95cee0451d31c7353ed86262e438d06e8512b3280de0e646647de9729890d"
+    },
+    {
+      "id": "v000337",
+      "listId": "list07",
+      "word": "weed",
+      "meaning": "杂草",
+      "example": "I pulled the weeds in the garden at the weekend.",
+      "output": "public/images/list07/v000337.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"I pulled the weeds in the garden at the weekend.\". Target word \"weed\", intended sense \"杂草\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-680fc5ac-9475-480a-bfd0-f83c8e32ec8c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 348940,
+      "sha256": "c5c51d26a0466b628ee8f6e61ec3dd6789e2570987a491d7c8c1cc78c232e310"
+    },
+    {
+      "id": "v000338",
+      "listId": "list07",
+      "word": "weed",
+      "meaning": "除草；淘汰",
+      "example": "We need to weed out the poorly performing options.",
+      "output": "public/images/list07/v000338.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"We need to weed out the poorly performing options.\". Target word \"weed\", intended sense \"除草；淘汰\". A planning team removing rejected project option cards and retaining a stronger option on the meeting board. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6ee57179-6b96-4a4b-96c4-257e3eb357a5.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 122168,
+      "sha256": "d54ea353ce61f5f5c4d54a7ec10870b8c86a4bca4028cc546c6e53529d466c6a"
+    },
+    {
+      "id": "v000339",
+      "listId": "list07",
+      "word": "herd",
+      "meaning": "兽群；畜群",
+      "example": "A herd of cattle is grazing in the field.",
+      "output": "public/images/list07/v000339.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"A herd of cattle is grazing in the field.\". Target word \"herd\", intended sense \"兽群；畜群\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-44f340b2-6c3b-4653-bb51-dad96d3783b9.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 394582,
+      "sha256": "d4c7c05d18816a781cadded3102568382e35af894386461154f755059f9ec091"
+    },
+    {
+      "id": "v000340",
+      "listId": "list07",
+      "word": "herd",
+      "meaning": "放牧；驱赶",
+      "example": "The herder drove the cattle back into the enclosure.",
+      "output": "public/images/list07/v000340.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The herder drove the cattle back into the enclosure.\". Target word \"herd\", intended sense \"放牧；驱赶\". A herder actively herding a small group of cattle through an open gate back into a fenced enclosure. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-13f9c060-0ca6-4467-a7de-dbfa732dfe9a.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 374766,
+      "sha256": "088ab9edef0867f95ab6c914ecc1264d0a42373e958d279c4fc397db2a58e1f9"
+    },
+    {
+      "id": "v000341",
+      "listId": "list07",
+      "word": "fluctuate",
+      "meaning": "波动；起伏",
+      "example": "Energy prices have fluctuated widely recently.",
+      "output": "public/images/list07/v000341.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Energy prices have fluctuated widely recently.\". Target word \"fluctuate\", intended sense \"波动；起伏\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3434374f-d169-4c5e-865e-81ebf271529e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 142162,
+      "sha256": "fce7c3889d843a037203078d6a30f89b47c48437036728b710f364c6b0d1e56d"
+    },
+    {
+      "id": "v000342",
+      "listId": "list07",
+      "word": "recession",
+      "meaning": "经济衰退",
+      "example": "The economic recession led to higher unemployment.",
+      "output": "public/images/list07/v000342.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The economic recession led to higher unemployment.\". Target word \"recession\", intended sense \"经济衰退\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-9d41f404-a11c-4002-8b93-5a54cef61e79.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 161386,
+      "sha256": "f19d8306ebf8939dab267233b1de1d84f616f91424a921af984f634c93e60a2a"
+    },
+    {
+      "id": "v000343",
+      "listId": "list07",
+      "word": "junk",
+      "meaning": "废旧物；垃圾",
+      "example": "My inbox receives a lot of junk mail every day.",
+      "output": "public/images/list07/v000343.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"My inbox receives a lot of junk mail every day.\". Target word \"junk\", intended sense \"废旧物；垃圾\". Email inbox on a laptop full of repeated unwanted promotional messages with spam icons; minimal natural interface text, no captions. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-443f7b1e-b30f-4676-a94f-9e7676981dc8.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 171630,
+      "sha256": "3f365f87cae23ec48a0e9251fae5a35e7111240ead7fd5ff39a86b6b9db64bab"
+    },
+    {
+      "id": "v000344",
+      "listId": "list07",
+      "word": "junk",
+      "meaning": "垃圾的；低质量的",
+      "example": "Eating junk food frequently is unhealthy.",
+      "output": "public/images/list07/v000344.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Eating junk food frequently is unhealthy.\". Target word \"junk\", intended sense \"垃圾的；低质量的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6486af5f-97c9-4533-86e1-8ad939996066.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 120700,
+      "sha256": "b2b674043c709331fd74582c99e2d5ee3a102bf31e38e64f5c1b990ca88e1ed2"
+    },
+    {
+      "id": "v000345",
+      "listId": "list07",
+      "word": "brass",
+      "meaning": "黄铜",
+      "example": "The pipe is connected with a brass fitting.",
+      "output": "public/images/list07/v000345.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The pipe is connected with a brass fitting.\". Target word \"brass\", intended sense \"黄铜\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-5009c11c-f26e-468e-a0a4-fb3f747682b9.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 140834,
+      "sha256": "a5334df3944bda65a511edfe4e7536b59b941715c0084c13146914cfe70d484c"
+    },
+    {
+      "id": "v000346",
+      "listId": "list07",
+      "word": "brass",
+      "meaning": "铜管乐器；铜管乐器组",
+      "example": "The brass section plays powerfully in this passage.",
+      "output": "public/images/list07/v000346.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The brass section plays powerfully in this passage.\". Target word \"brass\", intended sense \"铜管乐器；铜管乐器组\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0792e15f-9f7b-453f-8230-a1930e3bc422.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 168976,
+      "sha256": "1f6d5de8dddd8898b0ff92a4f3e048622df797abe3fd8a607b5adc37b2b56d61"
+    },
+    {
+      "id": "v000347",
+      "listId": "list07",
+      "word": "drum",
+      "meaning": "鼓",
+      "example": "He has played the drums since childhood.",
+      "output": "public/images/list07/v000347.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He has played the drums since childhood.\". Target word \"drum\", intended sense \"鼓\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d99ffe51-8a94-4de8-969c-12602b3cb01a.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 167204,
+      "sha256": "78e7194296b3c34c44d5a3d2148d9db15ae2037d087dd44747060aa822943c58"
+    },
+    {
+      "id": "v000348",
+      "listId": "list07",
+      "word": "drum",
+      "meaning": "圆桶；滚筒",
+      "example": "Several empty oil drums are stored in the warehouse.",
+      "output": "public/images/list07/v000348.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Several empty oil drums are stored in the warehouse.\". Target word \"drum\", intended sense \"圆桶；滚筒\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-636ff2b2-66f0-4226-a088-5808cdd6c64b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 164060,
+      "sha256": "1b7e242f64c1469f2dee5036fd0ad8076ed7039f23f0ed63961ceb1250b31bd8"
+    },
+    {
+      "id": "v000349",
+      "listId": "list07",
+      "word": "drum",
+      "meaning": "敲打；反复灌输",
+      "example": "The coach drummed the safety rules into the team.",
+      "output": "public/images/list07/v000349.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The coach drummed the safety rules into the team.\". Target word \"drum\", intended sense \"敲打；反复灌输\". An athletic coach repeatedly briefing a team on helmet and protective equipment safety, demonstrating a helmet beside a training ground. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-ba1b4ccc-9053-4aa2-9fce-baf9f522677f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 167678,
+      "sha256": "ec48576beb0ba9fab6d9098c9ec2ba93310c9d95573bebb8e94d2fef5bf30e05"
+    },
+    {
+      "id": "v000350",
+      "listId": "list07",
+      "word": "opera",
+      "meaning": "歌剧",
+      "example": "We watched an opera at the opera house last night.",
+      "output": "public/images/list07/v000350.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"We watched an opera at the opera house last night.\". Target word \"opera\", intended sense \"歌剧\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-574294b3-8795-4e16-a0c0-93ec684c7177.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 205642,
+      "sha256": "bcf70f178bfb415c8a6b58ff193e9510e67f54ed7f229f1edccd9203392409b4"
+    },
+    {
+      "id": "v000351",
+      "listId": "list08",
+      "word": "orchestra",
+      "meaning": "管弦乐队",
+      "example": "The symphony orchestra will perform at the weekend.",
+      "output": "public/images/list08/v000351.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The symphony orchestra will perform at the weekend.\". Target word \"orchestra\", intended sense \"管弦乐队\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0e2c7056-7942-42db-984e-caf733c767cc.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 260818,
+      "sha256": "66c7d98826132447a89c4a7ea3cb5d09e0a3c3b241756d7d8ac75975e3711fc3"
+    },
+    {
+      "id": "v000352",
+      "listId": "list08",
+      "word": "trumpet",
+      "meaning": "小号；喇叭",
+      "example": "He plays the trumpet in the school band.",
+      "output": "public/images/list08/v000352.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He plays the trumpet in the school band.\". Target word \"trumpet\", intended sense \"小号；喇叭\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-1e69a21c-8085-4f1d-8b93-f98ce716e8eb.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 126832,
+      "sha256": "be4d0087fcf42cdb1689093f74dc03a553a3fa70e1e9c392e31a265c3f91fad7"
+    },
+    {
+      "id": "v000353",
+      "listId": "list08",
+      "word": "preach",
+      "meaning": "布道；宣讲",
+      "example": "The priest preached a sermon in the church.",
+      "output": "public/images/list08/v000353.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The priest preached a sermon in the church.\". Target word \"preach\", intended sense \"布道；宣讲\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-1ae08388-7fea-4a6b-b56f-bd66f61aa888.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 131248,
+      "sha256": "4a94deb13c8b8f541bc0a7d991c0f3c297d08323eab7f889fa2baea6961fa8da"
+    },
+    {
+      "id": "v000354",
+      "listId": "list08",
+      "word": "preach",
+      "meaning": "鼓吹；劝诫",
+      "example": "He is always preaching about the importance of thrift.",
+      "output": "public/images/list08/v000354.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He is always preaching about the importance of thrift.\". Target word \"preach\", intended sense \"鼓吹；劝诫\". An adult earnestly advising friends about saving money at a kitchen table with a small budget notebook and coins, not a religious scene. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-7352d3f2-8fac-435e-8487-394e30d5a37c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 161366,
+      "sha256": "0e3e9b44a0aa0718be1c378dedd84304baf15bf8df1c0f503110968f323ed5b5"
+    },
+    {
+      "id": "v000355",
+      "listId": "list08",
+      "word": "prose",
+      "meaning": "散文",
+      "example": "The writer's prose style is very concise.",
+      "output": "public/images/list08/v000355.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The writer's prose style is very concise.\". Target word \"prose\", intended sense \"散文\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-86b98ac1-af5d-4221-b9f8-f6a6b6d29c10.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 151470,
+      "sha256": "0eee1584b0158afa1e88bf36f330a7421fcc62aa91197648f008b5e672126349"
+    },
+    {
+      "id": "v000356",
+      "listId": "list08",
+      "word": "stake",
+      "meaning": "股份；利益关系",
+      "example": "The company acquired a minority stake in the startup.",
+      "output": "public/images/list08/v000356.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company acquired a minority stake in the startup.\". Target word \"stake\", intended sense \"股份；利益关系\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-09ceaa3e-26c2-4cf4-98b5-7b93cf18d247.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 149242,
+      "sha256": "04b17264d65284e0d17177182f7c53f1f2abb6c336df4d74755ffc0df13a720a"
+    },
+    {
+      "id": "v000357",
+      "listId": "list08",
+      "word": "stake",
+      "meaning": "桩；木桩",
+      "example": "They used a wooden stake to support the young tree.",
+      "output": "public/images/list08/v000357.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"They used a wooden stake to support the young tree.\". Target word \"stake\", intended sense \"桩；木桩\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-db4b877b-4c9e-4611-b7c9-c7602bcb0d95.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 311976,
+      "sha256": "e5a972ea9cba39447e5ad3ece77c87c6e6eddb4b6b59788b93c792aa8998c351"
+    },
+    {
+      "id": "v000358",
+      "listId": "list08",
+      "word": "stake",
+      "meaning": "押上；拿……冒险",
+      "example": "He staked the company's future on the new product.",
+      "output": "public/images/list08/v000358.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He staked the company's future on the new product.\". Target word \"stake\", intended sense \"押上；拿……冒险\". An entrepreneur committing company resources to one prototype, signing an investment document with the prototype on the table and anxious colleagues. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-28bcb4df-18d7-42fd-9af2-90dd51186a95.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 125690,
+      "sha256": "01be88b49fb792c0c70019be9b3365c0a415be16831b72ba880342f7bc5bdc3d"
+    },
+    {
+      "id": "v000359",
+      "listId": "list08",
+      "word": "exert",
+      "meaning": "施加；运用",
+      "example": "Investors exerted pressure on management.",
+      "output": "public/images/list08/v000359.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Investors exerted pressure on management.\". Target word \"exert\", intended sense \"施加；运用\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-35efc843-9f9b-4bf4-b85b-fa1ee0b29917.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 146156,
+      "sha256": "7c5dc50fc5e3eec5b38b320e8f8a3cc8431b0fc860e81f6573ec1e3bb30cf43d"
+    },
+    {
+      "id": "v000360",
+      "listId": "list08",
+      "word": "radar",
+      "meaning": "雷达",
+      "example": "The airport upgraded its radar system.",
+      "output": "public/images/list08/v000360.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The airport upgraded its radar system.\". Target word \"radar\", intended sense \"雷达\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-2c77b050-8a03-4914-a930-31eb6da1db29.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 200120,
+      "sha256": "b7eb0b6b22f410ee882f8ec6ab63988a111eb8fd42389aa73463913dbb2d7c52"
+    },
+    {
+      "id": "v000361",
+      "listId": "list08",
+      "word": "stigma",
+      "meaning": "污名；耻辱",
+      "example": "Social stigma may prevent people from seeking help.",
+      "output": "public/images/list08/v000361.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Social stigma may prevent people from seeking help.\". Target word \"stigma\", intended sense \"污名；耻辱\". A person hesitating outside a counseling room, concerned about judgment, while a welcoming counselor waits respectfully; non-stigmatizing and compassionate. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3e006b6a-1e81-4c3b-a798-7c084b96cfaa.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 105694,
+      "sha256": "86de5e25a105570f3c65760cf608d511e6ef37fe3a2fcad7d8de15429bfaae74"
+    },
+    {
+      "id": "v000362",
+      "listId": "list08",
+      "word": "grave",
+      "meaning": "坟墓",
+      "example": "Archaeologists discovered an unmarked grave.",
+      "output": "public/images/list08/v000362.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"Archaeologists discovered an unmarked grave.\". Target word \"grave\", intended sense \"坟墓\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3239aad9-b942-4af7-91b0-89f541e97ab2.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 334578,
+      "sha256": "8f9bad8b06c7832ec292ea7b57b8b3293a24a96bfdcfee10e80728a13d4f7401"
+    },
+    {
+      "id": "v000363",
+      "listId": "list08",
+      "word": "grave",
+      "meaning": "严重的；严肃的",
+      "example": "The error could put the system in grave danger.",
+      "output": "public/images/list08/v000363.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The error could put the system in grave danger.\". Target word \"grave\", intended sense \"严重的；严肃的\". A control-room system engineer facing a severe error alert, concerned team taking urgent remedial action, no readable technical claims needed. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-b4b40c10-9874-4d6c-aba8-b591e6fb276f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 140250,
+      "sha256": "55e7544bd4568e427e09c093f7429c2c6404a11cb0e2bc346f11104fe627863b"
+    },
+    {
+      "id": "v000364",
+      "listId": "list08",
+      "word": "curse",
+      "meaning": "诅咒；祸害",
+      "example": "The kingdom in the story was under an ancient curse.",
+      "output": "public/images/list08/v000364.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The kingdom in the story was under an ancient curse.\". Target word \"curse\", intended sense \"诅咒；祸害\". Photorealistic staged historical fantasy film scene of a deserted medieval kingdom under a foreboding sky, ancient symbolic stone and fearful townspeople; no violence. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-a69dd1ff-b2f7-44f8-950d-db6e37bdaac0.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 275698,
+      "sha256": "6a7d0968589d6183d3b05897f9326ade8aeb50e2846a985dd5a375d108a5c99f"
+    },
+    {
+      "id": "v000365",
+      "listId": "list08",
+      "word": "curse",
+      "meaning": "诅咒；咒骂",
+      "example": "The driver angrily cursed at the other car.",
+      "output": "public/images/list08/v000365.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The driver angrily cursed at the other car.\". Target word \"curse\", intended sense \"诅咒；咒骂\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3a7e8d12-443c-429b-ab97-7098348a378a.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 185422,
+      "sha256": "9271233b97405740acdacdff726f5e8211844c9b52637576c2c9ecb4728924b4"
+    },
+    {
+      "id": "v000366",
+      "listId": "list08",
+      "word": "scold",
+      "meaning": "责骂；训斥",
+      "example": "The teacher scolded the student for being late.",
+      "output": "public/images/list08/v000366.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The teacher scolded the student for being late.\". Target word \"scold\", intended sense \"责骂；训斥\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-2ae3a543-8c57-4cb9-ab4b-711c9f2182a2.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 109198,
+      "sha256": "8bd3ab48f78e76d84141e914d8a23a5a3ed9809be7427d5dc929323e80075a29"
+    },
+    {
+      "id": "v000367",
+      "listId": "list08",
+      "word": "torture",
+      "meaning": "酷刑；折磨",
+      "example": "International law prohibits torture.",
+      "output": "public/images/list08/v000367.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"International law prohibits torture.\". Target word \"torture\", intended sense \"酷刑；折磨\". A serious human-rights conference where delegates endorse a prohibition on torture, law books and a non-graphic empty restraint-free detention-cell photograph on a screen. No injured person, pain, weapons or violent act. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-30ea1e26-6459-498e-84f6-b6111d381acc.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 151136,
+      "sha256": "817bdd5636cdcf3e196c21fe125d3f9c151097b7eae07b3cc05c59710f6ad84d"
+    },
+    {
+      "id": "v000368",
+      "listId": "list08",
+      "word": "torture",
+      "meaning": "拷打；折磨",
+      "example": "He was tortured by insomnia for a long time.",
+      "output": "public/images/list08/v000368.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He was tortured by insomnia for a long time.\". Target word \"torture\", intended sense \"拷打；折磨\". A tired adult lying awake staring at a bedside clock at 3 AM in a dark quiet bedroom, insomnia causing exhaustion, no violence. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c4dffe40-df1f-49b2-aad0-292d2b02febe.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 86900,
+      "sha256": "b0122be79d36fed5fc8cf36029f89d0b23f32ab7d94ad42c397a97818c294c4c"
+    },
+    {
+      "id": "v000369",
+      "listId": "list08",
+      "word": "gigantic",
+      "meaning": "巨大的；庞大的",
+      "example": "There is a gigantic structure in the distance.",
+      "output": "public/images/list08/v000369.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"There is a gigantic structure in the distance.\". Target word \"gigantic\", intended sense \"巨大的；庞大的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-8a500c0e-9479-4611-b1c9-f8290cc6e806.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 321780,
+      "sha256": "e531e919dd52303e7d85a76faf8186ed999fbf14322b1be2b966c8fabdf561f2"
+    },
+    {
+      "id": "v000370",
+      "listId": "list08",
+      "word": "fruitful",
+      "meaning": "富有成果的；有成效的",
+      "example": "The two sides had a fruitful discussion.",
+      "output": "public/images/list08/v000370.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The two sides had a fruitful discussion.\". Target word \"fruitful\", intended sense \"富有成果的；有成效的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-95b0d9f8-e659-412c-b0fe-1b06120314d5.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 151972,
+      "sha256": "33c99da380516783c0019e3caf19bc705cc1394c259741d8b59248a2c9dedc3e"
+    },
+    {
+      "id": "v000371",
+      "listId": "list08",
+      "word": "heap",
+      "meaning": "一堆；大量",
+      "example": "There was a heap of documents on the desk.",
+      "output": "public/images/list08/v000371.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"There was a heap of documents on the desk.\". Target word \"heap\", intended sense \"一堆；大量\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-bea27e2f-f098-44f8-9236-ef0d1e96a04b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 201036,
+      "sha256": "25d519c809c0529772c7d8cefa153eb8ea63598b2d415dc786bd3c568d2852f4"
+    },
+    {
+      "id": "v000372",
+      "listId": "list08",
+      "word": "heap",
+      "meaning": "堆积；大量给予",
+      "example": "The media heaped praise on the young athlete.",
+      "output": "public/images/list08/v000372.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The media heaped praise on the young athlete.\". Target word \"heap\", intended sense \"堆积；大量给予\". Sports reporters applauding a young adult athlete at a press conference with a medal and microphones, proud respectful mood. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d8652975-06af-4c3c-b43f-5c44d07b0c3e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 137628,
+      "sha256": "a7cf5676df71ce1b57bb3b40ae8f8f5deed3ae2a5f516405bf1d8fb1308ed7bf"
+    },
+    {
+      "id": "v000373",
+      "listId": "list08",
+      "word": "blur",
+      "meaning": "模糊；模糊的影像",
+      "example": "The fast-moving car appeared as a blur in the photo.",
+      "output": "public/images/list08/v000373.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The fast-moving car appeared as a blur in the photo.\". Target word \"blur\", intended sense \"模糊；模糊的影像\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c392cfe5-1bce-466e-8edc-7a0993699003.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 410436,
+      "sha256": "3116e13692f2eafd349b529b6c9bf4e84688978d5fbb1e42c7a5c98a9de5a939"
+    },
+    {
+      "id": "v000374",
+      "listId": "list08",
+      "word": "blur",
+      "meaning": "使模糊；混淆",
+      "example": "New technology has blurred the distinction between work and personal life.",
+      "output": "public/images/list08/v000374.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"New technology has blurred the distinction between work and personal life.\". Target word \"blur\", intended sense \"使模糊；混淆\". A worker at a dining table on a laptop late at night while family waits nearby, clear mingling of work materials and household life. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f20db375-6e10-4bd8-a1d8-2aca0832f390.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 136890,
+      "sha256": "35ff37802f4bf45ca20d3e3b4b05a3f0574d218b74614f41c85659b313c62352"
+    },
+    {
+      "id": "v000375",
+      "listId": "list08",
+      "word": "dim",
+      "meaning": "昏暗的；微弱的",
+      "example": "There was only a dim light in the room.",
+      "output": "public/images/list08/v000375.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"There was only a dim light in the room.\". Target word \"dim\", intended sense \"昏暗的；微弱的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f8d69191-a210-4a30-bccd-a71344a40bf8.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 41954,
+      "sha256": "dcfc1a910a3adf4d14738214ddac212d3a0ebeb13fe89d99d058a18c6f7e6b97"
+    },
+    {
+      "id": "v000376",
+      "listId": "list08",
+      "word": "dim",
+      "meaning": "变暗；使黯淡",
+      "example": "The staff dimmed the lights before the movie began.",
+      "output": "public/images/list08/v000376.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The staff dimmed the lights before the movie began.\". Target word \"dim\", intended sense \"变暗；使黯淡\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-401ecf43-3c72-4d56-8061-1c12c116fc36.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 81582,
+      "sha256": "f96a53446964de6bff30dc9f2bceefe46eed1cafda5bf3fadf1e350edfe4d9b7"
+    },
+    {
+      "id": "v000377",
+      "listId": "list08",
+      "word": "utter",
+      "meaning": "说；发出（声音）",
+      "example": "He was too shocked to utter a word.",
+      "output": "public/images/list08/v000377.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He was too shocked to utter a word.\". Target word \"utter\", intended sense \"说；发出（声音）\". A surprised adult standing speechless with wide eyes and a slightly open mouth after hearing unexpected news from a colleague. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-b23309b5-f374-4f1e-a694-7b493c173b3f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 97368,
+      "sha256": "59fac5265400d0187f4473e2d9ba133e86e0001ba72e527c8f6b5fb180b885ed"
+    },
+    {
+      "id": "v000378",
+      "listId": "list08",
+      "word": "utter",
+      "meaning": "完全的；十足的",
+      "example": "The plan ended in utter failure.",
+      "output": "public/images/list08/v000378.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The plan ended in utter failure.\". Target word \"utter\", intended sense \"完全的；十足的\". A discouraged project team around a nonfunctional prototype, abandoned plan documents and failed demonstration, communicates complete project failure. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-96bc0131-0c96-466a-9b55-bd20ecb8f434.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 179252,
+      "sha256": "05739f5ef9db67d62a877f24f49effd30d850ea1fc4fa42dcf5967fd938cdae0"
+    },
+    {
+      "id": "v000379",
+      "listId": "list08",
+      "word": "harsh",
+      "meaning": "严厉的；恶劣的",
+      "example": "The report received harsh criticism.",
+      "output": "public/images/list08/v000379.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The report received harsh criticism.\". Target word \"harsh\", intended sense \"严厉的；恶劣的\". A critical review meeting with an evaluator pointing to extensive handwritten corrections on a report while its author listens soberly. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c9890db2-1c67-47d4-9cef-aaefb1bace21.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 141744,
+      "sha256": "f4aa1a1e35ad52b4faae27e1eea8f7110a842a7439ac2c73b96863a93a65e077"
+    },
+    {
+      "id": "v000380",
+      "listId": "list08",
+      "word": "harsh",
+      "meaning": "刺耳的；粗糙刺激的",
+      "example": "The harsh light was very uncomfortable.",
+      "output": "public/images/list08/v000380.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The harsh light was very uncomfortable.\". Target word \"harsh\", intended sense \"刺耳的；粗糙刺激的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c7ef3a61-091d-44f9-9040-36ede3c55e3d.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 104132,
+      "sha256": "866d298a71a313d4783f3c94f865dbbcea338ed8524cb29c52294f5172944eeb"
+    },
+    {
+      "id": "v000381",
+      "listId": "list08",
+      "word": "triumph",
+      "meaning": "胜利；巨大成功",
+      "example": "The achievement was seen as a triumph over adversity.",
+      "output": "public/images/list08/v000381.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The achievement was seen as a triumph over adversity.\". Target word \"triumph\", intended sense \"胜利；巨大成功\". Scientists celebrating successful operation of a research prototype after difficulties, joyful but realistic laboratory moment. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0db4a9d5-4ede-4854-85a2-6aeb0296888b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 142990,
+      "sha256": "ff4523eeec2bdf17a7d4294f93e568ea012bdb1677292fd7735673892559d1de"
+    },
+    {
+      "id": "v000382",
+      "listId": "list08",
+      "word": "triumph",
+      "meaning": "获胜；成功",
+      "example": "The team eventually triumphed over all the technical challenges.",
+      "output": "public/images/list08/v000382.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The team eventually triumphed over all the technical challenges.\". Target word \"triumph\", intended sense \"获胜；成功\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-1a2a36f8-a6fc-41d5-844e-70025caab866.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 184658,
+      "sha256": "4eda5e9ffdec213de635bbd1f28f3f0cfe2398e51867d266e6805979ecdcf42e"
+    },
+    {
+      "id": "v000383",
+      "listId": "list08",
+      "word": "miserable",
+      "meaning": "痛苦的；悲惨的",
+      "example": "The cold made him feel miserable all day.",
+      "output": "public/images/list08/v000383.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The cold made him feel miserable all day.\". Target word \"miserable\", intended sense \"痛苦的；悲惨的\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4da4e7d3-bc19-4dd0-9531-8fd57e1130f1.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 157564,
+      "sha256": "970cb20a1b52f67bb9ceab2b67cc3702cbdcacdbc85e385696ce830a5ffcaa2e"
+    },
+    {
+      "id": "v000384",
+      "listId": "list08",
+      "word": "miserable",
+      "meaning": "糟糕的；少得可怜的",
+      "example": "The company offered a miserable amount of compensation.",
+      "output": "public/images/list08/v000384.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The company offered a miserable amount of compensation.\". Target word \"miserable\", intended sense \"糟糕的；少得可怜的\". A disappointed former employee receiving a very small compensation envelope at a company HR desk, restrained realistic scene. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f6efd733-cc69-4027-ab6f-4182ee4e88ef.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 135990,
+      "sha256": "0065e266d7f55d223a1614f002b891d0912ad2fd82c0ef8fc4a9d59762fe1c7d"
+    },
+    {
+      "id": "v000385",
+      "listId": "list08",
+      "word": "rack",
+      "meaning": "架子；搁架",
+      "example": "New storage racks were installed in the warehouse.",
+      "output": "public/images/list08/v000385.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"New storage racks were installed in the warehouse.\". Target word \"rack\", intended sense \"架子；搁架\". Choose a clear, concrete natural scene that accurately depicts the sentence and specifically this sense of the target word. All subjects and actions must match the English example. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-db417d3c-42a3-4d85-86dd-9a1287c97f1b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 324980,
+      "sha256": "098255c348866ba87893716170f86a29f2b51d5ed96ea0e3520f482047acb534"
+    },
+    {
+      "id": "v000386",
+      "listId": "list08",
+      "word": "rack",
+      "meaning": "使痛苦；折磨",
+      "example": "He was racked with guilt.",
+      "output": "public/images/list08/v000386.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"He was racked with guilt.\". Target word \"rack\", intended sense \"使痛苦；折磨\". An adult sitting alone with a remorseful expression, holding a handwritten apology letter, guilt and regret without any injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-a7524036-94bb-4c1d-abd7-2a087774d7b3.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 89142,
+      "sha256": "3184db6ccc17d74074d7e02529ef34eaec2f3ac3c7c507ae4ea92f4603d6c273"
+    },
+    {
+      "id": "v000387",
+      "listId": "list08",
+      "word": "tragedy",
+      "meaning": "悲剧；惨剧",
+      "example": "The accident was a terrible tragedy for the family.",
+      "output": "public/images/list08/v000387.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: ONE independent vocabulary learning photograph. Illustrate exactly this sentence: \"The accident was a terrible tragedy for the family.\". Target word \"tragedy\", intended sense \"悲剧；惨剧\". A family comforting one another after receiving tragic news, subdued living room, empathetic non-graphic depiction; no accident scene or injury. Professional editorial photography, natural light, realistic anatomy, authentic materials, uncluttered composition. Ultra-wide 21:9 landscape suitable for 2100x900 cropping; keep important subjects in central 80%, heads and hands clear of edges. No added captions, labels, watermarks, borders or collages. Brief natural text only if intrinsically necessary in the scene. Generate from scratch with no characters or continuity from previous images.",
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-6eb6dc1a-50a1-4ecf-bb48-1d2981a54e86.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 171596,
+      "sha256": "6f23c9be324bfe2d8bdf2b569eedd88b1a905f4c2cc486d27904e1f4f14fb376"
+    }
+  ],
+  "complete": 84,
+  "totalBytes": 17939378
+}

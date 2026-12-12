@@ -1,0 +1,187 @@
+{
+  "list07Extension": [
+    {
+      "title": "A coastal welcome / 海岸迎新",
+      "kind": "TOEIC 商务接待",
+      "image": 304,
+      "lines": [
+        ["Our visitors crossed the Mediterranean to learn how a Mediterranean climate shapes local food and farming.", "访客们横渡地中海，来了解地中海气候如何影响当地饮食和农业。", [304,305]],
+        ["Before the museum tour, we will jog along the harbour to burn a few calories, then serve cheese and crackers in the cafe.", "参观博物馆前，我们会沿港口慢跑以消耗一些热量，然后在咖啡馆供应奶酪和薄脆饼干。", [306,307]],
+        ["The winter group will pull Christmas crackers at dinner. Today's cook will fry eggs for the early arrivals.", "冬季参访团会在晚餐时拉开圣诞拉炮，今天厨师则给早到的人煎蛋。", [308,309]],
+        ["The fish farm next door raises fry, not food for frying. Please make that distinction clear on the tour.", "隔壁养鱼场饲养的是鱼苗，而不是待炸的食物，请在导览中讲清区别。", [310]],
+        ["A sour lemon drink is refreshing, but late invoices could sour our relations with the caterer. I will confirm payment today.", "酸柠檬饮料令人清爽，但延迟付款可能恶化我们与餐饮供应商的关系。我今天会确认付款。", [311,312]]
+      ],
+      "question": ["What will the organiser confirm today?", ["Payment to the caterer.", "A winter skiing route.", "An airline cancellation."], 0, "组织者最后明确说今天确认付款，以免关系恶化。"]
+    },
+    {
+      "title": "The growing garden / 生长中的花园",
+      "kind": "生活与植物观察",
+      "image": 313,
+      "lines": [
+        ["The path through the bamboo forest is open, but visitors must not enter with bare feet.", "穿过竹林的小路开放了，但访客不得赤脚进入。", [313,314]],
+        ["The bare minimum is sturdy footwear. We can watch each flower bud without stepping off the path.", "最低要求是穿结实的鞋。我们不离开小路也能观察每个花蕾。", [315,316]],
+        ["The trees began to bud after the warm week, and the first white lilies are already in a vase at reception.", "温暖的一周过后树木开始发芽，第一批白百合已经放在接待处的花瓶里。", [317,323]],
+        ["The guide with the walking cane will explain the difference between that tool and the sugar cane grown near the coast.", "拄手杖的向导会解释手杖和沿海种植的甘蔗之间的区别。", [318,319]],
+        ["Pine trees cover the hill. One guide says their scent makes him pine for his childhood home.", "松树覆盖着山坡。一位向导说松树的气味使他思念童年的家。", [324,325]]
+      ],
+      "question": ["What must visitors wear on the forest path?", ["Sturdy footwear.", "No shoes.", "A stage costume."], 0, "对话要求穿结实的鞋，并明确禁止赤脚进入。"]
+    },
+    {
+      "title": "A working farm / 农场的一天",
+      "kind": "乡村体验",
+      "image": 320,
+      "lines": [
+        ["Please move this bale of hay into the barn and tie a secure knot around the cover.", "请把这捆干草搬进谷仓，并在覆盖物上打一个牢固的结。", [320,321]],
+        ["I have knotted the two ropes together. We can carry the ripe peaches in the basket beside them.", "我已经把两根绳子系在一起了。我们可以用旁边的篮子装熟桃子。", [322,326]],
+        ["A pleasant scent comes from the orchard. The animals can also scent danger when a strange dog approaches.", "果园传来宜人的香味。陌生狗接近时，动物也能嗅到危险。", [327,328]],
+        ["In spring we sow seeds here. We never let rumours sow doubt about how the animals are treated.", "春天我们在这里播种。我们绝不让谣言在人们心里散布对动物饲养方式的怀疑。", [329,330]],
+        ["The sow and her piglets have a quiet shelter, away from the herd of cattle in the next field.", "母猪和小猪有一个安静的棚舍，与旁边田里的牛群分开。", [331,339]],
+        ["Before closing the gate, we will herd the cattle back into the enclosure.", "关门前，我们会把牛赶回围栏里。", [340]]
+      ],
+      "question": ["What will happen before the gate is closed?", ["The cattle will be herded inside.", "The orchard will be sold.", "The ropes will be thrown away."], 0, "最后一句明确说关门之前把牛群赶进围栏。"]
+    },
+    {
+      "title": "Care and prevention / 照护与预防",
+      "kind": "科学与公共服务",
+      "image": 332,
+      "lines": [
+        ["Our classroom display shows water moving through a plant stem. The health display next to it explains how to stem the spread of disease.", "课堂展台展示水如何通过植物的茎运输。旁边的健康展台则解释如何遏制疾病传播。", [332,333]],
+        ["That contrast will help visitors remember the word. Straw bales support the outdoor demonstration, but drinks use clean paper straws.", "这种对照能帮助访客记住这个词。室外演示用稻草捆支撑，但饮料使用干净的纸吸管。", [334,335]],
+        ["The timber for the display came from a certified supplier. The volunteers will pull the weeds around its base.", "展台木材来自认证供应商。志愿者会拔掉底座周围的杂草。", [336,337]],
+        ["We should also weed out any safety proposals that fail to protect children near the equipment.", "我们还应该淘汰那些不能保护设备附近儿童安全的方案。", [338]]
+      ],
+      "question": ["Which proposals should the team remove?", ["Those that do not protect children.", "Every proposal from volunteers.", "Only the proposals about music."], 0, "最后一句强调淘汰不能保护儿童安全的方案。"]
+    },
+    {
+      "title": "A cautious budget / 谨慎的预算",
+      "kind": "TOEIC 商务采购",
+      "image": 341,
+      "lines": [
+        ["Energy costs fluctuate, so our budget needs a reserve. A recession could also reduce ticket sales.", "能源成本会波动，所以预算需要预留资金。经济衰退也可能减少门票销售。", [341,342]],
+        ["The team receives too much junk mail to spot every invoice. I will create a separate supplier folder.", "团队收到太多垃圾邮件，可能漏看发票。我会创建一个单独的供应商文件夹。", [343]],
+        ["Please order a balanced lunch rather than junk food. We need everyone alert for the afternoon rehearsal.", "请订均衡的午餐，而不是垃圾食品。下午排练需要大家保持精神。", [344]],
+        ["The plumber will fit the brass connector before lunch, so the cafe can reopen on time.", "水管工会在午餐前装好黄铜连接件，这样咖啡馆就能按时重新开放。", [345]]
+      ],
+      "question": ["Why does the budget need a reserve?", ["Energy costs fluctuate.", "Every invoice has been cancelled.", "The cafe has stopped serving lunch permanently."], 0, "开头明确指出能源成本波动，因此预算需要预留资金。"]
+    },
+    {
+      "title": "The rehearsal begins / 排练开始",
+      "kind": "音乐与社区",
+      "image": 346,
+      "lines": [
+        ["The brass section will enter after the drums. Our young drummer has practised the rhythm all week.", "铜管乐器组会在鼓声之后进入。年轻的鼓手整周都在练习节奏。", [346,347]],
+        ["Those empty oil drums belong in the warehouse, not beside the stage. I will ask the crew to move them.", "那些空油桶应该放在仓库里，而不是舞台旁。我会请工作人员搬走它们。", [348]],
+        ["The coach drummed the safety rules into the team before anyone lifted the heavy equipment.", "在任何人搬重设备之前，教练向团队反复强调了安全规则。", [349]],
+        ["Then we can watch the visiting opera company perform a short scene for the community.", "之后我们可以观看来访歌剧团为社区演出一个短场景。", [350]]
+      ],
+      "question": ["Where should the empty oil drums go?", ["Into the warehouse.", "In front of the audience.", "On the musicians' chairs."], 0, "对话明确说空油桶属于仓库，不应放在舞台旁。"]
+    },
+    {
+      "title": "A successful opening / 顺利开幕",
+      "kind": "TOEIC 活动复盘",
+      "image": 350,
+      "lines": [
+        ["The opera visitors enjoyed the Mediterranean menu and the walk past the bamboo garden.", "歌剧访客喜欢地中海风味菜单，也喜欢经过竹园的步行路线。", [350,304,313]],
+        ["The farm team had already herded the cattle inside, so the evening tour was calm and safe.", "农场团队已经把牛赶回了里面，因此傍晚的游览平静又安全。", [340]],
+        ["We kept the bare minimum of barriers in place without blocking the view of the pine trees.", "我们保留了最低必要数量的护栏，又没有挡住松树景色。", [315,324]],
+        ["Thank you. Tomorrow I will compare the energy invoices and update the reserve if prices fluctuate again.", "谢谢。明天我会对比能源发票，如果价格再次波动就调整预留资金。", [341]]
+      ],
+      "question": ["What will the organiser do tomorrow?", ["Review energy invoices and update the reserve if needed.", "Remove every barrier before checking safety.", "Replace the garden with a car park."], 0, "最后一句说明明天比较能源发票，并按价格变化调整预留资金。"]
+    }
+  ],
+  "list08": {
+    "title": "The Community Arts Centre Reopens / 社区艺术中心重开",
+    "setting": "活动负责人 Maya 与技术协调员 Eli 筹备社区艺术中心重开，从演出采购到安全和宣传，经历困难后以合作完成开幕。",
+    "characters": [
+      {"speaker":"1","name":"Maya","role":"活动负责人"},
+      {"speaker":"2","name":"Eli","role":"技术协调员"}
+    ],
+    "scenarios": [
+      {
+        "title":"Booking the programme / 安排节目",
+        "kind":"TOEIC 商务活动采购",
+        "image":351,
+        "lines":[
+          ["The orchestra has confirmed Saturday's concert, and the trumpet player can join the school workshop on Friday.","管弦乐队确认星期六演出，小号手还能参加星期五的学校工作坊。",[351,352]],
+          ["The local priest will preach a short sermon at the memorial service before the arts programme begins.","艺术活动开始前，当地牧师会在纪念仪式上简短讲道。",[353]],
+          ["Please do not preach about thrift to every visitor. Clear prose in the programme will explain our budget choices better.","请不要对每位访客都宣扬节俭。节目册中清楚的文字更能解释我们的预算选择。",[354,355]],
+          ["Agreed. The sponsor has a minority stake in our catering partner, so we will declare that interest openly.","同意。赞助方持有餐饮合作商的少数股份，因此我们会公开说明这项利益关系。",[356]]
+        ],
+        "question":["When will the orchestra perform?",["On Saturday.","On Friday morning only.","Next month."],0,"第一句明确说管弦乐队确认星期六的音乐会。"]
+      },
+      {
+        "title":"Safety before ambition / 先安全后规模",
+        "kind":"工作安全与风险",
+        "image":357,
+        "lines":[
+          ["A wooden stake supports the young tree beside the entrance. Check that nobody can trip over its rope.","入口旁一根木桩支撑着树苗。请检查，别让人被绳子绊倒。",[357]],
+          ["We should not stake the centre's future on one expensive attraction, even if sponsors exert pressure on us.","即便赞助商向我们施压，我们也不应把中心的未来押在一项昂贵的活动上。",[358,359]],
+          ["The outdoor screen looks gigantic. Could a wiring error create a grave danger in the rain?","室外屏幕看起来很巨大。接线错误是否会在下雨时造成严重危险？",[369,363]],
+          ["The inspector will test it before opening. We can move the display indoors if necessary.","检查员会在开幕前测试。如有必要，我们可以把展示移到室内。",[]]
+        ],
+        "question":["What must happen before the outdoor display opens?",["An inspector must test it.","The sponsors must cancel every concert.","The tree must be cut down."],0,"最后一句明确要求检查员在开放前完成测试。"]
+      },
+      {
+        "title":"Stories told with care / 谨慎讲述故事",
+        "kind":"历史与社会关怀",
+        "image":362,
+        "lines":[
+          ["The exhibition includes a photograph of an unmarked grave and a testimony about the prohibition of torture.","展览包括一座无名墓的照片，以及一份关于禁止酷刑的证言。",[362,367]],
+          ["We must avoid social stigma when describing people who seek counselling. A visitor may already be tortured by insomnia or worry.","描述寻求心理咨询的人时，我们必须避免社会污名。访客可能已经被失眠或担忧折磨着。",[361,368]],
+          ["The theatre piece is about a kingdom under an ancient curse. We should clearly separate that fiction from the historical exhibition.","剧目讲述一个受到古老诅咒的王国。我们应该明确区分这个虚构故事和历史展览。",[364]],
+          ["I will add that explanation to the programme and provide a quiet room for anyone who needs a break.","我会在节目册中加入说明，并为需要休息的人提供一个安静房间。",[]]
+        ],
+        "question":["Why will a quiet room be provided?",["Some visitors may need a break.","The orchestra needs a new warehouse.","Every exhibit must be hidden."],0,"末句说明安静房间是给需要暂时休息的访客使用的。"]
+      },
+      {
+        "title":"A difficult rehearsal / 困难的排练",
+        "kind":"人际沟通与舞台",
+        "image":375,
+        "lines":[
+          ["The delivery driver began to curse at a delay, but scolding the new assistant would not solve it.","送货司机因延误开始咒骂，但训斥新助理并不能解决问题。",[365,366]],
+          ["A fruitful discussion gave us a revised schedule. We also moved the heap of documents off the control desk.","一次有成效的讨论带来了调整后的时间表。我们还把控制台上的一堆文件移走了。",[370,371]],
+          ["The dim light makes these cable labels hard to see. Do not dim the lights until everyone has left the platform.","昏暗的光线让电缆标签难以看清。所有人离开平台前，不要调暗灯光。",[375,376]],
+          ["I could hardly utter a word when the first test stopped. Calling it an utter failure would ignore what we have learned.","第一次测试停止时，我几乎说不出话。把它称为彻底失败，就忽视了我们的收获。",[377,378]]
+        ],
+        "question":["When may the lights be dimmed?",["After everyone leaves the platform.","While cables are being labelled.","Before the crew can see the exit."],0,"第三句明确说所有人离开平台后才能调暗灯光。"]
+      },
+      {
+        "title":"Messages and boundaries / 信息与界限",
+        "kind":"科技与新闻",
+        "image":360,
+        "lines":[
+          ["The airport's new radar system has helped our visiting musicians arrive safely through the fog.","机场的新雷达系统帮助来访乐手在雾中安全抵达。",[360]],
+          ["A fast-moving car was only a blur in the news photograph. Let us not use that image to suggest something we cannot verify.","新闻照片里疾驰的汽车只是模糊影像。我们不要用这张图暗示无法核实的事情。",[373]],
+          ["Late-night work messages blur the distinction between work and personal life. The crew needs a clear finishing time.","深夜工作信息模糊了工作与私人生活的界限。工作人员需要明确的下班时间。",[374]],
+          ["The first report received harsh criticism, but the editor offered specific corrections rather than insults.","第一份报告遭到严厉批评，但编辑提出了具体修改意见，而不是侮辱。",[379]],
+          ["We should also remove the harsh light above the interview chair so visitors feel comfortable.","我们还应该移走采访椅上方刺眼的灯，让访客更舒适。",[380]]
+        ],
+        "question":["Why does the crew need a clear finishing time?",["Late messages blur work and personal life.","The radar requires them to work overnight.","The interviews have been permanently cancelled."],0,"第三句指出深夜工作信息模糊工作生活界限，因此需要明确下班时间。"]
+      },
+      {
+        "title":"Support after setbacks / 挫折后的支持",
+        "kind":"生活与公共安全",
+        "image":385,
+        "lines":[
+          ["The technician feels miserable with a cold, and the contractor offered a miserable amount of compensation for the late equipment.","技术员因感冒很难受，而承包商对设备延误给出的补偿少得可怜。",[383,384]],
+          ["We will let the technician rest. New storage racks will keep the replacement equipment off the floor.","我们会让技术员休息。新的储物架会让替换设备不再堆在地上。",[385]],
+          ["The assistant was racked with guilt over the first failed test, although the wiring fault was not her responsibility.","助理因第一次测试失败而饱受内疚折磨，尽管接线故障并不是她的责任。",[386]],
+          ["Let us explain that gently. A past tragedy taught this community to put people's safety and care before a perfect timetable.","我们温和地解释一下。过去的一场悲剧让这个社区懂得，应把人员安全与关怀放在完美时间表之前。",[387]]
+        ],
+        "question":["What will the team let the technician do?",["Rest and recover.","Work through the night alone.","Accept responsibility for someone else's fault."],0,"第二句明确说明会让感冒的技术员休息。"]
+      },
+      {
+        "title":"An opening worth celebrating / 值得庆祝的开幕",
+        "kind":"TOEIC 商务活动复盘",
+        "image":381,
+        "lines":[
+          ["The orchestra played beautifully, and the media heaped praise on the young trumpet player after the workshop.","管弦乐队演奏得很美，工作坊结束后媒体对年轻小号手大加赞赏。",[351,352,372]],
+          ["Opening safely was a triumph over adversity, not just a successful ticket sale.","安全开幕是战胜逆境的胜利，而不只是门票销售成功。",[381]],
+          ["The team triumphed over the technical challenges because people shared problems early and listened to each other.","团队战胜技术挑战，是因为大家及早交流问题并彼此倾听。",[382]],
+          ["Tomorrow we will send a clear written review to the sponsors, including the remaining repairs and the new support arrangements.","明天我们会向赞助方发送清楚的书面复盘，包括剩余维修与新的支持安排。",[]]
+        ],
+        "question":["Why did the team overcome the technical challenges?",["They shared problems early and listened.","They hid every problem from one another.","They cancelled all safety checks."],0,"第三句明确把成功归因于及早交流问题与彼此倾听。"]
+      }
+    ]
+  }
+}

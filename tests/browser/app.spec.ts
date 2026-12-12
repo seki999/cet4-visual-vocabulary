@@ -474,7 +474,8 @@ test("lists, modes, search and read-only hosted controls", async ({ page }) => {
   await expect(page.getByRole("button", { name: "保存到项目" })).toBeDisabled();
 
   await page.getByRole("textbox", { name: "搜索词汇" }).fill("farm");
-  await expect(page.locator(".search-results button")).toHaveCount(2);
+  // The expanded corpus also matches "farm" inside other words' examples.
+  await expect(page.locator(".search-results button").filter({ hasText: /^farm\s/ })).toHaveCount(2);
   await page.locator(".search-results button").first().click();
   await expect(page.locator("h1")).toContainText("List 01");
 });

@@ -50,6 +50,7 @@ def choices(word, correct):
 OVERRIDES = {
     "v000083": ("A single clap broke the silence after the speech.", "演讲结束后，一声拍手打破了寂静。"),
     "v000251": ("The historical record says that he was sent to gaol.", "历史记录说他曾被送进监狱。"),
+    "v000340": ("The worker herded the cattle back into the enclosure.", "工人把牛群赶回了围栏。"),
 }
 
 
@@ -69,6 +70,7 @@ def cloze(word):
 
 
 PHOTO = {
+    "list08": (351, "An orchestra is gathered on a stage.", ["A worker is repairing a sink.", "A group is planting trees.", "The stage is empty."]),
     "list01": (7, "Goods are being unloaded in a loading bay.", ["A boat is sinking.", "People are planting trees.", "An office is empty."]),
     "list02": (52, "The mill contains industrial equipment.", ["A child is riding a pony.", "A chef is cutting fruit.", "The room contains only beds."]),
     "list03": (149, "A doctor is discussing a stool sample with a patient.", ["A farmer is driving a truck.", "A person is playing badminton.", "A theatre audience is applauding."]),
@@ -78,6 +80,7 @@ PHOTO = {
     "list07": (303, "A woman is touching a sheer curtain.", ["A person is climbing a rock face.", "The window has no covering.", "A man is repairing a car."]),
 }
 RESPONSES = {
+    "list08": (385, "Where should we put the new storage racks?", ["Beside the warehouse loading area.", "At half past nine.", "Yes, she plays the trumpet."], "新的储物架应放在哪里？", "storage racks 是储物架，where 要求地点回应，装卸区旁是适当的地点。"),
     "list01": (30, "Where should I put the fresh loaf?", ["On the table beside the bread knife.", "At three o'clock.", "Yes, I drove there."], "新鲜面包应该放在哪里？", "loaf 指一条面包，询问地点时应选择面包的放置位置。"),
     "list02": (90, "When will she receive her diploma?", ["At the ceremony tomorrow.", "Under the spare tyre.", "It is a steel factory."], "她什么时候会获得文凭？", "diploma 指毕业文凭，when 要求时间回答。"),
     "list03": (142, "Could you fill the kettle before the meeting?", ["Certainly, I will add some water.", "The train is late.", "She is our attorney."], "会议前你能给水壶加水吗？", "kettle 是水壶，适当回应是同意加水。"),
@@ -87,6 +90,7 @@ RESPONSES = {
     "list07": (303, "Will these sheer curtains let daylight through?", ["Yes, the fabric is translucent.", "The cliff is far away.", "The shipment left yesterday."], "这些轻薄窗帘能透过日光吗？", "布料义 sheer 表示轻薄透明，故肯定透光的回应正确。"),
 }
 ANNOUNCEMENTS = {
+    "list08": (376, "Rehearsal notice. Please leave the platform before the technician dims the lights. The exit signs will remain illuminated. The orchestra will begin once the safety officer confirms that everyone is seated.", "排练通知。请在技术员调暗灯光前离开平台。出口标志会持续亮着。安全员确认所有人入座后，管弦乐队才开始。", "What should staff do before the lights are dimmed?", ["Leave the platform.", "Remove the exit signs.", "Lock all the doors.", "Start moving heavy equipment."]),
     "list01": (36, "Delivery notice. The expressway will close for maintenance at noon. Please unload the produce before then and keep the loading bay clear.", "送货通知。高速公路中午封闭检修。请在此之前卸下农产品，并保持装卸区畅通。", "Why should unloading finish before noon?", ["The expressway will close.", "The event has been cancelled.", "The farm has no produce.", "The visitors are leaving by sea."]),
     "list02": (66, "Travel update. Our driver is replacing a damaged tyre. While we wait, the animal centre guide will lead a short visit. We expect to resume the journey in twenty minutes.", "行程更新。司机正在更换受损轮胎。等候时，动物中心导游将带大家作短暂参观。预计二十分钟后继续出发。", "What caused the delay?", ["A damaged tyre.", "A cancelled diploma.", "An empty canteen.", "A missing poem."]),
     "list03": (116, "Street notice. The funeral procession will pass along the main street before the festival parade. Please wait at the community centre until the route is clear.", "街道通知。送葬队伍将先于节庆游行通过主街。请在社区中心等候，直至路线空出来。", "Which group will pass first?", ["The funeral procession.", "The festival parade.", "The school choir.", "The delivery vans."]),

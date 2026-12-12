@@ -4946,14 +4946,14 @@
     },
     {
       "listId": "list07",
-      "words": 3,
-      "scenarios": 7,
+      "words": 50,
+      "scenarios": 14,
       "reviewedRoots": 3,
-      "basicRootCards": 3,
-      "dialogueCovered": 3,
-      "scenarioCovered": 3,
-      "testedCovered": 3,
-      "questions": 9,
+      "basicRootCards": 50,
+      "dialogueCovered": 50,
+      "scenarioCovered": 50,
+      "testedCovered": 50,
+      "questions": 56,
       "parts": [
         1,
         2,
@@ -4963,7 +4963,7 @@
         6,
         7
       ],
-      "pendingEditorialQuestions": 0,
+      "pendingEditorialQuestions": 47,
       "vocabulary": [
         {
           "wordId": "v000301",
@@ -5007,7 +5007,7 @@
             }
           ],
           "dialogueLines": 7,
-          "mentionedQuestions": 4,
+          "mentionedQuestions": 3,
           "testedQuestions": 1,
           "reviewedEtymology": true
         },
@@ -5053,7 +5053,7 @@
             }
           ],
           "dialogueLines": 7,
-          "mentionedQuestions": 5,
+          "mentionedQuestions": 4,
           "testedQuestions": 2,
           "reviewedEtymology": true
         },
@@ -5099,15 +5099,1427 @@
             }
           ],
           "dialogueLines": 7,
-          "mentionedQuestions": 6,
+          "mentionedQuestions": 5,
           "testedQuestions": 4,
           "reviewedEtymology": true
+        },
+        {
+          "wordId": "v000304",
+          "word": "Mediterranean",
+          "meaning": "地中海的",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 2
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000305",
+          "word": "Mediterranean",
+          "meaning": "地中海",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000306",
+          "word": "calorie",
+          "meaning": "卡路里；热量单位",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000307",
+          "word": "cracker",
+          "meaning": "薄脆饼干",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000308",
+          "word": "cracker",
+          "meaning": "爆竹；鞭炮（英式）",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000309",
+          "word": "fry",
+          "meaning": "油炸；煎",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000310",
+          "word": "fry",
+          "meaning": "鱼苗；幼鱼",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000311",
+          "word": "sour",
+          "meaning": "酸的；酸味的",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000312",
+          "word": "sour",
+          "meaning": "变坏；恶化",
+          "scenes": [
+            {
+              "id": "list07-scene08",
+              "title": "A coastal welcome / 海岸迎新",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000313",
+          "word": "bamboo",
+          "meaning": "竹子",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000314",
+          "word": "bare",
+          "meaning": "裸露的；光秃的",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000315",
+          "word": "bare",
+          "meaning": "最基本的；仅有的",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000316",
+          "word": "bud",
+          "meaning": "花蕾；芽",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000317",
+          "word": "bud",
+          "meaning": "发芽",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000318",
+          "word": "cane",
+          "meaning": "手杖；藤条",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000319",
+          "word": "cane",
+          "meaning": "甘蔗",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000320",
+          "word": "hay",
+          "meaning": "干草",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000321",
+          "word": "knot",
+          "meaning": "结；绳结",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000322",
+          "word": "knot",
+          "meaning": "打结；缠结",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000323",
+          "word": "lily",
+          "meaning": "百合花",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000324",
+          "word": "pine",
+          "meaning": "松树",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 2
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000325",
+          "word": "pine",
+          "meaning": "思念；渴望",
+          "scenes": [
+            {
+              "id": "list07-scene09",
+              "title": "The growing garden / 生长中的花园",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000326",
+          "word": "ripe",
+          "meaning": "成熟的；熟透的",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000327",
+          "word": "scent",
+          "meaning": "气味；香味",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000328",
+          "word": "scent",
+          "meaning": "闻到；察觉",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000329",
+          "word": "sow",
+          "meaning": "播种",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000330",
+          "word": "sow",
+          "meaning": "散布；播下（祸根等）",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000331",
+          "word": "sow",
+          "meaning": "母猪",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000332",
+          "word": "stem",
+          "meaning": "茎；梗",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000333",
+          "word": "stem",
+          "meaning": "阻止；遏制",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000334",
+          "word": "straw",
+          "meaning": "稻草；麦秆",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000335",
+          "word": "straw",
+          "meaning": "吸管",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000336",
+          "word": "timber",
+          "meaning": "木材；原木",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000337",
+          "word": "weed",
+          "meaning": "杂草",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000338",
+          "word": "weed",
+          "meaning": "除草；淘汰",
+          "scenes": [
+            {
+              "id": "list07-scene11",
+              "title": "Care and prevention / 照护与预防",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000339",
+          "word": "herd",
+          "meaning": "兽群；畜群",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000340",
+          "word": "herd",
+          "meaning": "放牧；驱赶",
+          "scenes": [
+            {
+              "id": "list07-scene10",
+              "title": "A working farm / 农场的一天",
+              "count": 1
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000341",
+          "word": "fluctuate",
+          "meaning": "波动；起伏",
+          "scenes": [
+            {
+              "id": "list07-scene12",
+              "title": "A cautious budget / 谨慎的预算",
+              "count": 1
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000342",
+          "word": "recession",
+          "meaning": "经济衰退",
+          "scenes": [
+            {
+              "id": "list07-scene12",
+              "title": "A cautious budget / 谨慎的预算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000343",
+          "word": "junk",
+          "meaning": "废旧物；垃圾",
+          "scenes": [
+            {
+              "id": "list07-scene12",
+              "title": "A cautious budget / 谨慎的预算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000344",
+          "word": "junk",
+          "meaning": "垃圾的；低质量的",
+          "scenes": [
+            {
+              "id": "list07-scene12",
+              "title": "A cautious budget / 谨慎的预算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000345",
+          "word": "brass",
+          "meaning": "黄铜",
+          "scenes": [
+            {
+              "id": "list07-scene12",
+              "title": "A cautious budget / 谨慎的预算",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000346",
+          "word": "brass",
+          "meaning": "铜管乐器；铜管乐器组",
+          "scenes": [
+            {
+              "id": "list07-scene13",
+              "title": "The rehearsal begins / 排练开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000347",
+          "word": "drum",
+          "meaning": "鼓",
+          "scenes": [
+            {
+              "id": "list07-scene13",
+              "title": "The rehearsal begins / 排练开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000348",
+          "word": "drum",
+          "meaning": "圆桶；滚筒",
+          "scenes": [
+            {
+              "id": "list07-scene13",
+              "title": "The rehearsal begins / 排练开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000349",
+          "word": "drum",
+          "meaning": "敲打；反复灌输",
+          "scenes": [
+            {
+              "id": "list07-scene13",
+              "title": "The rehearsal begins / 排练开始",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000350",
+          "word": "opera",
+          "meaning": "歌剧",
+          "scenes": [
+            {
+              "id": "list07-scene13",
+              "title": "The rehearsal begins / 排练开始",
+              "count": 1
+            },
+            {
+              "id": "list07-scene14",
+              "title": "A successful opening / 顺利开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        }
+      ]
+    },
+    {
+      "listId": "list08",
+      "words": 37,
+      "scenarios": 7,
+      "reviewedRoots": 0,
+      "basicRootCards": 37,
+      "dialogueCovered": 37,
+      "scenarioCovered": 37,
+      "testedCovered": 37,
+      "questions": 43,
+      "parts": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pendingEditorialQuestions": 37,
+      "vocabulary": [
+        {
+          "wordId": "v000351",
+          "word": "orchestra",
+          "meaning": "管弦乐队",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            },
+            {
+              "id": "list08-scene07",
+              "title": "An opening worth celebrating / 值得庆祝的开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 5,
+          "testedQuestions": 3,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000352",
+          "word": "trumpet",
+          "meaning": "小号；喇叭",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            },
+            {
+              "id": "list08-scene07",
+              "title": "An opening worth celebrating / 值得庆祝的开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 2,
+          "mentionedQuestions": 4,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000353",
+          "word": "preach",
+          "meaning": "布道；宣讲",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000354",
+          "word": "preach",
+          "meaning": "鼓吹；劝诫",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000355",
+          "word": "prose",
+          "meaning": "散文",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000356",
+          "word": "stake",
+          "meaning": "股份；利益关系",
+          "scenes": [
+            {
+              "id": "list08-scene01",
+              "title": "Booking the programme / 安排节目",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 3,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000357",
+          "word": "stake",
+          "meaning": "桩；木桩",
+          "scenes": [
+            {
+              "id": "list08-scene02",
+              "title": "Safety before ambition / 先安全后规模",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000358",
+          "word": "stake",
+          "meaning": "押上；拿……冒险",
+          "scenes": [
+            {
+              "id": "list08-scene02",
+              "title": "Safety before ambition / 先安全后规模",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000359",
+          "word": "exert",
+          "meaning": "施加；运用",
+          "scenes": [
+            {
+              "id": "list08-scene02",
+              "title": "Safety before ambition / 先安全后规模",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000360",
+          "word": "radar",
+          "meaning": "雷达",
+          "scenes": [
+            {
+              "id": "list08-scene05",
+              "title": "Messages and boundaries / 信息与界限",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000361",
+          "word": "stigma",
+          "meaning": "污名；耻辱",
+          "scenes": [
+            {
+              "id": "list08-scene03",
+              "title": "Stories told with care / 谨慎讲述故事",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000362",
+          "word": "grave",
+          "meaning": "坟墓",
+          "scenes": [
+            {
+              "id": "list08-scene03",
+              "title": "Stories told with care / 谨慎讲述故事",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000363",
+          "word": "grave",
+          "meaning": "严重的；严肃的",
+          "scenes": [
+            {
+              "id": "list08-scene02",
+              "title": "Safety before ambition / 先安全后规模",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000364",
+          "word": "curse",
+          "meaning": "诅咒；祸害",
+          "scenes": [
+            {
+              "id": "list08-scene03",
+              "title": "Stories told with care / 谨慎讲述故事",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000365",
+          "word": "curse",
+          "meaning": "诅咒；咒骂",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000366",
+          "word": "scold",
+          "meaning": "责骂；训斥",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000367",
+          "word": "torture",
+          "meaning": "酷刑；折磨",
+          "scenes": [
+            {
+              "id": "list08-scene03",
+              "title": "Stories told with care / 谨慎讲述故事",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000368",
+          "word": "torture",
+          "meaning": "拷打；折磨",
+          "scenes": [
+            {
+              "id": "list08-scene03",
+              "title": "Stories told with care / 谨慎讲述故事",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000369",
+          "word": "gigantic",
+          "meaning": "巨大的；庞大的",
+          "scenes": [
+            {
+              "id": "list08-scene02",
+              "title": "Safety before ambition / 先安全后规模",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000370",
+          "word": "fruitful",
+          "meaning": "富有成果的；有成效的",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000371",
+          "word": "heap",
+          "meaning": "一堆；大量",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000372",
+          "word": "heap",
+          "meaning": "堆积；大量给予",
+          "scenes": [
+            {
+              "id": "list08-scene07",
+              "title": "An opening worth celebrating / 值得庆祝的开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000373",
+          "word": "blur",
+          "meaning": "模糊；模糊的影像",
+          "scenes": [
+            {
+              "id": "list08-scene05",
+              "title": "Messages and boundaries / 信息与界限",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000374",
+          "word": "blur",
+          "meaning": "使模糊；混淆",
+          "scenes": [
+            {
+              "id": "list08-scene05",
+              "title": "Messages and boundaries / 信息与界限",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000375",
+          "word": "dim",
+          "meaning": "昏暗的；微弱的",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000376",
+          "word": "dim",
+          "meaning": "变暗；使黯淡",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000377",
+          "word": "utter",
+          "meaning": "说；发出（声音）",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000378",
+          "word": "utter",
+          "meaning": "完全的；十足的",
+          "scenes": [
+            {
+              "id": "list08-scene04",
+              "title": "A difficult rehearsal / 困难的排练",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000379",
+          "word": "harsh",
+          "meaning": "严厉的；恶劣的",
+          "scenes": [
+            {
+              "id": "list08-scene05",
+              "title": "Messages and boundaries / 信息与界限",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000380",
+          "word": "harsh",
+          "meaning": "刺耳的；粗糙刺激的",
+          "scenes": [
+            {
+              "id": "list08-scene05",
+              "title": "Messages and boundaries / 信息与界限",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000381",
+          "word": "triumph",
+          "meaning": "胜利；巨大成功",
+          "scenes": [
+            {
+              "id": "list08-scene07",
+              "title": "An opening worth celebrating / 值得庆祝的开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000382",
+          "word": "triumph",
+          "meaning": "获胜；成功",
+          "scenes": [
+            {
+              "id": "list08-scene07",
+              "title": "An opening worth celebrating / 值得庆祝的开幕",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000383",
+          "word": "miserable",
+          "meaning": "痛苦的；悲惨的",
+          "scenes": [
+            {
+              "id": "list08-scene06",
+              "title": "Support after setbacks / 挫折后的支持",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000384",
+          "word": "miserable",
+          "meaning": "糟糕的；少得可怜的",
+          "scenes": [
+            {
+              "id": "list08-scene06",
+              "title": "Support after setbacks / 挫折后的支持",
+              "count": 2
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000385",
+          "word": "rack",
+          "meaning": "架子；搁架",
+          "scenes": [
+            {
+              "id": "list08-scene06",
+              "title": "Support after setbacks / 挫折后的支持",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 2,
+          "testedQuestions": 2,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000386",
+          "word": "rack",
+          "meaning": "使痛苦；折磨",
+          "scenes": [
+            {
+              "id": "list08-scene06",
+              "title": "Support after setbacks / 挫折后的支持",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
+        },
+        {
+          "wordId": "v000387",
+          "word": "tragedy",
+          "meaning": "悲剧；惨剧",
+          "scenes": [
+            {
+              "id": "list08-scene06",
+              "title": "Support after setbacks / 挫折后的支持",
+              "count": 1
+            }
+          ],
+          "dialogueLines": 1,
+          "mentionedQuestions": 1,
+          "testedQuestions": 1,
+          "reviewedEtymology": false
         }
       ]
     }
   ],
-  "totalWords": 303,
-  "etymologyPending": 300,
+  "totalWords": 387,
+  "etymologyPending": 384,
   "errors": [],
   "counting": "wordId-aware English-body matching with common inflections. Repeated homographs in a tagged line share lexical occurrence counts. TOEIC tested IDs are counted separately from related mentions."
 }

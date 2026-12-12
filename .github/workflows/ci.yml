@@ -32,5 +32,7 @@ jobs:
           python scripts/test_append.py
           python scripts/validate_data.py
           python scripts/validate_learning.py
+          python scripts/validate_memory.py
+          python scripts/validate_group18.py
       - name: Quality checks and build
         run: pnpm typecheck && pnpm lint && pnpm test && pnpm build

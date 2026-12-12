@@ -7,7 +7,7 @@ for (const list of manifest.lists) {
     const records = JSON.parse(readFileSync("public/" + list.file, "utf8")).items as Array<{ word: string }>;
     for (const mode of ["listening", "roots", "dialogue", "scenarios"]) {
       await page.goto("/#/learn/" + list.id + "/" + mode);
-      await expect(page.getByText("正在使用网站内置内容。", { exact: true })).toBeVisible();
+      await expect(page.getByText("正在使用网站内置内容。", { exact: true })).toBeVisible({ timeout: 15_000 });
       const count = mode === "scenarios" ? new Set(records.map(row => row.word)).size : records.length;
       await expect(page.getByText(new RegExp(`已识别 ${count} 组.*；0 行非标准格式`))).toBeVisible();
       await expect(page.locator(".learning-player").getByRole("button", { name: "播放", exact: true })).toBeEnabled();

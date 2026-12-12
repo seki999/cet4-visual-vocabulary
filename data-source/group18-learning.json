@@ -1,0 +1,1986 @@
+{
+  "entries": {
+    "v000304": {
+      "collocations": {
+        "en": "Mediterranean climate; Mediterranean coast",
+        "zh": "地中海气候；地中海沿岸"
+      },
+      "question": {
+        "en": "What climate does this region have?",
+        "zh": "这里是什么气候？"
+      },
+      "answer": {
+        "en": "It has a Mediterranean climate.",
+        "zh": "这里属于地中海气候。"
+      },
+      "rootNote": "地名相关词，学习时把 Mediterranean 作为完整拼写记忆，不强拆字母。作形容词修饰 climate、coast，作名词时常与 the 连用，指地中海。用一幅沿岸橄榄树与蓝色海面的画面，分别联系气候和海域。"
+    },
+    "v000305": {
+      "collocations": {
+        "en": "cross the Mediterranean; the Mediterranean Sea",
+        "zh": "横渡地中海；地中海"
+      },
+      "question": {
+        "en": "Which sea did they cross?",
+        "zh": "他们横渡了哪片海？"
+      },
+      "answer": {
+        "en": "They crossed the Mediterranean by ship.",
+        "zh": "他们乘船横渡了地中海。"
+      },
+      "rootNote": "地名相关词，学习时把 Mediterranean 作为完整拼写记忆，不强拆字母。作形容词修饰 climate、coast，作名词时常与 the 连用，指地中海。用一幅沿岸橄榄树与蓝色海面的画面，分别联系气候和海域。"
+    },
+    "v000306": {
+      "collocations": {
+        "en": "burn calories; calorie intake",
+        "zh": "消耗卡路里；卡路里摄入量"
+      },
+      "question": {
+        "en": "Why do you go jogging?",
+        "zh": "你为什么慢跑？"
+      },
+      "answer": {
+        "en": "Jogging helps me burn calories.",
+        "zh": "慢跑有助于我消耗卡路里。"
+      },
+      "rootNote": "先整词记住热量单位 calorie，数热量时常用复数 calories。caloric 是形容词，表示热量的。把慢跑后消耗热量与 burn calories 联系起来，也可对比 calorie intake 热量摄入，不把热量单位误当成食物名称。"
+    },
+    "v000307": {
+      "collocations": {
+        "en": "cheese and crackers; a packet of crackers",
+        "zh": "奶酪配薄脆饼干；一包薄脆饼干"
+      },
+      "question": {
+        "en": "What snacks did you prepare?",
+        "zh": "你们准备了什么小吃？"
+      },
+      "answer": {
+        "en": "We prepared cheese and crackers.",
+        "zh": "我们准备了奶酪和薄脆饼干。"
+      },
+      "rootNote": "可联系动词 crack 发出清脆声，后接 er 的词形。cracker 可以是咬下去脆响的薄饼干，也可以是拉开时响一声的圣诞拉炮；这是一种学习联想，不把两种画面混成同一物件。Christmas cracker 通常是餐桌上的纸质拉炮。"
+    },
+    "v000308": {
+      "collocations": {
+        "en": "Christmas crackers; pull a cracker",
+        "zh": "圣诞拉炮；拉开彩纸拉炮"
+      },
+      "question": {
+        "en": "What did the children pull?",
+        "zh": "孩子们拉开了什么？"
+      },
+      "answer": {
+        "en": "They pulled Christmas crackers at dinner.",
+        "zh": "他们在晚餐时拉开了圣诞拉炮。"
+      },
+      "rootNote": "可联系动词 crack 发出清脆声，后接 er 的词形。cracker 可以是咬下去脆响的薄饼干，也可以是拉开时响一声的圣诞拉炮；这是一种学习联想，不把两种画面混成同一物件。Christmas cracker 通常是餐桌上的纸质拉炮。"
+    },
+    "v000309": {
+      "collocations": {
+        "en": "fry an egg; fry in oil",
+        "zh": "煎鸡蛋；用油煎"
+      },
+      "question": {
+        "en": "How did you cook the egg?",
+        "zh": "你怎么做的鸡蛋？"
+      },
+      "answer": {
+        "en": "I fried it in a pan.",
+        "zh": "我用平底锅煎了它。"
+      },
+      "rootNote": "fry 不必强拆词根。动词表示煎炸，过去式 fried，把 y 改为 i 加 ed；现在分词 frying 保留 y。另一个名词义 fish fry 指鱼苗，外形与熟食完全不同。用平底锅与育苗池两个画面分开记忆。"
+    },
+    "v000310": {
+      "collocations": {
+        "en": "fish fry; a batch of fry",
+        "zh": "鱼苗；一批鱼苗"
+      },
+      "question": {
+        "en": "What did the farm release?",
+        "zh": "养殖场放了什么？"
+      },
+      "answer": {
+        "en": "It released thousands of fish fry.",
+        "zh": "它放了数千尾鱼苗。"
+      },
+      "rootNote": "fry 不必强拆词根。动词表示煎炸，过去式 fried，把 y 改为 i 加 ed；现在分词 frying 保留 y。另一个名词义 fish fry 指鱼苗，外形与熟食完全不同。用平底锅与育苗池两个画面分开记忆。"
+    },
+    "v000311": {
+      "collocations": {
+        "en": "sour taste; sour milk",
+        "zh": "酸味；酸牛奶"
+      },
+      "question": {
+        "en": "How does the lemon taste?",
+        "zh": "柠檬尝起来怎么样？"
+      },
+      "answer": {
+        "en": "It tastes very sour.",
+        "zh": "它很酸。"
+      },
+      "rootNote": "整词记住 sour，既可以描述柠檬的酸味，也可以作动词说关系变坏。sourness 是酸味或不快。由口中酸涩联想到关系不愉快是帮助记忆的联想；relations soured 强调双方关系逐渐恶化。"
+    },
+    "v000312": {
+      "collocations": {
+        "en": "relations sour; sour a relationship",
+        "zh": "关系恶化；使关系恶化"
+      },
+      "question": {
+        "en": "What happened after the dispute?",
+        "zh": "争执之后发生了什么？"
+      },
+      "answer": {
+        "en": "Relations between the companies soured.",
+        "zh": "两家公司之间的关系恶化了。"
+      },
+      "rootNote": "整词记住 sour，既可以描述柠檬的酸味，也可以作动词说关系变坏。sourness 是酸味或不快。由口中酸涩联想到关系不愉快是帮助记忆的联想；relations soured 强调双方关系逐渐恶化。"
+    },
+    "v000313": {
+      "collocations": {
+        "en": "bamboo forest; bamboo furniture",
+        "zh": "竹林；竹制家具"
+      },
+      "question": {
+        "en": "What grows below the mountain?",
+        "zh": "山脚下长着什么？"
+      },
+      "answer": {
+        "en": "A bamboo forest grows there.",
+        "zh": "那里长着一片竹林。"
+      },
+      "rootNote": "bamboo 是完整名词，指竹子，不强行拆成英语前后缀。常用 bamboo forest 竹林、bamboo furniture 竹制家具。记住末尾 oo 的长元音，把一节节竹竿的画面与拼写联系。"
+    },
+    "v000314": {
+      "collocations": {
+        "en": "bare feet; bare skin",
+        "zh": "赤脚；裸露的皮肤"
+      },
+      "question": {
+        "en": "What were the children wearing?",
+        "zh": "孩子们穿着什么？"
+      },
+      "answer": {
+        "en": "They ran with bare feet.",
+        "zh": "他们赤脚跑着。"
+      },
+      "rootNote": "bare 是完整词，表示没有覆盖，也可强调只剩最低限度。bare feet 是赤脚，bare minimum 是最低限度。barely 表示仅仅、几乎不，是相关派生形式；不要仅凭中文相近就把 barely 换成 bare。"
+    },
+    "v000315": {
+      "collocations": {
+        "en": "bare minimum; bare necessities",
+        "zh": "最低限度；必需品"
+      },
+      "question": {
+        "en": "How much safety equipment is required?",
+        "zh": "需要多少安全设备？"
+      },
+      "answer": {
+        "en": "We must provide the bare minimum.",
+        "zh": "我们必须提供最低限度的设备。"
+      },
+      "rootNote": "bare 是完整词，表示没有覆盖，也可强调只剩最低限度。bare feet 是赤脚，bare minimum 是最低限度。barely 表示仅仅、几乎不，是相关派生形式；不要仅凭中文相近就把 barely 换成 bare。"
+    },
+    "v000316": {
+      "collocations": {
+        "en": "flower bud; buds open",
+        "zh": "花蕾；花蕾绽放"
+      },
+      "question": {
+        "en": "What appeared on the branches?",
+        "zh": "树枝上长出了什么？"
+      },
+      "answer": {
+        "en": "New flower buds appeared in spring.",
+        "zh": "春天长出了新的花蕾。"
+      },
+      "rootNote": "bud 是短小整词，名词是芽或花蕾，动词是发芽。budding 中双写 d 再加 ing。把枝头鼓起的小芽与随后开始萌发的动作连起来，分别记住 flower bud 和 begin to bud。"
+    },
+    "v000317": {
+      "collocations": {
+        "en": "begin to bud; start budding",
+        "zh": "开始发芽；开始萌发"
+      },
+      "question": {
+        "en": "What happened as temperatures rose?",
+        "zh": "气温上升后发生了什么？"
+      },
+      "answer": {
+        "en": "The trees began to bud.",
+        "zh": "树木开始发芽。"
+      },
+      "rootNote": "bud 是短小整词，名词是芽或花蕾，动词是发芽。budding 中双写 d 再加 ing。把枝头鼓起的小芽与随后开始萌发的动作连起来，分别记住 flower bud 和 begin to bud。"
+    },
+    "v000318": {
+      "collocations": {
+        "en": "walking cane; walk with a cane",
+        "zh": "手杖；拄手杖走路"
+      },
+      "question": {
+        "en": "How does the elderly man walk?",
+        "zh": "那位老人怎么走路？"
+      },
+      "answer": {
+        "en": "He uses a walking cane.",
+        "zh": "他使用手杖。"
+      },
+      "rootNote": "整词记忆 cane。walking cane 是走路支撑用的手杖，sugar cane 是甘蔗，cane furniture 可指藤制家具。它们都能联系细长杆状的外形，但这种联想不是历史词源拆解。结合修饰词判断具体指什么。"
+    },
+    "v000319": {
+      "collocations": {
+        "en": "sugar cane; a cane field",
+        "zh": "甘蔗；甘蔗田"
+      },
+      "question": {
+        "en": "What crop grows in this region?",
+        "zh": "这个地区种什么作物？"
+      },
+      "answer": {
+        "en": "Farmers grow sugar cane here.",
+        "zh": "农民在这里种甘蔗。"
+      },
+      "rootNote": "整词记忆 cane。walking cane 是走路支撑用的手杖，sugar cane 是甘蔗，cane furniture 可指藤制家具。它们都能联系细长杆状的外形，但这种联想不是历史词源拆解。结合修饰词判断具体指什么。"
+    },
+    "v000320": {
+      "collocations": {
+        "en": "a bale of hay; hay harvest",
+        "zh": "一捆干草；干草收获"
+      },
+      "question": {
+        "en": "What did the farmer move?",
+        "zh": "农夫搬了什么？"
+      },
+      "answer": {
+        "en": "He moved a bale of hay.",
+        "zh": "他搬了一捆干草。"
+      },
+      "rootNote": "hay 指晒干、常作饲料的草，通常不可数，计量时用 a bale of hay。对比 straw 是谷物收割后留下的秆，二者不能处处互换。想象农夫把一捆干草搬进谷仓，记住 bale 和 hay 的组合。"
+    },
+    "v000321": {
+      "collocations": {
+        "en": "tie a knot; a secure knot",
+        "zh": "打结；牢固的结"
+      },
+      "question": {
+        "en": "How should I secure the rope?",
+        "zh": "我该怎样固定绳子？"
+      },
+      "answer": {
+        "en": "Tie a secure knot in it.",
+        "zh": "在绳子上打一个牢固的结。"
+      },
+      "rootNote": "knot 的词首 k 不发音，和 not 同音。名词是结，动词是打结，过去式 knotted 与现在分词 knotting 都双写 t。记住一段绳子打结成圈，再把 tie a knot 与 knot two ropes together 配成两个动作。"
+    },
+    "v000322": {
+      "collocations": {
+        "en": "knot two ropes together; knot a rope",
+        "zh": "把两根绳子系起来；把绳子打结"
+      },
+      "question": {
+        "en": "How did he join the ropes?",
+        "zh": "他怎样连接绳子？"
+      },
+      "answer": {
+        "en": "He knotted the two ropes together.",
+        "zh": "他把两根绳子打结连起来了。"
+      },
+      "rootNote": "knot 的词首 k 不发音，和 not 同音。名词是结，动词是打结，过去式 knotted 与现在分词 knotting 都双写 t。记住一段绳子打结成圈，再把 tie a knot 与 knot two ropes together 配成两个动作。"
+    },
+    "v000323": {
+      "collocations": {
+        "en": "white lilies; a bunch of lilies",
+        "zh": "白百合；一束百合花"
+      },
+      "question": {
+        "en": "What flowers are in the vase?",
+        "zh": "花瓶里是什么花？"
+      },
+      "answer": {
+        "en": "There are white lilies in it.",
+        "zh": "里面有白百合。"
+      },
+      "rootNote": "lily 指百合花，复数 lilies 把结尾 y 改为 ies。white lily 是白百合，water lily 是睡莲，不把相关名称当成相同植物。用花瓶中的白花记忆单数，再数几朵花练习复数。"
+    },
+    "v000324": {
+      "collocations": {
+        "en": "pine tree; pine forest",
+        "zh": "松树；松林"
+      },
+      "question": {
+        "en": "What covers the hillside?",
+        "zh": "山坡上长满了什么？"
+      },
+      "answer": {
+        "en": "The hillside is covered with pine trees.",
+        "zh": "山坡上长满了松树。"
+      },
+      "rootNote": "pine 的松树义和思念义分开整词记忆，不强行用一个词根解释。pine tree 是松树，pine for home 是思念家乡；pining 去掉词尾 e 再加 ing。可想象离乡的人望着一张故乡松林照片作为记忆联想。"
+    },
+    "v000325": {
+      "collocations": {
+        "en": "pine for home; pine for someone",
+        "zh": "思念家乡；渴望见到某人"
+      },
+      "question": {
+        "en": "How does he feel abroad?",
+        "zh": "他在国外感觉怎样？"
+      },
+      "answer": {
+        "en": "He pines for his hometown.",
+        "zh": "他思念家乡。"
+      },
+      "rootNote": "pine 的松树义和思念义分开整词记忆，不强行用一个词根解释。pine tree 是松树，pine for home 是思念家乡；pining 去掉词尾 e 再加 ing。可想象离乡的人望着一张故乡松林照片作为记忆联想。"
+    },
+    "v000326": {
+      "collocations": {
+        "en": "ripe fruit; ripe and ready to eat",
+        "zh": "成熟水果；熟透可以吃"
+      },
+      "question": {
+        "en": "Can we eat these peaches?",
+        "zh": "我们能吃这些桃子吗？"
+      },
+      "answer": {
+        "en": "Yes, they are ripe now.",
+        "zh": "能，它们现在熟了。"
+      },
+      "rootNote": "ripe 表示果实成熟可吃；相关动词 ripen 是使成熟或变熟，ripeness 是成熟状态。这里 en 可作为动词构成线索。用硬青桃与柔软香甜的熟桃对比，记住 ripe fruit 和 ripe and ready to eat。"
+    },
+    "v000327": {
+      "collocations": {
+        "en": "pleasant scent; a faint scent",
+        "zh": "怡人的香味；淡淡的香味"
+      },
+      "question": {
+        "en": "What filled the garden?",
+        "zh": "花园里弥漫着什么？"
+      },
+      "answer": {
+        "en": "A pleasant floral scent filled it.",
+        "zh": "里面弥漫着怡人的花香。"
+      },
+      "rootNote": "scent 作为名词是气味，作为动词是嗅到或察觉。scented 表示有香味的，scentless 表示无气味的。它与 sent 同音，但拼写和意思不同。把闻到花香与动物嗅到危险分别联系名词和动词用法。"
+    },
+    "v000328": {
+      "collocations": {
+        "en": "scent danger; scent prey",
+        "zh": "察觉危险；嗅到猎物"
+      },
+      "question": {
+        "en": "Why did the animals stop?",
+        "zh": "动物们为什么停下？"
+      },
+      "answer": {
+        "en": "They scented danger nearby.",
+        "zh": "它们察觉到附近有危险。"
+      },
+      "rootNote": "scent 作为名词是气味，作为动词是嗅到或察觉。scented 表示有香味的，scentless 表示无气味的。它与 sent 同音，但拼写和意思不同。把闻到花香与动物嗅到危险分别联系名词和动词用法。"
+    },
+    "v000329": {
+      "collocations": {
+        "en": "sow seeds; sow wheat",
+        "zh": "播种；播种小麦"
+      },
+      "question": {
+        "en": "What do farmers do in spring?",
+        "zh": "农民春天做什么？"
+      },
+      "answer": {
+        "en": "They sow wheat seeds.",
+        "zh": "他们播种小麦种子。"
+      },
+      "rootNote": "sow 必须按词性分发音记忆。动词播种读美式 /soʊ/，过去式 sowed，过去分词可用 sown 或 sowed；散布怀疑用 sow doubt。名词母猪读 /saʊ/，复数 sows。不要因拼写相同就把两种读音合并。"
+    },
+    "v000330": {
+      "collocations": {
+        "en": "sow doubt; sow distrust",
+        "zh": "散布怀疑；播下不信任的种子"
+      },
+      "question": {
+        "en": "What did the rumor cause?",
+        "zh": "谣言造成了什么？"
+      },
+      "answer": {
+        "en": "It sowed doubt within the team.",
+        "zh": "它在团队里引发了怀疑。"
+      },
+      "rootNote": "sow 必须按词性分发音记忆。动词播种读美式 /soʊ/，过去式 sowed，过去分词可用 sown 或 sowed；散布怀疑用 sow doubt。名词母猪读 /saʊ/，复数 sows。不要因拼写相同就把两种读音合并。"
+    },
+    "v000331": {
+      "collocations": {
+        "en": "breeding sow; a sow with piglets",
+        "zh": "繁殖母猪；一头带仔母猪"
+      },
+      "question": {
+        "en": "What animals does the farm keep?",
+        "zh": "农场养什么动物？"
+      },
+      "answer": {
+        "en": "It keeps several breeding sows.",
+        "zh": "它养了几头繁殖母猪。"
+      },
+      "rootNote": "sow 必须按词性分发音记忆。动词播种读美式 /soʊ/，过去式 sowed，过去分词可用 sown 或 sowed；散布怀疑用 sow doubt。名词母猪读 /saʊ/，复数 sows。不要因拼写相同就把两种读音合并。"
+    },
+    "v000332": {
+      "collocations": {
+        "en": "plant stem; a flower stem",
+        "zh": "植物茎；花茎"
+      },
+      "question": {
+        "en": "How does water reach the leaves?",
+        "zh": "水怎样到达叶片？"
+      },
+      "answer": {
+        "en": "It moves through the plant stem.",
+        "zh": "它通过植物的茎运输。"
+      },
+      "rootNote": "stem 的名词义是植物的茎，动词义可表示遏制。动词过去式 stemmed、现在分词 stemming 双写 m。另有 stem from 表示源于，与 stem the spread 遏制传播不同，要连同后面的结构一起判断含义。"
+    },
+    "v000333": {
+      "collocations": {
+        "en": "stem the spread; stem the flow",
+        "zh": "遏制传播；止住流动"
+      },
+      "question": {
+        "en": "What did the measures achieve?",
+        "zh": "这些措施起了什么作用？"
+      },
+      "answer": {
+        "en": "They helped stem the disease's spread.",
+        "zh": "它们有助于遏制疾病传播。"
+      },
+      "rootNote": "stem 的名词义是植物的茎，动词义可表示遏制。动词过去式 stemmed、现在分词 stemming 双写 m。另有 stem from 表示源于，与 stem the spread 遏制传播不同，要连同后面的结构一起判断含义。"
+    },
+    "v000334": {
+      "collocations": {
+        "en": "straw bale; a straw roof",
+        "zh": "稻草捆；麦草屋顶"
+      },
+      "question": {
+        "en": "What was stacked in the barn?",
+        "zh": "谷仓里堆着什么？"
+      },
+      "answer": {
+        "en": "Several straw bales were stacked there.",
+        "zh": "那里堆着几捆稻草。"
+      },
+      "rootNote": "straw 是整词，指麦秆稻草时通常不可数；指饮料吸管时可数。a straw bale 是一捆稻草，a paper straw 是一根纸吸管。想象空心细杆分别出现在谷仓与饮料杯里，作为区分两个义项的学习联想。"
+    },
+    "v000335": {
+      "collocations": {
+        "en": "drinking straw; paper straw",
+        "zh": "饮料吸管；纸吸管"
+      },
+      "question": {
+        "en": "What does the shop provide?",
+        "zh": "这家店提供什么？"
+      },
+      "answer": {
+        "en": "It provides paper drinking straws.",
+        "zh": "它提供纸质饮料吸管。"
+      },
+      "rootNote": "straw 是整词，指麦秆稻草时通常不可数；指饮料吸管时可数。a straw bale 是一捆稻草，a paper straw 是一根纸吸管。想象空心细杆分别出现在谷仓与饮料杯里，作为区分两个义项的学习联想。"
+    },
+    "v000336": {
+      "collocations": {
+        "en": "timber industry; timber supply",
+        "zh": "木材工业；木材供应"
+      },
+      "question": {
+        "en": "What supports the local economy?",
+        "zh": "什么支撑着当地经济？"
+      },
+      "answer": {
+        "en": "It depends on the timber industry.",
+        "zh": "它依赖木材工业。"
+      },
+      "rootNote": "timber 指用于建筑等用途的木材，通常不可数，不强拆前后缀。timber industry 是木材工业，timber supply 是木材供应。用锯木厂的原木和加工木板建立画面，与泛指树木的 tree 区分。"
+    },
+    "v000337": {
+      "collocations": {
+        "en": "pull weeds; garden weeds",
+        "zh": "拔草；花园杂草"
+      },
+      "question": {
+        "en": "What did you remove on Saturday?",
+        "zh": "你星期六清除了什么？"
+      },
+      "answer": {
+        "en": "I pulled weeds from the garden.",
+        "zh": "我拔掉了花园里的杂草。"
+      },
+      "rootNote": "weed 名词是杂草，动词是除草。weed out 可以引申为剔除不需要的人或东西。weeding 是除草动作。把拔去影响花苗生长的草，与筛掉差方案并列成两个画面，记住具体义与引申义。"
+    },
+    "v000338": {
+      "collocations": {
+        "en": "weed out weak options; weed the garden",
+        "zh": "淘汰薄弱方案；清除杂草"
+      },
+      "question": {
+        "en": "Which options should we remove?",
+        "zh": "我们该剔除哪些方案？"
+      },
+      "answer": {
+        "en": "We should weed out the weak ones.",
+        "zh": "我们应该淘汰薄弱的那些。"
+      },
+      "rootNote": "weed 名词是杂草，动词是除草。weed out 可以引申为剔除不需要的人或东西。weeding 是除草动作。把拔去影响花苗生长的草，与筛掉差方案并列成两个画面，记住具体义与引申义。"
+    },
+    "v000339": {
+      "collocations": {
+        "en": "a herd of cattle; a herd of elephants",
+        "zh": "一群牛；一群大象"
+      },
+      "question": {
+        "en": "What is grazing in the field?",
+        "zh": "田野里什么在吃草？"
+      },
+      "answer": {
+        "en": "A herd of cattle is grazing there.",
+        "zh": "一群牛在那里吃草。"
+      },
+      "rootNote": "herd 名词是畜群，动词是驱赶成群动物；herder 加 er 指放牧或驱赶动物的人。a herd of cattle 是一群牛，herd cattle 是赶牛。用围栏外的一群牛和牧人带它们进门的动作区分词性。"
+    },
+    "v000340": {
+      "collocations": {
+        "en": "herd cattle; herd animals into an enclosure",
+        "zh": "赶牛；把动物赶进围栏"
+      },
+      "question": {
+        "en": "How did the cattle get inside?",
+        "zh": "牛怎么进去的？"
+      },
+      "answer": {
+        "en": "The worker herded them through the gate.",
+        "zh": "工人把它们赶进了门。"
+      },
+      "rootNote": "herd 名词是畜群，动词是驱赶成群动物；herder 加 er 指放牧或驱赶动物的人。a herd of cattle 是一群牛，herd cattle 是赶牛。用围栏外的一群牛和牧人带它们进门的动作区分词性。"
+    },
+    "v000341": {
+      "collocations": {
+        "en": "fluctuate widely; fluctuate between two values",
+        "zh": "大幅波动；在两个数值间波动"
+      },
+      "question": {
+        "en": "Have energy prices stayed steady?",
+        "zh": "能源价格一直稳定吗？"
+      },
+      "answer": {
+        "en": "No, they have fluctuated widely.",
+        "zh": "没有，它们大幅波动。"
+      },
+      "rootNote": "把 fluctuate 作为完整动词学习，不凭拼写虚构拆分。相关名词 fluctuation 是波动。常与 widely 大幅地、between 在两值之间搭配。用上下起伏的价格曲线记住它，与只朝一个方向变化的 rise 或 fall 区别。"
+    },
+    "v000342": {
+      "collocations": {
+        "en": "economic recession; enter a recession",
+        "zh": "经济衰退；进入衰退"
+      },
+      "question": {
+        "en": "Why did unemployment rise?",
+        "zh": "失业率为什么上升？"
+      },
+      "answer": {
+        "en": "The economy entered a recession.",
+        "zh": "经济进入了衰退。"
+      },
+      "rootNote": "recession 表示经济衰退时常见 economic recession、enter a recession。把这个较长名词整词记忆，并联系经济活动减弱、招聘减少的语境。词尾 ion 提示常见名词形式，但不能据此随意拆出一个现代英语词根。"
+    },
+    "v000343": {
+      "collocations": {
+        "en": "junk mail; a pile of junk",
+        "zh": "垃圾邮件；一堆废品"
+      },
+      "question": {
+        "en": "What fills your inbox every day?",
+        "zh": "什么每天塞满你的收件箱？"
+      },
+      "answer": {
+        "en": "I receive lots of junk mail.",
+        "zh": "我收到很多垃圾邮件。"
+      },
+      "rootNote": "junk 通常指废旧杂物，也常放在另一个名词前作修饰语。junk mail 是垃圾邮件，junk food 是低营养的垃圾食品。把杂物箱、垃圾邮箱和快餐托盘分开联想，避免把 mail 理解为实体垃圾。"
+    },
+    "v000344": {
+      "collocations": {
+        "en": "junk food; junk bonds",
+        "zh": "垃圾食品；垃圾债券"
+      },
+      "question": {
+        "en": "What food should we limit?",
+        "zh": "我们应该少吃什么？"
+      },
+      "answer": {
+        "en": "We should eat less junk food.",
+        "zh": "我们应该少吃垃圾食品。"
+      },
+      "rootNote": "junk 通常指废旧杂物，也常放在另一个名词前作修饰语。junk mail 是垃圾邮件，junk food 是低营养的垃圾食品。把杂物箱、垃圾邮箱和快餐托盘分开联想，避免把 mail 理解为实体垃圾。"
+    },
+    "v000345": {
+      "collocations": {
+        "en": "brass fitting; brass handle",
+        "zh": "黄铜配件；黄铜把手"
+      },
+      "question": {
+        "en": "What joins these pipe sections?",
+        "zh": "什么连接这几段管道？"
+      },
+      "answer": {
+        "en": "A brass fitting joins them.",
+        "zh": "一个黄铜配件连接着它们。"
+      },
+      "rootNote": "brass 是黄铜，也可集合地指铜管乐器。brass fitting 是黄铜配件，brass section 是乐队的铜管组。用金黄色金属管件与同样光亮的小号建立联想，但材料名称和演奏分组要依上下文区分。"
+    },
+    "v000346": {
+      "collocations": {
+        "en": "brass section; brass band",
+        "zh": "铜管乐器组；铜管乐队"
+      },
+      "question": {
+        "en": "Which musicians sound especially powerful?",
+        "zh": "哪些乐手演奏得格外有力？"
+      },
+      "answer": {
+        "en": "The brass section sounds powerful.",
+        "zh": "铜管乐器组演奏得很有力。"
+      },
+      "rootNote": "brass 是黄铜，也可集合地指铜管乐器。brass fitting 是黄铜配件，brass section 是乐队的铜管组。用金黄色金属管件与同样光亮的小号建立联想，但材料名称和演奏分组要依上下文区分。"
+    },
+    "v000347": {
+      "collocations": {
+        "en": "play the drums; a drum kit",
+        "zh": "打鼓；一套架子鼓"
+      },
+      "question": {
+        "en": "What instrument does he play?",
+        "zh": "他演奏什么乐器？"
+      },
+      "answer": {
+        "en": "He plays the drums.",
+        "zh": "他打鼓。"
+      },
+      "rootNote": "drum 名词可指鼓或圆桶。drummer 加 er 且双写 m，表示鼓手；drumming 是敲鼓或敲打。drum something into someone 是反复灌输，联想一遍遍敲击来记忆，不把抽象的灌输真的画成用鼓敲人。"
+    },
+    "v000348": {
+      "collocations": {
+        "en": "oil drum; a metal drum",
+        "zh": "油桶；一个金属圆桶"
+      },
+      "question": {
+        "en": "What is stored in the warehouse?",
+        "zh": "仓库里存放着什么？"
+      },
+      "answer": {
+        "en": "Several empty oil drums are stored there.",
+        "zh": "那里存放着几个空油桶。"
+      },
+      "rootNote": "drum 名词可指鼓或圆桶。drummer 加 er 且双写 m，表示鼓手；drumming 是敲鼓或敲打。drum something into someone 是反复灌输，联想一遍遍敲击来记忆，不把抽象的灌输真的画成用鼓敲人。"
+    },
+    "v000349": {
+      "collocations": {
+        "en": "drum rules into someone; drum home the importance",
+        "zh": "反复灌输规则；强调重要性"
+      },
+      "question": {
+        "en": "How did the coach stress safety?",
+        "zh": "教练怎样强调安全？"
+      },
+      "answer": {
+        "en": "She drummed the rules into us.",
+        "zh": "她向我们反复灌输了这些规则。"
+      },
+      "rootNote": "drum 名词可指鼓或圆桶。drummer 加 er 且双写 m，表示鼓手；drumming 是敲鼓或敲打。drum something into someone 是反复灌输，联想一遍遍敲击来记忆，不把抽象的灌输真的画成用鼓敲人。"
+    },
+    "v000350": {
+      "collocations": {
+        "en": "opera house; an opera performance",
+        "zh": "歌剧院；一场歌剧演出"
+      },
+      "question": {
+        "en": "What did you watch last night?",
+        "zh": "你们昨晚看了什么？"
+      },
+      "answer": {
+        "en": "We watched an opera.",
+        "zh": "我们看了一场歌剧。"
+      },
+      "rootNote": "opera 指歌剧，是完整词，不拆成现代英语小词。operatic 是相关形容词，表示歌剧的。opera house 是歌剧院，an opera 是一部或一场歌剧；用舞台上以歌唱推动剧情的表演与普通 spoken play 区别。"
+    },
+    "v000351": {
+      "collocations": {
+        "en": "symphony orchestra; conduct an orchestra",
+        "zh": "交响乐团；指挥管弦乐队"
+      },
+      "question": {
+        "en": "Who will perform this weekend?",
+        "zh": "这个周末谁演出？"
+      },
+      "answer": {
+        "en": "The symphony orchestra will perform.",
+        "zh": "交响乐团将演出。"
+      },
+      "rootNote": "orchestra 表示管弦乐队，相关形容词 orchestral 是管弦乐的。symphony orchestra 是交响乐团，conductor 是指挥，musician 是乐手。用一个指挥带着弦乐、木管、铜管与打击乐共同演奏的画面整词记忆。"
+    },
+    "v000352": {
+      "collocations": {
+        "en": "play the trumpet; a trumpet player",
+        "zh": "吹小号；小号演奏者"
+      },
+      "question": {
+        "en": "What does he play in the band?",
+        "zh": "他在乐队里演奏什么？"
+      },
+      "answer": {
+        "en": "He plays the trumpet.",
+        "zh": "他吹小号。"
+      },
+      "rootNote": "trumpet 是小号，trumpeter 是小号演奏者。play the trumpet 在乐器前常用 the。想象乐手按下活塞并吹响金属小号，避免与喇叭形状相似但用途不同的扩音器混淆；拼写整体记忆即可。"
+    },
+    "v000353": {
+      "collocations": {
+        "en": "preach a sermon; preach to a congregation",
+        "zh": "讲道；向会众布道"
+      },
+      "question": {
+        "en": "What did the priest do?",
+        "zh": "牧师做了什么？"
+      },
+      "answer": {
+        "en": "He preached a sermon.",
+        "zh": "他讲了一次道。"
+      },
+      "rootNote": "preach 作动词既可表示布道，也可表示宣扬或说教。preacher 加 er 表示布道者。preach a sermon 是讲道，practise what you preach 是言行一致。根据教堂和日常劝说两种画面记义，不强行拆词根。"
+    },
+    "v000354": {
+      "collocations": {
+        "en": "preach thrift; practise what you preach",
+        "zh": "宣扬节俭；言行一致"
+      },
+      "question": {
+        "en": "What does he keep recommending?",
+        "zh": "他总在推荐什么？"
+      },
+      "answer": {
+        "en": "He keeps preaching about thrift.",
+        "zh": "他总在宣扬节俭。"
+      },
+      "rootNote": "preach 作动词既可表示布道，也可表示宣扬或说教。preacher 加 er 表示布道者。preach a sermon 是讲道，practise what you preach 是言行一致。根据教堂和日常劝说两种画面记义，不强行拆词根。"
+    },
+    "v000355": {
+      "collocations": {
+        "en": "prose style; write in prose",
+        "zh": "散文风格；用散文写"
+      },
+      "question": {
+        "en": "What is her writing like?",
+        "zh": "她的文风怎么样？"
+      },
+      "answer": {
+        "en": "Her prose is clear and concise.",
+        "zh": "她的散文清楚简洁。"
+      },
+      "rootNote": "prose 指散文或非韵文的文字，常见 write in prose、prose style。与 poetry 诗歌形成对照。不要把它和发音相近的其他词混淆。想象一页连贯叙述的段落来记忆，不把所有 prose 都限制成抒情短文。"
+    },
+    "v000356": {
+      "collocations": {
+        "en": "hold a stake in; a minority stake",
+        "zh": "持有股份；少数股份"
+      },
+      "question": {
+        "en": "What did the company acquire?",
+        "zh": "公司收购了什么？"
+      },
+      "answer": {
+        "en": "It acquired a minority stake.",
+        "zh": "它收购了少数股份。"
+      },
+      "rootNote": "stake 名词可指木桩，也可指股份或利益；动词是押上某种重要东西。a stake in a company 是公司股份，wooden stake 是木桩，stake everything on 是孤注一掷。这些义项整组分开记，不编造统一的词根解释。"
+    },
+    "v000357": {
+      "collocations": {
+        "en": "wooden stake; drive a stake into soil",
+        "zh": "木桩；把桩打进土里"
+      },
+      "question": {
+        "en": "What supports the young tree?",
+        "zh": "什么支撑着树苗？"
+      },
+      "answer": {
+        "en": "A wooden stake supports it.",
+        "zh": "一根木桩支撑着它。"
+      },
+      "rootNote": "stake 名词可指木桩，也可指股份或利益；动词是押上某种重要东西。a stake in a company 是公司股份，wooden stake 是木桩，stake everything on 是孤注一掷。这些义项整组分开记，不编造统一的词根解释。"
+    },
+    "v000358": {
+      "collocations": {
+        "en": "stake everything on; stake one's reputation",
+        "zh": "把一切押在……上；冒声誉受损的风险"
+      },
+      "question": {
+        "en": "How much did he risk?",
+        "zh": "他冒了多大风险？"
+      },
+      "answer": {
+        "en": "He staked everything on this product.",
+        "zh": "他把一切押在这个产品上。"
+      },
+      "rootNote": "stake 名词可指木桩，也可指股份或利益；动词是押上某种重要东西。a stake in a company 是公司股份，wooden stake 是木桩，stake everything on 是孤注一掷。这些义项整组分开记，不编造统一的词根解释。"
+    },
+    "v000359": {
+      "collocations": {
+        "en": "exert pressure; exert influence",
+        "zh": "施加压力；发挥影响"
+      },
+      "question": {
+        "en": "What did the investors do?",
+        "zh": "投资者做了什么？"
+      },
+      "answer": {
+        "en": "They exerted pressure on management.",
+        "zh": "他们向管理层施加了压力。"
+      },
+      "rootNote": "exert 常接 effort、pressure、influence，表示施加或运用。相关名词 exertion 是用力、努力。exert oneself 是尽力或费力。把施压、使力的动词和具体宾语一起记忆，不把它当成表达退出的 exit。"
+    },
+    "v000360": {
+      "collocations": {
+        "en": "radar system; radar screen",
+        "zh": "雷达系统；雷达屏幕"
+      },
+      "question": {
+        "en": "What did the airport upgrade?",
+        "zh": "机场升级了什么？"
+      },
+      "answer": {
+        "en": "It upgraded its radar system.",
+        "zh": "它升级了雷达系统。"
+      },
+      "rootNote": "radar 是由 radio detection and ranging 的首字母形成的词，表示雷达。常见 radar system、radar screen。记住发出无线电信号、接收反射信号来探测位置的核心概念，而不是把它拆成前缀后缀。"
+    },
+    "v000361": {
+      "collocations": {
+        "en": "social stigma; remove the stigma",
+        "zh": "社会污名；消除污名"
+      },
+      "question": {
+        "en": "Why might people avoid seeking help?",
+        "zh": "人们为什么可能不愿求助？"
+      },
+      "answer": {
+        "en": "They may fear social stigma.",
+        "zh": "他们可能害怕社会污名。"
+      },
+      "rootNote": "stigma 在这里表示社会污名，social stigma 是相关搭配。stigmatize 表示给某人贴上负面标签，stigmatization 是污名化。这些是词形关联，不等于可靠历史词源拆解。用不公正标签阻碍求助的情境理解。"
+    },
+    "v000362": {
+      "collocations": {
+        "en": "unmarked grave; a family grave",
+        "zh": "无名墓；家族墓地"
+      },
+      "question": {
+        "en": "What did the archaeologists discover?",
+        "zh": "考古人员发现了什么？"
+      },
+      "answer": {
+        "en": "They discovered an unmarked grave.",
+        "zh": "他们发现了一座无名墓。"
+      },
+      "rootNote": "grave 名词坟墓与形容词严重的分开记忆，不把相同拼写当成同一构词来源。unmarked grave 是无名墓，grave danger 是严重危险。gravely 可表示严肃地或严重地；形容词义强调事情重大而非普通担心。"
+    },
+    "v000363": {
+      "collocations": {
+        "en": "grave danger; a matter of grave concern",
+        "zh": "严重危险；令人严重关切的问题"
+      },
+      "question": {
+        "en": "Could this error harm the system?",
+        "zh": "这个错误可能损害系统吗？"
+      },
+      "answer": {
+        "en": "Yes, it poses a grave danger.",
+        "zh": "是的，它构成严重危险。"
+      },
+      "rootNote": "grave 名词坟墓与形容词严重的分开记忆，不把相同拼写当成同一构词来源。unmarked grave 是无名墓，grave danger 是严重危险。gravely 可表示严肃地或严重地；形容词义强调事情重大而非普通担心。"
+    },
+    "v000364": {
+      "collocations": {
+        "en": "an ancient curse; lift a curse",
+        "zh": "古老的诅咒；解除诅咒"
+      },
+      "question": {
+        "en": "What threatened the kingdom in the story?",
+        "zh": "故事中的王国面临什么？"
+      },
+      "answer": {
+        "en": "It was under an ancient curse.",
+        "zh": "它受到古老诅咒。"
+      },
+      "rootNote": "curse 名词是诅咒，动词可指诅咒或咒骂。cursed 是常见过去式和过去分词，也可作形容词。an ancient curse 是古老诅咒，curse at someone 是冲某人咒骂。用传说与交通争执两种语境分开整词记忆。"
+    },
+    "v000365": {
+      "collocations": {
+        "en": "curse at someone; curse under one's breath",
+        "zh": "咒骂某人；低声咒骂"
+      },
+      "question": {
+        "en": "How did the angry driver react?",
+        "zh": "愤怒的司机有什么反应？"
+      },
+      "answer": {
+        "en": "He cursed at the other driver.",
+        "zh": "他咒骂了另一位司机。"
+      },
+      "rootNote": "curse 名词是诅咒，动词可指诅咒或咒骂。cursed 是常见过去式和过去分词，也可作形容词。an ancient curse 是古老诅咒，curse at someone 是冲某人咒骂。用传说与交通争执两种语境分开整词记忆。"
+    },
+    "v000366": {
+      "collocations": {
+        "en": "scold someone for lateness; scold severely",
+        "zh": "因迟到训斥；严厉训斥"
+      },
+      "question": {
+        "en": "Why did the teacher complain?",
+        "zh": "老师为什么抱怨？"
+      },
+      "answer": {
+        "en": "She scolded him for being late.",
+        "zh": "她因为他迟到训斥了他。"
+      },
+      "rootNote": "scold 表示责骂训斥，scolding 可作名词表示一顿责骂。scold someone for something 中 for 引出被责备的事。记住老师因迟到训斥学生的完整情境，而不是只背一个孤立中文词。"
+    },
+    "v000367": {
+      "collocations": {
+        "en": "prohibit torture; be subjected to torture",
+        "zh": "禁止酷刑；遭受酷刑"
+      },
+      "question": {
+        "en": "What does international law prohibit?",
+        "zh": "国际法禁止什么？"
+      },
+      "answer": {
+        "en": "It prohibits torture.",
+        "zh": "它禁止酷刑。"
+      },
+      "rootNote": "torture 既是折磨或酷刑的名词，也可以作动词。tortured 是过去式和过去分词，torturous 表示令人折磨的。be tortured by insomnia 可表达被失眠折磨，是引申用法；讲解与配图无需展示暴力细节。"
+    },
+    "v000368": {
+      "collocations": {
+        "en": "be tortured by insomnia; be tortured by doubt",
+        "zh": "被失眠折磨；被疑虑折磨"
+      },
+      "question": {
+        "en": "Why couldn't he rest?",
+        "zh": "他为什么无法休息？"
+      },
+      "answer": {
+        "en": "He was tortured by insomnia.",
+        "zh": "他被失眠折磨。"
+      },
+      "rootNote": "torture 既是折磨或酷刑的名词，也可以作动词。tortured 是过去式和过去分词，torturous 表示令人折磨的。be tortured by insomnia 可表达被失眠折磨，是引申用法；讲解与配图无需展示暴力细节。"
+    },
+    "v000369": {
+      "collocations": {
+        "en": "a gigantic structure; a gigantic task",
+        "zh": "巨大的结构；一项庞大的任务"
+      },
+      "question": {
+        "en": "What can you see in the distance?",
+        "zh": "你在远处能看见什么？"
+      },
+      "answer": {
+        "en": "I can see a gigantic structure.",
+        "zh": "我能看见一座巨大的建筑。"
+      },
+      "rootNote": "gigantic 是巨大的，相关名词 giant 是巨人或巨型事物。两者词形有关，但不要机械地把整个单词当作现代英语可随意拼接的后缀练习。用远处一座压过周围楼房的庞大建筑记住程度，比 big 强得多。"
+    },
+    "v000370": {
+      "collocations": {
+        "en": "fruitful discussion; fruitful cooperation",
+        "zh": "有成效的讨论；富有成果的合作"
+      },
+      "question": {
+        "en": "Was the meeting useful?",
+        "zh": "会议有用吗？"
+      },
+      "answer": {
+        "en": "Yes, we had a fruitful discussion.",
+        "zh": "有，我们进行了富有成果的讨论。"
+      },
+      "rootNote": "fruit 加形容词后缀 ful 可理解为充满果实的，引申为富有成果的。反义派生词 fruitless 中 less 表示没有。fruitful discussion 是有成效的讨论。想象一次讨论结出可执行方案，是人为的记忆联想。"
+    },
+    "v000371": {
+      "collocations": {
+        "en": "a heap of documents; a heap of clothes",
+        "zh": "一堆文件；一堆衣服"
+      },
+      "question": {
+        "en": "What was on the desk?",
+        "zh": "桌子上有什么？"
+      },
+      "answer": {
+        "en": "A heap of documents was there.",
+        "zh": "那里有一堆文件。"
+      },
+      "rootNote": "heap 是一堆东西，也能作动词表示堆积或大量给予。a heap of documents 是一堆文件，heap praise on 是大加赞赏。用文件越堆越高与赞扬一波接一波作联想，不把 praise 理解为可触摸的物体。"
+    },
+    "v000372": {
+      "collocations": {
+        "en": "heap praise on; heap criticism on",
+        "zh": "大加赞赏；对某人大加批评"
+      },
+      "question": {
+        "en": "How did the media respond?",
+        "zh": "媒体有什么反应？"
+      },
+      "answer": {
+        "en": "They heaped praise on the athlete.",
+        "zh": "他们对运动员大加赞赏。"
+      },
+      "rootNote": "heap 是一堆东西，也能作动词表示堆积或大量给予。a heap of documents 是一堆文件，heap praise on 是大加赞赏。用文件越堆越高与赞扬一波接一波作联想，不把 praise 理解为可触摸的物体。"
+    },
+    "v000373": {
+      "collocations": {
+        "en": "a blur in a photo; a blur of colour",
+        "zh": "模糊的影像；一片色彩模糊的东西"
+      },
+      "question": {
+        "en": "How did the car look?",
+        "zh": "汽车看起来怎样？"
+      },
+      "answer": {
+        "en": "It appeared as a blur.",
+        "zh": "它呈现为模糊的影像。"
+      },
+      "rootNote": "blur 名词是模糊影像，动词是使模糊。blurred、blurring 中双写 r；blurry 是模糊的。blur the distinction 表示模糊区别。把相机里移动汽车拖成一片，与工作生活界限不清分别联系具体义和抽象义。"
+    },
+    "v000374": {
+      "collocations": {
+        "en": "blur the boundary; blur the distinction",
+        "zh": "模糊界限；模糊区别"
+      },
+      "question": {
+        "en": "What has this technology changed?",
+        "zh": "这项技术改变了什么？"
+      },
+      "answer": {
+        "en": "It has blurred work and personal life.",
+        "zh": "它模糊了工作与私人生活。"
+      },
+      "rootNote": "blur 名词是模糊影像，动词是使模糊。blurred、blurring 中双写 r；blurry 是模糊的。blur the distinction 表示模糊区别。把相机里移动汽车拖成一片，与工作生活界限不清分别联系具体义和抽象义。"
+    },
+    "v000375": {
+      "collocations": {
+        "en": "dim light; a dim room",
+        "zh": "昏暗的光线；昏暗的房间"
+      },
+      "question": {
+        "en": "Was the room brightly lit?",
+        "zh": "房间很亮吗？"
+      },
+      "answer": {
+        "en": "No, there was only dim light.",
+        "zh": "不，只有昏暗的光线。"
+      },
+      "rootNote": "dim 可以是昏暗的形容词，也可作调暗的动词。dimmed 和 dimming 双写 m，dimmer 可指调光器。dim light 是昏暗光线，dim the lights 是调暗灯光。比较调光动作前后，记住状态和变化。"
+    },
+    "v000376": {
+      "collocations": {
+        "en": "dim the lights; dim the screen",
+        "zh": "调暗灯光；调暗屏幕"
+      },
+      "question": {
+        "en": "What did the staff do first?",
+        "zh": "工作人员先做了什么？"
+      },
+      "answer": {
+        "en": "They dimmed the lights.",
+        "zh": "他们调暗了灯光。"
+      },
+      "rootNote": "dim 可以是昏暗的形容词，也可作调暗的动词。dimmed 和 dimming 双写 m，dimmer 可指调光器。dim light 是昏暗光线，dim the lights 是调暗灯光。比较调光动作前后，记住状态和变化。"
+    },
+    "v000377": {
+      "collocations": {
+        "en": "utter a word; utter a sound",
+        "zh": "说一个字；发出声音"
+      },
+      "question": {
+        "en": "Was he able to speak?",
+        "zh": "他能说话吗？"
+      },
+      "answer": {
+        "en": "He couldn't utter a word.",
+        "zh": "他一个字也说不出来。"
+      },
+      "rootNote": "utter 作动词是说出或发出，utter a word 是说一个字；作形容词是完全的、十足的，utter failure 是彻底失败。utterly 是完全地。两种用法用句法位置区分，不强行从相同拼写推断同一个现代构词过程。"
+    },
+    "v000378": {
+      "collocations": {
+        "en": "utter failure; utter confusion",
+        "zh": "彻底失败；完全混乱"
+      },
+      "question": {
+        "en": "How did the plan end?",
+        "zh": "计划结果如何？"
+      },
+      "answer": {
+        "en": "It ended in utter failure.",
+        "zh": "它以彻底失败告终。"
+      },
+      "rootNote": "utter 作动词是说出或发出，utter a word 是说一个字；作形容词是完全的、十足的，utter failure 是彻底失败。utterly 是完全地。两种用法用句法位置区分，不强行从相同拼写推断同一个现代构词过程。"
+    },
+    "v000379": {
+      "collocations": {
+        "en": "harsh criticism; harsh weather conditions",
+        "zh": "严厉批评；恶劣的天气条件"
+      },
+      "question": {
+        "en": "How was the report received?",
+        "zh": "这份报告反响如何？"
+      },
+      "answer": {
+        "en": "It received harsh criticism.",
+        "zh": "它受到了严厉批评。"
+      },
+      "rootNote": "harsh 可形容批评严厉、环境恶劣，也可形容光线刺眼或声音刺耳。harshly 是严厉地，harshness 是严厉或刺耳程度。把 harsh criticism 与 harsh light 分成语言和感官两个画面，记住并非所有 harsh 都译作严厉。"
+    },
+    "v000380": {
+      "collocations": {
+        "en": "harsh light; harsh noise",
+        "zh": "刺眼的光；刺耳的噪音"
+      },
+      "question": {
+        "en": "Why did you close the curtain?",
+        "zh": "你为什么拉上窗帘？"
+      },
+      "answer": {
+        "en": "The light was too harsh.",
+        "zh": "光线太刺眼了。"
+      },
+      "rootNote": "harsh 可形容批评严厉、环境恶劣，也可形容光线刺眼或声音刺耳。harshly 是严厉地，harshness 是严厉或刺耳程度。把 harsh criticism 与 harsh light 分成语言和感官两个画面，记住并非所有 harsh 都译作严厉。"
+    },
+    "v000381": {
+      "collocations": {
+        "en": "a triumph over adversity; a great triumph",
+        "zh": "战胜困难的胜利；巨大的成功"
+      },
+      "question": {
+        "en": "What did the achievement represent?",
+        "zh": "这项成果意味着什么？"
+      },
+      "answer": {
+        "en": "It was a triumph over adversity.",
+        "zh": "它是战胜逆境的胜利。"
+      },
+      "rootNote": "triumph 既是胜利的名词，也可作获胜的动词；triumphant 是获胜的、得意的。a triumph over adversity 与 triumph over difficulties 都把 over 后面接被战胜的困难。用经历挫折后成功运转的原型机建立记忆。"
+    },
+    "v000382": {
+      "collocations": {
+        "en": "triumph over difficulties; triumph over adversity",
+        "zh": "战胜困难；成功克服"
+      },
+      "question": {
+        "en": "Did the team solve the problems?",
+        "zh": "团队解决问题了吗？"
+      },
+      "answer": {
+        "en": "Yes, they triumphed over every challenge.",
+        "zh": "是的，他们战胜了每项挑战。"
+      },
+      "rootNote": "triumph 既是胜利的名词，也可作获胜的动词；triumphant 是获胜的、得意的。a triumph over adversity 与 triumph over difficulties 都把 over 后面接被战胜的困难。用经历挫折后成功运转的原型机建立记忆。"
+    },
+    "v000383": {
+      "collocations": {
+        "en": "feel miserable; a miserable life",
+        "zh": "感觉难受；痛苦的生活"
+      },
+      "question": {
+        "en": "How did the cold affect him?",
+        "zh": "感冒对他有什么影响？"
+      },
+      "answer": {
+        "en": "It made him feel miserable.",
+        "zh": "它让他感觉很难受。"
+      },
+      "rootNote": "miserable 表示痛苦或糟糕，也可强调数量少得可怜。相关词 misery 是痛苦，miserably 可表示悲惨地或糟糕地。feel miserable 描述感受，a miserable amount 描述金额少；不要把所有场景都译成情绪难过。"
+    },
+    "v000384": {
+      "collocations": {
+        "en": "a miserable amount; miserable wages",
+        "zh": "少得可怜的数量；低得可怜的工资"
+      },
+      "question": {
+        "en": "Was the compensation generous?",
+        "zh": "补偿丰厚吗？"
+      },
+      "answer": {
+        "en": "No, it was a miserable amount.",
+        "zh": "不，金额少得可怜。"
+      },
+      "rootNote": "miserable 表示痛苦或糟糕，也可强调数量少得可怜。相关词 misery 是痛苦，miserably 可表示悲惨地或糟糕地。feel miserable 描述感受，a miserable amount 描述金额少；不要把所有场景都译成情绪难过。"
+    },
+    "v000385": {
+      "collocations": {
+        "en": "storage rack; a clothes rack",
+        "zh": "储物架；衣架"
+      },
+      "question": {
+        "en": "What did the warehouse install?",
+        "zh": "仓库安装了什么？"
+      },
+      "answer": {
+        "en": "It installed new storage racks.",
+        "zh": "它安装了新的储物架。"
+      },
+      "rootNote": "rack 名词是架子，如 storage rack、clothes rack；动词义可指折磨，be racked with guilt 是被内疚折磨。rack one's brains 是绞尽脑汁。整组分义学习，不把抽象心理折磨强行画成物理搁架。"
+    },
+    "v000386": {
+      "collocations": {
+        "en": "be racked with guilt; be racked with pain",
+        "zh": "饱受内疚折磨；饱受疼痛折磨"
+      },
+      "question": {
+        "en": "Why did he look distressed?",
+        "zh": "他为什么看起来很痛苦？"
+      },
+      "answer": {
+        "en": "He was racked with guilt.",
+        "zh": "他饱受内疚折磨。"
+      },
+      "rootNote": "rack 名词是架子，如 storage rack、clothes rack；动词义可指折磨，be racked with guilt 是被内疚折磨。rack one's brains 是绞尽脑汁。整组分义学习，不把抽象心理折磨强行画成物理搁架。"
+    },
+    "v000387": {
+      "collocations": {
+        "en": "personal tragedy; prevent a tragedy",
+        "zh": "个人悲剧；防止悲剧"
+      },
+      "question": {
+        "en": "How did the accident affect the family?",
+        "zh": "事故对这个家庭有何影响？"
+      },
+      "answer": {
+        "en": "It was a terrible tragedy for them.",
+        "zh": "对他们来说，那是巨大的悲剧。"
+      },
+      "rootNote": "tragedy 可以指生活中的惨剧，也可指文学戏剧中的悲剧，与 comedy 喜剧相对。tragic 是悲惨的，tragically 是悲惨地。personal tragedy 是个人悲剧。用家庭失落或悲剧舞台的不同语境记忆，不把真实创伤当成戏剧演出。"
+    }
+  },
+  "scenarios": {
+    "Mediterranean": [
+      {
+        "en": "Our agency offers Mediterranean cruises in September.",
+        "zh": "我们的旅行社提供九月的地中海邮轮之旅。"
+      },
+      {
+        "en": "We cooked a Mediterranean meal with olives and fish.",
+        "zh": "我们用橄榄和鱼做了一顿地中海风味的饭。"
+      },
+      {
+        "en": "The ferry crossed the Mediterranean overnight.",
+        "zh": "渡轮连夜横渡了地中海。"
+      },
+      {
+        "en": "Our geography class studied the Mediterranean climate.",
+        "zh": "我们的地理课研究了地中海气候。"
+      },
+      {
+        "en": "Marine researchers sampled water in the Mediterranean.",
+        "zh": "海洋研究人员在地中海采集了水样。"
+      },
+      {
+        "en": "The exhibition explains ancient Mediterranean trade.",
+        "zh": "展览介绍了古代地中海贸易。"
+      },
+      {
+        "en": "A storm delayed ships in the western Mediterranean.",
+        "zh": "一场风暴使地中海西部的船只延误了。"
+      }
+    ],
+    "calorie": [
+      {
+        "en": "The cafeteria lists the calorie content of each lunch.",
+        "zh": "食堂列出了每份午餐的热量。"
+      },
+      {
+        "en": "A short walk helps me burn extra calories.",
+        "zh": "散步一小会儿能帮助我消耗多余热量。"
+      },
+      {
+        "en": "The hiking guide explained why we needed enough calories.",
+        "zh": "徒步向导解释了为什么我们需要足够的热量。"
+      },
+      {
+        "en": "Students compared the calories in two breakfast cereals.",
+        "zh": "学生们比较了两种早餐谷物的热量。"
+      },
+      {
+        "en": "The fitness app estimates how many calories a runner burns.",
+        "zh": "健身应用估算跑步者消耗多少卡路里。"
+      },
+      {
+        "en": "The dietitian suggested balanced meals rather than counting every calorie.",
+        "zh": "营养师建议均衡饮食，而不是计算每一卡路里。"
+      },
+      {
+        "en": "The cyclist packed high-calorie snacks for the long race.",
+        "zh": "骑手为漫长的比赛准备了高热量零食。"
+      }
+    ],
+    "cracker": [
+      {
+        "en": "We ordered cheese and crackers for the client reception.",
+        "zh": "我们为客户招待会订了奶酪和薄脆饼干。"
+      },
+      {
+        "en": "I packed crackers and an apple for the train journey.",
+        "zh": "我为火车旅程装了薄脆饼干和一个苹果。"
+      },
+      {
+        "en": "The hotel left a small packet of crackers in our room.",
+        "zh": "酒店在我们的房间里放了一小包薄脆饼干。"
+      },
+      {
+        "en": "The class made paper Christmas crackers for the winter fair.",
+        "zh": "全班为冬季集市制作了纸质圣诞拉炮。"
+      },
+      {
+        "en": "The bakery tested a new low-salt cracker recipe.",
+        "zh": "面包店试做了一种新的低盐薄脆饼干配方。"
+      },
+      {
+        "en": "Our grandparents pulled Christmas crackers before the family meal.",
+        "zh": "祖父母在家庭聚餐前拉开了圣诞拉炮。"
+      },
+      {
+        "en": "The picnic basket contained crackers, grapes and bottled water.",
+        "zh": "野餐篮里有薄脆饼干、葡萄和瓶装水。"
+      }
+    ],
+    "fry": [
+      {
+        "en": "The restaurant needs a larger pan to fry eggs quickly.",
+        "zh": "餐厅需要更大的平底锅来快速煎蛋。"
+      },
+      {
+        "en": "Fry the onions gently before adding the tomatoes.",
+        "zh": "加番茄前先小火煎洋葱。"
+      },
+      {
+        "en": "At the harbour cafe, the cook fried fresh fish for us.",
+        "zh": "在港口咖啡馆，厨师为我们煎了鲜鱼。"
+      },
+      {
+        "en": "Students watched fish fry swimming in the school pond.",
+        "zh": "学生们看着鱼苗在学校池塘里游动。"
+      },
+      {
+        "en": "The laboratory measures the growth of fish fry each week.",
+        "zh": "实验室每周测量鱼苗的生长情况。"
+      },
+      {
+        "en": "The fish farm released healthy fry into a larger pond.",
+        "zh": "养鱼场把健康的鱼苗投放到更大的池塘里。"
+      },
+      {
+        "en": "Do not fry food over an unattended flame.",
+        "zh": "不要在无人看管的火上煎炸食物。"
+      }
+    ],
+    "sour": [
+      {
+        "en": "Repeated late deliveries soured relations with our supplier.",
+        "zh": "反复延迟送货使我们与供应商的关系恶化了。"
+      },
+      {
+        "en": "The yogurt tasted slightly sour but fresh.",
+        "zh": "酸奶尝起来有点酸，但很新鲜。"
+      },
+      {
+        "en": "We tried a sour cherry drink at the roadside stall.",
+        "zh": "我们在路边摊尝了一种酸樱桃饮料。"
+      },
+      {
+        "en": "The students compared sweet and sour tastes in a lesson.",
+        "zh": "学生们在课上比较了甜味和酸味。"
+      },
+      {
+        "en": "A sensor can detect when stored milk starts to sour.",
+        "zh": "传感器可以检测储存的牛奶何时开始变酸。"
+      },
+      {
+        "en": "An argument over money soured the friendship.",
+        "zh": "关于钱的争执使这段友谊变坏了。"
+      },
+      {
+        "en": "The critic said the film's cheerful mood turned sour at the end.",
+        "zh": "评论家说影片欢快的气氛在结尾变得令人不快。"
+      }
+    ],
+    "bamboo": [
+      {
+        "en": "The supplier sells bamboo desks for small offices.",
+        "zh": "供应商出售适合小办公室的竹制书桌。"
+      },
+      {
+        "en": "We placed a bamboo basket beside the kitchen door.",
+        "zh": "我们在厨房门旁放了一个竹篮。"
+      },
+      {
+        "en": "A narrow path led us through the bamboo forest.",
+        "zh": "一条小路带我们穿过竹林。"
+      },
+      {
+        "en": "The children built a model bridge from bamboo sticks.",
+        "zh": "孩子们用竹签搭了一座模型桥。"
+      },
+      {
+        "en": "Engineers tested the strength of a bamboo panel.",
+        "zh": "工程师测试了一块竹板的强度。"
+      },
+      {
+        "en": "The museum displays traditional bamboo fishing traps.",
+        "zh": "博物馆展出传统的竹制捕鱼笼。"
+      },
+      {
+        "en": "After the storm, workers removed fallen bamboo from the road.",
+        "zh": "风暴过后，工人清除了倒在路上的竹子。"
+      }
+    ],
+    "bare": [
+      {
+        "en": "The shop sells camping equipment with only the bare essentials.",
+        "zh": "商店出售只含最基本必需品的露营装备。"
+      },
+      {
+        "en": "She walked across the warm floor in bare feet.",
+        "zh": "她赤脚走过温暖的地板。"
+      },
+      {
+        "en": "The hotel room was bare except for a bed and a chair.",
+        "zh": "酒店房间除了一张床和一把椅子外空空荡荡。"
+      },
+      {
+        "en": "The class compared bare branches with leafy ones.",
+        "zh": "全班比较了光秃的树枝和长满叶子的树枝。"
+      },
+      {
+        "en": "The device works with the bare minimum of memory.",
+        "zh": "这个设备只需最低限度的内存就能工作。"
+      },
+      {
+        "en": "The winter photograph showed bare trees beside an old house.",
+        "zh": "冬日照片里是一座老房子旁光秃的树木。"
+      },
+      {
+        "en": "Never touch the hot pipe with bare hands.",
+        "zh": "切勿赤手触摸热管道。"
+      }
+    ],
+    "bud": [
+      {
+        "en": "The flower shop checks every bud before accepting a delivery.",
+        "zh": "花店在收货前检查每个花蕾。"
+      },
+      {
+        "en": "A pink bud opened on the plant beside my window.",
+        "zh": "窗旁植物上的一个粉色花蕾绽放了。"
+      },
+      {
+        "en": "We photographed new buds along the mountain trail.",
+        "zh": "我们拍下了山间小径旁的新芽。"
+      },
+      {
+        "en": "The teacher asked us to draw a leaf bud.",
+        "zh": "老师让我们画一个叶芽。"
+      },
+      {
+        "en": "Researchers recorded when the apple trees began to bud.",
+        "zh": "研究人员记录了苹果树开始发芽的时间。"
+      },
+      {
+        "en": "A friendship began to bud during the theatre rehearsals.",
+        "zh": "在剧院排练期间，一段友谊开始萌芽。"
+      },
+      {
+        "en": "The late frost damaged several tender buds.",
+        "zh": "晚霜损坏了几个嫩芽。"
+      }
+    ],
+    "cane": [
+      {
+        "en": "The hotel can lend a walking cane to guests.",
+        "zh": "酒店可以向客人出借手杖。"
+      },
+      {
+        "en": "Grandpa leaves his cane beside the front door.",
+        "zh": "爷爷把手杖放在前门旁。"
+      },
+      {
+        "en": "A guide used a cane while crossing the uneven courtyard.",
+        "zh": "向导穿过不平整的院子时拄着手杖。"
+      },
+      {
+        "en": "Students learned how sugar cane is harvested.",
+        "zh": "学生们学习了如何收割甘蔗。"
+      },
+      {
+        "en": "The factory converts sugar cane waste into fuel.",
+        "zh": "工厂把甘蔗废料转化为燃料。"
+      },
+      {
+        "en": "The old photograph shows workers cutting cane by hand.",
+        "zh": "老照片展示了工人手工砍甘蔗的情景。"
+      },
+      {
+        "en": "The walker used a cane to steady herself on the wet path.",
+        "zh": "行人在湿滑小路上用手杖稳住身体。"
+      }
+    ],
+    "hay": [
+      {
+        "en": "The supplier will deliver twenty bales of hay on Friday.",
+        "zh": "供应商将在星期五运来二十捆干草。"
+      },
+      {
+        "en": "We spread fresh hay in the rabbits' shelter.",
+        "zh": "我们在兔舍里铺了新鲜干草。"
+      },
+      {
+        "en": "A wagon loaded with hay passed our country guesthouse.",
+        "zh": "一辆满载干草的货车驶过我们的乡间旅馆。"
+      },
+      {
+        "en": "The children compared dry hay with freshly cut grass.",
+        "zh": "孩子们比较了干草和新割的青草。"
+      },
+      {
+        "en": "A moisture sensor helps farmers store hay safely.",
+        "zh": "湿度传感器帮助农民安全储存干草。"
+      },
+      {
+        "en": "The painting shows a family gathering hay in summer.",
+        "zh": "这幅画展示了一家人在夏天收干草。"
+      },
+      {
+        "en": "The farmer covered the hay before heavy rain arrived.",
+        "zh": "农夫在大雨到来前盖好了干草。"
+      }
+    ],
+    "knot": [
+      {
+        "en": "The trainer showed warehouse staff how to tie a secure knot.",
+        "zh": "培训员向仓库员工演示如何打一个牢固的结。"
+      },
+      {
+        "en": "I found a knot in the cord behind the television.",
+        "zh": "我在电视机后的电线上发现了一个结。"
+      },
+      {
+        "en": "The sailor checked every knot before leaving the harbour.",
+        "zh": "水手离港前检查了每一个绳结。"
+      },
+      {
+        "en": "The scout leader taught us to knot two ropes together.",
+        "zh": "童子军领队教我们把两根绳子系在一起。"
+      },
+      {
+        "en": "The robot camera identified a knot in the cable.",
+        "zh": "机器人摄像头识别出了电缆上的一个结。"
+      },
+      {
+        "en": "She knotted a ribbon around the parcel in the story.",
+        "zh": "故事里，她在包裹上打了一个丝带结。"
+      },
+      {
+        "en": "The rescue worker tightened the knot before lowering the rope.",
+        "zh": "救援人员放下绳子前收紧了绳结。"
+      }
+    ],
+    "lily": [
+      {
+        "en": "The florist ordered white lilies for the hotel lobby.",
+        "zh": "花店订了白百合用于酒店大堂。"
+      },
+      {
+        "en": "A lily opened in the vase on our dining table.",
+        "zh": "餐桌花瓶里的一朵百合绽放了。"
+      },
+      {
+        "en": "We visited a garden famous for its water lilies.",
+        "zh": "我们参观了一座以睡莲闻名的花园。"
+      },
+      {
+        "en": "The art teacher placed a lily beside the sketchbooks.",
+        "zh": "美术老师在速写本旁放了一朵百合。"
+      },
+      {
+        "en": "The botanist examined pollen from a lily flower.",
+        "zh": "植物学家检查了一朵百合花的花粉。"
+      },
+      {
+        "en": "The old painting includes a white lily near the window.",
+        "zh": "那幅旧画在窗边画有一朵白百合。"
+      },
+      {
+        "en": "The gardener warned us that lilies can be toxic to cats.",
+        "zh": "园丁提醒我们百合对猫可能有毒。"
+      }
+    ],
+    "pine": [
+      {
+        "en": "Our supplier uses pine boards for these shelves.",
+        "zh": "我们的供应商用松木板做这些架子。"
+      },
+      {
+        "en": "The children collected fallen pine cones in the park.",
+        "zh": "孩子们在公园捡掉落的松果。"
+      },
+      {
+        "en": "The trail climbs through a forest of tall pine trees.",
+        "zh": "小径穿过高大的松林向上延伸。"
+      },
+      {
+        "en": "The student abroad pined for her family during the holiday.",
+        "zh": "那位留学生在假期思念家人。"
+      },
+      {
+        "en": "Researchers measured how pine trees respond to dry weather.",
+        "zh": "研究人员测量松树对干旱天气的反应。"
+      },
+      {
+        "en": "The traveller in the novel pines for his village.",
+        "zh": "小说中的旅行者思念自己的村庄。"
+      },
+      {
+        "en": "Firefighters protected the houses beside the pine forest.",
+        "zh": "消防员保护了松林旁的房屋。"
+      }
+    ],
+    "ripe": [
+      {
+        "en": "The supermarket rejected fruit that was already too ripe.",
+        "zh": "超市拒收了已经过熟的水果。"
+      },
+      {
+        "en": "This ripe peach is soft and sweet.",
+        "zh": "这个熟桃子又软又甜。"
+      },
+      {
+        "en": "We bought ripe figs at a market near the station.",
+        "zh": "我们在车站附近的市场买了熟无花果。"
+      },
+      {
+        "en": "The class compared a ripe tomato with a green one.",
+        "zh": "全班比较了一个熟番茄和一个青番茄。"
+      },
+      {
+        "en": "A camera helps workers identify ripe berries.",
+        "zh": "摄像头帮助工人识别成熟的浆果。"
+      },
+      {
+        "en": "The farmers' festival begins when the grapes are ripe.",
+        "zh": "葡萄成熟时，农民的节庆就开始了。"
+      },
+      {
+        "en": "Pick the ripe fruit before the storm damages it.",
+        "zh": "在风暴损坏果实前摘下成熟的水果。"
+      }
+    ],
+    "scent": [
+      {
+        "en": "The hotel chose a mild scent for its reception area.",
+        "zh": "酒店为接待区选择了一种淡淡的香味。"
+      },
+      {
+        "en": "The scent of fresh bread drifted into the kitchen.",
+        "zh": "新鲜面包的香味飘进了厨房。"
+      },
+      {
+        "en": "We followed the scent of coffee to a small cafe.",
+        "zh": "我们循着咖啡香来到一家小咖啡馆。"
+      },
+      {
+        "en": "The students described the scent of different herbs.",
+        "zh": "学生们描述了不同香草的气味。"
+      },
+      {
+        "en": "The trained dog scented a missing person's trail.",
+        "zh": "受训的狗嗅到了失踪者留下的踪迹。"
+      },
+      {
+        "en": "In the mystery story, the detective noticed a familiar scent.",
+        "zh": "在悬疑故事里，侦探闻到了一种熟悉的气味。"
+      },
+      {
+        "en": "The deer scented danger and moved away from the path.",
+        "zh": "鹿察觉到危险后离开了小路。"
+      }
+    ],
+    "sow": [
+      {
+        "en": "The gardening company will sow grass seed outside the office.",
+        "zh": "园艺公司将在办公室外播撒草籽。"
+      },
+      {
+        "en": "We sowed a few herb seeds in pots on the balcony.",
+        "zh": "我们在阳台花盆里播了几粒香草种子。"
+      },
+      {
+        "en": "At the farm stay, we watched a sow feeding her piglets.",
+        "zh": "在农场民宿，我们看到一头母猪给小猪喂奶。"
+      },
+      {
+        "en": "The teacher showed us how to sow beans in a tray.",
+        "zh": "老师教我们如何在托盘里播种豆子。"
+      },
+      {
+        "en": "The machine sows seeds at carefully measured intervals.",
+        "zh": "机器以精确的间距播种。"
+      },
+      {
+        "en": "The false letter sowed suspicion among the characters.",
+        "zh": "那封假信在人物之间播下了猜疑。"
+      },
+      {
+        "en": "The farmer moved the sow and piglets indoors before the storm.",
+        "zh": "风暴前，农夫把母猪和小猪移进了室内。"
+      }
+    ],
+    "stem": [
+      {
+        "en": "The flower supplier trims each stem before packing the roses.",
+        "zh": "鲜花供应商包装玫瑰前修剪每根花茎。"
+      },
+      {
+        "en": "Place the cut stem in clean water.",
+        "zh": "把剪下的花茎放进清水里。"
+      },
+      {
+        "en": "We noticed a broken plant stem beside the hiking path.",
+        "zh": "我们在徒步小径旁看到一根折断的植物茎。"
+      },
+      {
+        "en": "The class used coloured water to study a plant stem.",
+        "zh": "全班用有色水研究植物的茎。"
+      },
+      {
+        "en": "The security team acted quickly to stem the flow of stolen data.",
+        "zh": "安全团队迅速采取行动遏制被盗数据外流。"
+      },
+      {
+        "en": "The report describes efforts to stem the spread of false news.",
+        "zh": "报告介绍了遏制虚假新闻传播的努力。"
+      },
+      {
+        "en": "Sandbags helped stem the flow of water into the building.",
+        "zh": "沙袋有助于阻止水流进大楼。"
+      }
+    ],
+    "straw": [
+      {
+        "en": "The cafe has replaced plastic straws with paper ones.",
+        "zh": "咖啡馆已经用纸吸管替代了塑料吸管。"
+      },
+      {
+        "en": "I used a straw to drink the cold juice.",
+        "zh": "我用吸管喝冰果汁。"
+      },
+      {
+        "en": "We stayed in a cottage with a straw roof.",
+        "zh": "我们住在一间草顶小屋里。"
+      },
+      {
+        "en": "The students built a small house from straw and clay.",
+        "zh": "学生们用稻草和黏土搭了一个小房子。"
+      },
+      {
+        "en": "Researchers tested straw panels as insulation material.",
+        "zh": "研究人员测试了稻草板作为隔热材料的性能。"
+      },
+      {
+        "en": "The festival displayed traditional straw hats and baskets.",
+        "zh": "节庆展出了传统草帽和草篮。"
+      },
+      {
+        "en": "Keep dry straw away from open flames.",
+        "zh": "让干稻草远离明火。"
+      }
+    ],
+    "timber": [
+      {
+        "en": "The contractor requested a quote for certified timber.",
+        "zh": "承包商要求提供认证木材的报价。"
+      },
+      {
+        "en": "We used leftover timber to repair the garden bench.",
+        "zh": "我们用剩下的木材修了花园长凳。"
+      },
+      {
+        "en": "A truck carrying timber waited beside the mountain road.",
+        "zh": "一辆运木材的卡车等在山路旁。"
+      },
+      {
+        "en": "The class discussed how timber is used in construction.",
+        "zh": "全班讨论了木材如何用于建筑。"
+      },
+      {
+        "en": "The scanner detects hidden defects inside timber.",
+        "zh": "扫描仪检测木材内部的隐藏缺陷。"
+      },
+      {
+        "en": "The museum explains how timber once travelled down the river.",
+        "zh": "博物馆解释了过去木材如何顺河运输。"
+      },
+      {
+        "en": "Workers secured the timber before the wind became stronger.",
+        "zh": "风力增强前，工人固定好了木材。"
+      }
+    ],
+    "weed": [
+      {
+        "en": "The maintenance team will weed the office garden tomorrow.",
+        "zh": "维护团队明天将为办公室花园除草。"
+      },
+      {
+        "en": "I pulled a weed from between the paving stones.",
+        "zh": "我从铺路石缝中拔出了一株杂草。"
+      },
+      {
+        "en": "We saw weeds growing around the abandoned station.",
+        "zh": "我们看到废弃车站周围长着杂草。"
+      },
+      {
+        "en": "The teacher asked students to identify common garden weeds.",
+        "zh": "老师让学生辨认常见的花园杂草。"
+      },
+      {
+        "en": "The software helps analysts weed out duplicate records.",
+        "zh": "软件帮助分析员剔除重复记录。"
+      },
+      {
+        "en": "The gardener in the story hides a key beneath a weed.",
+        "zh": "故事里的园丁把钥匙藏在一株杂草下。"
+      },
+      {
+        "en": "Wear gloves when you weed around thorny plants.",
+        "zh": "在带刺植物周围除草时要戴手套。"
+      }
+    ],
+    "herd": [
+      {
+        "en": "The farm manager ordered feed for the dairy herd.",
+        "zh": "农场经理为奶牛群订了饲料。"
+      },
+      {
+        "en": "The dog helped herd the sheep into their pen.",
+        "zh": "狗帮助把羊赶进了羊圈。"
+      },
+      {
+        "en": "From our jeep, we watched a herd of elephants cross the track.",
+        "zh": "我们从吉普车里看着一群大象穿过车道。"
+      },
+      {
+        "en": "The pupils counted a herd of cattle in the field.",
+        "zh": "学生们数了田野里的一群牛。"
+      },
+      {
+        "en": "Tracking collars show where the herd grazes each day.",
+        "zh": "追踪项圈显示畜群每天在哪里吃草。"
+      },
+      {
+        "en": "The guide described how families used to herd animals across these hills.",
+        "zh": "向导描述了过去家庭如何在这些山间放牧。"
+      },
+      {
+        "en": "The farmer herded the cattle away from the flooded field.",
+        "zh": "农夫把牛群赶离了被淹的田地。"
+      }
+    ],
+    "fluctuate": [
+      {
+        "en": "Delivery costs fluctuate with changes in fuel prices.",
+        "zh": "运输成本随燃油价格变化而波动。"
+      },
+      {
+        "en": "My electricity bill fluctuates from month to month.",
+        "zh": "我的电费每个月都有波动。"
+      },
+      {
+        "en": "Hotel prices fluctuate sharply during the holiday season.",
+        "zh": "酒店价格在假期大幅波动。"
+      },
+      {
+        "en": "The students plotted temperatures that fluctuate throughout the day.",
+        "zh": "学生们绘制了一天中波动的气温曲线。"
+      },
+      {
+        "en": "The sensor readings fluctuate when the connection is loose.",
+        "zh": "连接松动时，传感器读数会波动。"
+      },
+      {
+        "en": "The financial report explains why profits fluctuated last year.",
+        "zh": "财务报告解释了去年利润波动的原因。"
+      },
+      {
+        "en": "River levels can fluctuate quickly after heavy rain.",
+        "zh": "暴雨后河水水位可能迅速波动。"
+      }
+    ],
+    "recession": [
+      {
+        "en": "The company postponed expansion during the recession.",
+        "zh": "公司在经济衰退期间推迟了扩张。"
+      },
+      {
+        "en": "Our family reduced unnecessary spending during the recession.",
+        "zh": "我们家在经济衰退期间减少了不必要的开支。"
+      },
+      {
+        "en": "Tourist numbers fell when the country entered a recession.",
+        "zh": "这个国家进入经济衰退后，游客数量下降了。"
+      },
+      {
+        "en": "Students studied how a recession affects employment.",
+        "zh": "学生们研究了经济衰退如何影响就业。"
+      },
+      {
+        "en": "The research team compared spending patterns before and after the recession.",
+        "zh": "研究团队比较了经济衰退前后的消费模式。"
+      },
+      {
+        "en": "The newspaper interviewed shopkeepers struggling through the recession.",
+        "zh": "报纸采访了艰难度过经济衰退的店主。"
+      },
+      {
+        "en": "A support fund helped workers who lost jobs in the recession.",
+        "zh": "一项援助基金帮助了在经济衰退中失业的工人。"
+      }
+    ],
+    "junk": [
+      {
+        "en": "The IT team filters junk mail before it reaches employees.",
+        "zh": "信息技术团队在垃圾邮件到达员工之前进行过滤。"
+      },
+      {
+        "en": "We cleared a pile of junk out of the garage.",
+        "zh": "我们从车库里清出了一堆废品。"
+      },
+      {
+        "en": "The guesthouse served fresh food instead of junk food.",
+        "zh": "民宿提供新鲜食物，而不是垃圾食品。"
+      },
+      {
+        "en": "Students sorted reusable objects from a box of junk.",
+        "zh": "学生们从一箱废品里分出了可重复使用的物品。"
+      },
+      {
+        "en": "The mail app moved suspicious advertisements into the junk folder.",
+        "zh": "邮件应用把可疑广告移进了垃圾邮件文件夹。"
+      },
+      {
+        "en": "The artist made a sculpture from discarded junk.",
+        "zh": "艺术家用废弃杂物做了一座雕塑。"
+      },
+      {
+        "en": "Avoid opening attachments in unexpected junk mail.",
+        "zh": "避免打开来历不明的垃圾邮件附件。"
+      }
+    ]
+  }
+}
