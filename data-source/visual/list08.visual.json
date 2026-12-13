@@ -1,0 +1,3452 @@
+{
+ "v000351": {
+  "scenes": [
+   {
+    "id": "hall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "symphony orchestra",
+      "info": "交响乐团。"
+     },
+     {
+      "id": "cond",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1.4
+      ],
+      "label": "conductor 指挥",
+      "info": "带领整个乐团。",
+      "rot": 3.14,
+      "options": {
+       "color": "#111111"
+      }
+     },
+     {
+      "id": "s1",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       -0.6
+      ],
+      "label": "弦乐",
+      "info": "musician 乐手。",
+      "scale": 0.7,
+      "options": {
+       "color": "#6d4c41"
+      }
+     },
+     {
+      "id": "s2",
+      "kind": "person",
+      "pos": [
+       -0.5,
+       0,
+       -1
+      ],
+      "label": "木管",
+      "info": "乐手。",
+      "scale": 0.7,
+      "options": {
+       "color": "#2a9d8f"
+      }
+     },
+     {
+      "id": "s3",
+      "kind": "person",
+      "pos": [
+       0.6,
+       0,
+       -1
+      ],
+      "label": "铜管",
+      "info": "乐手。",
+      "scale": 0.7,
+      "options": {
+       "color": "#e9c46a"
+      }
+     },
+     {
+      "id": "s4",
+      "kind": "person",
+      "pos": [
+       1.6,
+       0,
+       -0.6
+      ],
+      "label": "打击乐",
+      "info": "乐手。",
+      "scale": 0.7,
+      "options": {
+       "color": "#e76f51"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cond",
+      "action": "swing",
+      "caption": "弦乐 · 木管 · 铜管 · 打击乐 共同演奏"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "orchestra",
+      "zh": "管弦乐队"
+     },
+     {
+      "id": "al",
+      "text": "orchestral",
+      "zh": "管弦乐的"
+     },
+     {
+      "id": "sym",
+      "text": "symphony orchestra",
+      "zh": "交响乐团"
+     },
+     {
+      "id": "c",
+      "text": "conductor",
+      "zh": "指挥"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "al",
+      "label": "+al"
+     },
+     {
+      "from": "w",
+      "to": "sym",
+      "label": "搭配"
+     },
+     {
+      "from": "w",
+      "to": "c",
+      "label": "相关"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "管弦乐队。",
+    "hall",
+    0
+   ],
+   [
+    "orchestral 表示管弦乐的，symphony orchestra 是交响乐团，conductor 是指挥，musician 是乐手。",
+    "fam",
+    3
+   ],
+   [
+    "可以联想指挥带领弦乐、木管、铜管和打击乐共同演奏。",
+    "hall",
+    1
+   ]
+  ],
+  "emblem": "stage",
+  "derivatives": [
+   {
+    "word": "orchestral",
+    "zh": "管弦乐的"
+   }
+  ]
+ },
+ "v000352": {
+  "scenes": [
+   {
+    "id": "play",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tp",
+      "kind": "trumpet",
+      "pos": [
+       0,
+       1.2,
+       0
+      ],
+      "label": "trumpet 小号",
+      "info": "按下活塞，吹响金属小号。",
+      "scale": 1.4
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tp",
+      "action": "play",
+      "caption": "play the trumpet 吹小号"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "trumpet",
+      "zh": "小号"
+     },
+     {
+      "id": "er",
+      "text": "trumpeter",
+      "zh": "小号演奏者"
+     },
+     {
+      "id": "pl",
+      "text": "play the trumpet",
+      "zh": "吹小号"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 人"
+     },
+     {
+      "from": "w",
+      "to": "pl",
+      "label": "乐器前用 the"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "小号；喇叭。",
+    "play",
+    0
+   ],
+   [
+    "trumpeter 是小号演奏者，play the trumpet 是吹小号，乐器名称前常用 the。",
+    "fam",
+    2
+   ],
+   [
+    "联想乐手按下活塞，吹响金属小号。",
+    "play",
+    1
+   ]
+  ],
+  "emblem": "trumpet",
+  "derivatives": [
+   {
+    "word": "trumpeter",
+    "zh": "小号演奏者"
+   }
+  ]
+ },
+ "v000353": {
+  "scenes": [
+   {
+    "id": "church",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lectern",
+      "kind": "lectern",
+      "pos": [
+       0,
+       0,
+       -0.4
+      ],
+      "label": "讲台",
+      "info": "教堂里布道。"
+     },
+     {
+      "id": "pr",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "label": "preacher 布道者",
+      "info": "preach a sermon 讲道。",
+      "options": {
+       "color": "#212529"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pr",
+      "action": "pulse",
+      "caption": "preach a sermon 讲道"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "preach",
+      "zh": "布道；宣扬"
+     },
+     {
+      "id": "er",
+      "text": "preacher",
+      "zh": "布道者"
+     },
+     {
+      "id": "ser",
+      "text": "preach a sermon",
+      "zh": "讲道"
+     },
+     {
+      "id": "pr",
+      "text": "practise what you preach",
+      "zh": "言行一致"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er"
+     },
+     {
+      "from": "w",
+      "to": "ser",
+      "label": "搭配"
+     },
+     {
+      "from": "w",
+      "to": "pr",
+      "label": "习语"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "preach",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "布道；宣讲。",
+    "church",
+    0
+   ],
+   [
+    "preach 作动词既可表示布道，也可表示宣扬或说教。",
+    "senses",
+    1
+   ],
+   [
+    "preacher 加 er 表示布道者。",
+    "fam",
+    1
+   ],
+   [
+    "preach a sermon 是讲道，practise what you preach 是言行一致。",
+    "fam",
+    3
+   ],
+   [
+    "根据教堂和日常劝说两种画面记义。",
+    "church",
+    1
+   ]
+  ],
+  "emblem": "lectern",
+  "derivatives": [
+   {
+    "word": "preacher",
+    "zh": "布道者"
+   }
+  ]
+ },
+ "v000354": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "preach",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "lecture",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "preach about",
+      "info": "日常劝说：宣扬……",
+      "options": {
+       "color": "#9d0208"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "听人说教。",
+      "scale": 0.9,
+      "rot": 3.14
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "bounce",
+      "caption": "preach about 宣扬……"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "鼓吹；劝诫。",
+    "senses",
+    0
+   ],
+   [
+    "preach about 表示宣扬……。",
+    "lecture",
+    1
+   ]
+  ],
+  "emblem": "lectern",
+  "intro": [
+   "lecture",
+   0
+  ]
+ },
+ "v000355": {
+  "scenes": [
+   {
+    "id": "page",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "book",
+      "kind": "book",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "prose 散文",
+      "info": "按句子和段落展开的文字。",
+      "scale": 1.5
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "book",
+      "action": "pulse",
+      "caption": "write in prose 用散文写作"
+     }
+    ]
+   },
+   {
+    "id": "cmp",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "p",
+      "text": "prose",
+      "zh": "散文（句子 · 段落）"
+     },
+     {
+      "id": "v",
+      "text": "verse",
+      "zh": "韵文（诗行）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "p",
+      "to": "v",
+      "label": "相对"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "prose"
+     },
+     {
+      "id": "wr",
+      "text": "write in prose",
+      "zh": "用散文写作"
+     },
+     {
+      "id": "st",
+      "text": "prose style",
+      "zh": "散文风格"
+     },
+     {
+      "id": "nov",
+      "text": "novel",
+      "zh": "小说也用 prose"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "wr",
+      "label": "搭配"
+     },
+     {
+      "from": "w",
+      "to": "st",
+      "label": "搭配"
+     },
+     {
+      "from": "w",
+      "to": "nov",
+      "label": "形式"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "散文；非韵文。",
+    "page",
+    0
+   ],
+   [
+    "prose 指通常按句子和段落展开的文字，与 verse（韵文）相对。",
+    "cmp",
+    1
+   ],
+   [
+    "write in prose 是用散文写作，prose style 是散文风格。",
+    "ph",
+    2
+   ],
+   [
+    "小说、说明文等都可使用 prose 形式。",
+    "ph",
+    3
+   ]
+  ],
+  "emblem": "book"
+ },
+ "v000356": {
+  "scenes": [
+   {
+    "id": "share",
+    "template": "abstract",
+    "kind": "pie",
+    "labels": {
+     "title": "a stake in a company 公司股份",
+     "frac": "你的股份",
+     "note": "利益关系"
+    }
+   },
+   {
+    "id": "post",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stake",
+      "kind": "stake",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "wooden stake 木桩",
+      "info": "打进地里的木桩。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "stake",
+      "action": "drive",
+      "caption": "wooden stake 木桩"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stake",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "股份；利益关系。",
+    "share",
+    0
+   ],
+   [
+    "stake 名词可指木桩，也可指股份或利益；",
+    "post",
+    1
+   ],
+   [
+    "动词是押上某种重要东西。",
+    "senses",
+    1
+   ],
+   [
+    "a stake in a company 是公司股份，wooden stake 是木桩，stake everything on 是孤注一掷。",
+    "share",
+    1
+   ]
+  ],
+  "emblem": "stake"
+ },
+ "v000357": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stake",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "post",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "stake",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "wooden stake",
+      "info": "木桩。"
+     },
+     {
+      "id": "b",
+      "kind": "stake",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "木桩。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "drive",
+      "caption": "wooden stake 木桩"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "桩；木桩。",
+    "senses",
+    0
+   ],
+   [
+    "wooden stake 表示木桩。",
+    "post",
+    1
+   ]
+  ],
+  "emblem": "stake",
+  "intro": [
+   "post",
+   0
+  ]
+ },
+ "v000358": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stake",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "bet",
+    "template": "abstract",
+    "kind": "balance",
+    "labels": {
+     "title": "stake everything on 孤注一掷",
+     "left": "一切",
+     "right": "一次机会",
+     "verdict": "全押上"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "押上；拿……冒险。",
+    "senses",
+    0
+   ],
+   [
+    "stake everything on 表示把一切押在……上。",
+    "bet",
+    1
+   ]
+  ],
+  "emblem": "stake",
+  "intro": [
+   "bet",
+   0
+  ]
+ },
+ "v000359": {
+  "scenes": [
+   {
+    "id": "push",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -0.9,
+       0,
+       0
+      ],
+      "label": "exert effort",
+      "info": "用力推动。",
+      "options": {
+       "color": "#e76f51"
+      }
+     },
+     {
+      "id": "box",
+      "kind": "crates",
+      "pos": [
+       0.6,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "被推动的重物。",
+      "scale": 0.9
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "box",
+      "action": "slide",
+      "caption": "exert pressure on 对……施加压力"
+     }
+    ]
+   },
+   {
+    "id": "obj",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "exert",
+      "zh": "施加；运用"
+     },
+     {
+      "id": "e",
+      "text": "effort",
+      "zh": "努力"
+     },
+     {
+      "id": "p",
+      "text": "pressure",
+      "zh": "压力"
+     },
+     {
+      "id": "i",
+      "text": "influence",
+      "zh": "影响"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "e",
+      "label": "宾语"
+     },
+     {
+      "from": "w",
+      "to": "p",
+      "label": "宾语"
+     },
+     {
+      "from": "w",
+      "to": "i",
+      "label": "宾语"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "exert",
+      "zh": "施加"
+     },
+     {
+      "id": "ion",
+      "text": "exertion",
+      "zh": "用力；努力"
+     },
+     {
+      "id": "self",
+      "text": "exert oneself",
+      "zh": "尽力"
+     },
+     {
+      "id": "x",
+      "text": "exit",
+      "zh": "退出（不同词）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ion",
+      "label": "+ion"
+     },
+     {
+      "from": "w",
+      "to": "self",
+      "label": "短语"
+     },
+     {
+      "from": "w",
+      "to": "x",
+      "label": "区分"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "施加；运用。",
+    "push",
+    1
+   ],
+   [
+    "exert 常接 effort、pressure、influence，表示施加或运用。",
+    "obj",
+    3
+   ],
+   [
+    "相关名词 exertion 是用力、努力。",
+    "fam",
+    1
+   ],
+   [
+    "exert oneself 是尽力或费力。",
+    "fam",
+    2
+   ],
+   [
+    "把施压、使力的动词和具体宾语一起记忆，不把它当成表达退出的 exit。",
+    "fam",
+    3
+   ]
+  ],
+  "emblem": "crates",
+  "derivatives": [
+   {
+    "word": "exertion",
+    "zh": "用力；努力"
+   }
+  ]
+ },
+ "v000360": {
+  "scenes": [
+   {
+    "id": "acr",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "r",
+      "text": "radio",
+      "zh": "无线电"
+     },
+     {
+      "id": "d",
+      "text": "detection",
+      "zh": "探测"
+     },
+     {
+      "id": "a",
+      "text": "and",
+      "zh": "和"
+     },
+     {
+      "id": "rg",
+      "text": "ranging",
+      "zh": "测距"
+     },
+     {
+      "id": "w",
+      "text": "radar",
+      "zh": "雷达"
+     }
+    ],
+    "edges": [
+     {
+      "from": "r",
+      "to": "w",
+      "label": "ra"
+     },
+     {
+      "from": "d",
+      "to": "w",
+      "label": "d"
+     },
+     {
+      "from": "a",
+      "to": "w",
+      "label": "a"
+     },
+     {
+      "from": "rg",
+      "to": "w",
+      "label": "r"
+     }
+    ]
+   },
+   {
+    "id": "dish",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "radar",
+      "kind": "radar",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "radar system 雷达系统",
+      "info": "发出无线电信号、接收反射。"
+     },
+     {
+      "id": "plane",
+      "kind": "plane",
+      "pos": [
+       2.4,
+       2.6,
+       -1
+      ],
+      "label": "被探测的物体",
+      "info": "反射信号回来。",
+      "scale": 0.4
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "radar",
+      "action": "sweep",
+      "caption": "radar screen 雷达屏幕"
+     }
+    ],
+    "sky": "#14213d"
+   }
+  ],
+  "binds": [
+   [
+    "雷达。",
+    "dish",
+    0
+   ],
+   [
+    "radar 是 radio detection and ranging 的缩略词，意思是无线电探测与测距。",
+    "acr",
+    4
+   ],
+   [
+    "radar system 是雷达系统，radar screen 是雷达屏幕。",
+    "dish",
+    1
+   ],
+   [
+    "联想发出无线电信号、接收反射信号来探测物体的位置。",
+    "dish",
+    1
+   ]
+  ],
+  "emblem": "radar"
+ },
+ "v000361": {
+  "scenes": [
+   {
+    "id": "label",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "被贴标签的人",
+      "info": "不公正标签阻碍求助。",
+      "options": {
+       "color": "#6c757d"
+      }
+     },
+     {
+      "id": "tag",
+      "kind": "signboard",
+      "pos": [
+       0,
+       2.1,
+       0.2
+      ],
+      "label": "STIGMA",
+      "info": "social stigma 社会污名。",
+      "scale": 0.5,
+      "options": {
+       "text": "STIGMA"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tag",
+      "action": "fall",
+      "caption": "被贴上负面标签"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "stigma",
+      "zh": "污名"
+     },
+     {
+      "id": "ize",
+      "text": "stigmatize",
+      "zh": "贴负面标签"
+     },
+     {
+      "id": "ion",
+      "text": "stigmatization",
+      "zh": "污名化"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ize",
+      "label": "+tize"
+     },
+     {
+      "from": "ize",
+      "to": "ion",
+      "label": "+ation"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "污名；耻辱。",
+    "label",
+    0
+   ],
+   [
+    "stigma 在这里表示社会污名，social stigma 是相关搭配。",
+    "label",
+    1
+   ],
+   [
+    "stigmatize 表示给某人贴上负面标签，stigmatization 是污名化。",
+    "fam",
+    2
+   ],
+   [
+    "用不公正标签阻碍求助的情境理解。",
+    "label",
+    1
+   ]
+  ],
+  "emblem": "signboard",
+  "derivatives": [
+   {
+    "word": "stigmatize",
+    "zh": "贴上负面标签"
+   },
+   {
+    "word": "stigmatization",
+    "zh": "污名化"
+   }
+  ]
+ },
+ "v000362": {
+  "scenes": [
+   {
+    "id": "yard",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stone",
+      "kind": "tombstone",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "grave 坟墓",
+      "info": "unmarked grave 无名墓。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "stone",
+      "action": "pulse",
+      "caption": "unmarked grave 无名墓"
+     }
+    ],
+    "ground": "#6b8f4e",
+    "sky": "#adb5bd"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grave",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "grave",
+      "zh": "坟墓；严重的"
+     },
+     {
+      "id": "ly",
+      "text": "gravely",
+      "zh": "严肃地；严重地"
+     },
+     {
+      "id": "d",
+      "text": "grave danger",
+      "zh": "严重危险"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "+ly"
+     },
+     {
+      "from": "w",
+      "to": "d",
+      "label": "搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "坟墓。",
+    "yard",
+    0
+   ],
+   [
+    "grave 名词坟墓与形容词严重的分开记忆。",
+    "senses",
+    1
+   ],
+   [
+    "unmarked grave 是无名墓，grave danger 是严重危险。",
+    "fam",
+    2
+   ],
+   [
+    "gravely 可表示严肃地或严重地；",
+    "fam",
+    1
+   ],
+   [
+    "形容词义强调事情重大而非普通担心。",
+    "senses",
+    1
+   ]
+  ],
+  "emblem": "tombstone",
+  "derivatives": [
+   {
+    "word": "gravely",
+    "zh": "严肃地；严重地"
+   }
+  ]
+ },
+ "v000363": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grave",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "warn",
+    "template": "abstract",
+    "kind": "fragile",
+    "labels": {
+     "title": "grave danger 严重危险",
+     "item": "事态重大",
+     "warn": "DANGER"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "严重的；严肃的。",
+    "senses",
+    0
+   ],
+   [
+    "grave danger 表示严重危险。",
+    "warn",
+    1
+   ]
+  ],
+  "emblem": "tombstone",
+  "intro": [
+   "warn",
+   0
+  ]
+ },
+ "v000364": {
+  "scenes": [
+   {
+    "id": "legend",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "chest",
+      "kind": "chest",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "an ancient curse",
+      "info": "传说中的古老诅咒。"
+     },
+     {
+      "id": "fog",
+      "kind": "fog",
+      "pos": [
+       0,
+       0.4,
+       0
+      ],
+      "label": "",
+      "info": "笼罩宝箱的诅咒。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "chest",
+      "action": "shake",
+      "caption": "a curse on 对……的诅咒"
+     }
+    ],
+    "ground": "#4a4e69",
+    "sky": "#3c3a5c"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "curse",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "curse",
+      "zh": "诅咒；咒骂"
+     },
+     {
+      "id": "ed",
+      "text": "cursed",
+      "zh": "过去式 / 被诅咒的"
+     },
+     {
+      "id": "at",
+      "text": "curse at someone",
+      "zh": "冲某人咒骂"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+d"
+     },
+     {
+      "from": "w",
+      "to": "at",
+      "label": "短语"
+     }
+    ]
+   },
+   {
+    "id": "road",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "交通争执",
+      "info": "curse at someone 冲某人咒骂。",
+      "options": {
+       "color": "#d62828"
+      }
+     },
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       1.3,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "咒骂。",
+      "scale": 0.7,
+      "options": {
+       "mood": "yell"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "curse at someone 冲某人咒骂"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "诅咒；祸害。",
+    "legend",
+    1
+   ],
+   [
+    "curse 名词是诅咒，动词可指诅咒或咒骂。",
+    "senses",
+    1
+   ],
+   [
+    "cursed 是常见过去式和过去分词，也可作形容词。",
+    "fam",
+    1
+   ],
+   [
+    "an ancient curse 是古老诅咒，curse at someone 是冲某人咒骂。",
+    "fam",
+    2
+   ],
+   [
+    "可以分别联系传说与交通争执两种语境。",
+    "road",
+    1
+   ]
+  ],
+  "emblem": "chest",
+  "derivatives": [
+   {
+    "word": "cursed",
+    "zh": "被诅咒的"
+   }
+  ]
+ },
+ "v000365": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "curse",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "road",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "curse at",
+      "info": "咒骂……",
+      "options": {
+       "mood": "yell"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "curse at 咒骂……"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "诅咒；咒骂。",
+    "senses",
+    0
+   ],
+   [
+    "curse at 表示咒骂……。",
+    "road",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "road",
+   0
+  ]
+ },
+ "v000366": {
+  "scenes": [
+   {
+    "id": "late",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "t",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "老师",
+      "info": "scold someone for 因……责骂某人。",
+      "options": {
+       "color": "#1d3557"
+      }
+     },
+     {
+      "id": "s",
+      "kind": "person",
+      "pos": [
+       0.9,
+       0,
+       0
+      ],
+      "label": "迟到的学生",
+      "info": "scold a student for being late。",
+      "scale": 0.8,
+      "rot": 3.14
+     },
+     {
+      "id": "clock",
+      "kind": "clock",
+      "pos": [
+       0,
+       1.6,
+       -1.6
+      ],
+      "label": "迟到",
+      "info": "被责备的事。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "t",
+      "action": "shake",
+      "caption": "scold … for being late"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "scold",
+      "zh": "责骂"
+     },
+     {
+      "id": "ing",
+      "text": "scolding",
+      "zh": "一顿责骂"
+     },
+     {
+      "id": "for",
+      "text": "scold someone for",
+      "zh": "for 引出被责备的事"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "for",
+      "label": "短语"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "责骂；训斥。",
+    "late",
+    0
+   ],
+   [
+    "scolding 可作名词表示一顿责骂。",
+    "fam",
+    1
+   ],
+   [
+    "scold someone for something 中 for 引出被责备的事，如 scold a student for being late，因迟到训斥学生。",
+    "late",
+    1
+   ]
+  ],
+  "emblem": "clock",
+  "derivatives": [
+   {
+    "word": "scolding",
+    "zh": "一顿责骂"
+   }
+  ]
+ },
+ "v000367": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "torture",
+      "zh": "酷刑；折磨"
+     },
+     {
+      "id": "ed",
+      "text": "tortured",
+      "zh": "过去式和过去分词"
+     },
+     {
+      "id": "ous",
+      "text": "torturous",
+      "zh": "令人折磨的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+d"
+     },
+     {
+      "from": "w",
+      "to": "ous",
+      "label": "+ous"
+     }
+    ]
+   },
+   {
+    "id": "night",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bed",
+      "kind": "bunkbed",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "失眠",
+      "info": "be tortured by insomnia。",
+      "scale": 0.8
+     },
+     {
+      "id": "clock",
+      "kind": "clock",
+      "pos": [
+       1.8,
+       1.2,
+       -0.6
+      ],
+      "label": "3:00",
+      "info": "一夜睡不着。",
+      "scale": 0.5
+     },
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       -1.6,
+       0.4,
+       0.6
+      ],
+      "label": "",
+      "info": "被失眠折磨。",
+      "scale": 0.6,
+      "options": {
+       "mood": "cry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "be tortured by insomnia（引申）"
+     }
+    ],
+    "ground": "#22223b",
+    "sky": "#14213d"
+   }
+  ],
+  "binds": [
+   [
+    "酷刑；折磨。",
+    "fam",
+    0
+   ],
+   [
+    "torture 既是折磨或酷刑的名词，也可以作动词。",
+    "fam",
+    0
+   ],
+   [
+    "tortured 是过去式和过去分词，torturous 表示令人折磨的。",
+    "fam",
+    2
+   ],
+   [
+    "be tortured by insomnia 可表达被失眠折磨，是引申用法。",
+    "night",
+    1
+   ]
+  ],
+  "emblem": "clock",
+  "derivatives": [
+   {
+    "word": "tortured",
+    "zh": "过去式和过去分词"
+   },
+   {
+    "word": "torturous",
+    "zh": "令人折磨的"
+   }
+  ]
+ },
+ "v000368": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "torture",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "night",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "be tortured by",
+      "info": "被……折磨。",
+      "options": {
+       "mood": "cry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "be tortured by 被……折磨"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "拷打；折磨。",
+    "senses",
+    0
+   ],
+   [
+    "be tortured by 表示被……折磨。",
+    "night",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "night",
+   0
+  ]
+ },
+ "v000369": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "giant",
+    "zh": "巨人；巨型事物",
+    "branches": [
+     {
+      "word": "gigantic",
+      "zh": "巨大的；庞大的"
+     }
+    ]
+   },
+   {
+    "id": "city",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "big",
+      "kind": "building",
+      "pos": [
+       0,
+       0,
+       -1.4
+      ],
+      "label": "gigantic structure",
+      "info": "压过周围楼房的庞大建筑。",
+      "scale": 2.4
+     },
+     {
+      "id": "a",
+      "kind": "building",
+      "pos": [
+       -2.4,
+       0,
+       0.4
+      ],
+      "label": "",
+      "info": "普通楼房。",
+      "scale": 0.6
+     },
+     {
+      "id": "b",
+      "kind": "building",
+      "pos": [
+       2.4,
+       0,
+       0.4
+      ],
+      "label": "",
+      "info": "普通楼房。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "big",
+      "action": "rise",
+      "caption": "比 big 强得多"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "巨大的；庞大的。",
+    "city",
+    0
+   ],
+   [
+    "gigantic 是巨大的，相关名词 giant 是巨人或巨型事物。",
+    "fam",
+    1
+   ],
+   [
+    "两者词形有关。",
+    "fam",
+    1
+   ],
+   [
+    "用远处一座压过周围楼房的庞大建筑记住程度，比 big 强得多。",
+    "city",
+    1
+   ]
+  ],
+  "emblem": "building"
+ },
+ "v000370": {
+  "scenes": [
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "fruitful",
+    "parts": [
+     {
+      "text": "fruit",
+      "kind": "root",
+      "meaning": "果实"
+     },
+     {
+      "text": "-ful",
+      "kind": "suffix",
+      "meaning": "充满……的"
+     }
+    ],
+    "steps": [
+     {
+      "result": "fruit",
+      "rule": "fruit 果实"
+     },
+     {
+      "result": "fruitful",
+      "rule": "fruit + ful：充满果实 → 富有成果的",
+      "highlight": "ful"
+     },
+     {
+      "result": "fruitless",
+      "rule": "fruit + less：没有成果的",
+      "highlight": "less"
+     }
+    ]
+   },
+   {
+    "id": "tree",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tree",
+      "kind": "tree",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "fruitful 结出果实",
+      "info": "讨论结出可执行方案。",
+      "options": {
+       "fruit": true
+      }
+     },
+     {
+      "id": "doc",
+      "kind": "document",
+      "pos": [
+       1.6,
+       0.3,
+       0.6
+      ],
+      "label": "可执行方案",
+      "info": "fruitful discussion 有成效的讨论。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "doc",
+      "action": "pop",
+      "caption": "fruitful discussion 有成效的讨论"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "富有成果的；有成效的。",
+    "tree",
+    0
+   ],
+   [
+    "fruit 加形容词后缀 ful 可理解为充满果实的，引申为富有成果的。",
+    "parts",
+    1
+   ],
+   [
+    "反义派生词 fruitless 中 less 表示没有。",
+    "parts",
+    2
+   ],
+   [
+    "fruitful discussion 是有成效的讨论。",
+    "tree",
+    1
+   ],
+   [
+    "想象一次讨论结出可执行方案。",
+    "tree",
+    1
+   ]
+  ],
+  "emblem": "tree",
+  "derivatives": [
+   {
+    "word": "fruitless",
+    "zh": "没有成果的"
+   }
+  ]
+ },
+ "v000371": {
+  "scenes": [
+   {
+    "id": "desk",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pile",
+      "kind": "paperstack",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a heap of documents",
+      "info": "文件越堆越高。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pile",
+      "action": "grow",
+      "caption": "a heap of 一堆……"
+     }
+    ]
+   },
+   {
+    "id": "praise",
+    "template": "abstract",
+    "kind": "repeat",
+    "labels": {
+     "title": "heap praise on 大加赞赏",
+     "message": "好！ 太棒了！ 了不起！"
+    }
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "heap",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "一堆；大量。",
+    "desk",
+    1
+   ],
+   [
+    "heap 是一堆东西，也能作动词表示堆积或大量给予。",
+    "senses",
+    1
+   ],
+   [
+    "a heap of documents 是一堆文件，heap praise on 是大加赞赏。",
+    "praise",
+    0
+   ],
+   [
+    "用文件越堆越高与赞扬一波接一波作联想，不把 praise 理解为可触摸的物体。",
+    "desk",
+    1
+   ]
+  ],
+  "emblem": "paperstack"
+ },
+ "v000372": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "heap",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "praise",
+    "template": "abstract",
+    "kind": "repeat",
+    "labels": {
+     "title": "heap praise on 大加赞扬",
+     "message": "一波接一波的赞扬"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "堆积；大量给予。",
+    "senses",
+    0
+   ],
+   [
+    "heap praise on 表示大加赞扬。",
+    "praise",
+    0
+   ]
+  ],
+  "emblem": "paperstack",
+  "intro": [
+   "praise",
+   0
+  ]
+ },
+ "v000373": {
+  "scenes": [
+   {
+    "id": "shot",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a blur of",
+      "info": "相机里移动的汽车拖成一片。",
+      "options": {
+       "color": "#e63946",
+       "blur": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "slide",
+      "caption": "a blur of 模糊的一片"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "blur",
+      "zh": "模糊；使模糊"
+     },
+     {
+      "id": "ed",
+      "text": "blurred",
+      "zh": "双写 r"
+     },
+     {
+      "id": "ing",
+      "text": "blurring",
+      "zh": "双写 r"
+     },
+     {
+      "id": "y",
+      "text": "blurry",
+      "zh": "模糊的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+red"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ring"
+     },
+     {
+      "from": "w",
+      "to": "y",
+      "label": "+ry"
+     }
+    ]
+   },
+   {
+    "id": "line",
+    "template": "abstract",
+    "kind": "calendar",
+    "labels": {
+     "title": "blur the distinction 模糊区别",
+     "a": "工作",
+     "b": "生活"
+    }
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "blur",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "模糊；模糊的影像。",
+    "shot",
+    0
+   ],
+   [
+    "blur 名词是模糊影像，动词是使模糊。",
+    "senses",
+    1
+   ],
+   [
+    "blurred、blurring 中双写 r；blurry 是模糊的。",
+    "fam",
+    3
+   ],
+   [
+    "blur the distinction 表示模糊区别。",
+    "line",
+    1
+   ],
+   [
+    "把相机里移动汽车拖成一片，与工作生活界限不清分别联系具体义和抽象义。",
+    "shot",
+    1
+   ]
+  ],
+  "emblem": "car",
+  "derivatives": [
+   {
+    "word": "blurred",
+    "zh": "模糊的"
+   },
+   {
+    "word": "blurry",
+    "zh": "模糊的"
+   }
+  ]
+ },
+ "v000374": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "blur",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "line",
+    "template": "abstract",
+    "kind": "calendar",
+    "labels": {
+     "title": "blur the distinction 模糊区别",
+     "a": "A",
+     "b": "B"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "使模糊；混淆。",
+    "senses",
+    0
+   ],
+   [
+    "blur the distinction 表示模糊区别。",
+    "line",
+    1
+   ]
+  ],
+  "emblem": "car",
+  "intro": [
+   "line",
+   0
+  ]
+ },
+ "v000375": {
+  "scenes": [
+   {
+    "id": "room",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lamp",
+      "kind": "lamp",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "dim light 昏暗的光线",
+      "info": "调光动作前后。",
+      "options": {
+       "dim": true
+      }
+     },
+     {
+      "id": "knob",
+      "kind": "dimmer",
+      "pos": [
+       1.4,
+       0.8,
+       0
+      ],
+      "label": "dimmer 调光器",
+      "info": "调暗灯光。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "knob",
+      "action": "turn",
+      "caption": "dim the lights 调暗灯光"
+     }
+    ],
+    "sky": "#2b2d42"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "dim",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "dim",
+      "zh": "昏暗的；调暗"
+     },
+     {
+      "id": "ed",
+      "text": "dimmed",
+      "zh": "双写 m"
+     },
+     {
+      "id": "ing",
+      "text": "dimming",
+      "zh": "双写 m"
+     },
+     {
+      "id": "er",
+      "text": "dimmer",
+      "zh": "调光器"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+med"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ming"
+     },
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+mer"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "昏暗的；微弱的。",
+    "room",
+    0
+   ],
+   [
+    "dim 可以是昏暗的形容词，也可作调暗的动词。",
+    "senses",
+    1
+   ],
+   [
+    "dimmed 和 dimming 双写 m，dimmer 可指调光器。",
+    "fam",
+    3
+   ],
+   [
+    "dim light 是昏暗光线，dim the lights 是调暗灯光。",
+    "room",
+    1
+   ],
+   [
+    "比较调光动作前后，记住状态和变化。",
+    "room",
+    1
+   ]
+  ],
+  "emblem": "lamp",
+  "derivatives": [
+   {
+    "word": "dimmed",
+    "zh": "变暗的"
+   },
+   {
+    "word": "dimmer",
+    "zh": "调光器"
+   }
+  ]
+ },
+ "v000376": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "dim",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "room",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lamp",
+      "kind": "lamp",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "dim the lights",
+      "info": "调暗灯光。",
+      "options": {
+       "dim": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "lamp",
+      "action": "dimdown",
+      "caption": "dim the lights 调暗灯光"
+     }
+    ],
+    "sky": "#2b2d42"
+   }
+  ],
+  "binds": [
+   [
+    "变暗；使黯淡。",
+    "senses",
+    0
+   ],
+   [
+    "dim the lights 表示调暗灯光。",
+    "room",
+    1
+   ]
+  ],
+  "emblem": "lamp",
+  "intro": [
+   "room",
+   0
+  ]
+ },
+ "v000377": {
+  "scenes": [
+   {
+    "id": "say",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "utter a word",
+      "info": "说出一个字。",
+      "options": {
+       "mood": "smile"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "utter a word 说一个字"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "utter",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "pos",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "v",
+      "text": "utter + 宾语",
+      "zh": "动词：说出"
+     },
+     {
+      "id": "a",
+      "text": "utter + 名词",
+      "zh": "形容词：完全的"
+     },
+     {
+      "id": "ly",
+      "text": "utterly",
+      "zh": "完全地"
+     }
+    ],
+    "edges": [
+     {
+      "from": "v",
+      "to": "a",
+      "label": "句法位置区分"
+     },
+     {
+      "from": "a",
+      "to": "ly",
+      "label": "+ly"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "说；发出（声音）。",
+    "say",
+    0
+   ],
+   [
+    "utter 作动词是说出或发出，utter a word 是说一个字；",
+    "say",
+    1
+   ],
+   [
+    "作形容词是完全的、十足的，utter failure 是彻底失败。",
+    "senses",
+    1
+   ],
+   [
+    "utterly 是完全地。",
+    "pos",
+    2
+   ],
+   [
+    "两种用法用句法位置区分。",
+    "pos",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "utterly",
+    "zh": "完全地"
+   }
+  ]
+ },
+ "v000378": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "utter",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "fail",
+    "template": "abstract",
+    "kind": "curb",
+    "labels": {
+     "title": "utter failure 彻底失败",
+     "line": "计划",
+     "flat": "彻底失败"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "完全的；十足的。",
+    "senses",
+    0
+   ],
+   [
+    "utter failure 表示彻底失败。",
+    "fail",
+    0
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "fail",
+   0
+  ]
+ },
+ "v000379": {
+  "scenes": [
+   {
+    "id": "two",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "harsh criticism 严厉批评",
+      "info": "语言画面。",
+      "options": {
+       "mood": "angry"
+      }
+     },
+     {
+      "id": "lamp",
+      "kind": "lamp",
+      "pos": [
+       1.4,
+       0,
+       0
+      ],
+      "label": "harsh light 刺眼的光",
+      "info": "感官画面。",
+      "options": {
+       "harsh": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "语言：严厉"
+     },
+     {
+      "focus": "lamp",
+      "action": "pulse",
+      "caption": "感官：刺眼 / 刺耳"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "harsh",
+      "zh": "严厉的；刺眼的"
+     },
+     {
+      "id": "ly",
+      "text": "harshly",
+      "zh": "严厉地"
+     },
+     {
+      "id": "ness",
+      "text": "harshness",
+      "zh": "严厉；刺耳程度"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "+ly"
+     },
+     {
+      "from": "w",
+      "to": "ness",
+      "label": "+ness"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "harsh",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "严厉的；恶劣的。",
+    "two",
+    1
+   ],
+   [
+    "harsh 可形容批评严厉、环境恶劣，也可形容光线刺眼或声音刺耳。",
+    "two",
+    0
+   ],
+   [
+    "harshly 是严厉地，harshness 是严厉或刺耳程度。",
+    "fam",
+    2
+   ],
+   [
+    "把 harsh criticism 与 harsh light 分成语言和感官两个画面，记住并非所有 harsh 都译作严厉。",
+    "senses",
+    1
+   ]
+  ],
+  "emblem": "lamp",
+  "derivatives": [
+   {
+    "word": "harshly",
+    "zh": "严厉地"
+   },
+   {
+    "word": "harshness",
+    "zh": "严厉；刺耳程度"
+   }
+  ]
+ },
+ "v000380": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "harsh",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "light",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lamp",
+      "kind": "lamp",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "harsh light",
+      "info": "刺眼的光。",
+      "scale": 1.2,
+      "options": {
+       "harsh": true
+      }
+     },
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       1.4,
+       0,
+       0.6
+      ],
+      "label": "",
+      "info": "被晃得眯眼。",
+      "scale": 0.6,
+      "options": {
+       "mood": "frown"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "lamp",
+      "action": "pulse",
+      "caption": "harsh light 刺眼的光"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "刺耳的；粗糙刺激的。",
+    "senses",
+    0
+   ],
+   [
+    "harsh light 表示刺眼的光。",
+    "light",
+    1
+   ]
+  ],
+  "emblem": "lamp",
+  "intro": [
+   "light",
+   0
+  ]
+ },
+ "v000381": {
+  "scenes": [
+   {
+    "id": "lab",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "proto",
+      "kind": "generator",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "原型机",
+      "info": "经历挫折后成功运转。"
+     },
+     {
+      "id": "cup",
+      "kind": "trophy",
+      "pos": [
+       1.6,
+       0,
+       0.6
+      ],
+      "label": "triumph 胜利",
+      "info": "巨大成功。",
+      "scale": 0.8
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       0.6
+      ],
+      "label": "triumphant",
+      "info": "获胜的、得意的。",
+      "scale": 0.9
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "jump",
+      "caption": "a triumph over adversity"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "triumph",
+      "zh": "胜利；获胜"
+     },
+     {
+      "id": "ant",
+      "text": "triumphant",
+      "zh": "获胜的；得意的"
+     },
+     {
+      "id": "ov",
+      "text": "triumph over …",
+      "zh": "over 接被战胜的困难"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ant",
+      "label": "+ant"
+     },
+     {
+      "from": "w",
+      "to": "ov",
+      "label": "短语"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "胜利；巨大成功。",
+    "lab",
+    0
+   ],
+   [
+    "triumph 既是胜利的名词，也可作获胜的动词；",
+    "lab",
+    0
+   ],
+   [
+    "triumphant 是获胜的、得意的。",
+    "fam",
+    1
+   ],
+   [
+    "a triumph over adversity 与 triumph over difficulties 都把 over 后面接被战胜的困难。",
+    "fam",
+    2
+   ],
+   [
+    "用经历挫折后成功运转的原型机建立记忆。",
+    "lab",
+    1
+   ]
+  ],
+  "emblem": "trophy",
+  "derivatives": [
+   {
+    "word": "triumphant",
+    "zh": "获胜的；得意的"
+   }
+  ]
+ },
+ "v000382": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "triumph",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "climb",
+    "template": "abstract",
+    "kind": "ladder",
+    "labels": {
+     "title": "triumph over 战胜……",
+     "items": "困难;挫折;失败",
+     "top": "胜利"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "获胜；成功。",
+    "senses",
+    0
+   ],
+   [
+    "triumph over 表示战胜……。",
+    "climb",
+    0
+   ]
+  ],
+  "emblem": "trophy",
+  "intro": [
+   "climb",
+   0
+  ]
+ },
+ "v000383": {
+  "scenes": [
+   {
+    "id": "rain",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "feel miserable",
+      "info": "感觉很痛苦。",
+      "options": {
+       "mood": "cry"
+      }
+     },
+     {
+      "id": "cloud",
+      "kind": "cloud",
+      "pos": [
+       0,
+       2.6,
+       0
+      ],
+      "label": "",
+      "info": "糟糕的心情。",
+      "scale": 0.6,
+      "options": {
+       "storm": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "feel miserable 描述感受"
+     }
+    ],
+    "sky": "#6c757d"
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "miserable",
+      "zh": "痛苦的；少得可怜的"
+     },
+     {
+      "id": "y",
+      "text": "misery",
+      "zh": "痛苦"
+     },
+     {
+      "id": "ly",
+      "text": "miserably",
+      "zh": "悲惨地"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "y",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "副词"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "miserable",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "痛苦的；悲惨的。",
+    "rain",
+    0
+   ],
+   [
+    "miserable 表示痛苦或糟糕，也可强调数量少得可怜。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 misery 是痛苦，miserably 可表示悲惨地或糟糕地。",
+    "fam",
+    2
+   ],
+   [
+    "feel miserable 描述感受，a miserable amount 描述金额少；",
+    "senses",
+    1
+   ],
+   [
+    "不要把所有场景都译成情绪难过。",
+    "rain",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "misery",
+    "zh": "痛苦"
+   },
+   {
+    "word": "miserably",
+    "zh": "悲惨地"
+   }
+  ]
+ },
+ "v000384": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "miserable",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "few",
+    "template": "abstract",
+    "kind": "shortfall",
+    "labels": {
+     "title": "miserable amount 少得可怜的数量",
+     "have": "得到",
+     "need": "应有"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "糟糕的；少得可怜的。",
+    "senses",
+    0
+   ],
+   [
+    "miserable amount 表示少得可怜的数量。",
+    "few",
+    0
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "few",
+   0
+  ]
+ },
+ "v000385": {
+  "scenes": [
+   {
+    "id": "store",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rack",
+      "kind": "rack",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "storage rack 储物架",
+      "info": "放东西的架子。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "rack",
+      "action": "pulse",
+      "caption": "storage rack · clothes rack"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "rack",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "brain",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "brain",
+      "kind": "brain",
+      "pos": [
+       0,
+       1,
+       0
+      ],
+      "label": "rack one's brains",
+      "info": "绞尽脑汁。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "brain",
+      "action": "squash",
+      "caption": "rack one's brains 绞尽脑汁"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "架子；搁架。",
+    "store",
+    0
+   ],
+   [
+    "rack 名词是架子，如 storage rack、clothes rack；",
+    "store",
+    1
+   ],
+   [
+    "动词义可指折磨，be racked with guilt 是被内疚折磨。",
+    "senses",
+    1
+   ],
+   [
+    "rack one's brains 是绞尽脑汁。",
+    "brain",
+    1
+   ]
+  ],
+  "emblem": "rack"
+ },
+ "v000386": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "rack",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "guilt",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "be racked with guilt",
+      "info": "被内疚折磨。",
+      "options": {
+       "mood": "frown"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "be racked with 饱受……折磨"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "使痛苦；折磨。",
+    "senses",
+    0
+   ],
+   [
+    "be racked with 表示饱受……折磨。",
+    "guilt",
+    1
+   ]
+  ],
+  "emblem": "rack",
+  "intro": [
+   "guilt",
+   0
+  ]
+ },
+ "v000387": {
+  "scenes": [
+   {
+    "id": "stage",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "戏剧",
+      "info": "文学或戏剧中的悲剧。"
+     },
+     {
+      "id": "masks",
+      "kind": "masks",
+      "pos": [
+       0,
+       1.4,
+       0
+      ],
+      "label": "tragedy · comedy",
+      "info": "悲剧与喜剧相对。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "masks",
+      "action": "spin",
+      "caption": "tragedy ↔ comedy"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "tragedy",
+      "zh": "悲剧；惨剧"
+     },
+     {
+      "id": "ic",
+      "text": "tragic",
+      "zh": "悲惨的"
+     },
+     {
+      "id": "ly",
+      "text": "tragically",
+      "zh": "悲惨地"
+     },
+     {
+      "id": "c",
+      "text": "comedy",
+      "zh": "喜剧（相对）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ic",
+      "label": "形容词"
+     },
+     {
+      "from": "ic",
+      "to": "ly",
+      "label": "+ally"
+     },
+     {
+      "from": "w",
+      "to": "c",
+      "label": "相对"
+     }
+    ]
+   },
+   {
+    "id": "life",
+    "template": "abstract",
+    "kind": "curb",
+    "labels": {
+     "title": "personal tragedy 个人悲剧",
+     "line": "生活",
+     "flat": "惨剧"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "悲剧；惨剧。",
+    "life",
+    0
+   ],
+   [
+    "tragedy 可指生活中的惨剧，也可指文学或戏剧中的悲剧，与 comedy（喜剧）相对。",
+    "stage",
+    1
+   ],
+   [
+    "tragic 是悲惨的，tragically 是悲惨地。",
+    "fam",
+    3
+   ],
+   [
+    "personal tragedy 指个人遭遇的悲剧。",
+    "life",
+    0
+   ]
+  ],
+  "emblem": "masks",
+  "derivatives": [
+   {
+    "word": "tragic",
+    "zh": "悲惨的"
+   },
+   {
+    "word": "tragically",
+    "zh": "悲惨地"
+   }
+  ]
+ }
+}

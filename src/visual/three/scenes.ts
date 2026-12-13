@@ -10,6 +10,42 @@ export interface Live3D {
   setBeat(beat: number): string | null | undefined;
 }
 
+const ease = (x: number) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
+/** Whole-model motions any kind can perform, on top of the kind's own animation. */
+export const genericActions = [
+  "bounce", "spin", "shake", "sink", "rise", "fade", "pop", "pulse", "tilt", "slide", "fall", "swing",
+  "approach", "jump", "pace", "stretch", "squash", "twist", "retreat", "orbit",
+];
+function moveWrap(wrap: THREE.Group, m: ModelSpec, action: string | undefined, bt: number) {
+  const [x, y, z] = m.pos ?? [0, 0, 0];
+  const s = m.scale ?? 1;
+  wrap.position.set(x, y, z);
+  wrap.rotation.set(0, m.rot ?? 0, 0);
+  wrap.scale.setScalar(s);
+  switch (action) {
+    case "bounce": wrap.position.y = y + Math.abs(Math.sin(bt * 5)) * 0.4; break;
+    case "spin": wrap.rotation.y += bt * 2; break;
+    case "shake": wrap.position.x = x + Math.sin(bt * 30) * 0.06; break;
+    case "sink": wrap.position.y = y - ease(bt / 2.5) * 1.4; break;
+    case "rise": wrap.position.y = y + ease(bt / 2.5) * 1.4; break;
+    case "fade": wrap.scale.setScalar(Math.max(0.001, s * (1 - ease(bt / 2.5)))); break;
+    case "pop": wrap.scale.setScalar(Math.max(0.001, s * ease(bt / 0.9))); break;
+    case "pulse": wrap.scale.setScalar(s * (1 + Math.sin(bt * 4) * 0.08)); break;
+    case "tilt": wrap.rotation.z = Math.sin(bt * 2) * 0.3; break;
+    case "slide": wrap.position.x = x + ease(bt / 2.5) * 2.2; break;
+    case "fall": wrap.rotation.z = -ease(bt / 1.2) * 1.45; break;
+    case "swing": wrap.rotation.z = Math.sin(bt * 3) * 0.5; break;
+    case "approach": wrap.position.z = z + ease(bt / 2.5) * 1.8; break;
+    case "retreat": wrap.position.z = z - ease(bt / 2.5) * 2.2; break;
+    case "jump": wrap.position.set(x + ease(bt / 3) * 2, y + Math.abs(Math.sin(bt * 4)) * 0.8, z); break;
+    case "pace": wrap.position.x = x + Math.sin(bt * 1.2) * 1.6; wrap.rotation.y = (m.rot ?? 0) + (Math.cos(bt * 1.2) > 0 ? 0 : Math.PI); break;
+    case "stretch": wrap.scale.set(s, s * (1 + ease(bt / 2) * 0.6), s); break;
+    case "squash": wrap.scale.set(s * (1 + ease(bt / 1.5) * 0.25), s * (1 - ease(bt / 1.5) * 0.5), s * (1 + ease(bt / 1.5) * 0.25)); break;
+    case "twist": wrap.rotation.y = (m.rot ?? 0) + Math.sin(bt * 3) * 1.2; break;
+    case "orbit": wrap.position.set(x + Math.cos(bt) * 1.5, y, z + Math.sin(bt) * 1.5); break;
+  }
+}
+
 export function buildEntityScene(spec: Extract<SceneSpec, { template: "object3d" | "action3d" }>): Live3D {
   const root = new THREE.Group();
   const live: { spec: ModelSpec; model: Model; wrap: THREE.Group }[] = [];
@@ -37,9 +73,11 @@ export function buildEntityScene(spec: Extract<SceneSpec, { template: "object3d"
       focus: Object.fromEntries(live.map((l) => [l.spec.id, l.wrap])),
       update: (t) => {
         now = t;
-        for (const { spec: m, model } of live) {
+        for (const { spec: m, model, wrap } of live) {
           const applies = beat.focus == null || beat.focus === m.id;
-          model.update?.({ t, bt: t - beatStart, action: applies ? beat.action : undefined, focused: beat.focus === m.id });
+          const action = applies ? beat.action : undefined;
+          model.update?.({ t, bt: t - beatStart, action, focused: beat.focus === m.id });
+          moveWrap(wrap, m, action, t - beatStart);
         }
       },
     },

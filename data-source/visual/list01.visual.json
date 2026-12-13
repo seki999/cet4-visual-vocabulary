@@ -1,0 +1,4980 @@
+{
+ "v000001": {
+  "scenes": [
+   {
+    "id": "run",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "runner",
+      "kind": "person",
+      "pos": [
+       -2,
+       0,
+       1.2
+      ],
+      "label": "逆风奔跑",
+      "info": "strive：顶着阻力一步步向目标努力。"
+     },
+     {
+      "id": "road",
+      "kind": "path",
+      "pos": [
+       0.9,
+       0,
+       -0.2
+      ],
+      "label": "通往终点的路",
+      "info": "路很长，但每一步都在靠近。",
+      "rot": 1.2
+     },
+     {
+      "id": "goal",
+      "kind": "flag",
+      "pos": [
+       2.4,
+       0,
+       -1.4
+      ],
+      "label": "目标 goal",
+      "info": "strive for a goal：为目标奋斗。"
+     },
+     {
+      "id": "wind",
+      "kind": "wind",
+      "pos": [
+       1,
+       1.2,
+       0
+      ],
+      "label": "逆风",
+      "info": "迎面的风代表困难，奋斗就是不停下脚步。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "runner",
+      "action": "walk",
+      "caption": "一步步靠近终点"
+     }
+    ]
+   },
+   {
+    "id": "use",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "strive",
+      "zh": "努力；奋斗"
+     },
+     {
+      "id": "to",
+      "text": "strive to do",
+      "zh": "努力做某事"
+     },
+     {
+      "id": "for",
+      "text": "strive for",
+      "zh": "为目标奋斗"
+     },
+     {
+      "id": "ing",
+      "text": "striving",
+      "zh": "努力的过程"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "to",
+      "label": "接不定式"
+     },
+     {
+      "from": "w",
+      "to": "for",
+      "label": "接目标"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "名词化"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，努力；奋斗。",
+    "run",
+    0
+   ],
+   [
+    "strive to do 表示努力做某事，strive for 表示为某个目标奋斗。",
+    "use",
+    2
+   ],
+   [
+    "striving 可表示努力的过程。",
+    "use",
+    3
+   ],
+   [
+    "可以联想逆风跑步仍一步步向终点靠近。",
+    "run",
+    1
+   ]
+  ],
+  "emblem": "flag",
+  "derivatives": [
+   {
+    "word": "striving",
+    "zh": "努力的过程"
+   }
+  ]
+ },
+ "v000002": {
+  "scenes": [
+   {
+    "id": "scale",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pallet",
+      "kind": "crates",
+      "pos": [
+       0,
+       0.35,
+       0
+      ],
+      "label": "整托盘货物",
+      "info": "一托盘货物刚好一公吨。"
+     },
+     {
+      "id": "scale",
+      "kind": "weighscale",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "1000 kg",
+      "info": "过磅读数 1000 千克 = 1 tonne。",
+      "options": {
+       "reading": "1000 kg"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "scale",
+      "action": "pulse",
+      "caption": "1 tonne = 1000 kg"
+     }
+    ]
+   },
+   {
+    "id": "unit",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "t",
+      "text": "tonne",
+      "zh": "公吨 1000 kg"
+     },
+     {
+      "id": "kg",
+      "text": "kilogram",
+      "zh": "千克"
+     },
+     {
+      "id": "mt",
+      "text": "metric ton",
+      "zh": "公吨"
+     },
+     {
+      "id": "ton",
+      "text": "ton",
+      "zh": "不同制度不一定等量"
+     }
+    ],
+    "edges": [
+     {
+      "from": "t",
+      "to": "kg",
+      "label": "= 1000 ×"
+     },
+     {
+      "from": "t",
+      "to": "mt",
+      "label": "同义"
+     },
+     {
+      "from": "t",
+      "to": "ton",
+      "label": "注意区分"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，公吨（1000千克）。",
+    "scale",
+    0
+   ],
+   [
+    "按单位整记。",
+    "scale",
+    1
+   ],
+   [
+    "ton 在不同制度中不一定等量。",
+    "unit",
+    3
+   ],
+   [
+    "相关词有 kilogram，千克；metric ton，公吨。",
+    "unit",
+    2
+   ],
+   [
+    "把装满货物的整托盘与过磅读数联系起来。",
+    "scale",
+    1
+   ],
+   [
+    "常用搭配：a tonne of（一公吨……）。",
+    "scale",
+    1
+   ]
+  ],
+  "emblem": "weighscale"
+ },
+ "v000003": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "peculiar",
+    "senses": [
+     {
+      "label": "peculiar",
+      "zh": "奇怪的",
+      "note": "怪异"
+     },
+     {
+      "label": "peculiar to",
+      "zh": "为……所特有",
+      "note": "独有"
+     }
+    ],
+    "active": 0
+   },
+   {
+    "id": "only",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "island",
+      "kind": "bayshore",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "只在这里",
+      "info": "peculiar to：只在这个地方才有。"
+     },
+     {
+      "id": "plant",
+      "kind": "flower",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "特有的花",
+      "info": "这种花为这座岛所特有。",
+      "scale": 1.3,
+      "options": {
+       "color": "#b5179e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "plant",
+      "action": "pulse",
+      "caption": "peculiar to = 只在这里才有"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "peculiar",
+      "zh": "奇怪的；独特的"
+     },
+     {
+      "id": "n",
+      "text": "peculiarity",
+      "zh": "奇特之处"
+     },
+     {
+      "id": "adv",
+      "text": "peculiarly",
+      "zh": "特别地"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "n",
+      "label": "+ity 名词"
+     },
+     {
+      "from": "w",
+      "to": "adv",
+      "label": "+ly 副词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，奇怪的；独特的。",
+    "senses",
+    0
+   ],
+   [
+    "形容词可指怪异的，也可指某处或某群体独有的。",
+    "senses",
+    1
+   ],
+   [
+    "相关形式 peculiarity 表示奇特之处，peculiarly 表示特别地。",
+    "forms",
+    2
+   ],
+   [
+    "看到 to 别急着理解为古怪，可以先想“只在这里才有”。",
+    "only",
+    1
+   ],
+   [
+    "常用搭配：peculiar to（为……所特有）。",
+    "only",
+    1
+   ]
+  ],
+  "emblem": "flower",
+  "derivatives": [
+   {
+    "word": "peculiarity",
+    "zh": "奇特之处"
+   },
+   {
+    "word": "peculiarly",
+    "zh": "特别地"
+   }
+  ]
+ },
+ "v000004": {
+  "scenes": [
+   {
+    "id": "farm",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "barn",
+      "kind": "barn",
+      "pos": [
+       -1.4,
+       0,
+       -1
+      ],
+      "label": "farm 农场",
+      "info": "名词：经营农业的地方。"
+     },
+     {
+      "id": "sign",
+      "kind": "signboard",
+      "pos": [
+       1.6,
+       0,
+       0.8
+      ],
+      "label": "FARM",
+      "info": "农场招牌 = 地点（名词）。",
+      "options": {
+       "text": "FARM"
+      }
+     },
+     {
+      "id": "cow",
+      "kind": "cow",
+      "pos": [
+       1.2,
+       0,
+       -1.2
+      ],
+      "label": "dairy farm 奶牛场",
+      "info": "养奶牛的农场。",
+      "scale": 0.8
+     },
+     {
+      "id": "field",
+      "kind": "furrows",
+      "pos": [
+       0,
+       0,
+       1.6
+      ],
+      "label": "田地",
+      "info": "田里的耕种活动就是动词 farm。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "sign",
+      "action": "pulse",
+      "caption": "地点：farm 农场"
+     },
+     {
+      "focus": "field",
+      "caption": "动作：耕种、养殖"
+     },
+     {
+      "focus": "cow",
+      "caption": "dairy farm 奶牛场"
+     }
+    ],
+    "ground": "#8fb36b"
+   },
+   {
+    "id": "family",
+    "template": "tree3d",
+    "root": "farm",
+    "zh": "农场 / 耕种",
+    "branches": [
+     {
+      "word": "farmer",
+      "zh": "农民",
+      "rule": "+er 人"
+     },
+     {
+      "word": "farming",
+      "zh": "农业经营",
+      "rule": "+ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，农场。",
+    "farm",
+    0
+   ],
+   [
+    "名词是经营农业的地方；",
+    "farm",
+    1
+   ],
+   [
+    "作动词时，地点的含义转到耕种、养殖的活动上。",
+    "farm",
+    2
+   ],
+   [
+    "相关词 farmer 是农民，farming 是农业经营。",
+    "family",
+    2
+   ],
+   [
+    "把农场招牌看成地点，把田里工作的动作看成动词。",
+    "farm",
+    2
+   ],
+   [
+    "常用搭配：dairy farm（奶牛场）。",
+    "farm",
+    3
+   ]
+  ],
+  "emblem": "barn",
+  "derivatives": [
+   {
+    "word": "farmer",
+    "zh": "农民"
+   },
+   {
+    "word": "farming",
+    "zh": "农业经营"
+   }
+  ]
+ },
+ "v000005": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "farm",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "till",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "farmer",
+      "kind": "person",
+      "pos": [
+       -1.2,
+       0,
+       0.8
+      ],
+      "label": "农民",
+      "info": "farm the land：在土地上耕种。",
+      "options": {
+       "color": "#7a5c2e"
+      }
+     },
+     {
+      "id": "field",
+      "kind": "furrows",
+      "pos": [
+       0.6,
+       0,
+       0
+      ],
+      "label": "土地 land",
+      "info": "播种、养殖都属于 farm 的动作。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "farmer",
+      "action": "sow",
+      "caption": "farm the land 耕种土地"
+     }
+    ],
+    "ground": "#8fb36b"
+   }
+  ],
+  "binds": [
+   [
+    "耕种；养殖。",
+    "senses",
+    0
+   ],
+   [
+    "farm the land 表示耕种土地。",
+    "till",
+    1
+   ]
+  ],
+  "emblem": "furrows",
+  "intro": [
+   "till",
+   0
+  ]
+ },
+ "v000006": {
+  "scenes": [
+   {
+    "id": "bay",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bay",
+      "kind": "bayshore",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bay 海湾",
+      "info": "海岸向内弯进的水域。"
+     },
+     {
+      "id": "boat",
+      "kind": "ship",
+      "pos": [
+       0,
+       0,
+       0.4
+      ],
+      "label": "港湾里的船",
+      "info": "harbor 港湾：可以停船的海湾。",
+      "scale": 0.5
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bay",
+      "action": "pulse",
+      "caption": "海岸向内弯进的水域"
+     },
+     {
+      "focus": "boat",
+      "action": "sail",
+      "caption": "harbor 港湾"
+     }
+    ],
+    "sky": "#9fd3f2"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bay",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "dock",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shed",
+      "kind": "warehouse",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "loading bay 装卸区",
+      "info": "建筑里专供装卸的一块空间。"
+     },
+     {
+      "id": "truck",
+      "kind": "truck",
+      "pos": [
+       0,
+       0,
+       1.6
+      ],
+      "label": "卡车",
+      "info": "卡车倒进装卸平台 loading dock。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "truck",
+      "action": "retreat",
+      "caption": "loading dock 装卸平台"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，海湾。",
+    "bay",
+    1
+   ],
+   [
+    "海湾是海岸向内弯进的水域，建筑里的隔间则是专供某项用途的一块空间。",
+    "senses",
+    0
+   ],
+   [
+    "这里用形状和功能帮助联想。",
+    "senses",
+    2
+   ],
+   [
+    "相关表达有 harbor，港湾；loading dock，装卸平台。",
+    "dock",
+    1
+   ],
+   [
+    "常用搭配：Tokyo Bay（东京湾）。",
+    "bay",
+    2
+   ]
+  ],
+  "emblem": "bayshore"
+ },
+ "v000007": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bay",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "dock",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shed",
+      "kind": "warehouse",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "loading bay 装卸区",
+      "info": "仓库里专门停车装卸货物的隔间。"
+     },
+     {
+      "id": "truck",
+      "kind": "truck",
+      "pos": [
+       0,
+       0,
+       1.6
+      ],
+      "label": "卡车",
+      "info": "卡车倒进 loading bay 卸货。"
+     },
+     {
+      "id": "boxes",
+      "kind": "crates",
+      "pos": [
+       1.8,
+       0,
+       0.2
+      ],
+      "label": "货物",
+      "info": "在装卸区搬上搬下的货物。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "truck",
+      "action": "retreat",
+      "caption": "loading bay 装卸区"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "隔间；机位；装卸区。",
+    "senses",
+    0
+   ],
+   [
+    "loading bay 表示装卸区。",
+    "dock",
+    1
+   ]
+  ],
+  "emblem": "warehouse",
+  "intro": [
+   "dock",
+   0
+  ]
+ },
+ "v000008": {
+  "scenes": [
+   {
+    "id": "map",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "gulf",
+      "kind": "bayshore",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "gulf 海湾",
+      "info": "海岸之间开阔的水面，比 bay 更大。",
+      "scale": 1.3,
+      "options": {
+       "wide": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "gulf",
+      "action": "pulse",
+      "caption": "Persian Gulf 波斯湾"
+     }
+    ],
+    "sky": "#9fd3f2"
+   },
+   {
+    "id": "gap",
+    "template": "abstract",
+    "kind": "gap",
+    "labels": {
+     "title": "a gulf between 两方之间的鸿沟",
+     "left": "一方观点",
+     "right": "另一方观点",
+     "mid": "gulf 鸿沟"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "gulf",
+    "zh": "海湾；鸿沟",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "gap",
+        "zh": "差距"
+       },
+       {
+        "w": "chasm",
+        "zh": "深沟；巨大分歧"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "gulf",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，海湾。",
+    "map",
+    0
+   ],
+   [
+    "先记海岸之间开阔的水面，再想两方观点之间难以跨越的距离。",
+    "gap",
+    0
+   ],
+   [
+    "相关词 gap 是差距，chasm 是深沟或巨大分歧。",
+    "rel",
+    0
+   ],
+   [
+    "用地图和会议桌两个画面区分地理义与抽象义。",
+    "senses",
+    2
+   ],
+   [
+    "常用搭配：Persian Gulf（波斯湾）。",
+    "map",
+    1
+   ]
+  ],
+  "emblem": "bayshore"
+ },
+ "v000009": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "gulf",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "gap",
+    "template": "abstract",
+    "kind": "gap",
+    "labels": {
+     "title": "a gulf between 之间的巨大差距",
+     "left": "富人",
+     "right": "穷人",
+     "mid": "巨大差距"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "巨大差距；鸿沟。",
+    "senses",
+    0
+   ],
+   [
+    "a gulf between 表示……之间的巨大差距。",
+    "gap",
+    0
+   ]
+  ],
+  "emblem": "bayshore",
+  "intro": [
+   "gap",
+   0
+  ]
+ },
+ "v000010": {
+  "scenes": [
+   {
+    "id": "spray",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "can",
+      "kind": "spraybottle",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "insect spray 杀虫喷雾",
+      "info": "喷瓶里装的是喷剂（名词）。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "can",
+      "action": "spray",
+      "caption": "液体散成细小水滴"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "spray",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "spray",
+      "zh": "喷雾；喷洒"
+     },
+     {
+      "id": "er",
+      "text": "sprayer",
+      "zh": "喷雾器"
+     },
+     {
+      "id": "mist",
+      "text": "mist",
+      "zh": "细雾"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 工具"
+     },
+     {
+      "from": "w",
+      "to": "mist",
+      "label": "相关词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，喷雾；喷剂。",
+    "spray",
+    0
+   ],
+   [
+    "按“液体散成细小水滴”记。",
+    "spray",
+    1
+   ],
+   [
+    "名词可表示喷雾或喷剂，动词指这种喷洒动作。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 sprayer 是喷雾器，mist 是细雾。",
+    "fam",
+    2
+   ],
+   [
+    "把喷瓶本身、按压动作和空气中的小水珠分开想。",
+    "spray",
+    1
+   ],
+   [
+    "常用搭配：insect spray（杀虫喷雾）。",
+    "spray",
+    1
+   ]
+  ],
+  "emblem": "spraybottle",
+  "derivatives": [
+   {
+    "word": "sprayer",
+    "zh": "喷雾器"
+   }
+  ]
+ },
+ "v000011": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "spray",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "garden",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "can",
+      "kind": "spraybottle",
+      "pos": [
+       -0.9,
+       0,
+       0.4
+      ],
+      "label": "喷洒",
+      "info": "spray with：用……喷洒。"
+     },
+     {
+      "id": "plant",
+      "kind": "pot",
+      "pos": [
+       0.9,
+       0,
+       0
+      ],
+      "label": "植物",
+      "info": "用水喷洒植物叶子。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "can",
+      "action": "spray",
+      "caption": "spray the plants with water"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "喷洒；喷射。",
+    "senses",
+    0
+   ],
+   [
+    "spray with 表示用……喷洒。",
+    "garden",
+    1
+   ]
+  ],
+  "emblem": "spraybottle",
+  "intro": [
+   "garden",
+   0
+  ]
+ },
+ "v000012": {
+  "scenes": [
+   {
+    "id": "dive",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       1.5,
+       0
+      ],
+      "label": "水面",
+      "info": "submerge：没入水面之下。",
+      "options": {
+       "clear": true
+      }
+     },
+     {
+      "id": "sub",
+      "kind": "submarine",
+      "pos": [
+       0,
+       1.8,
+       0.4
+      ],
+      "label": "潜水艇",
+      "info": "潜水艇下潜，整个没入水中。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "sub",
+      "action": "sink",
+      "caption": "潜入水中"
+     }
+    ],
+    "sky": "#9fd3f2"
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "submerge",
+    "parts": [
+     {
+      "text": "sub-",
+      "kind": "prefix",
+      "meaning": "在下"
+     },
+     {
+      "text": "merge",
+      "kind": "root",
+      "meaning": "mergere 浸入"
+     }
+    ],
+    "steps": [
+     {
+      "result": "submerge",
+      "rule": "sub-（在下）+ mergere（浸入）"
+     },
+     {
+      "result": "submerged",
+      "rule": "没入水中的",
+      "highlight": "ed"
+     },
+     {
+      "result": "submersion",
+      "rule": "浸没",
+      "highlight": "sion"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，浸没；潜入水中。",
+    "dive",
+    0
+   ],
+   [
+    "来自拉丁语 sub-（在下）和 mergere（浸入），可联想潜水艇没入水面下。",
+    "parts",
+    0
+   ],
+   [
+    "submerged 表示没入水中的，submersion 表示浸没。",
+    "parts",
+    1
+   ],
+   [
+    "submerge in water 表示浸入水中。",
+    "dive",
+    1
+   ]
+  ],
+  "emblem": "submarine",
+  "derivatives": [
+   {
+    "word": "submerged",
+    "zh": "没入水中的"
+   },
+   {
+    "word": "submersion",
+    "zh": "浸没"
+   }
+  ]
+ },
+ "v000013": {
+  "scenes": [
+   {
+    "id": "fish",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rod",
+      "kind": "rod",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "鱼钩上的饵",
+      "info": "bait：把鱼引过来的东西。"
+     },
+     {
+      "id": "fish",
+      "kind": "fish",
+      "pos": [
+       1.2,
+       0.4,
+       0.4
+      ],
+      "label": "鱼",
+      "info": "鱼被饵吸引游过来。"
+     },
+     {
+      "id": "pond",
+      "kind": "pond",
+      "pos": [
+       0.6,
+       0,
+       0.2
+      ],
+      "label": "水塘",
+      "info": "垂钓的水面。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "fish",
+      "action": "approach",
+      "caption": "用东西把目标引过来"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bait",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "bait",
+    "zh": "诱饵",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "lure",
+        "zh": "引诱"
+       },
+       {
+        "w": "decoy",
+        "zh": "诱饵；诱骗物"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，诱饵；鱼饵。",
+    "fish",
+    0
+   ],
+   [
+    "按“用东西把目标引过来”记。",
+    "fish",
+    1
+   ],
+   [
+    "名词叫诱饵，动词可指装饵或设法激怒对方。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 lure 是引诱，decoy 是诱饵或诱骗物。",
+    "rel",
+    0
+   ],
+   [
+    "先想鱼钩上的饵，再想故意挑起争执的人。",
+    "fish",
+    1
+   ],
+   [
+    "常用搭配：use as bait（用作诱饵）。",
+    "fish",
+    1
+   ]
+  ],
+  "emblem": "rod"
+ },
+ "v000014": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bait",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "hook",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rod",
+      "kind": "rod",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bait a hook",
+      "info": "把饵装到鱼钩上。"
+     },
+     {
+      "id": "angler",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       0.6
+      ],
+      "label": "钓鱼的人",
+      "info": "给鱼钩装饵后再抛竿。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "rod",
+      "action": "bounce",
+      "caption": "bait a hook 给鱼钩装饵"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "装饵；故意激怒。",
+    "senses",
+    0
+   ],
+   [
+    "bait a hook 表示给鱼钩装饵。",
+    "hook",
+    1
+   ]
+  ],
+  "emblem": "rod",
+  "intro": [
+   "hook",
+   0
+  ]
+ },
+ "v000015": {
+  "scenes": [
+   {
+    "id": "egg",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "egg",
+      "kind": "egg",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "egg shell 蛋壳",
+      "info": "硬壳包在外面：最直观的 shell。"
+     },
+     {
+      "id": "clam",
+      "kind": "seashell",
+      "pos": [
+       1.4,
+       0,
+       0.6
+      ],
+      "label": "贝壳",
+      "info": "shellfish：贝类等带壳的水产。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "egg",
+      "action": "pulse",
+      "caption": "硬壳包在外面"
+     },
+     {
+      "focus": "clam",
+      "caption": "shellfish 贝类"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "shell",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "pea",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pod",
+      "kind": "peapod",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "去壳 shell",
+      "info": "宾语是豌豆时，shell 就是剥壳。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pod",
+      "action": "open",
+      "caption": "shell peas 剥豌豆"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，壳；外壳。",
+    "egg",
+    1
+   ],
+   [
+    "硬壳包在外面是最直观的用法；",
+    "egg",
+    1
+   ],
+   [
+    "弹体也是另外一种 shell。",
+    "senses",
+    1
+   ],
+   [
+    "动词的意思要看宾语，豌豆对应去壳。",
+    "pea",
+    1
+   ],
+   [
+    "相关形式 shelled 可指去壳的，shellfish 指贝类等水产，别把所有语义都套进同一句。",
+    "egg",
+    2
+   ],
+   [
+    "常用搭配：egg shell（蛋壳）。",
+    "egg",
+    1
+   ]
+  ],
+  "emblem": "egg",
+  "derivatives": [
+   {
+    "word": "shelled",
+    "zh": "去壳的"
+   },
+   {
+    "word": "shellfish",
+    "zh": "贝类等水产"
+   }
+  ]
+ },
+ "v000016": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "shell",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "art",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "gun",
+      "kind": "cannon",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "artillery shell 炮弹",
+      "info": "火炮发射的弹体也叫 shell。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "gun",
+      "action": "fire",
+      "caption": "artillery shell 炮弹"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "炮弹。",
+    "senses",
+    0
+   ],
+   [
+    "artillery shell 表示炮弹。",
+    "art",
+    1
+   ]
+  ],
+  "emblem": "cannon",
+  "intro": [
+   "art",
+   0
+  ]
+ },
+ "v000017": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "shell",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "pea",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pod",
+      "kind": "peapod",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "shell peas",
+      "info": "剥开豆荚取出豌豆。"
+     },
+     {
+      "id": "bowl",
+      "kind": "bowl",
+      "pos": [
+       1.4,
+       0,
+       0.4
+      ],
+      "label": "碗",
+      "info": "剥好的豌豆放进碗里。",
+      "options": {
+       "fill": "#7cb342"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pod",
+      "action": "open",
+      "caption": "shell peas 剥豌豆"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "去壳；炮击。",
+    "senses",
+    0
+   ],
+   [
+    "shell peas 表示剥豌豆。",
+    "pea",
+    1
+   ]
+  ],
+  "emblem": "peapod",
+  "intro": [
+   "pea",
+   0
+  ]
+ },
+ "v000018": {
+  "scenes": [
+   {
+    "id": "copy",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "parent",
+      "kind": "person",
+      "pos": [
+       -1.1,
+       0,
+       0
+      ],
+      "label": "父母的动作",
+      "info": "被模仿的人。",
+      "options": {
+       "color": "#335cbe"
+      }
+     },
+     {
+      "id": "child",
+      "kind": "person",
+      "pos": [
+       1.1,
+       0,
+       0
+      ],
+      "label": "孩子模仿",
+      "info": "imitate：照着别人的动作和说话方式做。",
+      "scale": 0.7,
+      "options": {
+       "color": "#e76f51"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "swing",
+      "caption": "孩子跟着父母做同样的动作"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "imitate",
+    "zh": "模仿",
+    "branches": [
+     {
+      "word": "imitation",
+      "zh": "模仿；仿制品",
+      "rule": "+ion"
+     },
+     {
+      "word": "imitator",
+      "zh": "模仿者",
+      "rule": "+or"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，模仿；仿效。",
+    "copy",
+    0
+   ],
+   [
+    "相关词有 imitate、imitation 和 imitator：分别是模仿、模仿或仿制品、模仿者。",
+    "fam",
+    2
+   ],
+   [
+    "想象孩子用父母的动作和说话方式演小剧场。",
+    "copy",
+    1
+   ],
+   [
+    "常用搭配：imitate someone's style（模仿某人的风格）。",
+    "copy",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "derivatives": [
+   {
+    "word": "imitation",
+    "zh": "模仿；仿制品"
+   },
+   {
+    "word": "imitator",
+    "zh": "模仿者"
+   }
+  ]
+ },
+ "v000019": {
+  "scenes": [
+   {
+    "id": "bush",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bush",
+      "kind": "bush",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "wild berries 野生浆果",
+      "info": "灌木上的小果实。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bush",
+      "action": "pulse",
+      "caption": "灌木上的小果实"
+     }
+    ],
+    "ground": "#8fb36b"
+   },
+   {
+    "id": "comp",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "berry",
+      "zh": "浆果"
+     },
+     {
+      "id": "blue",
+      "text": "blueberry",
+      "zh": "蓝莓"
+     },
+     {
+      "id": "black",
+      "text": "blackberry",
+      "zh": "黑莓"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "blue",
+      "label": "blue + berry"
+     },
+     {
+      "from": "w",
+      "to": "black",
+      "label": "black + berry"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，浆果。",
+    "bush",
+    0
+   ],
+   [
+    "blueberry 蓝莓、blackberry 黑莓是 berry 参与构成的复合词。",
+    "comp",
+    2
+   ],
+   [
+    "先看到灌木上的小果实，再加颜色或来源来记具体品种，别把 berry 等同于所有水果。",
+    "bush",
+    1
+   ]
+  ],
+  "emblem": "bush"
+ },
+ "v000020": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "cereal",
+    "senses": [
+     {
+      "label": "cereal crop",
+      "zh": "谷类作物",
+      "note": "农田"
+     },
+     {
+      "label": "breakfast cereal",
+      "zh": "早餐麦片",
+      "note": "餐桌"
+     }
+    ],
+    "active": 1
+   },
+   {
+    "id": "field",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "wheat",
+      "kind": "wheat",
+      "pos": [
+       -1.3,
+       0,
+       0
+      ],
+      "label": "cereal crop 谷类作物",
+      "info": "农田里的谷穗。"
+     },
+     {
+      "id": "bowl",
+      "kind": "bowl",
+      "pos": [
+       1.3,
+       0,
+       0.4
+      ],
+      "label": "breakfast cereal 早餐麦片",
+      "info": "加牛奶的那碗麦片。",
+      "options": {
+       "fill": "#e9c46a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "wheat",
+      "caption": "谷类作物"
+     },
+     {
+      "focus": "bowl",
+      "action": "pulse",
+      "caption": "早餐麦片"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，谷类食品；早餐麦片。",
+    "senses",
+    0
+   ],
+   [
+    "可指谷类作物，也可指早餐吃的谷物制品。",
+    "senses",
+    0
+   ],
+   [
+    "cereal crop 指谷类作物，cereal bar 是谷物棒。",
+    "field",
+    0
+   ],
+   [
+    "记忆时从农田里的谷穗切换到桌上加牛奶的那碗麦片。",
+    "field",
+    2
+   ]
+  ],
+  "emblem": "bowl"
+ },
+ "v000021": {
+  "scenes": [
+   {
+    "id": "kitchen",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "knife",
+      "kind": "knife",
+      "pos": [
+       0,
+       0.1,
+       0
+      ],
+      "label": "chop 切碎",
+      "info": "刀起刀落：动词 chop。"
+     },
+     {
+      "id": "board",
+      "kind": "board",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "chopping board 砧板",
+      "info": "切菜用的砧板。"
+     },
+     {
+      "id": "plate",
+      "kind": "plate",
+      "pos": [
+       1.8,
+       0,
+       0.6
+      ],
+      "label": "lamb chop",
+      "info": "盘里的一块肉排是名词 chop。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "knife",
+      "action": "chop",
+      "caption": "刀起刀落"
+     },
+     {
+      "focus": "plate",
+      "caption": "名词：一块肉排"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "chop",
+      "zh": "切"
+     },
+     {
+      "id": "board",
+      "text": "chopping board",
+      "zh": "砧板"
+     },
+     {
+      "id": "veg",
+      "text": "chopped vegetables",
+      "zh": "切好的蔬菜"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "board",
+      "label": "-ing 用途"
+     },
+     {
+      "from": "w",
+      "to": "veg",
+      "label": "-ed 结果"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，切碎；砍。",
+    "kitchen",
+    1
+   ],
+   [
+    "动词常让人想到刀起刀落；",
+    "kitchen",
+    1
+   ],
+   [
+    "名词在食物中通常指切好的一块肉排。",
+    "kitchen",
+    2
+   ],
+   [
+    "chopping board 是砧板，chopped vegetables 是切好的蔬菜。",
+    "forms",
+    2
+   ],
+   [
+    "用同一个厨房画面区分准备动作和摆到盘里的成品。",
+    "kitchen",
+    2
+   ],
+   [
+    "常用搭配：chop vegetables（切蔬菜）。",
+    "kitchen",
+    1
+   ]
+  ],
+  "emblem": "knife",
+  "derivatives": [
+   {
+    "word": "chopping board",
+    "zh": "砧板"
+   },
+   {
+    "word": "chopped vegetables",
+    "zh": "切好的蔬菜"
+   }
+  ]
+ },
+ "v000022": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "chop",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "dish",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "chop",
+      "kind": "meat",
+      "pos": [
+       0,
+       0.1,
+       0
+      ],
+      "label": "lamb chop 羊排",
+      "info": "带骨的一块羊排。"
+     },
+     {
+      "id": "plate",
+      "kind": "plate",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "盘子",
+      "info": "摆到盘里的成品。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "chop",
+      "action": "pulse",
+      "caption": "lamb chop 羊排"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "排骨；肉排。",
+    "senses",
+    0
+   ],
+   [
+    "lamb chop 表示羊排。",
+    "dish",
+    1
+   ]
+  ],
+  "emblem": "meat",
+  "intro": [
+   "dish",
+   0
+  ]
+ },
+ "v000023": {
+  "scenes": [
+   {
+    "id": "layers",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bread",
+      "kind": "bread",
+      "pos": [
+       -1.6,
+       0,
+       0.4
+      ],
+      "label": "bread crust 面包皮",
+      "info": "面包外面较硬的一层。",
+      "scale": 1.5,
+      "options": {
+       "cut": true
+      }
+     },
+     {
+      "id": "earth",
+      "kind": "globe",
+      "pos": [
+       1.4,
+       0,
+       0
+      ],
+      "label": "Earth's crust 地壳",
+      "info": "地球外面的硬壳：同样的空间关系。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bread",
+      "action": "pulse",
+      "caption": "较硬的外层"
+     },
+     {
+      "focus": "earth",
+      "action": "spin",
+      "caption": "地壳 · 地幔 mantle"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "crust",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，面包皮；外壳。",
+    "layers",
+    1
+   ],
+   [
+    "核心画面是较硬的外层。",
+    "layers",
+    1
+   ],
+   [
+    "面包外面的硬皮和地球外面的地壳拥有相似的空间关系。",
+    "layers",
+    2
+   ],
+   [
+    "crusty 常形容外皮硬脆；",
+    "layers",
+    1
+   ],
+   [
+    "mantle 地幔是相关术语，不是同根词。",
+    "layers",
+    2
+   ],
+   [
+    "常用搭配：bread crust（面包皮）。",
+    "senses",
+    0
+   ]
+  ],
+  "emblem": "bread",
+  "derivatives": [
+   {
+    "word": "crusty",
+    "zh": "外皮硬脆的"
+   }
+  ]
+ },
+ "v000024": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "crust",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "earth",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "earth",
+      "kind": "globe",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "Earth's crust 地壳",
+      "info": "地球最外层的硬壳。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "earth",
+      "action": "spin",
+      "caption": "Earth's crust 地壳"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "地壳。",
+    "senses",
+    0
+   ],
+   [
+    "Earth's crust 表示地壳。",
+    "earth",
+    1
+   ]
+  ],
+  "emblem": "globe",
+  "intro": [
+   "earth",
+   0
+  ]
+ },
+ "v000025": {
+  "scenes": [
+   {
+    "id": "bake",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bag",
+      "kind": "flourbag",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "wheat flour 面粉",
+      "info": "小麦磨成的面粉。"
+     },
+     {
+      "id": "bowl",
+      "kind": "bowl",
+      "pos": [
+       0.4,
+       0,
+       0.3
+      ],
+      "label": "盆",
+      "info": "把面粉倒进盆里加水。",
+      "options": {
+       "fill": "#f4efe1"
+      }
+     },
+     {
+      "id": "dough",
+      "kind": "dough",
+      "pos": [
+       1.7,
+       0,
+       0.5
+      ],
+      "label": "dough 面团",
+      "info": "揉成面团。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bag",
+      "action": "tilt",
+      "caption": "倒入面粉"
+     },
+     {
+      "focus": "dough",
+      "action": "squash",
+      "caption": "揉成面团"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "flour",
+      "ipa": "/ˈflaʊər/",
+      "zh": "面粉"
+     },
+     {
+      "text": "flower",
+      "ipa": "/ˈflaʊər/",
+      "zh": "花"
+     }
+    ],
+    "same": true,
+    "note": "flour 与 flower 同音，靠拼写和语境区分。"
+   },
+   {
+    "id": "kinds",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "flour",
+      "zh": "面粉"
+     },
+     {
+      "id": "whole",
+      "text": "wholemeal flour",
+      "zh": "全麦面粉"
+     },
+     {
+      "id": "wheat",
+      "text": "wheat flour",
+      "zh": "小麦面粉"
+     },
+     {
+      "id": "dough",
+      "text": "dough",
+      "zh": "面团"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "whole",
+      "label": "种类"
+     },
+     {
+      "from": "w",
+      "to": "wheat",
+      "label": "种类"
+     },
+     {
+      "from": "w",
+      "to": "dough",
+      "label": "+ 水"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，面粉。",
+    "bake",
+    0
+   ],
+   [
+    "flour 与 flower（花）同音。",
+    "sound",
+    0
+   ],
+   [
+    "wholemeal flour 是全麦面粉，wheat flour 是小麦面粉，dough 是面团。",
+    "kinds",
+    3
+   ],
+   [
+    "联想把面粉倒进盆里加水，揉成面团的过程。",
+    "bake",
+    2
+   ]
+  ],
+  "emblem": "flourbag"
+ },
+ "v000026": {
+  "scenes": [
+   {
+    "id": "bulb",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "garlic",
+      "kind": "garlic",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bulb 一头蒜",
+      "info": "完整一头大蒜叫 bulb。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "garlic",
+      "action": "split",
+      "caption": "掰开一瓣：clove of garlic"
+     }
+    ]
+   },
+   {
+    "id": "dish",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "garlic",
+      "zh": "大蒜"
+     },
+     {
+      "id": "minced",
+      "text": "minced garlic",
+      "zh": "蒜末"
+     },
+     {
+      "id": "bread",
+      "text": "garlic bread",
+      "zh": "蒜香面包"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "minced",
+      "label": "切碎"
+     },
+     {
+      "from": "w",
+      "to": "bread",
+      "label": "做成"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，大蒜。",
+    "bulb",
+    0
+   ],
+   [
+    "garlic 指大蒜，要数瓣用 clove，完整一头可用 bulb。",
+    "bulb",
+    1
+   ],
+   [
+    "相关表达 minced garlic 是蒜末，garlic bread 是蒜香面包。",
+    "dish",
+    2
+   ],
+   [
+    "记忆时从一整头掰开一瓣，分辨三个词。",
+    "bulb",
+    1
+   ],
+   [
+    "常用搭配：clove of garlic（一瓣大蒜）。",
+    "bulb",
+    1
+   ]
+  ],
+  "emblem": "garlic"
+ },
+ "v000027": {
+  "scenes": [
+   {
+    "id": "grains",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "wheat",
+      "kind": "wheat",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "grain 谷物",
+      "info": "谷粒：一颗小而有形的东西。"
+     },
+     {
+      "id": "sand",
+      "kind": "sandpile",
+      "pos": [
+       1.2,
+       0,
+       0.4
+      ],
+      "label": "a grain of sand",
+      "info": "沙粒也是一颗 grain。"
+     },
+     {
+      "id": "wood",
+      "kind": "planks",
+      "pos": [
+       0,
+       0,
+       -1.4
+      ],
+      "label": "wood grain 木纹",
+      "info": "顺着木材可见的纹理。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "sand",
+      "action": "pulse",
+      "caption": "一颗小而有形的东西"
+     },
+     {
+      "focus": "wood",
+      "caption": "木材的纹理"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "grain",
+      "zh": "谷物；颗粒"
+     },
+     {
+      "id": "gr",
+      "text": "granular",
+      "zh": "颗粒状的"
+     },
+     {
+      "id": "whole",
+      "text": "wholegrain",
+      "zh": "全谷物制的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "gr",
+      "label": "形容词"
+     },
+     {
+      "from": "w",
+      "to": "whole",
+      "label": "合成词"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grain",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，谷物；粮食。",
+    "grains",
+    0
+   ],
+   [
+    "谷粒、沙粒都能借“一颗小而有形的东西”联系。",
+    "grains",
+    1
+   ],
+   [
+    "木材的 grain 则指顺着材料可见的纹理。",
+    "grains",
+    2
+   ],
+   [
+    "相关词 granular 表示颗粒状的，wholegrain 表示全谷物制的。",
+    "forms",
+    2
+   ],
+   [
+    "常用搭配：whole grain（全谷物）。",
+    "senses",
+    0
+   ]
+  ],
+  "emblem": "wheat",
+  "derivatives": [
+   {
+    "word": "granular",
+    "zh": "颗粒状的"
+   },
+   {
+    "word": "wholegrain",
+    "zh": "全谷物制的"
+   }
+  ]
+ },
+ "v000028": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grain",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "sand",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "sand",
+      "kind": "sandpile",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a grain of sand 一粒沙",
+      "info": "从沙堆里取出一粒。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "sand",
+      "action": "pulse",
+      "caption": "a grain of sand"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "颗粒；纹理。",
+    "senses",
+    0
+   ],
+   [
+    "a grain of sand 表示一粒沙。",
+    "sand",
+    1
+   ]
+  ],
+  "emblem": "sandpile",
+  "intro": [
+   "sand",
+   0
+  ]
+ },
+ "v000029": {
+  "scenes": [
+   {
+    "id": "two",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lamb",
+      "kind": "lamb",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "活的羔羊",
+      "info": "牧场上的小羊。"
+     },
+     {
+      "id": "dish",
+      "kind": "meat",
+      "pos": [
+       1.4,
+       0.1,
+       0.4
+      ],
+      "label": "roast lamb 烤羊肉",
+      "info": "餐桌上的羊羔肉。"
+     },
+     {
+      "id": "plate",
+      "kind": "plate",
+      "pos": [
+       1.4,
+       0,
+       0.4
+      ],
+      "label": "",
+      "info": "盛羊肉的盘子。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "lamb",
+      "action": "bounce",
+      "caption": "牧场上的小羊"
+     },
+     {
+      "focus": "dish",
+      "caption": "餐桌上的羊羔肉"
+     }
+    ],
+    "ground": "#8fb36b"
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "lamb",
+    "zh": "羔羊；羊羔肉",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "mutton",
+        "zh": "成年羊肉"
+       },
+       {
+        "w": "sheep",
+        "zh": "羊（动物）"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，羔羊；羊羔肉。",
+    "two",
+    0
+   ],
+   [
+    "同一个整词可指活的羔羊，也可指供烹调的羊羔肉；",
+    "two",
+    2
+   ],
+   [
+    "mutton 通常是成年羊肉，sheep 是羊这一动物名称。",
+    "rel",
+    0
+   ],
+   [
+    "用牧场上的小羊和餐桌上的羊肉两个画面区分。",
+    "two",
+    1
+   ],
+   [
+    "常用搭配：roast lamb（烤羊肉）。",
+    "two",
+    2
+   ]
+  ],
+  "emblem": "lamb"
+ },
+ "v000030": {
+  "scenes": [
+   {
+    "id": "loaf",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bread",
+      "kind": "bread",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a loaf of bread",
+      "info": "一个成形的整条面包。"
+     },
+     {
+      "id": "board",
+      "kind": "board",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "案板",
+      "info": "整条面包摆在案板上。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bread",
+      "action": "slice",
+      "caption": "切成一片片 slice"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "loaf",
+      "zh": "一条面包"
+     },
+     {
+      "id": "pl",
+      "text": "loaves",
+      "zh": "复数"
+     },
+     {
+      "id": "slice",
+      "text": "slice",
+      "zh": "一片"
+     },
+     {
+      "id": "bun",
+      "text": "bun",
+      "zh": "小圆面包"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "pl",
+      "label": "f → ves"
+     },
+     {
+      "from": "w",
+      "to": "slice",
+      "label": "切开"
+     },
+     {
+      "from": "w",
+      "to": "bun",
+      "label": "相关"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，一条面包。",
+    "loaf",
+    0
+   ],
+   [
+    "名词指一个成形的面包，复数是 loaves。",
+    "count",
+    1
+   ],
+   [
+    "相关词 slice 是一片，bun 是小圆面包。",
+    "count",
+    3
+   ],
+   [
+    "想象把整条面包摆在案板上，再切成一片片，区分计量单位。",
+    "loaf",
+    1
+   ],
+   [
+    "常用搭配：a loaf of bread（一条面包）。",
+    "loaf",
+    0
+   ]
+  ],
+  "emblem": "bread"
+ },
+ "v000031": {
+  "scenes": [
+   {
+    "id": "pod",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pod",
+      "kind": "peapod",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pea pod 豌豆荚",
+      "info": "剥开豆荚，每一粒都是 pea。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pod",
+      "action": "open",
+      "caption": "一粒 pea · 多粒 peas"
+     }
+    ]
+   },
+   {
+    "id": "n",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "pea",
+      "zh": "一粒豌豆"
+     },
+     {
+      "id": "pl",
+      "text": "peas",
+      "zh": "多粒"
+     },
+     {
+      "id": "pod",
+      "text": "pea pod",
+      "zh": "豌豆荚"
+     },
+     {
+      "id": "bean",
+      "text": "bean",
+      "zh": "豆类"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "pl",
+      "label": "+s"
+     },
+     {
+      "from": "w",
+      "to": "pod",
+      "label": "合成"
+     },
+     {
+      "from": "w",
+      "to": "bean",
+      "label": "上位词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，豌豆。",
+    "pod",
+    0
+   ],
+   [
+    "pea 是一粒豌豆，peas 是多粒，pea pod 是豌豆荚。",
+    "n",
+    2
+   ],
+   [
+    "相关词 bean 是豆类一般名称之一。",
+    "n",
+    3
+   ],
+   [
+    "把豆荚剥开再指着每一粒说 pea，比只背“豆”更容易记准。",
+    "pod",
+    1
+   ],
+   [
+    "常用搭配：green peas（青豌豆）。",
+    "pod",
+    1
+   ]
+  ],
+  "emblem": "peapod"
+ },
+ "v000032": {
+  "scenes": [
+   {
+    "id": "table",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "mill",
+      "kind": "peppermill",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "black pepper 黑胡椒",
+      "info": "餐桌上的磨胡椒器。"
+     },
+     {
+      "id": "bell",
+      "kind": "bellpepper",
+      "pos": [
+       1.1,
+       0,
+       0.3
+      ],
+      "label": "bell pepper 甜椒",
+      "info": "市场上的彩椒，不一定辣。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "mill",
+      "action": "twist",
+      "caption": "peppercorn 一粒胡椒"
+     },
+     {
+      "focus": "bell",
+      "action": "pulse",
+      "caption": "bell pepper 甜椒"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pepper",
+    "senses": [
+     {
+      "label": "black pepper",
+      "zh": "胡椒（调味）"
+     },
+     {
+      "label": "bell pepper",
+      "zh": "甜椒；辣椒"
+     }
+    ],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，胡椒；辣椒。",
+    "table",
+    0
+   ],
+   [
+    "同形有调味用胡椒和辣椒等用法。",
+    "senses",
+    0
+   ],
+   [
+    "peppercorn 是一粒胡椒，bell pepper 是甜椒，不一定辣。",
+    "table",
+    1
+   ],
+   [
+    "想象餐桌上的磨胡椒器与市场摊位上的彩椒，注意上下文。",
+    "table",
+    2
+   ],
+   [
+    "常用搭配：black pepper（黑胡椒）。",
+    "table",
+    1
+   ]
+  ],
+  "emblem": "peppermill"
+ },
+ "v000033": {
+  "scenes": [
+   {
+    "id": "grill",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "grill",
+      "kind": "grill",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "grilled sausage 烤香肠",
+      "info": "烤架上的香肠。"
+     },
+     {
+      "id": "roll",
+      "kind": "bread",
+      "pos": [
+       1.8,
+       0,
+       0.6
+      ],
+      "label": "sausage roll",
+      "info": "酥皮包着香肠肉馅的点心。",
+      "scale": 0.6,
+      "options": {
+       "color": "#e0a85a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "grill",
+      "action": "sizzle",
+      "caption": "grilled sausage 烤香肠"
+     },
+     {
+      "focus": "roll",
+      "action": "pulse",
+      "caption": "sausage roll 香肠馅酥卷"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，香肠。",
+    "grill",
+    0
+   ],
+   [
+    "sausage meat 是制作香肠的肉馅，sausage roll 是香肠馅酥卷，grilled sausage 是烤香肠。",
+    "grill",
+    1
+   ],
+   [
+    "把烤架上的香肠与酥皮包着肉馅的点心分别联系起来记忆。",
+    "grill",
+    2
+   ]
+  ],
+  "emblem": "grill"
+ },
+ "v000034": {
+  "scenes": [
+   {
+    "id": "bottles",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rice",
+      "kind": "bottle",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "rice vinegar 米醋",
+      "info": "米醋。",
+      "options": {
+       "color": "#d9a441"
+      }
+     },
+     {
+      "id": "apple",
+      "kind": "bottle",
+      "pos": [
+       0,
+       0,
+       -0.3
+      ],
+      "label": "apple cider vinegar",
+      "info": "苹果醋。",
+      "options": {
+       "color": "#c0703a"
+      }
+     },
+     {
+      "id": "salad",
+      "kind": "bowl",
+      "pos": [
+       1.3,
+       0,
+       0.4
+      ],
+      "label": "沙拉的酸味",
+      "info": "vinaigrette：油醋汁拌沙拉。",
+      "options": {
+       "fill": "#7cb342"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "salad",
+      "action": "pulse",
+      "caption": "米醋 · 苹果醋 · 沙拉里的酸味"
+     },
+     {
+      "focus": "apple",
+      "action": "bounce",
+      "caption": "rice vinegar · apple cider vinegar · vinaigrette"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，醋。",
+    "bottles",
+    0
+   ],
+   [
+    "可以把米醋、苹果醋和沙拉里的酸味联起来。",
+    "bottles",
+    1
+   ],
+   [
+    "相关词 rice vinegar 是米醋，apple cider vinegar 是苹果醋，vinaigrette 是一种油醋汁。",
+    "bottles",
+    2
+   ]
+  ],
+  "emblem": "bottle",
+  "intro": [
+   "bottles",
+   0
+  ]
+ },
+ "v000035": {
+  "scenes": [
+   {
+    "id": "listen",
+    "template": "abstract",
+    "kind": "empathy",
+    "labels": {
+     "title": "sympathetic 同情的；体谅的",
+     "speaker": "讲述难处",
+     "listener": "先听完再表达理解"
+    }
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "sympathy",
+    "zh": "同情",
+    "branches": [
+     {
+      "word": "sympathetic",
+      "zh": "同情的",
+      "rule": "形容词"
+     },
+     {
+      "word": "sympathize",
+      "zh": "表示同情",
+      "rule": "动词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，同情的；体谅的。",
+    "listen",
+    0
+   ],
+   [
+    "可以与 sympathy 同情、sympathize 表示同情一起记。",
+    "fam",
+    2
+   ],
+   [
+    "英语 sympathetic 说的是能体谅，并不等于人讨喜。",
+    "listen",
+    0
+   ],
+   [
+    "想象朋友讲完难处，你先听完再表达理解。",
+    "listen",
+    1
+   ],
+   [
+    "常用搭配：be sympathetic to（同情；理解……）。",
+    "listen",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "derivatives": [
+   {
+    "word": "sympathy",
+    "zh": "同情"
+   },
+   {
+    "word": "sympathize",
+    "zh": "表示同情"
+   }
+  ]
+ },
+ "v000036": {
+  "scenes": [
+   {
+    "id": "road",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "road",
+      "kind": "road",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "expressway 高速公路",
+      "info": "快速直达的道路。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -2,
+       0,
+       0.3
+      ],
+      "label": "疾驰的车",
+      "info": "express：快行、直达。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "slide",
+      "caption": "express + way"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "expressway",
+    "parts": [
+     {
+      "text": "express",
+      "kind": "root",
+      "meaning": "快行；直达"
+     },
+     {
+      "text": "way",
+      "kind": "root",
+      "meaning": "道路"
+     }
+    ],
+    "steps": [
+     {
+      "result": "express",
+      "rule": "快行、直达"
+     },
+     {
+      "result": "expressway",
+      "rule": "express + way = 高速公路",
+      "highlight": "way"
+     }
+    ]
+   },
+   {
+    "id": "cmp",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "expressway",
+      "zh": "高速公路"
+     },
+     {
+      "id": "tr",
+      "text": "express train",
+      "zh": "特快列车"
+     },
+     {
+      "id": "mw",
+      "text": "motorway",
+      "zh": "高速公路（英）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "tr",
+      "label": "express 快"
+     },
+     {
+      "from": "w",
+      "to": "mw",
+      "label": "同义"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，高速公路。",
+    "road",
+    0
+   ],
+   [
+    "express 有快行、直达的意思，way 是道路，两部分合成高速公路。",
+    "parts",
+    1
+   ],
+   [
+    "可对照 express train 特快列车、motorway 高速公路。",
+    "cmp",
+    2
+   ],
+   [
+    "记住收费与否要看具体道路，不由单词决定。",
+    "road",
+    1
+   ],
+   [
+    "常用搭配：take the expressway（走高速公路）。",
+    "road",
+    1
+   ]
+  ],
+  "emblem": "car"
+ },
+ "v000037": {
+  "scenes": [
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "aquaculture",
+    "parts": [
+     {
+      "text": "aqua",
+      "kind": "root",
+      "meaning": "水"
+     },
+     {
+      "text": "culture",
+      "kind": "root",
+      "meaning": "培育"
+     }
+    ],
+    "steps": [
+     {
+      "result": "aqua",
+      "rule": "aqua 表示水"
+     },
+     {
+      "result": "aquaculture",
+      "rule": "aqua + culture：在水中养殖",
+      "highlight": "culture"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "aquaculture",
+      "zh": "水产养殖"
+     },
+     {
+      "id": "aq",
+      "text": "aquatic",
+      "zh": "水生的"
+     },
+     {
+      "id": "agri",
+      "text": "agriculture",
+      "zh": "农业"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "aq",
+      "label": "aqua 水"
+     },
+     {
+      "from": "w",
+      "to": "agri",
+      "label": "culture 培育"
+     }
+    ]
+   },
+   {
+    "id": "cage",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "海湾",
+      "info": "在海湾里养殖。"
+     },
+     {
+      "id": "cage",
+      "kind": "netcage",
+      "pos": [
+       0,
+       0,
+       0.4
+      ],
+      "label": "养鱼网箱",
+      "info": "网箱里人工养殖的鱼，不是捕捞的野生鱼。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cage",
+      "action": "pulse",
+      "caption": "aquaculture industry 水产养殖业"
+     }
+    ],
+    "sky": "#9fd3f2"
+   }
+  ],
+  "binds": [
+   [
+    "名词，水产养殖。",
+    "parts",
+    0
+   ],
+   [
+    "aqua 表示水，culture 在这里指培育，合起来指在水环境中养殖生物。",
+    "parts",
+    1
+   ],
+   [
+    "相关词 aquatic 是水生的，agriculture 是农业。",
+    "rel",
+    2
+   ],
+   [
+    "想象海湾里的养鱼网箱，别和捕捞野生鱼混淆。",
+    "cage",
+    1
+   ],
+   [
+    "常用搭配：aquaculture industry（水产养殖业）。",
+    "cage",
+    1
+   ]
+  ],
+  "emblem": "netcage"
+ },
+ "v000038": {
+  "scenes": [
+   {
+    "id": "river",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "fish",
+      "kind": "fish",
+      "pos": [
+       0,
+       0.5,
+       0
+      ],
+      "label": "salmon 鲑鱼",
+      "info": "逆流游回产卵地的鲑鱼。",
+      "options": {
+       "color": "#f08a5d"
+      }
+     },
+     {
+      "id": "water",
+      "kind": "pond",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "河流",
+      "info": "鲑鱼逆流而上。",
+      "scale": 1.4
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "fish",
+      "action": "jump",
+      "caption": "逆流游回产卵地"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "salmon",
+      "ipa": "/ˈsæmən/",
+      "zh": "鲑鱼：字母 l 不发音"
+     }
+    ],
+    "same": true,
+    "note": "常见读法不读字母 l。"
+   },
+   {
+    "id": "food",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "salmon",
+      "zh": "三文鱼"
+     },
+     {
+      "id": "fil",
+      "text": "salmon fillet",
+      "zh": "三文鱼片"
+     },
+     {
+      "id": "roe",
+      "text": "salmon roe",
+      "zh": "鲑鱼卵"
+     },
+     {
+      "id": "sm",
+      "text": "smoked salmon",
+      "zh": "烟熏三文鱼"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "fil",
+      "label": "切片"
+     },
+     {
+      "from": "w",
+      "to": "roe",
+      "label": "鱼卵"
+     },
+     {
+      "from": "w",
+      "to": "sm",
+      "label": "烟熏"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，鲑鱼；三文鱼。",
+    "river",
+    0
+   ],
+   [
+    "常见读法不读字母 l。",
+    "sound",
+    0
+   ],
+   [
+    "相关表达有 salmon fillet 三文鱼片、salmon roe 鲑鱼卵。",
+    "food",
+    2
+   ],
+   [
+    "记忆时用逆流游回产卵地的鲑鱼和餐桌上的切片串起来。",
+    "river",
+    1
+   ],
+   [
+    "常用搭配：smoked salmon（烟熏三文鱼）。",
+    "food",
+    3
+   ]
+  ],
+  "emblem": "fish"
+ },
+ "v000039": {
+  "scenes": [
+   {
+    "id": "clash",
+    "template": "abstract",
+    "kind": "collide",
+    "labels": {
+     "title": "clash 冲突；碰撞",
+     "left": "观点 A",
+     "right": "观点 B",
+     "hit": "冲撞！"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "clash",
+    "zh": "冲突",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "conflict",
+        "zh": "冲突"
+       },
+       {
+        "w": "mismatch",
+        "zh": "不相配"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "clash",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，冲突；争执。",
+    "clash",
+    0
+   ],
+   [
+    "先记两样东西碰在一起，发出不协调的声响；",
+    "clash",
+    1
+   ],
+   [
+    "人或观点冲撞就是冲突，日程重叠也可以 clash。",
+    "clash",
+    1
+   ],
+   [
+    "相关词 conflict 指冲突，mismatch 指不相配。",
+    "rel",
+    0
+   ],
+   [
+    "把“冲撞”当作记忆图像。",
+    "clash",
+    1
+   ],
+   [
+    "常用搭配：a clash of opinions（意见冲突）。",
+    "senses",
+    0
+   ]
+  ],
+  "emblem": "drum"
+ },
+ "v000040": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "clash",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "clash",
+    "template": "abstract",
+    "kind": "collide",
+    "labels": {
+     "title": "clash with 冲突；不协调",
+     "left": "日程 A",
+     "right": "日程 B",
+     "hit": "时间撞了"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "冲突；不协调。",
+    "senses",
+    0
+   ],
+   [
+    "clash with 表示与……冲突/不协调。",
+    "clash",
+    1
+   ]
+  ],
+  "emblem": "drum",
+  "intro": [
+   "clash",
+   0
+  ]
+ },
+ "v000041": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "dull",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "lecture",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "desk",
+      "kind": "lectern",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "dull lecture",
+      "info": "单调乏味的讲座。"
+     },
+     {
+      "id": "speaker",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -1.4
+      ],
+      "label": "讲者",
+      "info": "语调平平。"
+     },
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -1,
+       0,
+       1
+      ],
+      "label": "打瞌睡的听众",
+      "info": "听得昏昏欲睡。",
+      "scale": 0.8
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       1,
+       0,
+       1
+      ],
+      "label": "",
+      "info": "听众也在点头打盹。",
+      "scale": 0.8,
+      "options": {
+       "color": "#7a7a7a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "tilt",
+      "caption": "乏味的讲座让人犯困"
+     }
+    ]
+   },
+   {
+    "id": "knife",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "knife",
+      "kind": "knife",
+      "pos": [
+       0,
+       0.2,
+       0
+      ],
+      "label": "dull knife 钝刀",
+      "info": "刀刃钝了：dull 的另一义。",
+      "options": {
+       "dull": true
+      }
+     },
+     {
+      "id": "lamp",
+      "kind": "lamp",
+      "pos": [
+       1.6,
+       0,
+       -0.4
+      ],
+      "label": "暗淡的光",
+      "info": "dull light：光线暗淡。",
+      "options": {
+       "dim": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "knife",
+      "action": "pulse",
+      "caption": "刀刃钝 · 光线暗"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "dull",
+      "zh": "乏味的；钝的"
+     },
+     {
+      "id": "v",
+      "text": "dull (v.)",
+      "zh": "使变钝"
+     },
+     {
+      "id": "ed",
+      "text": "dulled",
+      "zh": "过去式/过去分词"
+     },
+     {
+      "id": "n",
+      "text": "dullness",
+      "zh": "乏味；迟钝"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "v",
+      "label": "动词"
+     },
+     {
+      "from": "v",
+      "to": "ed",
+      "label": "-ed"
+     },
+     {
+      "from": "w",
+      "to": "n",
+      "label": "+ness"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，乏味的；无聊的。",
+    "senses",
+    0
+   ],
+   [
+    "dull lecture 指乏味的讲座。",
+    "lecture",
+    1
+   ],
+   [
+    "dull 也可描述刀刃钝、光线暗淡，并可作动词表示使变钝或使减弱；",
+    "knife",
+    1
+   ],
+   [
+    "dulled 是其过去式和过去分词。",
+    "forms",
+    2
+   ],
+   [
+    "dullness 表示乏味、迟钝或暗淡。",
+    "forms",
+    3
+   ]
+  ],
+  "emblem": "knife",
+  "derivatives": [
+   {
+    "word": "dulled",
+    "zh": "使变钝（过去式）"
+   },
+   {
+    "word": "dullness",
+    "zh": "乏味；迟钝；暗淡"
+   }
+  ]
+ },
+ "v000042": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "dull",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "knife",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "knife",
+      "kind": "knife",
+      "pos": [
+       0,
+       0.2,
+       0
+      ],
+      "label": "dull knife 钝刀",
+      "info": "刀刃不锋利，切不动。",
+      "options": {
+       "dull": true
+      }
+     },
+     {
+      "id": "board",
+      "kind": "board",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "砧板",
+      "info": "钝刀在砧板上切不开。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "knife",
+      "action": "chop",
+      "caption": "dull knife 钝刀"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "钝的；不锋利的。",
+    "senses",
+    0
+   ],
+   [
+    "dull knife 表示钝刀。",
+    "knife",
+    1
+   ]
+  ],
+  "emblem": "knife",
+  "intro": [
+   "knife",
+   0
+  ]
+ },
+ "v000043": {
+  "scenes": [
+   {
+    "id": "tube",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tube",
+      "kind": "tube",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "hollow tube 空心管",
+      "info": "外面有形，里面是空的。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tube",
+      "action": "spin",
+      "caption": "外面有形、里面缺东西"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hollow",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "hollow",
+      "zh": "空心的"
+     },
+     {
+      "id": "out",
+      "text": "hollow out",
+      "zh": "挖空"
+     },
+     {
+      "id": "emp",
+      "text": "emptiness",
+      "zh": "空虚（相关词）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "out",
+      "label": "短语动词"
+     },
+     {
+      "from": "w",
+      "to": "emp",
+      "label": "相关词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，空心的；中空的。",
+    "tube",
+    0
+   ],
+   [
+    "按“外面有形、里面缺东西”记。",
+    "tube",
+    1
+   ],
+   [
+    "字面可以是中空管子，比喻可形容没有兑现依据的承诺。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 hollow out 是挖空，emptiness 是空虚；",
+    "rel",
+    2
+   ],
+   [
+    "后者是相关词。",
+    "rel",
+    2
+   ],
+   [
+    "常用搭配：hollow tube（空心管）。",
+    "tube",
+    1
+   ]
+  ],
+  "emblem": "tube"
+ },
+ "v000044": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hollow",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "gift",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "box",
+      "kind": "giftbox",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "hollow promise 空洞承诺",
+      "info": "包装漂亮，打开却是空的：没有兑现依据的承诺。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "box",
+      "action": "open",
+      "caption": "打开一看，里面空空"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "空洞的；虚伪的。",
+    "senses",
+    0
+   ],
+   [
+    "hollow promise 表示空洞承诺。",
+    "gift",
+    1
+   ]
+  ],
+  "emblem": "giftbox",
+  "intro": [
+   "gift",
+   0
+  ]
+ },
+ "v000045": {
+  "scenes": [
+   {
+    "id": "hall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -0.6,
+       0,
+       -0.6
+      ],
+      "label": "交谈的人",
+      "info": "两个人在说话。",
+      "options": {
+       "color": "#335cbe"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       0.6,
+       0,
+       -0.6
+      ],
+      "label": "",
+      "info": "交谈的另一方。",
+      "options": {
+       "color": "#2a9d8f"
+      }
+     },
+     {
+      "id": "passer",
+      "kind": "person",
+      "pos": [
+       -2.4,
+       0,
+       1.2
+      ],
+      "label": "路过的人",
+      "info": "overhear：路过时偶然听到，不是故意偷听。",
+      "options": {
+       "color": "#e76f51"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "passer",
+      "action": "walk",
+      "caption": "偶然听到谈话"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "overhear",
+      "zh": "无意中听到"
+     },
+     {
+      "id": "past",
+      "text": "overheard",
+      "zh": "过去式/过去分词"
+     },
+     {
+      "id": "ear",
+      "text": "eavesdrop",
+      "zh": "故意偷听"
+     },
+     {
+      "id": "look",
+      "text": "overlook",
+      "zh": "over + look"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "past",
+      "label": "变化"
+     },
+     {
+      "from": "w",
+      "to": "ear",
+      "label": "对照"
+     },
+     {
+      "from": "w",
+      "to": "look",
+      "label": "同构形"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，无意中听到。",
+    "hall",
+    0
+   ],
+   [
+    "hear 是听到，整个词表示偶然听到，不是打听或故意偷听。",
+    "hall",
+    1
+   ],
+   [
+    "动词变化是 overheard。",
+    "forms",
+    1
+   ],
+   [
+    "对照 eavesdrop，故意偷听；",
+    "forms",
+    2
+   ],
+   [
+    "overlook，另一种 over 加动词的组合，含义不必相同。",
+    "forms",
+    3
+   ],
+   [
+    "常用搭配：overhear a conversation（无意听到谈话）。",
+    "hall",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "derivatives": [
+   {
+    "word": "overheard",
+    "zh": "过去式和过去分词"
+   }
+  ]
+ },
+ "v000046": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pitch",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "field",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pitch",
+      "kind": "field",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "football pitch 足球场",
+      "info": "画好线的球场。"
+     },
+     {
+      "id": "ball",
+      "kind": "ball",
+      "pos": [
+       0,
+       0.2,
+       0.6
+      ],
+      "label": "球",
+      "info": "pitch 也指投球。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ball",
+      "action": "jump",
+      "caption": "投球 · 球场"
+     }
+    ],
+    "ground": "#6aa84f"
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "pitch",
+      "zh": "抛；投"
+     },
+     {
+      "id": "er",
+      "text": "pitcher",
+      "zh": "投手"
+     },
+     {
+      "id": "sp",
+      "text": "sales pitch",
+      "zh": "销售推介"
+     },
+     {
+      "id": "idea",
+      "text": "pitch an idea",
+      "zh": "推介点子"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 人"
+     },
+     {
+      "from": "w",
+      "to": "sp",
+      "label": "推介"
+     },
+     {
+      "from": "w",
+      "to": "idea",
+      "label": "动词"
+     }
+    ]
+   },
+   {
+    "id": "sell",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "desk",
+      "kind": "lectern",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "推介",
+      "info": "把点子“抛”给听众。"
+     },
+     {
+      "id": "seller",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -1.2
+      ],
+      "label": "推销员",
+      "info": "sales pitch：销售推介。"
+     },
+     {
+      "id": "idea",
+      "kind": "bulb",
+      "pos": [
+       0,
+       2.2,
+       -0.6
+      ],
+      "label": "点子",
+      "info": "像球一样抛出去的点子。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "idea",
+      "action": "approach",
+      "caption": "把点子抛给听众"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，投球；球场。",
+    "senses",
+    0
+   ],
+   [
+    "整词有多义，球场、投球和推介要分别联到语境。",
+    "senses",
+    2
+   ],
+   [
+    "可记 pitcher 投手，sales pitch 销售推介，pitch an idea 推介点子。",
+    "fam",
+    3
+   ],
+   [
+    "想象推销员把点子“抛”给听众。",
+    "sell",
+    1
+   ],
+   [
+    "常用搭配：football pitch（足球场）。",
+    "field",
+    1
+   ]
+  ],
+  "emblem": "field"
+ },
+ "v000047": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pitch",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "sell",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "desk",
+      "kind": "lectern",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "sales pitch 销售推介",
+      "info": "推销员的说辞。"
+     },
+     {
+      "id": "seller",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -1.2
+      ],
+      "label": "推销员",
+      "info": "向客户推介产品。"
+     },
+     {
+      "id": "client",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1.4
+      ],
+      "label": "客户",
+      "info": "听推介的人。",
+      "rot": 3.14,
+      "options": {
+       "color": "#7a7a7a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "seller",
+      "action": "swing",
+      "caption": "sales pitch 销售推介"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "推销说辞；提案。",
+    "senses",
+    0
+   ],
+   [
+    "sales pitch 表示销售推介。",
+    "sell",
+    1
+   ]
+  ],
+  "emblem": "lectern",
+  "intro": [
+   "sell",
+   0
+  ]
+ },
+ "v000048": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pitch",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "idea",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "seller",
+      "kind": "person",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "推销想法",
+      "info": "pitch an idea：把想法“投”给对方。"
+     },
+     {
+      "id": "idea",
+      "kind": "bulb",
+      "pos": [
+       -0.8,
+       1.6,
+       0
+      ],
+      "label": "想法",
+      "info": "灯泡代表点子。",
+      "scale": 0.6
+     },
+     {
+      "id": "boss",
+      "kind": "person",
+      "pos": [
+       1.6,
+       0,
+       0
+      ],
+      "label": "听的人",
+      "info": "接住想法的人。",
+      "options": {
+       "color": "#7a7a7a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "idea",
+      "action": "slide",
+      "caption": "pitch an idea 推销一个想法"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "投掷；推销。",
+    "senses",
+    0
+   ],
+   [
+    "pitch an idea 表示推销一个想法。",
+    "idea",
+    1
+   ]
+  ],
+  "emblem": "bulb",
+  "intro": [
+   "idea",
+   0
+  ]
+ },
+ "v000049": {
+  "scenes": [
+   {
+    "id": "lion",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lion",
+      "kind": "lion",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "狮吼",
+      "info": "lion roars：持续响亮的吼声。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       1.4,
+       0,
+       0.6
+      ],
+      "label": "车流轰鸣",
+      "info": "roar of traffic。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "lion",
+      "action": "roar",
+      "caption": "持续而响亮的声音"
+     },
+     {
+      "focus": "car",
+      "action": "slide",
+      "caption": "车流轰鸣"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "abstract",
+    "kind": "sound",
+    "labels": {
+     "title": "roar 吼叫；轰鸣",
+     "source": "roar",
+     "level": "响度"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "roar",
+      "zh": "吼叫；轰鸣"
+     },
+     {
+      "id": "ing",
+      "text": "roaring",
+      "zh": "咆哮的；轰鸣的"
+     },
+     {
+      "id": "rum",
+      "text": "rumble",
+      "zh": "隆隆作响"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "-ing 形容词"
+     },
+     {
+      "from": "w",
+      "to": "rum",
+      "label": "相关词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，吼叫；轰鸣。",
+    "lion",
+    1
+   ],
+   [
+    "核心是持续而响亮的声音；",
+    "sound",
+    0
+   ],
+   [
+    "狮吼、车流轰鸣和放声大笑都可用。",
+    "lion",
+    2
+   ],
+   [
+    "相关形式 roaring 是咆哮的或轰鸣的，rumble 是隆隆作响。",
+    "rel",
+    2
+   ],
+   [
+    "用耳朵里的声音分辨。",
+    "sound",
+    0
+   ],
+   [
+    "常用搭配：roar with laughter（放声大笑）。",
+    "lion",
+    1
+   ]
+  ],
+  "emblem": "lion",
+  "derivatives": [
+   {
+    "word": "roaring",
+    "zh": "咆哮的；轰鸣的"
+   }
+  ]
+ },
+ "v000050": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "roar",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "traffic",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "road",
+      "kind": "road",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "roar of traffic",
+      "info": "交通轰鸣声。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -2,
+       0,
+       0.3
+      ],
+      "label": "车",
+      "info": "车流发出持续轰鸣。"
+     },
+     {
+      "id": "truck",
+      "kind": "truck",
+      "pos": [
+       1.6,
+       0,
+       -0.4
+      ],
+      "label": "卡车",
+      "info": "重型车辆的轰鸣。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "slide",
+      "caption": "roar of traffic 交通轰鸣声"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "吼声；轰鸣声。",
+    "senses",
+    0
+   ],
+   [
+    "roar of traffic 表示交通轰鸣声。",
+    "traffic",
+    1
+   ]
+  ],
+  "emblem": "lion",
+  "intro": [
+   "traffic",
+   0
+  ]
+ }
+}

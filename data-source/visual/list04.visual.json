@@ -1,0 +1,4587 @@
+{
+ "v000151": {
+  "scenes": [
+   {
+    "id": "cradle",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "baby",
+      "kind": "baby",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "infant 婴儿",
+      "info": "婴儿；幼儿。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "baby",
+      "action": "swing",
+      "caption": "infancy 婴儿期"
+     }
+    ]
+   },
+   {
+    "id": "age",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "inf",
+      "text": "infant",
+      "zh": "婴儿"
+     },
+     {
+      "id": "nb",
+      "text": "newborn",
+      "zh": "新生儿"
+     },
+     {
+      "id": "tod",
+      "text": "toddler",
+      "zh": "刚学走路的幼儿"
+     },
+     {
+      "id": "cy",
+      "text": "infancy",
+      "zh": "婴儿期；起步阶段"
+     }
+    ],
+    "edges": [
+     {
+      "from": "inf",
+      "to": "nb",
+      "label": "更细的称呼"
+     },
+     {
+      "from": "inf",
+      "to": "tod",
+      "label": "更细的称呼"
+     },
+     {
+      "from": "inf",
+      "to": "cy",
+      "label": "名词：时期"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，婴儿；幼儿。",
+    "cradle",
+    0
+   ],
+   [
+    "整词与 infancy 婴儿期并记。",
+    "cradle",
+    1
+   ],
+   [
+    "相关词 newborn 是新生儿，toddler 是刚学走路的幼儿。",
+    "age",
+    2
+   ],
+   [
+    "把婴儿期与更细的年龄称呼区分，也能理解 in its infancy 指事物还在起步阶段。",
+    "age",
+    3
+   ],
+   [
+    "常用搭配：infant mortality（婴儿死亡率）。",
+    "cradle",
+    1
+   ]
+  ],
+  "emblem": "baby",
+  "derivatives": [
+   {
+    "word": "infancy",
+    "zh": "婴儿期"
+   }
+  ]
+ },
+ "v000152": {
+  "scenes": [
+   {
+    "id": "tree",
+    "template": "tree3d",
+    "root": "ancestor",
+    "zh": "祖先",
+    "branches": [
+     {
+      "word": "ancestry",
+      "zh": "血统；祖先谱系"
+     },
+     {
+      "word": "ancestral",
+      "zh": "祖先的"
+     },
+     {
+      "word": "descendant",
+      "zh": "后代（方向相反）"
+     }
+    ]
+   },
+   {
+    "id": "line",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "a",
+      "text": "ancestor",
+      "zh": "祖先（往上）"
+     },
+     {
+      "id": "me",
+      "text": "我"
+     },
+     {
+      "id": "d",
+      "text": "descendant",
+      "zh": "后代（往下）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "me",
+      "label": "代代相传"
+     },
+     {
+      "from": "me",
+      "to": "d",
+      "label": "代代相传"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，祖先；祖宗。",
+    "tree",
+    0
+   ],
+   [
+    "整体跟 ancestry 血统或祖先谱系、ancestral 祖先的联记。",
+    "tree",
+    2
+   ],
+   [
+    "descendant 是后代，方向正好相反。",
+    "tree",
+    3
+   ],
+   [
+    "想象家谱往上找祖辈、往下找子孙来记。",
+    "line",
+    2
+   ],
+   [
+    "常用搭配：common ancestor（共同祖先）。",
+    "tree",
+    3
+   ]
+  ],
+  "emblem": "tree",
+  "derivatives": [
+   {
+    "word": "ancestry",
+    "zh": "血统；祖先谱系"
+   },
+   {
+    "word": "ancestral",
+    "zh": "祖先的"
+   }
+  ]
+ },
+ "v000153": {
+  "scenes": [
+   {
+    "id": "put",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "candle",
+      "kind": "candle",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "熄灭的蜡烛",
+      "info": "把燃烧的蜡烛罩住，火苗没了。"
+     },
+     {
+      "id": "ext",
+      "kind": "extinguisher",
+      "pos": [
+       1.2,
+       0,
+       0.2
+      ],
+      "label": "extinguisher 灭火器",
+      "info": "灭火器或熄灭装置。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "candle",
+      "action": "snuff",
+      "caption": "火苗没了，只剩一点烟"
+     },
+     {
+      "focus": "ext",
+      "action": "spray",
+      "caption": "extinguish a fire 扑灭火灾"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "extinguish",
+      "zh": "扑灭；熄灭"
+     },
+     {
+      "id": "er",
+      "text": "extinguisher",
+      "zh": "灭火器"
+     },
+     {
+      "id": "ed",
+      "text": "extinguished",
+      "zh": "已经熄灭的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 工具"
+     },
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+ed"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，扑灭；熄灭。",
+    "put",
+    2
+   ],
+   [
+    "表示灭掉火、灯或光，extinguisher 是灭火器或熄灭装置，extinguished 是已经熄灭的。",
+    "fam",
+    2
+   ],
+   [
+    "联想把燃烧的蜡烛罩住，火苗没了，只剩一点烟。",
+    "put",
+    1
+   ],
+   [
+    "常用搭配：extinguish a fire（扑灭火灾）。",
+    "put",
+    2
+   ]
+  ],
+  "emblem": "candle",
+  "derivatives": [
+   {
+    "word": "extinguisher",
+    "zh": "灭火器；熄灭装置"
+   },
+   {
+    "word": "extinguished",
+    "zh": "已经熄灭的"
+   }
+  ]
+ },
+ "v000154": {
+  "scenes": [
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "heir",
+      "ipa": "/eər/",
+      "zh": "继承人：h 不发音"
+     },
+     {
+      "text": "air",
+      "ipa": "/eər/",
+      "zh": "空气"
+     }
+    ],
+    "same": true,
+    "note": "heir 的 h 不读，与 air 同音。"
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "heir",
+      "zh": "继承人"
+     },
+     {
+      "id": "ess",
+      "text": "heiress",
+      "zh": "女继承人"
+     },
+     {
+      "id": "in",
+      "text": "inherit",
+      "zh": "继承"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ess",
+      "label": "+ess 女性"
+     },
+     {
+      "from": "w",
+      "to": "in",
+      "label": "动作"
+     }
+    ]
+   },
+   {
+    "id": "legacy",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "chest",
+      "kind": "chest",
+      "pos": [
+       1,
+       0,
+       0
+      ],
+      "label": "家族遗产",
+      "info": "被指定接手的家族遗产。"
+     },
+     {
+      "id": "heir",
+      "kind": "person",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "heir 继承人",
+      "info": "heir 是接受者。",
+      "scale": 1.1,
+      "options": {
+       "color": "#5a189a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "chest",
+      "action": "open",
+      "caption": "heir to …… 的继承人"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，继承人；后嗣。",
+    "legacy",
+    0
+   ],
+   [
+    "字母 h 在常见发音里不读，与 air 同音。",
+    "sound",
+    0
+   ],
+   [
+    "相关词 heiress 是女继承人，inherit 是继承。",
+    "fam",
+    2
+   ],
+   [
+    "想象有人被指定接手家族遗产，注意 heir 是接受者。",
+    "legacy",
+    1
+   ],
+   [
+    "常用搭配：heir to（……的继承人）。",
+    "legacy",
+    1
+   ]
+  ],
+  "emblem": "chest",
+  "derivatives": [
+   {
+    "word": "heiress",
+    "zh": "女继承人"
+   }
+  ]
+ },
+ "v000155": {
+  "scenes": [
+   {
+    "id": "fog",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "海面。"
+     },
+     {
+      "id": "boat",
+      "kind": "ship",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "远处的小船",
+      "info": "被雾吞没，再看已没有踪影。",
+      "scale": 0.7
+     },
+     {
+      "id": "fog",
+      "kind": "fog",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "雾",
+      "info": "vanish：突然或完全不见。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "boat",
+      "action": "fade",
+      "caption": "vanish without a trace 消失得无影无踪"
+     }
+    ],
+    "sky": "#cfd8dc"
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "vanish",
+      "zh": "消失；突然不见"
+     },
+     {
+      "id": "pt",
+      "text": "vanishing point",
+      "zh": "消失点"
+     },
+     {
+      "id": "dis",
+      "text": "disappear",
+      "zh": "一般的消失"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "pt",
+      "label": "合成"
+     },
+     {
+      "from": "w",
+      "to": "dis",
+      "label": "近义"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，消失；突然不见。",
+    "fog",
+    0
+   ],
+   [
+    "指突然或完全不见，vanishing point 是消失点，disappear 是一般的消失。",
+    "rel",
+    2
+   ],
+   [
+    "想象远处的小船逐渐被雾吞没，回头再看已经没有踪影。",
+    "fog",
+    1
+   ],
+   [
+    "常用搭配：vanish without a trace（消失得无影无踪）。",
+    "fog",
+    1
+   ]
+  ],
+  "emblem": "ship"
+ },
+ "v000156": {
+  "scenes": [
+   {
+    "id": "look",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "scout",
+      "kind": "person",
+      "pos": [
+       -0.6,
+       0,
+       0
+      ],
+      "label": "scout 侦察员",
+      "info": "先去观察寻找的人。",
+      "options": {
+       "color": "#6a994e"
+      }
+     },
+     {
+      "id": "scope",
+      "kind": "telescope",
+      "pos": [
+       0.8,
+       0,
+       0.2
+      ],
+      "label": "观察",
+      "info": "先去查看情况。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "scout",
+      "action": "twist",
+      "caption": "先去观察寻找"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "scout",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "scout",
+      "zh": "侦察；物色"
+     },
+     {
+      "id": "ing",
+      "text": "scouting",
+      "zh": "侦察；童军活动"
+     },
+     {
+      "id": "out",
+      "text": "scout out",
+      "zh": "勘察找到"
+     },
+     {
+      "id": "tal",
+      "text": "talent scout",
+      "zh": "星探"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "out",
+      "label": "短语"
+     },
+     {
+      "from": "w",
+      "to": "tal",
+      "label": "搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，侦察员；童子军；物色人才者。",
+    "look",
+    0
+   ],
+   [
+    "指先去观察寻找。",
+    "look",
+    1
+   ],
+   [
+    "名词是先遣侦察者或物色人才的人，动词是实际出去查看、物色。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 scouting 是侦察或童军活动，scout out 是勘察找到。",
+    "fam",
+    2
+   ],
+   [
+    "常用搭配：talent scout（星探；人才物色者）。",
+    "fam",
+    3
+   ]
+  ],
+  "emblem": "telescope",
+  "derivatives": [
+   {
+    "word": "scouting",
+    "zh": "侦察；童军活动"
+   }
+  ]
+ },
+ "v000157": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "scout",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "talent",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "scout",
+      "kind": "person",
+      "pos": [
+       -1,
+       0,
+       0.6
+      ],
+      "label": "scout for talent",
+      "info": "物色人才。",
+      "options": {
+       "color": "#6a994e"
+      }
+     },
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0.6,
+       0,
+       -0.6
+      ],
+      "label": "舞台",
+      "info": "台上的表演者。"
+     },
+     {
+      "id": "star",
+      "kind": "person",
+      "pos": [
+       0.6,
+       0,
+       -0.6
+      ],
+      "label": "人才",
+      "info": "被物色到的人才。",
+      "options": {
+       "color": "#ffb703"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "star",
+      "action": "pulse",
+      "caption": "scout for talent 物色人才"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "侦察；物色。",
+    "senses",
+    0
+   ],
+   [
+    "scout for talent 表示物色人才。",
+    "talent",
+    1
+   ]
+  ],
+  "emblem": "telescope",
+  "intro": [
+   "talent",
+   0
+  ]
+ },
+ "v000158": {
+  "scenes": [
+   {
+    "id": "bored",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "boredom 无聊",
+      "info": "无聊、厌倦的状态。",
+      "options": {
+       "mood": "bored"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "tilt",
+      "caption": "out of boredom 因为无聊"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "boredom",
+    "parts": [
+     {
+      "text": "bore",
+      "kind": "root",
+      "meaning": "使人厌烦"
+     },
+     {
+      "text": "-dom",
+      "kind": "suffix",
+      "meaning": "状态名词"
+     }
+    ],
+    "steps": [
+     {
+      "result": "bore",
+      "rule": "bore 使人厌烦"
+     },
+     {
+      "result": "boredom",
+      "rule": "bore + dom：无聊的状态",
+      "highlight": "dom"
+     }
+    ]
+   },
+   {
+    "id": "adj",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "bore",
+      "zh": "使厌烦"
+     },
+     {
+      "id": "ed",
+      "text": "bored",
+      "zh": "感到无聊的（人）"
+     },
+     {
+      "id": "ing",
+      "text": "boring",
+      "zh": "令人无聊的（事）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "-ed 感受"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "-ing 原因"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，无聊；厌倦。",
+    "bored",
+    0
+   ],
+   [
+    "构词为 bore + -dom，bore 在这里表示使人厌烦，-dom 构成表示状态的名词。",
+    "parts",
+    1
+   ],
+   [
+    "bored 是感到无聊的，boring 是令人无聊的。",
+    "adj",
+    2
+   ],
+   [
+    "out of boredom 表示因为无聊。",
+    "bored",
+    1
+   ]
+  ],
+  "emblem": "face"
+ },
+ "v000159": {
+  "scenes": [
+   {
+    "id": "zoo",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lion",
+      "kind": "lion",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "tame animal 驯养动物",
+      "info": "野性受控制，变得温顺。"
+     },
+     {
+      "id": "tamer",
+      "kind": "person",
+      "pos": [
+       -1.2,
+       0,
+       0.4
+      ],
+      "label": "tamer 驯兽者",
+      "info": "驯服的过程。",
+      "options": {
+       "color": "#d62828"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "lion",
+      "action": "pulse",
+      "caption": "野性受控制"
+     },
+     {
+      "focus": "tamer",
+      "action": "swing",
+      "caption": "驯服的过程"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "tame",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "tame",
+      "zh": "驯服的；驯服"
+     },
+     {
+      "id": "un",
+      "text": "untamed",
+      "zh": "未驯服的"
+     },
+     {
+      "id": "er",
+      "text": "tamer",
+      "zh": "驯兽者"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "un",
+      "label": "un- 否定"
+     },
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+r 人"
+     }
+    ]
+   },
+   {
+    "id": "curb",
+    "template": "abstract",
+    "kind": "curb",
+    "labels": {
+     "title": "tame inflation 控制通货膨胀",
+     "line": "物价",
+     "flat": "被控制住"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "形容词，驯服的；温顺的。",
+    "zoo",
+    0
+   ],
+   [
+    "核心是使野性或强烈势头受控制。",
+    "zoo",
+    1
+   ],
+   [
+    "形容词描述已温顺的结果，动词描述驯服或抑制的过程。",
+    "senses",
+    1
+   ],
+   [
+    "untamed 表示未驯服，tamer 可指驯兽者。",
+    "fam",
+    2
+   ],
+   [
+    "把野生动物与通胀比喻分开记。",
+    "curb",
+    0
+   ],
+   [
+    "常用搭配：tame animal（驯养动物）。",
+    "zoo",
+    1
+   ]
+  ],
+  "emblem": "lion",
+  "derivatives": [
+   {
+    "word": "untamed",
+    "zh": "未驯服的"
+   },
+   {
+    "word": "tamer",
+    "zh": "驯兽者"
+   }
+  ]
+ },
+ "v000160": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "tame",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "curb",
+    "template": "abstract",
+    "kind": "curb",
+    "labels": {
+     "title": "tame inflation 控制通货膨胀",
+     "line": "通胀率",
+     "flat": "被控制住"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "驯服；控制。",
+    "senses",
+    0
+   ],
+   [
+    "tame inflation 表示控制通货膨胀。",
+    "curb",
+    1
+   ]
+  ],
+  "emblem": "lion",
+  "intro": [
+   "curb",
+   0
+  ]
+ },
+ "v000161": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "n",
+      "text": "tedium",
+      "zh": "无聊乏味"
+     },
+     {
+      "id": "adj",
+      "text": "tedious",
+      "zh": "冗长乏味的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "n",
+      "to": "adj",
+      "label": "形容词"
+     }
+    ]
+   },
+   {
+    "id": "check",
+    "template": "abstract",
+    "kind": "tedium",
+    "labels": {
+     "title": "tedious task 繁琐任务",
+     "rows": "一遍遍核对表格",
+     "clock": "时间被拉得很长"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "tedious",
+    "zh": "冗长乏味的",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "repetitive",
+        "zh": "重复的"
+       },
+       {
+        "w": "monotonous",
+        "zh": "单调的"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，冗长乏味的；繁琐的。",
+    "check",
+    0
+   ],
+   [
+    "tedium 是无聊乏味，tedious 用来形容冗长乏味的事。",
+    "fam",
+    1
+   ],
+   [
+    "相关词 repetitive 是重复的，monotonous 是单调的。",
+    "rel",
+    0
+   ],
+   [
+    "想象一遍遍核对表格，时间被拉得很长。",
+    "check",
+    1
+   ],
+   [
+    "常用搭配：tedious task（繁琐任务）。",
+    "check",
+    1
+   ]
+  ],
+  "emblem": "document",
+  "derivatives": [
+   {
+    "word": "tedium",
+    "zh": "无聊乏味"
+   }
+  ]
+ },
+ "v000162": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "supreme",
+      "zh": "最高的"
+     },
+     {
+      "id": "cy",
+      "text": "supremacy",
+      "zh": "至高地位"
+     },
+     {
+      "id": "sup",
+      "text": "superior",
+      "zh": "较优越的（不必最高）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "cy",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "sup",
+      "label": "对比"
+     }
+    ]
+   },
+   {
+    "id": "court",
+    "template": "abstract",
+    "kind": "ladder",
+    "labels": {
+     "title": "supreme 最上层",
+     "top": "Supreme Court 最高法院",
+     "items": "上诉法院;地方法院"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "形容词，最高的；至高无上的。",
+    "court",
+    0
+   ],
+   [
+    "整词与 supremacy 至高地位并记。",
+    "fam",
+    1
+   ],
+   [
+    "superior 是较优越的，不必是最高一级；supreme 强调最上层。",
+    "fam",
+    2
+   ],
+   [
+    "想象位于各级法院最上面的最高法院。",
+    "court",
+    0
+   ],
+   [
+    "常用搭配：supreme authority（最高权力）。",
+    "court",
+    0
+   ]
+  ],
+  "emblem": "justice",
+  "derivatives": [
+   {
+    "word": "supremacy",
+    "zh": "至高地位"
+   }
+  ]
+ },
+ "v000163": {
+  "scenes": [
+   {
+    "id": "heart",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "heart",
+      "kind": "heart",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "coronary artery 冠状动脉",
+      "info": "像冠一样环绕心脏的血管。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "heart",
+      "action": "pulse",
+      "caption": "corona 冠：环绕心脏"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "coronary",
+      "zh": "冠状动脉的"
+     },
+     {
+      "id": "art",
+      "text": "coronary artery",
+      "zh": "冠状动脉"
+     },
+     {
+      "id": "hd",
+      "text": "coronary heart disease",
+      "zh": "冠心病"
+     },
+     {
+      "id": "n",
+      "text": "a coronary",
+      "zh": "心脏病发作（非正式）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "art",
+      "label": "搭配"
+     },
+     {
+      "from": "w",
+      "to": "hd",
+      "label": "疾病"
+     },
+     {
+      "from": "w",
+      "to": "n",
+      "label": "名词用法"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，冠状动脉的。",
+    "heart",
+    0
+   ],
+   [
+    "与拉丁语 corona（冠）有关，可联想环绕心脏的冠状血管。",
+    "heart",
+    1
+   ],
+   [
+    "coronary artery 是冠状动脉，coronary heart disease 是冠心病。",
+    "ph",
+    2
+   ],
+   [
+    "a coronary 在非正式英语中可指心脏病发作。",
+    "ph",
+    3
+   ]
+  ],
+  "emblem": "heart"
+ },
+ "v000164": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "coronary",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "heart",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "heart",
+      "kind": "heart",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "suffer a coronary",
+      "info": "突发心脏病。",
+      "scale": 1.3,
+      "options": {
+       "alarm": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "heart",
+      "action": "shake",
+      "caption": "suffer a coronary 突发心脏病"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "冠状动脉疾病；",
+    "senses",
+    0
+   ],
+   [
+    "心脏病发作（非正式）。",
+    "senses",
+    1
+   ],
+   [
+    "suffer a coronary 表示突发心脏病。",
+    "heart",
+    1
+   ]
+  ],
+  "emblem": "heart",
+  "intro": [
+   "heart",
+   0
+  ]
+ },
+ "v000165": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "decide",
+    "zh": "决定",
+    "branches": [
+     {
+      "word": "decision",
+      "zh": "决定；决心"
+     },
+     {
+      "word": "decisive",
+      "zh": "决定性的；果断的"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "decisive",
+    "senses": [
+     {
+      "label": "decisive goal",
+      "zh": "决定性的",
+      "note": "决定结果"
+     },
+     {
+      "label": "decisive action",
+      "zh": "果断的",
+      "note": "处事果断"
+     }
+    ],
+    "active": 1
+   },
+   {
+    "id": "goal",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pitch",
+      "kind": "field",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "关键一球",
+      "info": "关键一球改变比赛结果。",
+      "scale": 0.7
+     },
+     {
+      "id": "ball",
+      "kind": "ball",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "decisive goal",
+      "info": "决定性的一球。"
+     },
+     {
+      "id": "boss",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1.8
+      ],
+      "label": "立即做决定",
+      "info": "decisive action：果断行动。",
+      "options": {
+       "color": "#1d3557"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ball",
+      "action": "slide",
+      "caption": "关键一球 · 立即决定"
+     }
+    ],
+    "ground": "#6aa84f"
+   }
+  ],
+  "binds": [
+   [
+    "形容词，决定性的；果断的。",
+    "senses",
+    0
+   ],
+   [
+    "和 decide 决定、decision 决定或决心一起学。",
+    "fam",
+    2
+   ],
+   [
+    "decisive 可表示足以决定结果，也可形容处事果断。",
+    "senses",
+    0
+   ],
+   [
+    "想象比赛关键一球改变结果和负责人立即做决定，两者都与“决定”相连。",
+    "goal",
+    1
+   ],
+   [
+    "常用搭配：decisive action（果断行动）。",
+    "goal",
+    1
+   ]
+  ],
+  "emblem": "field"
+ },
+ "v000166": {
+  "scenes": [
+   {
+    "id": "two",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "volcano",
+      "kind": "volcano",
+      "pos": [
+       -1.4,
+       0,
+       -0.4
+      ],
+      "label": "volcanic ash 火山灰",
+      "info": "粉末状的灰。"
+     },
+     {
+      "id": "tree",
+      "kind": "tree",
+      "pos": [
+       1.8,
+       0,
+       0
+      ],
+      "label": "ash tree 白蜡树",
+      "info": "同形的另一个词：活树。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "volcano",
+      "action": "erupt",
+      "caption": "一个偏粉末"
+     },
+     {
+      "focus": "tree",
+      "action": "pulse",
+      "caption": "一个是活树"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "ash",
+      "zh": "灰；白蜡树"
+     },
+     {
+      "id": "es",
+      "text": "ashes",
+      "zh": "灰烬；骨灰"
+     },
+     {
+      "id": "wood",
+      "text": "ash wood",
+      "zh": "白蜡木"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "es",
+      "label": "复数"
+     },
+     {
+      "from": "w",
+      "to": "wood",
+      "label": "木材"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，灰；灰烬。",
+    "two",
+    1
+   ],
+   [
+    "按两个同形的整词义项区分：一种是剩下的灰或火山灰，另一种是白蜡树。",
+    "two",
+    0
+   ],
+   [
+    "相关表达 ashes 常指灰烬或骨灰，ash wood 是白蜡木。",
+    "ph",
+    2
+   ],
+   [
+    "画面一个偏粉末，一个是活树。",
+    "two",
+    2
+   ],
+   [
+    "常用搭配：volcanic ash（火山灰）。",
+    "two",
+    1
+   ]
+  ],
+  "emblem": "volcano"
+ },
+ "v000167": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "ash",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "tree",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tree",
+      "kind": "tree",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "ash tree 白蜡树",
+      "info": "一种树：白蜡树。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tree",
+      "action": "pulse",
+      "caption": "ash tree 白蜡树"
+     }
+    ],
+    "ground": "#8fb36b"
+   }
+  ],
+  "binds": [
+   [
+    "白蜡树。",
+    "senses",
+    0
+   ],
+   [
+    "ash tree 表示白蜡树。",
+    "tree",
+    1
+   ]
+  ],
+  "emblem": "tree",
+  "intro": [
+   "tree",
+   0
+  ]
+ },
+ "v000168": {
+  "scenes": [
+   {
+    "id": "clean",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "mop",
+      "kind": "mop",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "floor mop 拖把",
+      "info": "先拿起工具。"
+     },
+     {
+      "id": "bucket",
+      "kind": "bucket",
+      "pos": [
+       1.2,
+       0,
+       0.4
+      ],
+      "label": "水桶",
+      "info": "拖地的水桶。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "mop",
+      "action": "mop",
+      "caption": "再动手拖地"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mop",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "mop",
+      "zh": "拖把；拖地"
+     },
+     {
+      "id": "up",
+      "text": "mop up",
+      "zh": "擦干；收拾残局"
+     },
+     {
+      "id": "ing",
+      "text": "mopping",
+      "zh": "清洁动作"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "up",
+      "label": "短语"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ping"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，拖把。",
+    "clean",
+    0
+   ],
+   [
+    "整词的名词指拖把，动词指拖地或擦去液体。",
+    "senses",
+    1
+   ],
+   [
+    "mop up 表示擦干、收拾残局，mopping 是清洁动作。",
+    "ph",
+    2
+   ],
+   [
+    "想象先拿起工具，再动手拖地。",
+    "clean",
+    1
+   ],
+   [
+    "常用搭配：floor mop（拖把）。",
+    "clean",
+    0
+   ]
+  ],
+  "emblem": "mop",
+  "derivatives": [
+   {
+    "word": "mopping",
+    "zh": "清洁动作"
+   }
+  ]
+ },
+ "v000169": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mop",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "clean",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "mop",
+      "kind": "mop",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "mop the floor",
+      "info": "拖地。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "正在拖地的人。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "mop",
+      "action": "mop",
+      "caption": "mop the floor 拖地"
+     }
+    ],
+    "ground": "#d8c3a5"
+   }
+  ],
+  "binds": [
+   [
+    "拖地；擦拭。",
+    "senses",
+    0
+   ],
+   [
+    "mop the floor 表示拖地。",
+    "clean",
+    1
+   ]
+  ],
+  "emblem": "mop",
+  "intro": [
+   "clean",
+   0
+  ]
+ },
+ "v000170": {
+  "scenes": [
+   {
+    "id": "small",
+    "template": "abstract",
+    "kind": "trivial",
+    "labels": {
+     "title": "petty 盯着不值一提的小事",
+     "thing": "小事",
+     "big": "被放大"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "petty",
+      "zh": "琐碎的；小气的"
+     },
+     {
+      "id": "ness",
+      "text": "pettiness",
+      "zh": "小气；琐碎"
+     },
+     {
+      "id": "tri",
+      "text": "trivial",
+      "zh": "不重要的"
+     },
+     {
+      "id": "cash",
+      "text": "petty cash",
+      "zh": "零用现金"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ness",
+      "label": "+ness"
+     },
+     {
+      "from": "w",
+      "to": "tri",
+      "label": "相关"
+     },
+     {
+      "from": "w",
+      "to": "cash",
+      "label": "中性搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，琐碎的；小气的。",
+    "small",
+    0
+   ],
+   [
+    "整词可用“盯着不值一提的小事”联想，引申为小气或琐碎。",
+    "small",
+    1
+   ],
+   [
+    "pettiness 是小气或琐碎，trivial 是不重要。",
+    "rel",
+    2
+   ],
+   [
+    "注意 petty cash 指零用现金，不带人物评价。",
+    "rel",
+    3
+   ],
+   [
+    "常用搭配：petty argument（琐碎争吵）。",
+    "small",
+    1
+   ]
+  ],
+  "emblem": "chart",
+  "derivatives": [
+   {
+    "word": "pettiness",
+    "zh": "小气；琐碎"
+   }
+  ]
+ },
+ "v000171": {
+  "scenes": [
+   {
+    "id": "small",
+    "template": "abstract",
+    "kind": "trivial",
+    "labels": {
+     "title": "a mere trifle 区区小事",
+     "thing": "trifle",
+     "big": "只是件小事"
+    }
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "trifle",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "trifle",
+      "zh": "小事"
+     },
+     {
+      "id": "ing",
+      "text": "trifling",
+      "zh": "微不足道的"
+     },
+     {
+      "id": "tri",
+      "text": "trivial",
+      "zh": "不重要的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "tri",
+      "label": "接近"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，小事；琐事。",
+    "small",
+    0
+   ],
+   [
+    "名词指不值一提的小东西，动词搭配 with 可指不认真对待或戏弄。",
+    "senses",
+    1
+   ],
+   [
+    "trifling 是微不足道的，trivial 是接近的意思。",
+    "rel",
+    2
+   ],
+   [
+    "用“只把它当成一件小事”串起名词和动词。",
+    "small",
+    1
+   ],
+   [
+    "常用搭配：a mere trifle（区区小事）。",
+    "small",
+    0
+   ]
+  ],
+  "emblem": "chart",
+  "derivatives": [
+   {
+    "word": "trifling",
+    "zh": "微不足道的"
+   }
+  ]
+ },
+ "v000172": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "trifle",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "small",
+    "template": "abstract",
+    "kind": "trivial",
+    "labels": {
+     "title": "trifle with 轻视；玩弄……",
+     "thing": "别人的感情",
+     "big": "不认真对待"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "轻视；戏弄。",
+    "senses",
+    0
+   ],
+   [
+    "trifle with 表示轻视；玩弄……。",
+    "small",
+    1
+   ]
+  ],
+  "emblem": "chart",
+  "intro": [
+   "small",
+   0
+  ]
+ },
+ "v000173": {
+  "scenes": [
+   {
+    "id": "empty",
+    "template": "abstract",
+    "kind": "vacuum",
+    "labels": {
+     "title": "vacuum 真空：缺少物质的空间",
+     "inside": "vacuum",
+     "outside": "空气"
+    }
+   },
+   {
+    "id": "clean",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "vac",
+      "kind": "vacuumcleaner",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "vacuum cleaner 吸尘器",
+      "info": "利用压差吸尘。"
+     },
+     {
+      "id": "rug",
+      "kind": "rug",
+      "pos": [
+       0,
+       0,
+       0.8
+      ],
+      "label": "",
+      "info": "地毯。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "vac",
+      "action": "suck",
+      "caption": "口语：vacuum = 用吸尘器清扫"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "vacuum",
+      "zh": "真空"
+     },
+     {
+      "id": "cl",
+      "text": "vacuum cleaner",
+      "zh": "吸尘器"
+     },
+     {
+      "id": "pk",
+      "text": "vacuum-packed",
+      "zh": "真空包装的"
+     },
+     {
+      "id": "in",
+      "text": "in a vacuum",
+      "zh": "在真空中；脱离实际"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "cl",
+      "label": "工具"
+     },
+     {
+      "from": "w",
+      "to": "pk",
+      "label": "包装"
+     },
+     {
+      "from": "w",
+      "to": "in",
+      "label": "短语"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "vacuum",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，真空。",
+    "empty",
+    0
+   ],
+   [
+    "核心是缺少物质的空间；",
+    "empty",
+    1
+   ],
+   [
+    "日常 vacuum cleaner 利用压差吸尘，口语可省为 vacuum，动词则表示操作吸尘器。",
+    "clean",
+    1
+   ],
+   [
+    "相关表达 vacuum-packed 指真空包装的。",
+    "ph",
+    2
+   ],
+   [
+    "语境区分物理状态和家务动作。",
+    "senses",
+    2
+   ],
+   [
+    "常用搭配：in a vacuum（在真空中；脱离实际地）。",
+    "ph",
+    3
+   ]
+  ],
+  "emblem": "vacuumcleaner"
+ },
+ "v000174": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "vacuum",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "clean",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "vac",
+      "kind": "vacuumcleaner",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "vacuum cleaner 吸尘器",
+      "info": "真空吸尘器。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "vac",
+      "action": "suck",
+      "caption": "vacuum cleaner 吸尘器"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "真空吸尘器。",
+    "senses",
+    0
+   ],
+   [
+    "vacuum cleaner 表示吸尘器。",
+    "clean",
+    1
+   ]
+  ],
+  "emblem": "vacuumcleaner",
+  "intro": [
+   "clean",
+   0
+  ]
+ },
+ "v000175": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "vacuum",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "carpet",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "vac",
+      "kind": "vacuumcleaner",
+      "pos": [
+       0,
+       0,
+       -0.2
+      ],
+      "label": "vacuum the carpet",
+      "info": "用吸尘器清理地毯。"
+     },
+     {
+      "id": "rug",
+      "kind": "rug",
+      "pos": [
+       0,
+       0,
+       0.4
+      ],
+      "label": "地毯",
+      "info": "被清理的地毯。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.4,
+       0,
+       -0.2
+      ],
+      "label": "",
+      "info": "正在吸尘的人。",
+      "scale": 0.9
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "vac",
+      "action": "suck",
+      "caption": "vacuum the carpet 用吸尘器清理地毯"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "用吸尘器清扫。",
+    "senses",
+    0
+   ],
+   [
+    "vacuum the carpet 表示用吸尘器清理地毯。",
+    "carpet",
+    1
+   ]
+  ],
+  "emblem": "vacuumcleaner",
+  "intro": [
+   "carpet",
+   0
+  ]
+ },
+ "v000176": {
+  "scenes": [
+   {
+    "id": "basin",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "basin",
+      "kind": "basin",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "soak in water",
+      "info": "毛巾放入水盆，慢慢浸湿。"
+     },
+     {
+      "id": "tub",
+      "kind": "bathtub",
+      "pos": [
+       1.4,
+       0,
+       0
+      ],
+      "label": "泡澡",
+      "info": "人坐进浴缸：一次浸泡。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "basin",
+      "action": "soak",
+      "caption": "液体长时间接触、渗进去"
+     },
+     {
+      "focus": "tub",
+      "action": "pulse",
+      "caption": "have a soak 泡澡"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "soak",
+      "zh": "浸泡"
+     },
+     {
+      "id": "ed",
+      "text": "soaked",
+      "zh": "湿透的"
+     },
+     {
+      "id": "ing",
+      "text": "soaking",
+      "zh": "浸泡；很湿的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+ed"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，浸泡；浸湿。",
+    "basin",
+    1
+   ],
+   [
+    "整词抓住液体长时间接触、渗进去的画面。",
+    "basin",
+    1
+   ],
+   [
+    "soaked 是湿透的，soaking 是浸泡或很湿的。",
+    "forms",
+    2
+   ],
+   [
+    "想象把毛巾放入水盆或人坐进浴缸，区分动作与一次浸泡。",
+    "basin",
+    2
+   ],
+   [
+    "常用搭配：soak in water（浸泡在水中）。",
+    "basin",
+    1
+   ]
+  ],
+  "emblem": "basin",
+  "derivatives": [
+   {
+    "word": "soaked",
+    "zh": "湿透的"
+   },
+   {
+    "word": "soaking",
+    "zh": "浸泡；很湿的"
+   }
+  ]
+ },
+ "v000177": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "soak",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "bath",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tub",
+      "kind": "bathtub",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "have a soak 泡澡",
+      "info": "在浴缸里泡一会儿。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tub",
+      "action": "pulse",
+      "caption": "have a soak 泡澡"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "浸泡。",
+    "senses",
+    0
+   ],
+   [
+    "have a soak 表示泡澡。",
+    "bath",
+    1
+   ]
+  ],
+  "emblem": "bathtub",
+  "intro": [
+   "bath",
+   0
+  ]
+ },
+ "v000178": {
+  "scenes": [
+   {
+    "id": "chew",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "chew 咀嚼",
+      "info": "用牙齿把食物嚼碎。",
+      "options": {
+       "mood": "chew"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "反复咀嚼 · chew over 反复思考"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "chew",
+      "zh": "咀嚼"
+     },
+     {
+      "id": "gum",
+      "text": "chewing gum",
+      "zh": "口香糖"
+     },
+     {
+      "id": "y",
+      "text": "chewy",
+      "zh": "有嚼劲的"
+     },
+     {
+      "id": "over",
+      "text": "chew over",
+      "zh": "反复思考"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "gum",
+      "label": "合成"
+     },
+     {
+      "from": "w",
+      "to": "y",
+      "label": "+y"
+     },
+     {
+      "from": "w",
+      "to": "over",
+      "label": "比喻"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，咀嚼。",
+    "chew",
+    0
+   ],
+   [
+    "先指用牙齿把食物嚼碎。",
+    "chew",
+    0
+   ],
+   [
+    "chewing gum 是口香糖，chewy 是有嚼劲的。",
+    "ph",
+    2
+   ],
+   [
+    "chew over 还可以形容反复思考，用咀嚼的反复动作当联想。",
+    "chew",
+    1
+   ],
+   [
+    "常用搭配：chew thoroughly（充分咀嚼）。",
+    "chew",
+    0
+   ]
+  ],
+  "emblem": "face"
+ },
+ "v000179": {
+  "scenes": [
+   {
+    "id": "wood",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "axe",
+      "kind": "axe",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "axe 斧头",
+      "info": "砍东西的斧头（美式 ax）。"
+     },
+     {
+      "id": "logs",
+      "kind": "logs",
+      "pos": [
+       1.4,
+       0,
+       0.3
+      ],
+      "label": "木头",
+      "info": "chop with an axe 用斧头砍。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "axe",
+      "action": "chop",
+      "caption": "chop with an axe"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "axe",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "cut",
+    "template": "abstract",
+    "kind": "cut",
+    "labels": {
+     "title": "axe a project 砍掉项目",
+     "items": "项目 A;项目 B;项目 C",
+     "hit": "项目 B"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "axe",
+    "zh": "斧头",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "axeman",
+        "zh": "持斧者"
+       },
+       {
+        "w": "chop",
+        "zh": "砍切动作"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，斧头。",
+    "wood",
+    0
+   ],
+   [
+    "名词是砍东西的斧头，美式也可写 ax；",
+    "wood",
+    1
+   ],
+   [
+    "动词可指砍掉项目或岗位。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 axeman 是持斧者，chop 是砍切动作。",
+    "rel",
+    0
+   ],
+   [
+    "把预算项目被划掉当作比喻联想。",
+    "cut",
+    0
+   ],
+   [
+    "常用搭配：chop with an axe（用斧头砍）。",
+    "wood",
+    1
+   ]
+  ],
+  "emblem": "axe"
+ },
+ "v000180": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "axe",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "cut",
+    "template": "abstract",
+    "kind": "cut",
+    "labels": {
+     "title": "axe a project 取消项目",
+     "items": "新项目;培训计划;年度预算",
+     "hit": "新项目"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "取消；裁减（非正式）。",
+    "senses",
+    0
+   ],
+   [
+    "axe a project 表示取消项目。",
+    "cut",
+    0
+   ]
+  ],
+  "emblem": "axe",
+  "intro": [
+   "cut",
+   0
+  ]
+ },
+ "v000181": {
+  "scenes": [
+   {
+    "id": "cellar",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "barrel",
+      "kind": "barrel",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "barrel 大木桶",
+      "info": "圆筒形容器。"
+     },
+     {
+      "id": "oil",
+      "kind": "oildrum",
+      "pos": [
+       1,
+       0,
+       0.2
+      ],
+      "label": "a barrel of oil",
+      "info": "石油计量单位：一桶。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "barrel",
+      "action": "pulse",
+      "caption": "圆筒容器"
+     },
+     {
+      "focus": "oil",
+      "action": "pulse",
+      "caption": "石油计量单位"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "barrel",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "barrel",
+    "zh": "桶",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "barrel-shaped",
+        "zh": "桶形的"
+       },
+       {
+        "w": "cask",
+        "zh": "类似的桶"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，桶；大木桶。",
+    "cellar",
+    1
+   ],
+   [
+    "名词用圆筒容器的画面记，也可作石油计量单位；",
+    "cellar",
+    2
+   ],
+   [
+    "动词指以很大势头快速前进。",
+    "senses",
+    1
+   ],
+   [
+    "barrel-shaped 是桶形的，cask 是类似的桶。",
+    "rel",
+    0
+   ],
+   [
+    "不要用容器义直译动作。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：a barrel of oil（一桶石油）。",
+    "cellar",
+    2
+   ]
+  ],
+  "emblem": "barrel"
+ },
+ "v000182": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "barrel",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "hill",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -2,
+       0.6,
+       0
+      ],
+      "label": "barrel down",
+      "info": "以很大势头高速冲下。",
+      "rot": 0
+     },
+     {
+      "id": "road",
+      "kind": "road",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "下坡路",
+      "info": "一路冲下去。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "slide",
+      "caption": "barrel down 高速冲下……"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "高速冲；飞奔。",
+    "senses",
+    0
+   ],
+   [
+    "barrel down 表示高速冲下……。",
+    "hill",
+    1
+   ]
+  ],
+  "emblem": "barrel",
+  "intro": [
+   "hill",
+   0
+  ]
+ },
+ "v000183": {
+  "scenes": [
+   {
+    "id": "blades",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "knife",
+      "kind": "knife",
+      "pos": [
+       -1.6,
+       0,
+       0
+      ],
+      "label": "刀刃",
+      "info": "薄而突出的形状。"
+     },
+     {
+      "id": "fan",
+      "kind": "fan",
+      "pos": [
+       0.2,
+       0,
+       -0.4
+      ],
+      "label": "fan blade 风扇叶片",
+      "info": "机器叶片。"
+     },
+     {
+      "id": "grass",
+      "kind": "grass",
+      "pos": [
+       1.8,
+       0,
+       0.4
+      ],
+      "label": "a blade of grass",
+      "info": "一片草叶。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "fan",
+      "action": "spin",
+      "caption": "薄而突出：刀刃 · 叶片 · 草叶"
+     }
+    ],
+    "ground": "#8fb36b"
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "blade",
+      "zh": "刀刃；叶片"
+     },
+     {
+      "id": "raz",
+      "text": "razor blade",
+      "zh": "刀片"
+     },
+     {
+      "id": "fan",
+      "text": "fan blade",
+      "zh": "风扇叶片"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "raz",
+      "label": "刀片"
+     },
+     {
+      "from": "w",
+      "to": "fan",
+      "label": "叶片"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，刀刃；叶片。",
+    "blades",
+    0
+   ],
+   [
+    "用薄而突出的形状记，刀刃、机器叶片和一片草叶都可称 blade。",
+    "blades",
+    1
+   ],
+   [
+    "相关词 razor blade 是刀片，fan blade 是风扇叶片。",
+    "ph",
+    2
+   ],
+   [
+    "刀刃和叶片不是每次都必须锋利。",
+    "blades",
+    1
+   ],
+   [
+    "常用搭配：sharp blade（锋利刀刃）。",
+    "blades",
+    0
+   ]
+  ],
+  "emblem": "fan"
+ },
+ "v000184": {
+  "scenes": [
+   {
+    "id": "bolt",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bolt",
+      "kind": "bolt",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bolt 螺栓",
+      "info": "nuts and bolts 螺母和螺栓。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bolt",
+      "action": "tighten",
+      "caption": "tighten a bolt 拧紧螺栓"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bolt",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "sit",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "sit bolt upright",
+      "info": "坐得笔直。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "stretch",
+      "caption": "bolt upright 笔直地"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，螺栓。",
+    "bolt",
+    1
+   ],
+   [
+    "nuts and bolts 是螺母和螺栓，tighten a bolt 是拧紧螺栓。",
+    "bolt",
+    1
+   ],
+   [
+    "bolt 作动词还可表示突然冲出去。",
+    "senses",
+    1
+   ],
+   [
+    "bolt upright 表示笔直地、直挺挺地，sit bolt upright 是坐得笔直。",
+    "sit",
+    1
+   ]
+  ],
+  "emblem": "bolt"
+ },
+ "v000185": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bolt",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "run",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "door",
+      "kind": "door",
+      "pos": [
+       -1.5,
+       0,
+       -0.6
+      ],
+      "label": "从这里",
+      "info": "bolt from：从……突然逃走。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.5,
+       0,
+       0.2
+      ],
+      "label": "突然冲出",
+      "info": "像弹出去一样猛冲。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "jump",
+      "caption": "bolt from 从……突然逃走"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "突然逃跑；猛冲。",
+    "senses",
+    0
+   ],
+   [
+    "bolt from 表示从……突然逃走。",
+    "run",
+    1
+   ]
+  ],
+  "emblem": "bolt",
+  "intro": [
+   "run",
+   0
+  ]
+ },
+ "v000186": {
+  "scenes": [
+   {
+    "id": "glue",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bottle",
+      "kind": "gluebottle",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "glue 胶水",
+      "info": "瓶装胶水：名词。"
+     },
+     {
+      "id": "planks",
+      "kind": "planks",
+      "pos": [
+       1,
+       0,
+       0
+      ],
+      "label": "粘在一起",
+      "info": "动词：用胶粘在一起。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bottle",
+      "action": "tilt",
+      "caption": "名词：胶 · 动词：粘"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "glue",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "glue",
+      "zh": "胶水；粘合"
+     },
+     {
+      "id": "ed",
+      "text": "glued",
+      "zh": "粘住的"
+     },
+     {
+      "id": "scr",
+      "text": "glued to the screen",
+      "zh": "目不转睛"
+     },
+     {
+      "id": "adh",
+      "text": "adhesive",
+      "zh": "粘合剂"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+d"
+     },
+     {
+      "from": "ed",
+      "to": "scr",
+      "label": "比喻"
+     },
+     {
+      "from": "w",
+      "to": "adh",
+      "label": "近义"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，胶水；粘合剂。",
+    "glue",
+    0
+   ],
+   [
+    "名词是胶，动词是用胶粘在一起。",
+    "senses",
+    1
+   ],
+   [
+    "glued 是粘住的，也可比喻目不转睛，如 glued to the screen；adhesive 是粘合剂。",
+    "ph",
+    3
+   ],
+   [
+    "想象一边是瓶装胶水，一边是动作。",
+    "glue",
+    1
+   ],
+   [
+    "常用搭配：strong glue（强力胶）。",
+    "glue",
+    1
+   ]
+  ],
+  "emblem": "gluebottle",
+  "derivatives": [
+   {
+    "word": "glued",
+    "zh": "粘住的"
+   }
+  ]
+ },
+ "v000187": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "glue",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "join",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bottle",
+      "kind": "gluebottle",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "胶水",
+      "info": "涂上胶水。"
+     },
+     {
+      "id": "planks",
+      "kind": "planks",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "glue together",
+      "info": "粘在一起。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "planks",
+      "action": "squash",
+      "caption": "glue together 粘在一起"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "粘合。",
+    "senses",
+    0
+   ],
+   [
+    "glue together 表示粘在一起。",
+    "join",
+    1
+   ]
+  ],
+  "emblem": "gluebottle",
+  "intro": [
+   "join",
+   0
+  ]
+ },
+ "v000188": {
+  "scenes": [
+   {
+    "id": "cafe",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "grinder",
+      "kind": "coffeegrinder",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "grind coffee beans",
+      "info": "压着反复磨。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "grinder",
+      "action": "grind",
+      "caption": "压着反复磨"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "grind",
+      "zh": "磨碎"
+     },
+     {
+      "id": "past",
+      "text": "ground",
+      "zh": "过去式/过去分词"
+     },
+     {
+      "id": "er",
+      "text": "grinder",
+      "zh": "研磨机"
+     },
+     {
+      "id": "ing",
+      "text": "grinding",
+      "zh": "研磨"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "past",
+      "label": "不规则"
+     },
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     }
+    ]
+   },
+   {
+    "id": "daily",
+    "template": "abstract",
+    "kind": "tedium",
+    "labels": {
+     "title": "daily grind 日复一日的辛苦",
+     "rows": "每天重复的繁重工作",
+     "clock": "日复一日"
+    }
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grind",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "动词，磨碎；研磨。",
+    "cafe",
+    0
+   ],
+   [
+    "整词先记压着反复磨，过去式和过去分词通常是 ground。",
+    "forms",
+    1
+   ],
+   [
+    "grinder 是研磨机，grinding 是研磨；",
+    "forms",
+    3
+   ],
+   [
+    "daily grind 比喻日复一日的辛苦。",
+    "daily",
+    0
+   ],
+   [
+    "用咖啡磨的声音串联实义和比喻。",
+    "senses",
+    2
+   ],
+   [
+    "常用搭配：grind coffee beans（研磨咖啡豆）。",
+    "cafe",
+    1
+   ]
+  ],
+  "emblem": "coffeegrinder",
+  "derivatives": [
+   {
+    "word": "ground",
+    "zh": "过去式和过去分词"
+   },
+   {
+    "word": "grinder",
+    "zh": "研磨机"
+   },
+   {
+    "word": "grinding",
+    "zh": "研磨"
+   }
+  ]
+ },
+ "v000189": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grind",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "rub",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "millstone",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "grind against",
+      "info": "两面相互摩擦。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "grind",
+      "caption": "grind against 与……摩擦"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "磨损；摩擦。",
+    "senses",
+    0
+   ],
+   [
+    "grind against 表示与……摩擦。",
+    "rub",
+    1
+   ]
+  ],
+  "emblem": "millstone",
+  "intro": [
+   "rub",
+   0
+  ]
+ },
+ "v000190": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grind",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "daily",
+    "template": "abstract",
+    "kind": "tedium",
+    "labels": {
+     "title": "daily grind 日常苦差事",
+     "rows": "单调繁重的工作",
+     "clock": "日复一日"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "苦差事；单调繁重的工作。",
+    "senses",
+    0
+   ],
+   [
+    "daily grind 表示日常苦差事。",
+    "daily",
+    0
+   ]
+  ],
+  "emblem": "coffeegrinder",
+  "intro": [
+   "daily",
+   0
+  ]
+ },
+ "v000191": {
+  "scenes": [
+   {
+    "id": "horse",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "horse",
+      "kind": "horse",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "挽具 harness",
+      "info": "使拉力受控的挽具。",
+      "options": {
+       "harness": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "horse",
+      "action": "pulse",
+      "caption": "使拉力受控"
+     }
+    ],
+    "ground": "#a7c47a"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "harness",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "harness",
+    "zh": "挽具；利用",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "safety harness",
+        "zh": "安全带"
+       },
+       {
+        "w": "utilize",
+        "zh": "利用"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "wind",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "turbine",
+      "kind": "windturbine",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "harness energy",
+      "info": "控制并利用风的力量。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "turbine",
+      "action": "spin",
+      "caption": "牵引 → 利用能源"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，挽具；安全带。",
+    "horse",
+    0
+   ],
+   [
+    "先想使拉力受控的挽具或让人安全固定的带具；",
+    "horse",
+    1
+   ],
+   [
+    "动词 harness 表示控制并利用力量。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 safety harness 是安全带，utilize 是利用。",
+    "rel",
+    0
+   ],
+   [
+    "把牵引和利用能源当成记忆桥梁。",
+    "wind",
+    1
+   ],
+   [
+    "常用搭配：safety harness（安全带）。",
+    "horse",
+    1
+   ]
+  ],
+  "emblem": "windturbine"
+ },
+ "v000192": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "harness",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "wind",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "turbine",
+      "kind": "windturbine",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "harness energy",
+      "info": "利用风能发电。"
+     },
+     {
+      "id": "t2",
+      "kind": "windturbine",
+      "pos": [
+       1.4,
+       0,
+       -1
+      ],
+      "label": "",
+      "info": "风力发电机。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "spin",
+      "caption": "harness energy 利用能源"
+     }
+    ],
+    "ground": "#9cbf6b"
+   }
+  ],
+  "binds": [
+   [
+    "利用；驾驭。",
+    "senses",
+    0
+   ],
+   [
+    "harness energy 表示利用能源。",
+    "wind",
+    1
+   ]
+  ],
+  "emblem": "windturbine",
+  "intro": [
+   "wind",
+   0
+  ]
+ },
+ "v000193": {
+  "scenes": [
+   {
+    "id": "dig",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "spade",
+      "kind": "spade",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "spade 铁锹",
+      "info": "挖土或翻土用的铲。"
+     },
+     {
+      "id": "soil",
+      "kind": "sandpile",
+      "pos": [
+       1.2,
+       0,
+       0.3
+      ],
+      "label": "泥土",
+      "info": "dig with a spade 用铁锹挖。",
+      "scale": 0.8,
+      "options": {
+       "color": "#7a5c3e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "spade",
+      "action": "dig",
+      "caption": "挖土 · 翻土"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "spade",
+    "zh": "铁锹",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "shovel",
+        "zh": "搬运散料的铲"
+       }
+      ]
+     },
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "spadeful",
+        "zh": "一铲的量"
+       },
+       {
+        "w": "spades",
+        "zh": "黑桃"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，铁锹；铲子。",
+    "dig",
+    0
+   ],
+   [
+    "spade 常指挖土或翻土用的铲；",
+    "dig",
+    1
+   ],
+   [
+    "shovel 可偏向搬运散料的铲，日常有重叠。",
+    "rel",
+    0
+   ],
+   [
+    "相关词 spadeful 是一铲的量，也可注意扑克牌的 spades 是黑桃。",
+    "rel",
+    0
+   ],
+   [
+    "常用搭配：dig with a spade（用铁锹挖）。",
+    "dig",
+    1
+   ]
+  ],
+  "emblem": "spade"
+ },
+ "v000194": {
+  "scenes": [
+   {
+    "id": "mould",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bread",
+      "kind": "bread",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "mould growth 霉菌生长",
+      "info": "面包上长出霉斑。",
+      "scale": 1.4,
+      "options": {
+       "mouldy": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bread",
+      "action": "pulse",
+      "caption": "mouldy 发霉的"
+     }
+    ]
+   },
+   {
+    "id": "spell",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "mould",
+      "ipa": "/məʊld/",
+      "zh": "英式拼写"
+     },
+     {
+      "text": "mold",
+      "ipa": "/moʊld/",
+      "zh": "美式拼写"
+     }
+    ],
+    "same": true,
+    "note": "英式 mould，美式 mold。"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mould",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "mould",
+      "zh": "霉；模具；塑造"
+     },
+     {
+      "id": "y",
+      "text": "mouldy",
+      "zh": "发霉的"
+     },
+     {
+      "id": "ing",
+      "text": "moulding",
+      "zh": "成型；装饰线条"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "y",
+      "label": "+y"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，霉；霉菌（英式拼写）。",
+    "mould",
+    1
+   ],
+   [
+    "英式拼写 mould，美式常写 mold。",
+    "spell",
+    0
+   ],
+   [
+    "霉菌和模具要按搭配区分；",
+    "senses",
+    1
+   ],
+   [
+    "动词 mould 指像使用模具一样赋形。",
+    "senses",
+    2
+   ],
+   [
+    "相关词 mouldy 是发霉的，moulding 是成型或装饰线条。",
+    "fam",
+    2
+   ],
+   [
+    "常用搭配：mould growth（霉菌生长）。",
+    "mould",
+    1
+   ]
+  ],
+  "emblem": "bread",
+  "derivatives": [
+   {
+    "word": "mouldy",
+    "zh": "发霉的"
+   },
+   {
+    "word": "moulding",
+    "zh": "成型；装饰线条"
+   }
+  ]
+ },
+ "v000195": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mould",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "cast",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tray",
+      "kind": "mouldtray",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pour into a mould",
+      "info": "倒入模具。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tray",
+      "action": "pour",
+      "caption": "pour into a mould 倒入模具"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "模具（英式拼写）。",
+    "senses",
+    0
+   ],
+   [
+    "pour into a mould 表示倒入模具。",
+    "cast",
+    1
+   ]
+  ],
+  "emblem": "mouldtray",
+  "intro": [
+   "cast",
+   0
+  ]
+ },
+ "v000196": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mould",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "shape",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "clay",
+      "kind": "dough",
+      "pos": [
+       0,
+       0.2,
+       0
+      ],
+      "label": "mould into shape",
+      "info": "塑造成形。",
+      "scale": 1.4,
+      "options": {
+       "color": "#c08552"
+      }
+     },
+     {
+      "id": "hands",
+      "kind": "hands",
+      "pos": [
+       0,
+       -0.4,
+       0
+      ],
+      "label": "双手",
+      "info": "像模具一样赋形。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "clay",
+      "action": "stretch",
+      "caption": "mould into shape 塑造成形"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "塑造；使成形。",
+    "senses",
+    0
+   ],
+   [
+    "mould into shape 表示塑造成形。",
+    "shape",
+    1
+   ]
+  ],
+  "emblem": "mouldtray",
+  "intro": [
+   "shape",
+   0
+  ]
+ },
+ "v000197": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "render",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "make",
+    "template": "abstract",
+    "kind": "cause",
+    "labels": {
+     "title": "render + 宾语 + 形容词",
+     "cause": "render it",
+     "effect": "useless 无用",
+     "word": "使成为"
+    }
+   },
+   {
+    "id": "help",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "render assistance",
+      "info": "提供帮助。",
+      "options": {
+       "color": "#2a9d8f"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "得到帮助的人。",
+      "options": {
+       "color": "#6c757d"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "approach",
+      "caption": "render assistance 提供帮助"
+     }
+    ]
+   },
+   {
+    "id": "pc",
+    "template": "abstract",
+    "kind": "render",
+    "labels": {
+     "title": "rendering 渲染",
+     "wire": "线框",
+     "shade": "渲染后"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "动词，使成为；致使。",
+    "senses",
+    0
+   ],
+   [
+    "render + 宾语 + 形容词表示使某人或某物处于某种状态，如 render useless，使变得无用。",
+    "make",
+    1
+   ],
+   [
+    "render assistance 表示提供帮助；",
+    "help",
+    1
+   ],
+   [
+    "图形处理中的 rendering 表示渲染。",
+    "pc",
+    1
+   ],
+   [
+    "通过句型和搭配区分这些用法。",
+    "senses",
+    2
+   ]
+  ],
+  "emblem": "computer",
+  "derivatives": [
+   {
+    "word": "rendering",
+    "zh": "渲染"
+   }
+  ]
+ },
+ "v000198": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "render",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "help",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "render assistance",
+      "info": "提供帮助。",
+      "options": {
+       "color": "#2a9d8f"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       0.8,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "需要帮助的人。",
+      "options": {
+       "color": "#6c757d"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "approach",
+      "caption": "render assistance 提供帮助"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "提供；给予。",
+    "senses",
+    0
+   ],
+   [
+    "render assistance 表示提供帮助。",
+    "help",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "intro": [
+   "help",
+   0
+  ]
+ },
+ "v000199": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "render",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "pc",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "pc",
+      "kind": "computer",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "render an image",
+      "info": "把模型渲染成图像。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "pc",
+      "action": "render",
+      "caption": "render an image 渲染图像"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "渲染（计算机图形）。",
+    "senses",
+    0
+   ],
+   [
+    "render an image 表示渲染图像。",
+    "pc",
+    1
+   ]
+  ],
+  "emblem": "computer",
+  "intro": [
+   "pc",
+   0
+  ]
+ },
+ "v000200": {
+  "scenes": [
+   {
+    "id": "wall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "wall",
+      "kind": "wall",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "loophole 狭窄孔口",
+      "info": "城墙上供射箭的狭窄孔口。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "wall",
+      "action": "pulse",
+      "caption": "loupe + hole：狭孔"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "loophole",
+    "parts": [
+     {
+      "text": "loop",
+      "kind": "root",
+      "meaning": "loupe 狭孔"
+     },
+     {
+      "text": "hole",
+      "kind": "root",
+      "meaning": "孔"
+     }
+    ],
+    "steps": [
+     {
+      "result": "loupe",
+      "rule": "中古英语 loupe：狭孔"
+     },
+     {
+      "result": "loophole",
+      "rule": "loupe + hole",
+      "highlight": "hole"
+     }
+    ]
+   },
+   {
+    "id": "gap",
+    "template": "abstract",
+    "kind": "loophole",
+    "labels": {
+     "title": "规则中的漏洞",
+     "rule": "规则",
+     "slip": "钻漏洞"
+    }
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "loophole",
+      "zh": "漏洞"
+     },
+     {
+      "id": "ex",
+      "text": "exploit a loophole",
+      "zh": "钻漏洞"
+     },
+     {
+      "id": "cl",
+      "text": "close a loophole",
+      "zh": "堵住漏洞"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ex",
+      "label": "利用"
+     },
+     {
+      "from": "w",
+      "to": "cl",
+      "label": "堵住"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，漏洞；法律空子。",
+    "wall",
+    0
+   ],
+   [
+    "历史上指供射箭等使用的狭窄孔口，来自表示狭孔的中古英语 loupe 与 hole。",
+    "parts",
+    1
+   ],
+   [
+    "后来比喻规则中可供规避的漏洞。",
+    "gap",
+    0
+   ],
+   [
+    "exploit a loophole 是钻漏洞，close a loophole 是堵住漏洞。",
+    "ph",
+    2
+   ]
+  ],
+  "emblem": "wall"
+ }
+}

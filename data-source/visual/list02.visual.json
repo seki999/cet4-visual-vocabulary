@@ -1,0 +1,4704 @@
+{
+ "v000051": {
+  "scenes": [
+   {
+    "id": "worth",
+    "template": "abstract",
+    "kind": "balance",
+    "labels": {
+     "title": "worthwhile 值得花时间",
+     "left": "付出：一个周末",
+     "right": "收获：很大",
+     "verdict": "worth it ✓"
+    }
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "worthwhile",
+    "parts": [
+     {
+      "text": "worth",
+      "kind": "root",
+      "meaning": "值得"
+     },
+     {
+      "text": "while",
+      "kind": "root",
+      "meaning": "一段时间"
+     }
+    ],
+    "steps": [
+     {
+      "result": "worth",
+      "rule": "worth 值得"
+     },
+     {
+      "result": "worthwhile",
+      "rule": "worth + while：值得花时间或精力",
+      "highlight": "while"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "worth",
+      "zh": "值得"
+     },
+     {
+      "id": "y",
+      "text": "worthy",
+      "zh": "值得的"
+     },
+     {
+      "id": "less",
+      "text": "worthless",
+      "zh": "毫无价值的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "y",
+      "label": "+y"
+     },
+     {
+      "from": "w",
+      "to": "less",
+      "label": "+less 无"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，值得的；有价值的。",
+    "worth",
+    0
+   ],
+   [
+    "worth 表示值得，while 指一段时间，合起来是值得花时间或精力。",
+    "parts",
+    1
+   ],
+   [
+    "相关形式 worthy 是值得的，worthless 是毫无价值的。",
+    "forms",
+    2
+   ],
+   [
+    "联想需要花一个周末但收获很大的工作。",
+    "worth",
+    1
+   ],
+   [
+    "常用搭配：worthwhile investment（值得的投资）。",
+    "worth",
+    1
+   ]
+  ],
+  "emblem": "chart"
+ },
+ "v000052": {
+  "scenes": [
+   {
+    "id": "mills",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "wind",
+      "kind": "windmill",
+      "pos": [
+       -1.6,
+       0,
+       0
+      ],
+      "label": "mill 磨坊",
+      "info": "研磨谷物的设备和场所。"
+     },
+     {
+      "id": "steel",
+      "kind": "factory",
+      "pos": [
+       1.7,
+       0,
+       -0.4
+      ],
+      "label": "steel mill 钢铁厂",
+      "info": "强调加工设施的 mill。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "wind",
+      "action": "spin",
+      "caption": "研磨设备或场所"
+     },
+     {
+      "focus": "steel",
+      "action": "pulse",
+      "caption": "steel mill 钢铁厂"
+     }
+    ],
+    "ground": "#9cbf6b"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mill",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "mill",
+    "zh": "磨坊；碾磨",
+    "branches": [
+     {
+      "word": "milling",
+      "zh": "碾磨；加工",
+      "rule": "+ing"
+     },
+     {
+      "word": "millstone",
+      "zh": "磨盘",
+      "rule": "mill + stone"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，磨坊；工厂。",
+    "mills",
+    1
+   ],
+   [
+    "原本可想到研磨设备或场所；",
+    "mills",
+    1
+   ],
+   [
+    "钢铁厂的 mill 强调加工设施；",
+    "mills",
+    2
+   ],
+   [
+    "动词指用设备碾磨。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 milling 是碾磨或加工，millstone 是磨盘。",
+    "fam",
+    2
+   ],
+   [
+    "用机器和动作分别巩固两个词性。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：steel mill（钢铁厂）。",
+    "mills",
+    2
+   ]
+  ],
+  "emblem": "windmill",
+  "derivatives": [
+   {
+    "word": "milling",
+    "zh": "碾磨；加工"
+   },
+   {
+    "word": "millstone",
+    "zh": "磨盘"
+   }
+  ]
+ },
+ "v000053": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "mill",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "grind",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stone",
+      "kind": "millstone",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "mill grain 磨谷物",
+      "info": "磨盘转动，把谷物碾碎。"
+     },
+     {
+      "id": "wheat",
+      "kind": "wheat",
+      "pos": [
+       1.8,
+       0,
+       -0.4
+      ],
+      "label": "谷物",
+      "info": "待磨的谷物。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "stone",
+      "action": "grind",
+      "caption": "mill grain 磨谷物"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "碾磨；磨碎。",
+    "senses",
+    0
+   ],
+   [
+    "mill grain 表示磨谷物。",
+    "grind",
+    1
+   ]
+  ],
+  "emblem": "millstone",
+  "intro": [
+   "grind",
+   0
+  ]
+ },
+ "v000054": {
+  "scenes": [
+   {
+    "id": "stop",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "road",
+      "kind": "road",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "车道。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -2.4,
+       0,
+       0.2
+      ],
+      "label": "apply the brakes 踩刹车",
+      "info": "刹车让车停下。",
+      "scale": 1.2
+     },
+     {
+      "id": "sign",
+      "kind": "signboard",
+      "pos": [
+       2.4,
+       0,
+       -1.2
+      ],
+      "label": "STOP",
+      "info": "前方停车。",
+      "options": {
+       "text": "STOP"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "brake",
+      "caption": "brake 让车停下"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "brake",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "brake",
+      "zh": "刹车"
+     },
+     {
+      "id": "ing",
+      "text": "braking",
+      "zh": "制动"
+     },
+     {
+      "id": "ped",
+      "text": "brake pedal",
+      "zh": "刹车踏板"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "ped",
+      "label": "合成"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "brake",
+      "ipa": "/breɪk/",
+      "zh": "刹车：让车停下"
+     },
+     {
+      "text": "break",
+      "ipa": "/breɪk/",
+      "zh": "打破；弄坏"
+     }
+    ],
+    "same": true,
+    "note": "brake 与 break 同音，拼写不同。"
+   }
+  ],
+  "binds": [
+   [
+    "名词，刹车；制动器。",
+    "stop",
+    0
+   ],
+   [
+    "名词是刹车装置，动词是主动制动。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 braking 是制动，brake pedal 是刹车踏板。",
+    "fam",
+    2
+   ],
+   [
+    "注意和同音的 break 区别：brake 让车停下，break 可以是弄坏。",
+    "sound",
+    0
+   ],
+   [
+    "常用搭配：apply the brakes（踩刹车）。",
+    "stop",
+    1
+   ]
+  ],
+  "emblem": "car"
+ },
+ "v000055": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "brake",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "stop",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "road",
+      "kind": "road",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "车道。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       -2.4,
+       0,
+       0.2
+      ],
+      "label": "brake sharply 急刹车",
+      "info": "猛地刹车，车迅速停住。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "brake",
+      "caption": "brake sharply 急刹车"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "刹车；制动。",
+    "senses",
+    0
+   ],
+   [
+    "brake sharply 表示急刹车。",
+    "stop",
+    1
+   ]
+  ],
+  "emblem": "car",
+  "intro": [
+   "stop",
+   0
+  ]
+ },
+ "v000056": {
+  "scenes": [
+   {
+    "id": "ship",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "ship",
+      "kind": "ship",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "upper deck 上层甲板",
+      "info": "船上开阔的平台。",
+      "scale": 1.3
+     },
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "海面。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ship",
+      "action": "sail",
+      "caption": "船上的甲板"
+     }
+    ],
+    "sky": "#9fd3f2"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "deck",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "party",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "庆典场地",
+      "info": "deck out：把场地装饰起来。"
+     },
+     {
+      "id": "flags",
+      "kind": "bunting",
+      "pos": [
+       0,
+       2.2,
+       0
+      ],
+      "label": "彩旗",
+      "info": "给场地挂上装饰。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "flags",
+      "action": "pop",
+      "caption": "deck out 装饰；打扮"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "deck",
+      "zh": "甲板"
+     },
+     {
+      "id": "ing",
+      "text": "decking",
+      "zh": "铺板"
+     },
+     {
+      "id": "sun",
+      "text": "sun deck",
+      "zh": "日光甲板"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "sun",
+      "label": "合成"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，甲板。",
+    "ship",
+    0
+   ],
+   [
+    "deck 的名词常指船上的甲板，deck out 则是给人或物装饰。",
+    "senses",
+    2
+   ],
+   [
+    "相关词 decking 是铺板，sun deck 是日光甲板。",
+    "fam",
+    2
+   ],
+   [
+    "用船上的开阔平台和庆典前布置场地两个画面分别记。",
+    "party",
+    1
+   ],
+   [
+    "常用搭配：upper deck（上层甲板）。",
+    "ship",
+    1
+   ]
+  ],
+  "emblem": "ship"
+ },
+ "v000057": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "deck",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "party",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "庆典场地",
+      "info": "deck out：装饰场地或打扮人。"
+     },
+     {
+      "id": "flags",
+      "kind": "bunting",
+      "pos": [
+       0,
+       2.2,
+       0
+      ],
+      "label": "deck out 装饰",
+      "info": "挂满彩旗。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       1.8,
+       0,
+       0.8
+      ],
+      "label": "打扮好的人",
+      "info": "deck oneself out：打扮自己。",
+      "options": {
+       "color": "#b5179e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "flags",
+      "action": "pop",
+      "caption": "deck out 装饰；打扮"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "装饰。",
+    "senses",
+    0
+   ],
+   [
+    "deck out 表示装饰；打扮。",
+    "party",
+    1
+   ]
+  ],
+  "emblem": "bunting",
+  "intro": [
+   "party",
+   0
+  ]
+ },
+ "v000058": {
+  "scenes": [
+   {
+    "id": "hatch",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "door",
+      "kind": "hatchdoor",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "hatch 舱口",
+      "info": "船上或飞机上的小门。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "door",
+      "action": "open",
+      "caption": "open the hatch 打开舱口"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hatch",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "hatch",
+    "zh": "孵化",
+    "branches": [
+     {
+      "word": "hatchling",
+      "zh": "刚孵出的幼体",
+      "rule": "+ling"
+     },
+     {
+      "word": "hatchery",
+      "zh": "孵化场",
+      "rule": "+ery 场所"
+     }
+    ]
+   },
+   {
+    "id": "nest",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "nest",
+      "kind": "nest",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "孵出来",
+      "info": "把计划像小鸟一样“孵出来”。"
+     },
+     {
+      "id": "idea",
+      "kind": "bulb",
+      "pos": [
+       1.4,
+       0,
+       0
+      ],
+      "label": "计划",
+      "info": "策划好的计划。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "nest",
+      "action": "hatch",
+      "caption": "计划像小鸟一样孵出来"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，舱口；小门。",
+    "hatch",
+    1
+   ],
+   [
+    "名词 hatch 可以是舱口，动词 hatch 指蛋孵化，也可说构思计划。",
+    "senses",
+    2
+   ],
+   [
+    "相关词 hatchling 是刚孵出的幼体，hatchery 是孵化场。",
+    "fam",
+    2
+   ],
+   [
+    "把计划像小鸟一样“孵出来”当作记忆联想。",
+    "nest",
+    1
+   ],
+   [
+    "常用搭配：open the hatch（打开舱口）。",
+    "hatch",
+    1
+   ]
+  ],
+  "emblem": "hatchdoor",
+  "derivatives": [
+   {
+    "word": "hatchling",
+    "zh": "刚孵出的幼体"
+   },
+   {
+    "word": "hatchery",
+    "zh": "孵化场"
+   }
+  ]
+ },
+ "v000059": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hatch",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "nest",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "nest",
+      "kind": "nest",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "eggs hatch 蛋孵化",
+      "info": "蛋壳裂开，小鸟钻出来。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "nest",
+      "action": "hatch",
+      "caption": "eggs hatch 蛋孵化"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "孵化。",
+    "senses",
+    0
+   ],
+   [
+    "eggs hatch 表示蛋孵化。",
+    "nest",
+    1
+   ]
+  ],
+  "emblem": "nest",
+  "intro": [
+   "nest",
+   0
+  ]
+ },
+ "v000060": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hatch",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "plot",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -0.7,
+       0,
+       0
+      ],
+      "label": "策划的人",
+      "info": "两人凑在一起密谋。",
+      "options": {
+       "color": "#3a3a3a"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       0.7,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "另一个策划者。",
+      "options": {
+       "color": "#5a3d6e"
+      }
+     },
+     {
+      "id": "plan",
+      "kind": "bulb",
+      "pos": [
+       0,
+       2.2,
+       0
+      ],
+      "label": "hatch a plan",
+      "info": "慢慢“孵”出一个计划。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "plan",
+      "action": "pop",
+      "caption": "hatch a plan 策划计划"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "策划；密谋。",
+    "senses",
+    0
+   ],
+   [
+    "hatch a plan 表示策划计划。",
+    "plot",
+    1
+   ]
+  ],
+  "emblem": "bulb",
+  "intro": [
+   "plot",
+   0
+  ]
+ },
+ "v000061": {
+  "scenes": [
+   {
+    "id": "ride",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "horse",
+      "kind": "horse",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "马鞍 saddle",
+      "info": "压在马背上的马鞍。"
+     },
+     {
+      "id": "bike",
+      "kind": "bicycle",
+      "pos": [
+       1.6,
+       0,
+       0.4
+      ],
+      "label": "bicycle saddle 车座",
+      "info": "自行车的车座也叫 saddle。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "horse",
+      "action": "pulse",
+      "caption": "马背上的马鞍"
+     },
+     {
+      "focus": "bike",
+      "action": "pulse",
+      "caption": "bicycle saddle 自行车座"
+     }
+    ],
+    "ground": "#a7c47a"
+   },
+   {
+    "id": "load",
+    "template": "abstract",
+    "kind": "burden",
+    "labels": {
+     "title": "saddle someone with 把责任压到某人身上",
+     "load": "责任 / 债务",
+     "who": "某人"
+    }
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "saddle",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，马鞍；车座。",
+    "ride",
+    1
+   ],
+   [
+    "先记压在马背上的马鞍，再想自行车车座；",
+    "ride",
+    2
+   ],
+   [
+    "saddle someone with 表示把责任压到某人身上。",
+    "load",
+    0
+   ],
+   [
+    "相关词 saddlebags 是挂在鞍旁的袋子，burden 是负担，两者不要混作同根。",
+    "senses",
+    0
+   ],
+   [
+    "常用搭配：bicycle saddle（自行车座）。",
+    "ride",
+    2
+   ]
+  ],
+  "emblem": "horse"
+ },
+ "v000062": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "saddle",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "load",
+    "template": "abstract",
+    "kind": "burden",
+    "labels": {
+     "title": "saddle someone with 使背负……",
+     "load": "debt 债务",
+     "who": "背负的人"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "使承担（责任、债务）。",
+    "senses",
+    0
+   ],
+   [
+    "saddle someone with 表示使某人背负……。",
+    "load",
+    1
+   ]
+  ],
+  "emblem": "horse",
+  "intro": [
+   "load",
+   0
+  ]
+ },
+ "v000063": {
+  "scenes": [
+   {
+    "id": "three",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tree",
+      "kind": "tree",
+      "pos": [
+       -2,
+       0,
+       -0.4
+      ],
+      "label": "tree trunk 树干",
+      "info": "树的主干。"
+     },
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       0.2,
+       0,
+       0.6
+      ],
+      "label": "car trunk 后备箱",
+      "info": "车后放行李的空间。",
+      "scale": 1.1,
+      "options": {
+       "trunk": true
+      }
+     },
+     {
+      "id": "ele",
+      "kind": "elephant",
+      "pos": [
+       2.2,
+       0,
+       -0.6
+      ],
+      "label": "elephant's trunk 象鼻",
+      "info": "象脸前的长鼻。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tree",
+      "action": "pulse",
+      "caption": "树干"
+     },
+     {
+      "focus": "car",
+      "caption": "后备箱"
+     },
+     {
+      "focus": "ele",
+      "action": "swing",
+      "caption": "象鼻"
+     }
+    ],
+    "ground": "#a7c47a"
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "trunk",
+    "zh": "树干；后备箱；象鼻",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "boot",
+        "zh": "后备箱（英）"
+       },
+       {
+        "w": "bark",
+        "zh": "树皮"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "trunk",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，树干。",
+    "three",
+    1
+   ],
+   [
+    "整词区分三幅画：树的主干、车后放行李的空间、象脸前的长鼻。",
+    "three",
+    0
+   ],
+   [
+    "相关词 boot 在英式英语也可指汽车后备箱，bark 是树皮。",
+    "rel",
+    0
+   ],
+   [
+    "不要只背一个中文对应词。",
+    "senses",
+    2
+   ],
+   [
+    "常用搭配：tree trunk（树干）。",
+    "three",
+    1
+   ]
+  ],
+  "emblem": "tree"
+ },
+ "v000064": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "trunk",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "car",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "car",
+      "kind": "car",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "car trunk 后备箱",
+      "info": "美式英语：汽车后备箱。",
+      "scale": 1.5,
+      "options": {
+       "trunk": true
+      }
+     },
+     {
+      "id": "bags",
+      "kind": "crates",
+      "pos": [
+       -2,
+       0,
+       0
+      ],
+      "label": "行李",
+      "info": "放进后备箱的行李。",
+      "scale": 0.5
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "car",
+      "action": "open",
+      "caption": "car trunk 汽车后备箱"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "汽车后备箱（美）。",
+    "senses",
+    0
+   ],
+   [
+    "car trunk 表示汽车后备箱。",
+    "car",
+    1
+   ]
+  ],
+  "emblem": "car",
+  "intro": [
+   "car",
+   0
+  ]
+ },
+ "v000065": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "trunk",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "ele",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "ele",
+      "kind": "elephant",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "elephant's trunk 象鼻",
+      "info": "大象长长的鼻子。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ele",
+      "action": "swing",
+      "caption": "elephant's trunk 象鼻"
+     }
+    ],
+    "ground": "#c9b27a"
+   }
+  ],
+  "binds": [
+   [
+    "象鼻。",
+    "senses",
+    0
+   ],
+   [
+    "elephant's trunk 表示象鼻。",
+    "ele",
+    1
+   ]
+  ],
+  "emblem": "elephant",
+  "intro": [
+   "ele",
+   0
+  ]
+ },
+ "v000066": {
+  "scenes": [
+   {
+    "id": "tyre",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tyre",
+      "kind": "tyre",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "tyre 轮胎",
+      "info": "车轮外面的橡胶胎。"
+     },
+     {
+      "id": "gauge",
+      "kind": "weighscale",
+      "pos": [
+       1.8,
+       0,
+       0.4
+      ],
+      "label": "tyre pressure 胎压",
+      "info": "仪表显示气压偏低。",
+      "scale": 0.5,
+      "options": {
+       "reading": "LOW"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tyre",
+      "action": "spin",
+      "caption": "tyre 轮胎"
+     },
+     {
+      "focus": "tyre",
+      "action": "squash",
+      "caption": "flat tyre 爆胎；瘪胎"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "tyre",
+      "ipa": "/ˈtaɪər/",
+      "zh": "轮胎（英式）"
+     },
+     {
+      "text": "tire",
+      "ipa": "/ˈtaɪər/",
+      "zh": "轮胎（美式）；疲劳"
+     }
+    ],
+    "same": true,
+    "note": "tyre 是英式拼写，美式常写 tire。"
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "tyre",
+      "zh": "轮胎"
+     },
+     {
+      "id": "p",
+      "text": "tyre pressure",
+      "zh": "胎压"
+     },
+     {
+      "id": "sp",
+      "text": "spare tyre",
+      "zh": "备用轮胎"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "p",
+      "label": "气压"
+     },
+     {
+      "from": "w",
+      "to": "sp",
+      "label": "备用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，轮胎（英式拼写）。",
+    "tyre",
+    1
+   ],
+   [
+    "tyre 是英式拼写，美式常写 tire。",
+    "sound",
+    0
+   ],
+   [
+    "相关词有 tyre pressure，胎压；spare tyre，备用轮胎。",
+    "fam",
+    2
+   ],
+   [
+    "想象仪表显示气压偏低，把车轮橡胶和表示疲劳的 tire 分开。",
+    "tyre",
+    0
+   ],
+   [
+    "常用搭配：flat tyre（爆胎；瘪胎）。",
+    "tyre",
+    2
+   ]
+  ],
+  "emblem": "tyre"
+ },
+ "v000067": {
+  "scenes": [
+   {
+    "id": "cope",
+    "template": "abstract",
+    "kind": "juggle",
+    "labels": {
+     "title": "cope with 应付……",
+     "tasks": "任务突然加倍",
+     "plan": "重新排序撑过去"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "cope",
+    "zh": "应付",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "coping strategy",
+        "zh": "应对策略"
+       },
+       {
+        "w": "manage",
+        "zh": "设法处理"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，应付；处理。",
+    "cope",
+    0
+   ],
+   [
+    "整词重点是 cope with 加问题，意思是想办法应付，不保证彻底解决。",
+    "cope",
+    1
+   ],
+   [
+    "相关表达 coping strategy 是应对策略，manage 是设法处理。",
+    "rel",
+    0
+   ],
+   [
+    "想象任务突然加倍，但你重新排序撑过去。",
+    "cope",
+    1
+   ],
+   [
+    "常用搭配：cope with（应付……）。",
+    "cope",
+    1
+   ]
+  ],
+  "emblem": "person"
+ },
+ "v000068": {
+  "scenes": [
+   {
+    "id": "beams",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "girder",
+      "kind": "girder",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "steel beam 钢梁",
+      "info": "长条形的横梁。"
+     },
+     {
+      "id": "torch",
+      "kind": "torch",
+      "pos": [
+       1.4,
+       0,
+       0.4
+      ],
+      "label": "beam of light 光束",
+      "info": "长条形的光束。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "girder",
+      "action": "pulse",
+      "caption": "长条形：横梁"
+     },
+     {
+      "focus": "torch",
+      "action": "pulse",
+      "caption": "长条形：光束"
+     }
+    ]
+   },
+   {
+    "id": "smile",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "beam 笑容满面",
+      "info": "脸像亮了起来。",
+      "options": {
+       "mood": "beam"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "笑容满面"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "beam",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "use",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "beam",
+      "zh": "梁；光束"
+     },
+     {
+      "id": "hi",
+      "text": "high beam",
+      "zh": "远光灯"
+     },
+     {
+      "id": "sup",
+      "text": "support beam",
+      "zh": "承重梁"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "hi",
+      "label": "光束"
+     },
+     {
+      "from": "w",
+      "to": "sup",
+      "label": "横梁"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，梁；横梁。",
+    "beams",
+    1
+   ],
+   [
+    "横梁、光束可用“长条形”联想；",
+    "beams",
+    2
+   ],
+   [
+    "笑容满面则想象脸像亮了起来。",
+    "smile",
+    1
+   ],
+   [
+    "相关表达 high beam 是远光灯，support beam 是承重梁。",
+    "use",
+    2
+   ],
+   [
+    "实际含义要看名词前后搭配。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：steel beam（钢梁）。",
+    "beams",
+    1
+   ]
+  ],
+  "emblem": "girder"
+ },
+ "v000069": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "beam",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "light",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "torch",
+      "kind": "torch",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "beam of light 一束光",
+      "info": "手电筒射出的一束光。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "torch",
+      "action": "pulse",
+      "caption": "beam of light 一束光"
+     }
+    ],
+    "ground": "#2b3a4a",
+    "sky": "#1d2b3a"
+   }
+  ],
+  "binds": [
+   [
+    "光束。",
+    "senses",
+    0
+   ],
+   [
+    "beam of light 表示一束光。",
+    "light",
+    1
+   ]
+  ],
+  "emblem": "torch",
+  "intro": [
+   "light",
+   0
+  ]
+ },
+ "v000070": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "beam",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "smile",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "beam with pride",
+      "info": "自豪得笑容满面。",
+      "options": {
+       "mood": "beam"
+      }
+     },
+     {
+      "id": "cup",
+      "kind": "cup",
+      "pos": [
+       1.6,
+       0,
+       0.3
+      ],
+      "label": "奖杯",
+      "info": "得奖后满脸自豪。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "bounce",
+      "caption": "beam with pride 自豪地笑容满面"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "喜笑颜开；传送。",
+    "senses",
+    0
+   ],
+   [
+    "beam with pride 表示自豪地笑容满面。",
+    "smile",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "smile",
+   0
+  ]
+ },
+ "v000071": {
+  "scenes": [
+   {
+    "id": "faces",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "grin",
+      "kind": "face",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "grin 咧嘴笑",
+      "info": "露齿咧嘴笑。",
+      "options": {
+       "mood": "grin"
+      }
+     },
+     {
+      "id": "smile",
+      "kind": "face",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "smile 微笑",
+      "info": "一般的微笑，不露齿。",
+      "scale": 0.8,
+      "options": {
+       "mood": "smile"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "grin",
+      "action": "pulse",
+      "caption": "露齿咧嘴笑"
+     },
+     {
+      "focus": "grin",
+      "action": "bounce",
+      "caption": "笑得更开"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grin",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "动词，咧嘴笑。",
+    "faces",
+    1
+   ],
+   [
+    "常指露齿咧嘴笑。",
+    "faces",
+    1
+   ],
+   [
+    "既可表示动作，也可表示这个表情。",
+    "senses",
+    1
+   ],
+   [
+    "grinning 是笑着的，smile 是一般的微笑。",
+    "faces",
+    0
+   ],
+   [
+    "想象拍照的人忍不住把嘴笑得更开。",
+    "faces",
+    2
+   ],
+   [
+    "常用搭配：grin broadly（咧嘴大笑）。",
+    "faces",
+    2
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "grinning",
+    "zh": "笑着的"
+   }
+  ]
+ },
+ "v000072": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "grin",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "face",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "with a grin 咧嘴笑着",
+      "info": "脸上带着露齿的笑。",
+      "scale": 1.2,
+      "options": {
+       "mood": "grin"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "bounce",
+      "caption": "with a grin 咧嘴笑着"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "咧嘴笑；露齿笑。",
+    "senses",
+    0
+   ],
+   [
+    "with a grin 表示咧嘴笑着。",
+    "face",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "face",
+   0
+  ]
+ },
+ "v000073": {
+  "scenes": [
+   {
+    "id": "angry",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "madden 使发狂",
+      "info": "越来越生气。",
+      "options": {
+       "mood": "angry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "使非常生气"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "madden",
+    "parts": [
+     {
+      "text": "mad",
+      "kind": "root",
+      "meaning": "愤怒；发狂"
+     },
+     {
+      "text": "-en",
+      "kind": "suffix",
+      "meaning": "使变得"
+     }
+    ],
+    "steps": [
+     {
+      "result": "mad",
+      "rule": "mad 愤怒"
+     },
+     {
+      "result": "madden",
+      "rule": "mad + d + en：使变得愤怒",
+      "highlight": "den"
+     },
+     {
+      "result": "maddening",
+      "rule": "令人恼火的",
+      "highlight": "ing"
+     }
+    ]
+   },
+   {
+    "id": "like",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "en",
+      "text": "-en 使变得"
+     },
+     {
+      "id": "sad",
+      "text": "sadden",
+      "zh": "使伤心"
+     },
+     {
+      "id": "hard",
+      "text": "harden",
+      "zh": "使变硬"
+     },
+     {
+      "id": "mad",
+      "text": "madden",
+      "zh": "使生气"
+     }
+    ],
+    "edges": [
+     {
+      "from": "en",
+      "to": "sad",
+      "label": "sad + en"
+     },
+     {
+      "from": "en",
+      "to": "hard",
+      "label": "hard + en"
+     },
+     {
+      "from": "en",
+      "to": "mad",
+      "label": "mad + en"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，使非常生气；使发狂。",
+    "angry",
+    1
+   ],
+   [
+    "mad 在这里表示愤怒或发狂，动词后缀 en 表示使变得。",
+    "parts",
+    1
+   ],
+   [
+    "用法类似 sadden 使伤心、harden 使变硬。",
+    "like",
+    3
+   ],
+   [
+    "记住 maddening 是令人恼火的，不表示被惹恼的人本身。",
+    "parts",
+    2
+   ],
+   [
+    "常用搭配：madden someone（使某人恼火）。",
+    "angry",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "maddening",
+    "zh": "令人恼火的"
+   }
+  ]
+ },
+ "v000074": {
+  "scenes": [
+   {
+    "id": "cry",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "weep 哭泣",
+      "info": "眼泪不断掉下来。",
+      "options": {
+       "mood": "cry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "不一定大声，但眼泪不停"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "weep",
+      "zh": "哭泣"
+     },
+     {
+      "id": "past",
+      "text": "wept",
+      "zh": "过去式/过去分词"
+     },
+     {
+      "id": "ing",
+      "text": "weeping",
+      "zh": "哭泣的"
+     },
+     {
+      "id": "tear",
+      "text": "tear",
+      "zh": "眼泪"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "past",
+      "label": "不规则"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "tear",
+      "label": "相关"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，哭泣；流泪。",
+    "cry",
+    0
+   ],
+   [
+    "weep 是哭泣，过去式和过去分词都是 wept。",
+    "forms",
+    1
+   ],
+   [
+    "相关形式 weeping 是哭泣的，tear 是眼泪。",
+    "forms",
+    3
+   ],
+   [
+    "想象不一定大声哭，但眼泪不断掉下来的一幕。",
+    "cry",
+    1
+   ],
+   [
+    "常用搭配：weep for（为……哭泣）。",
+    "cry",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "wept",
+    "zh": "过去式和过去分词"
+   },
+   {
+    "word": "weeping",
+    "zh": "哭泣的"
+   }
+  ]
+ },
+ "v000075": {
+  "scenes": [
+   {
+    "id": "loud",
+    "template": "abstract",
+    "kind": "sound",
+    "labels": {
+     "title": "yell 大喊",
+     "source": "yell!",
+     "level": "音量"
+    }
+   },
+   {
+    "id": "stands",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "fan",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "yell 大喊",
+      "info": "张大嘴大喊。",
+      "options": {
+       "mood": "yell"
+      }
+     },
+     {
+      "id": "crowd",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       -0.8
+      ],
+      "label": "嘈杂的看台",
+      "info": "人声鼎沸。",
+      "scale": 0.8
+     },
+     {
+      "id": "crowd2",
+      "kind": "person",
+      "pos": [
+       1.6,
+       0,
+       -0.8
+      ],
+      "label": "",
+      "info": "看台上的观众。",
+      "scale": 0.8,
+      "options": {
+       "color": "#e76f51"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "fan",
+      "action": "bounce",
+      "caption": "正常音量压不过人声"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "yell",
+    "zh": "大喊",
+    "groups": [
+     {
+      "type": "synonym",
+      "words": [
+       {
+        "w": "shout",
+        "zh": "喊叫"
+       }
+      ]
+     },
+     {
+      "type": "antonym",
+      "words": [
+       {
+        "w": "whisper",
+        "zh": "耳语"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "yell",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "动词，大喊；吼叫。",
+    "loud",
+    0
+   ],
+   [
+    "核心是很响的喊声。",
+    "loud",
+    0
+   ],
+   [
+    "动词可接 at 指冲某人喊，名词可以数一次叫喊；",
+    "senses",
+    1
+   ],
+   [
+    "shout 是常见近义词，whisper 是耳语。",
+    "rel",
+    0
+   ],
+   [
+    "想象在嘈杂的看台上，正常音量根本压不过人声。",
+    "stands",
+    1
+   ],
+   [
+    "常用搭配：yell at（冲……大喊）。",
+    "stands",
+    1
+   ]
+  ],
+  "emblem": "face"
+ },
+ "v000076": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "yell",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "loud",
+    "template": "abstract",
+    "kind": "sound",
+    "labels": {
+     "title": "give a yell 大喊一声",
+     "source": "一声大喊",
+     "level": "音量"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "喊叫声。",
+    "senses",
+    0
+   ],
+   [
+    "give a yell 表示大喊一声。",
+    "loud",
+    0
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "loud",
+   0
+  ]
+ },
+ "v000077": {
+  "scenes": [
+   {
+    "id": "frown",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "frown 皱眉",
+      "info": "眉头收紧。",
+      "options": {
+       "mood": "frown"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "眉头收紧：不赞成"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "frown",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "frown",
+    "zh": "皱眉",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "scowl",
+        "zh": "更凶的皱眉"
+       },
+       {
+        "w": "frown on / upon",
+        "zh": "不赞成"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，皱眉。",
+    "frown",
+    0
+   ],
+   [
+    "动词是皱眉，名词是皱眉的表情，frown on 或 upon 还可指不赞成。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 scowl 指更凶的皱眉。",
+    "rel",
+    0
+   ],
+   [
+    "用眉头收紧的动作把姿势和态度串起来。",
+    "frown",
+    1
+   ],
+   [
+    "常用搭配：frown at（对……皱眉）。",
+    "frown",
+    1
+   ]
+  ],
+  "emblem": "face"
+ },
+ "v000078": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "frown",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "face",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "with a frown 皱着眉",
+      "info": "脸上是皱眉的表情。",
+      "scale": 1.2,
+      "options": {
+       "mood": "frown"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "with a frown 皱着眉"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "皱眉的表情。",
+    "senses",
+    0
+   ],
+   [
+    "with a frown 表示皱着眉。",
+    "face",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "face",
+   0
+  ]
+ },
+ "v000079": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "hate",
+    "zh": "恨",
+    "branches": [
+     {
+      "word": "hatred",
+      "zh": "仇恨（情绪）",
+      "rule": "+red 名词"
+     },
+     {
+      "word": "hateful",
+      "zh": "可憎的",
+      "rule": "+ful"
+     }
+    ]
+   },
+   {
+    "id": "face",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "hatred 憎恨",
+      "info": "强烈的憎恨情绪。",
+      "options": {
+       "mood": "angry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "hatred of / for"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "hatred",
+    "zh": "仇恨",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "dislike",
+        "zh": "较温和的不喜欢"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，仇恨；憎恶。",
+    "face",
+    0
+   ],
+   [
+    "和 hate 放在一个词族记，hate 常作“恨”的动作，hatred 强调憎恨这种情绪。",
+    "fam",
+    1
+   ],
+   [
+    "相关词 hateful 是可憎的，dislike 是较温和的不喜欢。",
+    "rel",
+    0
+   ],
+   [
+    "注意 hatred 常搭配 of 或 for。",
+    "face",
+    1
+   ],
+   [
+    "常用搭配：hatred of（对……的仇恨）。",
+    "face",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "hateful",
+    "zh": "可憎的"
+   }
+  ]
+ },
+ "v000080": {
+  "scenes": [
+   {
+    "id": "face",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "spite 恶意",
+      "info": "出于恶意故意刁难。",
+      "options": {
+       "mood": "angry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "pulse",
+      "caption": "out of spite 出于恶意"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "spite",
+      "zh": "恶意"
+     },
+     {
+      "id": "out",
+      "text": "out of spite",
+      "zh": "出于恶意"
+     },
+     {
+      "id": "in",
+      "text": "in spite of",
+      "zh": "尽管（与恶意无关）"
+     },
+     {
+      "id": "ful",
+      "text": "spiteful",
+      "zh": "怀有恶意的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "out",
+      "label": "恶意"
+     },
+     {
+      "from": "w",
+      "to": "in",
+      "label": "让步结构"
+     },
+     {
+      "from": "w",
+      "to": "ful",
+      "label": "+ful"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "spite",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，恶意；怨恨。",
+    "face",
+    0
+   ],
+   [
+    "单用名词可指恶意；",
+    "face",
+    1
+   ],
+   [
+    "out of spite 指出于恶意；in spite of 是固定的让步结构，等于尽管，与恶意无关。",
+    "ph",
+    2
+   ],
+   [
+    "spiteful 表示怀有恶意的。",
+    "ph",
+    3
+   ],
+   [
+    "用不同短语把两类意义分开。",
+    "senses",
+    2
+   ],
+   [
+    "常用搭配：out of spite（出于恶意）。",
+    "face",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "spiteful",
+    "zh": "怀有恶意的"
+   }
+  ]
+ },
+ "v000081": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "spite",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "tease",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "故意刁难",
+      "info": "spite someone：故意让人不痛快。",
+      "options": {
+       "color": "#3a3a3a"
+      }
+     },
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "被刁难的人",
+      "info": "被惹恼了。",
+      "options": {
+       "mood": "angry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "spite someone 故意刁难某人"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "故意刁难；使恼怒。",
+    "senses",
+    0
+   ],
+   [
+    "spite someone 表示故意刁难某人。",
+    "tease",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "tease",
+   0
+  ]
+ },
+ "v000082": {
+  "scenes": [
+   {
+    "id": "clap",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "hands",
+      "kind": "hands",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "clap 拍手",
+      "info": "两掌碰撞：动作和声音。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "hands",
+      "action": "clap",
+      "caption": "两掌碰撞"
+     }
+    ]
+   },
+   {
+    "id": "n",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "clap",
+      "zh": "拍手"
+     },
+     {
+      "id": "ing",
+      "text": "clapping",
+      "zh": "拍手"
+     },
+     {
+      "id": "ap",
+      "text": "applause",
+      "zh": "掌声整体"
+     },
+     {
+      "id": "one",
+      "text": "a clap",
+      "zh": "一次拍手声"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "one",
+      "label": "名词"
+     },
+     {
+      "from": "one",
+      "to": "ap",
+      "label": "一连串"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "clap",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "动词，鼓掌；拍手。",
+    "clap",
+    1
+   ],
+   [
+    "用两掌碰撞记动作和声音。",
+    "clap",
+    1
+   ],
+   [
+    "clapping 是拍手，applause 是掌声整体；",
+    "n",
+    2
+   ],
+   [
+    "a clap 可以指一次拍手或类似的响声。",
+    "senses",
+    1
+   ],
+   [
+    "一连串 clap 可形成 applause，但单词并不完全等义。",
+    "n",
+    3
+   ],
+   [
+    "常用搭配：clap one's hands（拍手）。",
+    "clap",
+    1
+   ]
+  ],
+  "emblem": "hands"
+ },
+ "v000083": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "clap",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "audience",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "hands",
+      "kind": "hands",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a round of applause",
+      "info": "一阵掌声。"
+     },
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       -0.6
+      ],
+      "label": "观众",
+      "info": "一起鼓掌。",
+      "scale": 0.8
+     },
+     {
+      "id": "b",
+      "kind": "person",
+      "pos": [
+       1.6,
+       0,
+       -0.6
+      ],
+      "label": "",
+      "info": "观众。",
+      "scale": 0.8,
+      "options": {
+       "color": "#2a9d8f"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "hands",
+      "action": "clap",
+      "caption": "a round of applause 一阵掌声"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "拍手声；掌声。",
+    "senses",
+    0
+   ],
+   [
+    "a round of applause 表示一阵掌声。",
+    "audience",
+    1
+   ]
+  ],
+  "emblem": "hands",
+  "intro": [
+   "audience",
+   0
+  ]
+ },
+ "v000084": {
+  "scenes": [
+   {
+    "id": "circus",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "clown",
+      "kind": "clown",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "circus clown 马戏团小丑",
+      "info": "表演小丑。"
+     },
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -1.2
+      ],
+      "label": "舞台",
+      "info": "马戏团舞台。",
+      "scale": 0.9
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "clown",
+      "action": "bounce",
+      "caption": "clown around 胡闹"
+     }
+    ]
+   },
+   {
+    "id": "use",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "clown",
+      "zh": "小丑"
+     },
+     {
+      "id": "ar",
+      "text": "clown around",
+      "zh": "胡闹"
+     },
+     {
+      "id": "ish",
+      "text": "clownish",
+      "zh": "滑稽夸张的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ar",
+      "label": "动词短语"
+     },
+     {
+      "from": "w",
+      "to": "ish",
+      "label": "+ish"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "clown",
+    "senses": [
+     {
+      "label": "circus clown",
+      "zh": "表演小丑",
+      "note": "舞台角色"
+     },
+     {
+      "label": "a class clown",
+      "zh": "举止滑稽的人",
+      "note": "日常评价"
+     }
+    ],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，小丑；滑稽的人。",
+    "circus",
+    0
+   ],
+   [
+    "既可以是表演小丑，也可引申为举止滑稽的人。",
+    "senses",
+    1
+   ],
+   [
+    "相关表达 clown around 是胡闹，clownish 是滑稽夸张的。",
+    "use",
+    2
+   ],
+   [
+    "把舞台角色和日常评价分成两格。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：circus clown（马戏团小丑）。",
+    "circus",
+    1
+   ]
+  ],
+  "emblem": "clown"
+ },
+ "v000085": {
+  "scenes": [
+   {
+    "id": "school",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "school",
+      "kind": "building",
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "label": "学校",
+      "info": "school principal：学校的主要负责人。"
+     },
+     {
+      "id": "head",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1
+      ],
+      "label": "principal 校长",
+      "info": "居主要地位的人。",
+      "scale": 1.2,
+      "options": {
+       "color": "#1d3557"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "head",
+      "action": "pulse",
+      "caption": "居主要地位"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "principal",
+      "ipa": "/ˈprɪnsəpəl/",
+      "zh": "校长；主要的；本金"
+     },
+     {
+      "text": "principle",
+      "ipa": "/ˈprɪnsəpəl/",
+      "zh": "原则"
+     }
+    ],
+    "same": true,
+    "note": "principal 和 principle 同音。"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "principal",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "名词，校长；负责人。",
+    "school",
+    0
+   ],
+   [
+    "抓住“居主要地位”联想：校长是学校主要负责人，形容词则可修饰原因等。",
+    "school",
+    1
+   ],
+   [
+    "principal 和 principle 同音，后者是原则。",
+    "sound",
+    0
+   ],
+   [
+    "记金融语境中的 principal 也可表示本金。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：school principal（学校校长）。",
+    "school",
+    1
+   ]
+  ],
+  "emblem": "building"
+ },
+ "v000086": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "principal",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "rank",
+    "template": "abstract",
+    "kind": "ladder",
+    "labels": {
+     "title": "principal reason 主要原因",
+     "top": "主要原因",
+     "items": "次要原因;其他因素"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "主要的；最重要的。",
+    "senses",
+    0
+   ],
+   [
+    "principal reason 表示主要原因。",
+    "rank",
+    0
+   ]
+  ],
+  "emblem": "building",
+  "intro": [
+   "rank",
+   0
+  ]
+ },
+ "v000087": {
+  "scenes": [
+   {
+    "id": "walk",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pace 步速",
+      "info": "移动或进展的速度。"
+     },
+     {
+      "id": "path",
+      "kind": "path",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "",
+      "info": "脚下的路。",
+      "rot": 1.57
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "walk",
+      "caption": "脚步先快后慢"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pace",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "pace",
+      "zh": "速度；节奏"
+     },
+     {
+      "id": "mk",
+      "text": "pacemaker",
+      "zh": "起搏器；领跑者"
+     },
+     {
+      "id": "ed",
+      "text": "paced",
+      "zh": "按一定节奏进行"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "mk",
+      "label": "+maker"
+     },
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+d"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，步速；速度；节奏。",
+    "walk",
+    1
+   ],
+   [
+    "名词是移动或进展的速度，动词可指来回走或控制节奏。",
+    "senses",
+    1
+   ],
+   [
+    "相关词 pacemaker 是起搏器或领跑者，paced 指按一定节奏进行。",
+    "fam",
+    2
+   ],
+   [
+    "想象脚步先快后慢，步幅或节拍都能帮你回忆。",
+    "walk",
+    1
+   ],
+   [
+    "常用搭配：at a steady pace（以稳定的速度）。",
+    "walk",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "derivatives": [
+   {
+    "word": "pacemaker",
+    "zh": "起搏器；领跑者"
+   },
+   {
+    "word": "paced",
+    "zh": "按一定节奏进行的"
+   }
+  ]
+ },
+ "v000088": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pace",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "room",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pace back and forth",
+      "info": "来回踱步。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "pace",
+      "caption": "pace back and forth 来回踱步"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "来回踱步；调整节奏。",
+    "senses",
+    0
+   ],
+   [
+    "pace back and forth 表示来回踱步。",
+    "room",
+    1
+   ]
+  ],
+  "emblem": "person",
+  "intro": [
+   "room",
+   0
+  ]
+ },
+ "v000089": {
+  "scenes": [
+   {
+    "id": "hall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "table",
+      "kind": "table",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "school canteen 学校食堂",
+      "info": "学校或单位的食堂。"
+     },
+     {
+      "id": "tray",
+      "kind": "tray",
+      "pos": [
+       0,
+       0.85,
+       0
+      ],
+      "label": "餐盘",
+      "info": "午餐排队打饭。",
+      "scale": 0.6
+     },
+     {
+      "id": "a",
+      "kind": "person",
+      "pos": [
+       -2,
+       0,
+       0.8
+      ],
+      "label": "排队",
+      "info": "午餐排队。",
+      "scale": 0.8
+     },
+     {
+      "id": "flask",
+      "kind": "bottle",
+      "pos": [
+       2,
+       0,
+       0.6
+      ],
+      "label": "随身水壶",
+      "info": "canteen 也可指户外用的随身水壶。",
+      "options": {
+       "color": "#6b8f4e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "walk",
+      "caption": "先想午餐排队"
+     },
+     {
+      "focus": "flask",
+      "action": "pulse",
+      "caption": "户外：随身水壶"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "canteen",
+    "zh": "食堂",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "cafeteria",
+        "zh": "自助式餐厅"
+       },
+       {
+        "w": "dining hall",
+        "zh": "公共餐厅"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，食堂；餐厅。",
+    "hall",
+    0
+   ],
+   [
+    "这里是学校或单位的食堂，也可指随身水壶，不能离开语境翻译。",
+    "hall",
+    2
+   ],
+   [
+    "相关词 cafeteria 是自助式餐厅，dining hall 是公共餐厅。",
+    "rel",
+    0
+   ],
+   [
+    "先想午餐排队，再区别户外用法。",
+    "hall",
+    1
+   ],
+   [
+    "常用搭配：school canteen（学校食堂）。",
+    "hall",
+    0
+   ]
+  ],
+  "emblem": "table"
+ },
+ "v000090": {
+  "scenes": [
+   {
+    "id": "grad",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "scroll",
+      "kind": "scroll",
+      "pos": [
+       0,
+       0,
+       0.4
+      ],
+      "label": "diploma 文凭",
+      "info": "毕业典礼递来的纸质文件。"
+     },
+     {
+      "id": "cap",
+      "kind": "gradcap",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "毕业典礼",
+      "info": "毕业时获得 diploma。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.8,
+       0,
+       0
+      ],
+      "label": "毕业生",
+      "info": "receive a diploma 获得文凭。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "scroll",
+      "action": "pop",
+      "caption": "纸质证书 diploma"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "diploma",
+    "zh": "文凭",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "degree",
+        "zh": "学位"
+       },
+       {
+        "w": "certificate",
+        "zh": "证明文件"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，毕业文凭；证书。",
+    "grad",
+    0
+   ],
+   [
+    "diploma 强调证书或文凭，degree 是学位，certificate 是更一般的证明文件。",
+    "rel",
+    0
+   ],
+   [
+    "想象毕业典礼递来的纸质文件就是 diploma，而学位本身另有称呼。",
+    "grad",
+    1
+   ],
+   [
+    "常用搭配：receive a diploma（获得文凭）。",
+    "grad",
+    1
+   ]
+  ],
+  "emblem": "scroll"
+ },
+ "v000091": {
+  "scenes": [
+   {
+    "id": "clip",
+    "template": "morph",
+    "base": "dormitory",
+    "parts": [
+     {
+      "text": "dorm",
+      "kind": "root",
+      "meaning": "dormitory 的缩略"
+     }
+    ],
+    "steps": [
+     {
+      "result": "dormitory",
+      "rule": "完整形式"
+     },
+     {
+      "result": "dorm",
+      "rule": "口语缩略：dorm",
+      "highlight": "dorm"
+     }
+    ]
+   },
+   {
+    "id": "room",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bed",
+      "kind": "bunkbed",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "dorm room 宿舍",
+      "info": "学生共同居住的房间。"
+     },
+     {
+      "id": "b",
+      "kind": "building",
+      "pos": [
+       1.8,
+       0,
+       -1
+      ],
+      "label": "college dorm",
+      "info": "大学宿舍楼。",
+      "scale": 0.8
+     },
+     {
+      "id": "mate",
+      "kind": "person",
+      "pos": [
+       0.6,
+       0,
+       1
+      ],
+      "label": "roommate 室友",
+      "info": "同住一个房间的人。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "mate",
+      "action": "bounce",
+      "caption": "dorm room · roommate"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，宿舍（非正式）。",
+    "room",
+    0
+   ],
+   [
+    "dorm 是 dormitory 的口语缩略形式。",
+    "clip",
+    1
+   ],
+   [
+    "dorm room 是宿舍房间，college dorm 是大学宿舍，roommate 是室友。",
+    "room",
+    1
+   ],
+   [
+    "把这些词联系到学生共同居住的宿舍楼。",
+    "room",
+    0
+   ]
+  ],
+  "emblem": "bunkbed"
+ },
+ "v000092": {
+  "scenes": [
+   {
+    "id": "from",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "ph",
+      "text": "drop out",
+      "zh": "退出（短语）"
+     },
+     {
+      "id": "n",
+      "text": "dropout",
+      "zh": "退出者；辍学者"
+     },
+     {
+      "id": "sch",
+      "text": "drop out of school",
+      "zh": "辍学"
+     },
+     {
+      "id": "rate",
+      "text": "dropout rate",
+      "zh": "辍学率"
+     }
+    ],
+    "edges": [
+     {
+      "from": "ph",
+      "to": "n",
+      "label": "合写成名词"
+     },
+     {
+      "from": "ph",
+      "to": "sch",
+      "label": "动作"
+     },
+     {
+      "from": "n",
+      "to": "rate",
+      "label": "比例"
+     }
+    ]
+   },
+   {
+    "id": "leave",
+    "template": "abstract",
+    "kind": "leave",
+    "labels": {
+     "title": "dropout 辍学者",
+     "rate": "dropout rate 辍学率"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "名词，辍学者；退出者。",
+    "leave",
+    0
+   ],
+   [
+    "来自短语 drop out，表示退出，而合写名词 dropout 表示退出者或辍学者。",
+    "from",
+    1
+   ],
+   [
+    "相关表达 drop out of school 是辍学，dropout rate 是辍学率。",
+    "from",
+    3
+   ],
+   [
+    "记住人、动作、比例对应三种表达。",
+    "leave",
+    1
+   ],
+   [
+    "常用搭配：school dropout（辍学者）。",
+    "leave",
+    1
+   ]
+  ],
+  "emblem": "building"
+ },
+ "v000093": {
+  "scenes": [
+   {
+    "id": "clip",
+    "template": "morph",
+    "base": "gymnasium",
+    "parts": [
+     {
+      "text": "gym",
+      "kind": "root",
+      "meaning": "gymnasium 的缩略"
+     }
+    ],
+    "steps": [
+     {
+      "result": "gymnasium",
+      "rule": "体育馆；室内运动场"
+     },
+     {
+      "result": "gym",
+      "rule": "缩略：gym",
+      "highlight": "gym"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "gym-",
+    "zh": "体育；体操",
+    "branches": [
+     {
+      "word": "gymnastics",
+      "zh": "体操"
+     },
+     {
+      "word": "gymnast",
+      "zh": "体操运动员"
+     }
+    ]
+   },
+   {
+    "id": "hall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "hoop",
+      "kind": "hoop",
+      "pos": [
+       0,
+       0,
+       -1.2
+      ],
+      "label": "school gymnasium",
+      "info": "木地板体育馆。"
+     },
+     {
+      "id": "ball",
+      "kind": "ball",
+      "pos": [
+       0.4,
+       0,
+       0.6
+      ],
+      "label": "篮球",
+      "info": "体育馆里的球。",
+      "options": {
+       "color": "#e76f51"
+      }
+     },
+     {
+      "id": "g",
+      "kind": "person",
+      "pos": [
+       -1.4,
+       0,
+       0.4
+      ],
+      "label": "gymnast",
+      "info": "体操运动员。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ball",
+      "action": "bounce",
+      "caption": "school gymnasium 学校体育馆"
+     }
+    ],
+    "ground": "#d8a86a"
+   }
+  ],
+  "binds": [
+   [
+    "名词，体育馆；健身房。",
+    "hall",
+    0
+   ],
+   [
+    "gym 是 gymnasium 的缩略形式，后者多指体育馆或室内运动场。",
+    "clip",
+    1
+   ],
+   [
+    "相关词 gymnastics 是体操，gymnast 是体操运动员。",
+    "fam",
+    2
+   ],
+   [
+    "用学校里有木地板的体育馆来联系词族。",
+    "hall",
+    1
+   ],
+   [
+    "常用搭配：school gymnasium（学校体育馆）。",
+    "hall",
+    1
+   ]
+  ],
+  "emblem": "hoop",
+  "derivatives": [
+   {
+    "word": "gymnastics",
+    "zh": "体操"
+   },
+   {
+    "word": "gymnast",
+    "zh": "体操运动员"
+   }
+  ]
+ },
+ "v000094": {
+  "scenes": [
+   {
+    "id": "stage",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "公开朗诵",
+      "info": "在台上朗读诗文。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "recite a poem",
+      "info": "凭记忆背出诗。"
+     },
+     {
+      "id": "poem",
+      "kind": "scroll",
+      "pos": [
+       1.4,
+       0.6,
+       0.4
+      ],
+      "label": "诗",
+      "info": "要背诵的诗。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "sing",
+      "caption": "背诵；朗诵"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "recite",
+      "zh": "背诵；朗诵"
+     },
+     {
+      "id": "tion",
+      "text": "recitation",
+      "zh": "背诵；朗诵"
+     },
+     {
+      "id": "al",
+      "text": "recital",
+      "zh": "独奏会；逐项叙述"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "tion",
+      "label": "+ation"
+     },
+     {
+      "from": "w",
+      "to": "al",
+      "label": "+al"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，背诵；朗诵。",
+    "stage",
+    0
+   ],
+   [
+    "recite 可以指凭记忆背出内容，也可指公开朗读诗文或逐项叙述。",
+    "stage",
+    1
+   ],
+   [
+    "recitation 表示背诵、朗诵；",
+    "fam",
+    1
+   ],
+   [
+    "recital 可指独奏会、独唱会，也可指逐项叙述。",
+    "fam",
+    2
+   ],
+   [
+    "recite a poem 表示背诵或朗诵一首诗。",
+    "stage",
+    1
+   ]
+  ],
+  "emblem": "scroll",
+  "derivatives": [
+   {
+    "word": "recitation",
+    "zh": "背诵；朗诵"
+   },
+   {
+    "word": "recital",
+    "zh": "独奏会；逐项叙述"
+   }
+  ]
+ },
+ "v000095": {
+  "scenes": [
+   {
+    "id": "cal",
+    "template": "abstract",
+    "kind": "calendar",
+    "labels": {
+     "title": "semester 学期",
+     "a": "秋季学期 · 报到",
+     "b": "春季学期 · 返校"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "semester",
+    "zh": "学期",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "term",
+        "zh": "学期（更泛）"
+       },
+       {
+        "w": "trimester",
+        "zh": "三学期制的学期"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，学期。",
+    "cal",
+    0
+   ],
+   [
+    "semester 是一学年中的一个学期，许多学校一年两个；",
+    "cal",
+    0
+   ],
+   [
+    "term 更泛，trimester 指三学期制中的一个学期。",
+    "rel",
+    0
+   ],
+   [
+    "想象秋季报到与春季返校两个日历页面。",
+    "cal",
+    1
+   ],
+   [
+    "常用搭配：spring semester（春季学期）。",
+    "cal",
+    1
+   ]
+  ],
+  "emblem": "building"
+ },
+ "v000096": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bound",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "bound"
+     },
+     {
+      "id": "to",
+      "text": "bound to",
+      "zh": "一定会"
+     },
+     {
+      "id": "place",
+      "text": "Tokyo-bound",
+      "zh": "开往东京的"
+     },
+     {
+      "id": "v",
+      "text": "bound (v.)",
+      "zh": "跳跃"
+     },
+     {
+      "id": "bind",
+      "text": "bind → bound",
+      "zh": "bind 的过去式"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "to",
+      "label": "形容词"
+     },
+     {
+      "from": "w",
+      "to": "place",
+      "label": "地点 + bound"
+     },
+     {
+      "from": "w",
+      "to": "v",
+      "label": "动词"
+     },
+     {
+      "from": "w",
+      "to": "bind",
+      "label": "过去式"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，一定会；必然的。",
+    "senses",
+    0
+   ],
+   [
+    "形容词 bound to 指很可能或一定发生；",
+    "ph",
+    1
+   ],
+   [
+    "地点加 bound 表示朝某处去；",
+    "ph",
+    2
+   ],
+   [
+    "动词 bound 表示跳跃，别硬当作同一个含义。",
+    "ph",
+    3
+   ],
+   [
+    "另注意 bind 的过去式也是 bound，句型可帮你区分。",
+    "ph",
+    4
+   ],
+   [
+    "常用搭配：be bound to（一定会……）。",
+    "senses",
+    1
+   ]
+  ],
+  "emblem": "train"
+ },
+ "v000097": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bound",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "train",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "train",
+      "kind": "train",
+      "pos": [
+       -1.5,
+       0,
+       0
+      ],
+      "label": "Tokyo-bound train",
+      "info": "开往东京的列车。"
+     },
+     {
+      "id": "sign",
+      "kind": "signboard",
+      "pos": [
+       2.4,
+       0,
+       -1
+      ],
+      "label": "TOKYO →",
+      "info": "目的地：东京。",
+      "options": {
+       "text": "TOKYO →"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "train",
+      "action": "slide",
+      "caption": "Tokyo-bound train 开往东京的列车"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "开往……的。",
+    "senses",
+    0
+   ],
+   [
+    "Tokyo-bound train 表示开往东京的列车。",
+    "train",
+    1
+   ]
+  ],
+  "emblem": "train",
+  "intro": [
+   "train",
+   0
+  ]
+ },
+ "v000098": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bound",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "stairs",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "stairs",
+      "kind": "stairs",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "楼梯",
+      "info": "bound up the stairs。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       0
+      ],
+      "label": "跳着上楼",
+      "info": "一步跨几级，快速往上跳。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "jump",
+      "caption": "bound up the stairs 跳着上楼"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "跳跃；快速前进。",
+    "senses",
+    0
+   ],
+   [
+    "bound up the stairs 表示跳着上楼。",
+    "stairs",
+    1
+   ]
+  ],
+  "emblem": "stairs",
+  "intro": [
+   "stairs",
+   0
+  ]
+ },
+ "v000099": {
+  "scenes": [
+   {
+    "id": "carry",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "接下任务",
+      "info": "郑重接下并着手处理的事。"
+     },
+     {
+      "id": "box",
+      "kind": "crates",
+      "pos": [
+       0.9,
+       0,
+       0.2
+      ],
+      "label": "a project",
+      "info": "undertake a project 承担项目。",
+      "scale": 0.6
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "carry",
+      "caption": "郑重接下并着手做"
+     }
+    ]
+   },
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "undertake",
+    "parts": [
+     {
+      "text": "under",
+      "kind": "root",
+      "meaning": "under"
+     },
+     {
+      "text": "take",
+      "kind": "root",
+      "meaning": "take"
+     }
+    ],
+    "steps": [
+     {
+      "result": "undertake",
+      "rule": "under + take：已形成固定词义"
+     },
+     {
+      "result": "undertaking",
+      "rule": "任务；承诺",
+      "highlight": "ing"
+     },
+     {
+      "result": "undertaken",
+      "rule": "过去分词",
+      "highlight": "en"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，承担；着手做。",
+    "carry",
+    0
+   ],
+   [
+    "under 与 take 的组合已形成固定词义，不能逐字译成“在下面拿”。",
+    "parts",
+    0
+   ],
+   [
+    "记成郑重接下并着手处理的事。",
+    "carry",
+    1
+   ],
+   [
+    "相关词 undertaking 是任务或承诺，undertaken 是过去分词。",
+    "parts",
+    2
+   ],
+   [
+    "常用搭配：undertake a project（承担项目）。",
+    "carry",
+    1
+   ]
+  ],
+  "emblem": "crates",
+  "derivatives": [
+   {
+    "word": "undertaking",
+    "zh": "任务；承诺"
+   },
+   {
+    "word": "undertaken",
+    "zh": "过去分词"
+   }
+  ]
+ },
+ "v000100": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bachelor",
+    "senses": [
+     {
+      "label": "a bachelor",
+      "zh": "单身男子",
+      "note": "婚姻状态"
+     },
+     {
+      "label": "bachelor's degree",
+      "zh": "学士学位",
+      "note": "学历"
+     }
+    ],
+    "active": 0
+   },
+   {
+    "id": "grad",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "cap",
+      "kind": "gradcap",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bachelor's degree",
+      "info": "学士学位：学历用语。"
+     },
+     {
+      "id": "scroll",
+      "kind": "scroll",
+      "pos": [
+       1.4,
+       0,
+       0.4
+      ],
+      "label": "学位证书",
+      "info": "本科毕业获得学士学位。",
+      "scale": 0.8
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "undergraduate 本科生",
+      "info": "读学士学位的学生。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cap",
+      "action": "pop",
+      "caption": "bachelor's degree 学士学位"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，单身男子；学士。",
+    "senses",
+    0
+   ],
+   [
+    "bachelor 可指未婚男子；",
+    "senses",
+    0
+   ],
+   [
+    "在学历用语中 bachelor’s degree 指学士学位。",
+    "grad",
+    1
+   ],
+   [
+    "前者描述婚姻状态，后者表示学历，依据搭配区分。",
+    "senses",
+    1
+   ],
+   [
+    "undergraduate 指本科生。",
+    "grad",
+    1
+   ]
+  ],
+  "emblem": "gradcap"
+ }
+}

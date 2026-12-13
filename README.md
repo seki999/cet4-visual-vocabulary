@@ -130,7 +130,7 @@ npm run build
 - **页面布局**：顶部为单词、英美音标与学习进度；中央为 3D 场景或动态关系图；右侧为构词、派生词、词性释义、固定搭配与近反义；底部为实时中英字幕和播放控制；左侧为当前 List 全部词条，可快速跳转。窄屏自动改为单列，底部控制条吸附屏幕下方。
 - **自动播放**：解析 `public/data/memory/<list>/roots.txt` 的 Speaker 1 / Speaker 2 内容，保留原始音标、单词、讲解和义项顺序；中文讲解按句（长分号句再拆分）切成语义片段，每段绑定一个动画场景与节拍。朗读开始即切换动画，朗读结束进入下一段。支持播放、暂停、继续、停止、上一词、下一词、单词循环、列表循环、随机、倍速、隐藏中文、隐藏拼写、主动回忆（倒计时 + 记忆测试）及自动显示答案。暂停与切词使用令牌机制取消旧语音和计时器，不会同时播放两个单词。
 - **12 种模板**（`src/visual/registry.ts`）：构词拆解重组、3D 词根生长树、拼写/词形变化流程图、多义词分支、同音与读音对比、近反义关系图（D3 力导向）、3D 实体场景、3D 动作场景、抽象概念 Canvas 动画、搭配与例句情景、3D 记忆宫殿、记忆测试。
-- **3D**：全部模型由 Three.js 基本几何体程序化生成（`src/visual/three/models.ts`），无外部模型或图片；支持自动运镜、拖动旋转、缩放、物体高亮与点击说明，「自动讲解 / 手动探索」可切换。全页共用一个 WebGL 渲染器，换场景时释放几何体、材质和纹理；不支持 WebGL 时自动降级为 SVG 示意图。
+- **3D**：全部模型由 Three.js 基本几何体程序化生成（`src/visual/three/models.ts`、`models-more.ts`，共用 `prims.ts` 中的几何体工具），无外部模型或图片；支持自动运镜、拖动旋转、缩放、物体高亮与点击说明，「自动讲解 / 手动探索」可切换。全页共用一个 WebGL 渲染器，换场景时释放几何体、材质和纹理；不支持 WebGL 时自动降级为 SVG 示意图。
 - **数据**：通用 `VisualWord` 结构见 `src/visual/types.ts`。人工编写的场景与句子绑定位于 `data-source/visual/<list>.visual.json`，生成结果为 `public/data/visual/<list>.json`。同一单词的不同义项、不同读音（如 sow /soʊ/ 与 /saʊ/）各自独立成记录。没有人工数据的 List 会在浏览器中自动由词库、词根数据和 Speaker 文本生成多义分支与搭配例句动画；派生词只采用讲解文本中出现的词，不虚构词源。
 
 ```powershell
@@ -145,4 +145,16 @@ npm run visual:validate
 npm run visual:missing
 ```
 
-`validate` 检查词条顺序、音标与讲解是否与源数据一致、模板/模型/抽象动画是否已注册、每个场景是否被讲解片段使用、派生词是否出现在讲解中；`missing` 列出尚无人工场景的 List 与词条。当前 List07 的 50 条记录已全部完成。
+`validate` 检查词条顺序、音标与讲解是否与源数据一致、模板/模型/抽象动画是否已注册、每个场景是否被讲解片段使用、派生词是否出现在讲解中；`missing` 列出尚无人工场景的 List 与词条。当前 List01–List08 全部 387 条记录已完成人工场景。
+
+List07 的场景直接写在 JSON 中；其他 List 使用 Python 编写 DSL（`scripts/visual_dsl.py`），每个 List 一个文件 `data-source/visual/authoring/<list>.py`，由 `scripts/visual_author.py` 编译成 `data-source/visual/<list>.visual.json`。片段编号来自 `scripts/visual-brief.ts`，它会打印每个词条的释义、搭配、构词、近反义和编号后的讲解片段：
+
+```powershell
+node scripts/visual-brief.ts list05
+```
+
+```powershell
+python scripts/visual_author.py list05
+```
+
+之后再运行 `visual:generate` 与 `visual:validate`。新增的 3D 模型需同时登记在 `src/visual/three/kinds.ts`，新增的抽象动画需登记在 `src/visual/abstractKinds.ts`，测试会检查两边一致。

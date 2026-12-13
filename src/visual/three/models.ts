@@ -1,63 +1,10 @@
 // Procedural low-poly models built from Three.js primitives. No external model or texture files.
 import * as THREE from "three";
 
-export interface ModelState {
-  /** Action of the current beat when it applies to this model, else undefined. */
-  action?: string;
-  /** Seconds since the beat started. */
-  bt: number;
-  /** Seconds since the scene started. */
-  t: number;
-  focused: boolean;
-}
-export interface Model {
-  object: THREE.Object3D;
-  update?: (state: ModelState) => void;
-}
-type Options = Record<string, string | number | boolean>;
-type Builder = (options: Options) => Model;
+import { ball, box, cone, count, cyl, ease, group, mesh, metal, particles, rng, setParticles, std, type Builder, type Model, type Options } from "./prims.ts";
+import { moreBuilders } from "./models-more.ts";
 
-const std = (color: string | number, extra: THREE.MeshStandardMaterialParameters = {}) =>
-  new THREE.MeshStandardMaterial({ color, roughness: 0.7, metalness: 0.05, ...extra });
-const metal = (color: string | number) => std(color, { metalness: 0.85, roughness: 0.25 });
-function mesh(geometry: THREE.BufferGeometry, material: THREE.Material, x = 0, y = 0, z = 0) {
-  const m = new THREE.Mesh(geometry, material);
-  m.position.set(x, y, z);
-  m.castShadow = true;
-  m.receiveShadow = true;
-  return m;
-}
-const box = (w: number, h: number, d: number, mat: THREE.Material, x = 0, y = 0, z = 0) => mesh(new THREE.BoxGeometry(w, h, d), mat, x, y, z);
-const cyl = (rt: number, rb: number, h: number, mat: THREE.Material, x = 0, y = 0, z = 0, seg = 16) =>
-  mesh(new THREE.CylinderGeometry(rt, rb, h, seg), mat, x, y, z);
-const ball = (r: number, mat: THREE.Material, x = 0, y = 0, z = 0) => mesh(new THREE.SphereGeometry(r, 20, 14), mat, x, y, z);
-const cone = (r: number, h: number, mat: THREE.Material, x = 0, y = 0, z = 0, seg = 14) => mesh(new THREE.ConeGeometry(r, h, seg), mat, x, y, z);
-const group = (...children: THREE.Object3D[]) => {
-  const g = new THREE.Group();
-  children.forEach((c) => g.add(c));
-  return g;
-};
-/** Deterministic pseudo random so scenes look the same each time. */
-function rng(seed: number) {
-  return () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
-}
-const ease = (x: number) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
-function count(options: Options, fallback: number) {
-  return Math.max(1, Math.min(60, Number(options.count ?? fallback)));
-}
-/** Simple particle cloud used for steam, scent, sparks and seeds. */
-function particles(n: number, color: string, size = 0.08) {
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute("position", new THREE.BufferAttribute(new Float32Array(n * 3), 3));
-  const points = new THREE.Points(geometry, new THREE.PointsMaterial({ color, size, transparent: true, opacity: 0.9, depthWrite: false }));
-  points.frustumCulled = false;
-  return points;
-}
-function setParticles(points: THREE.Points, fn: (i: number) => [number, number, number]) {
-  const attr = points.geometry.getAttribute("position") as THREE.BufferAttribute;
-  for (let i = 0; i < attr.count; i++) attr.setXYZ(i, ...fn(i));
-  attr.needsUpdate = true;
-}
+export type { Model, ModelState } from "./prims.ts";
 
 function person(options: Options): Model {
   const color = String(options.color ?? "#3f6fb0");
@@ -71,6 +18,18 @@ function person(options: Options): Model {
   armL.position.y = armR.position.y = 1.2;
   const notes = particles(10, "#ffd166", 0.14);
   const g = group(body, head, legL, legR, armL, armR, notes);
+  // hair: colour of a hair cap; long hair adds a fall at the back.
+  if (options.hair) {
+    const cap = mesh(new THREE.SphereGeometry(0.215, 20, 10, 0, Math.PI * 2, 0, Math.PI * 0.55), std(String(options.hair)), 0, 1.52, -0.01);
+    g.add(cap);
+    if (options.long) g.add(box(0.36, 0.45, 0.08, std(String(options.hair)), 0, 1.3, -0.16));
+  }
+  if (options.halo) {
+    const halo = new THREE.Mesh(new THREE.TorusGeometry(0.2, 0.025, 8, 24), std("#ffd166", { emissive: "#ffd166", emissiveIntensity: 0.8 }));
+    halo.rotation.x = Math.PI / 2;
+    halo.position.y = 1.85;
+    g.add(halo);
+  }
   return {
     object: g,
     update: ({ action, t, bt }) => {
@@ -119,10 +78,12 @@ const builders: Record<string, Builder> = {
       },
     };
   },
-  sea: () => {
+  sea: (options) => {
     const geometry = new THREE.PlaneGeometry(9, 4, 30, 12);
     geometry.rotateX(-Math.PI / 2);
-    const water = mesh(geometry, std("#2f7fc1", { roughness: 0.25, metalness: 0.1, flatShading: true }), 0, 0.02, 0);
+    // clear: a see-through surface, for scenes that show something below the water.
+    const clear = options.clear ? { transparent: true, opacity: 0.45, side: THREE.DoubleSide } : {};
+    const water = mesh(geometry, std("#2f7fc1", { roughness: 0.25, metalness: 0.1, flatShading: true, ...clear }), 0, 0.02, 0);
     return {
       object: water,
       update: ({ t }) => {
@@ -738,6 +699,8 @@ function music(object: THREE.Object3D, x: number, y: number): Model {
     },
   };
 }
+
+Object.assign(builders, moreBuilders);
 
 export function buildModel(kind: string, options: Options = {}): Model {
   const builder = builders[kind];

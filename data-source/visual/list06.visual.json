@@ -1,0 +1,4529 @@
+{
+ "v000251": {
+  "scenes": [
+   {
+    "id": "cell",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "jail",
+      "kind": "jail",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "gaol = jail 监狱",
+      "info": "be sent to gaol 被送进监狱。"
+     },
+     {
+      "id": "guard",
+      "kind": "person",
+      "pos": [
+       1.8,
+       0,
+       0.8
+      ],
+      "label": "jailer 看守",
+      "info": "看守监狱的人。",
+      "options": {
+       "color": "#1d3557"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "jail",
+      "action": "pulse",
+      "caption": "gaol → 现代写作 jail"
+     }
+    ]
+   },
+   {
+    "id": "spell",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "gaol",
+      "ipa": "/dʒeɪl/",
+      "zh": "监狱（英式旧拼写）"
+     },
+     {
+      "text": "jail",
+      "ipa": "/dʒeɪl/",
+      "zh": "监狱（现代常用）"
+     }
+    ],
+    "same": true,
+    "note": "拼写不同，读法相同。"
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "gaol / jail",
+      "zh": "监狱"
+     },
+     {
+      "id": "er",
+      "text": "jailer",
+      "zh": "看守"
+     },
+     {
+      "id": "im",
+      "text": "imprisonment",
+      "zh": "监禁"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 人"
+     },
+     {
+      "from": "w",
+      "to": "im",
+      "label": "相关"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，监狱（英式旧拼写）。",
+    "cell",
+    0
+   ],
+   [
+    "gaol 是 jail 的旧式拼法之一，读法相同，现代写作通常优先 jail。",
+    "spell",
+    0
+   ],
+   [
+    "相关词 jailer 指看守，imprisonment 是监禁。",
+    "rel",
+    2
+   ],
+   [
+    "读历史材料看到 gaol 时可以直接换成 jail 来理解。",
+    "spell",
+    0
+   ],
+   [
+    "常用搭配：be sent to gaol（被送进监狱）。",
+    "cell",
+    1
+   ]
+  ],
+  "emblem": "jail",
+  "derivatives": [
+   {
+    "word": "jailer",
+    "zh": "看守"
+   }
+  ]
+ },
+ "v000252": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sin",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "sin",
+      "zh": "罪（道德/宗教）"
+     },
+     {
+      "id": "er",
+      "text": "sinner",
+      "zh": "罪人"
+     },
+     {
+      "id": "ful",
+      "text": "sinful",
+      "zh": "有罪的"
+     },
+     {
+      "id": "cr",
+      "text": "crime",
+      "zh": "法律上的犯罪"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+ner 人"
+     },
+     {
+      "from": "w",
+      "to": "ful",
+      "label": "+ful"
+     },
+     {
+      "from": "w",
+      "to": "cr",
+      "label": "对比"
+     }
+    ]
+   },
+   {
+    "id": "judge",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "scales",
+      "kind": "justice",
+      "pos": [
+       1.2,
+       0,
+       -0.4
+      ],
+      "label": "法庭认定 crime",
+      "info": "法律上的犯罪由法庭认定。"
+     },
+     {
+      "id": "heart",
+      "kind": "heart",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "道德评价 sin",
+      "info": "sin：道德或宗教意义上的过错。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "heart",
+      "action": "pulse",
+      "caption": "道德评价 vs 法庭认定"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，罪；罪恶。",
+    "senses",
+    0
+   ],
+   [
+    "sin 可指宗教或道德意义上的过错，不一定是法律犯罪。",
+    "judge",
+    1
+   ],
+   [
+    "sinner 是罪人，sinful 是有罪的，crime 是法律词。",
+    "fam",
+    3
+   ],
+   [
+    "用道德评价与法庭认定分辨两者。",
+    "judge",
+    1
+   ],
+   [
+    "常用搭配：commit a sin（犯下罪过）。",
+    "senses",
+    0
+   ]
+  ],
+  "emblem": "heart",
+  "derivatives": [
+   {
+    "word": "sinner",
+    "zh": "罪人"
+   },
+   {
+    "word": "sinful",
+    "zh": "有罪的"
+   }
+  ]
+ },
+ "v000253": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sin",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "judge",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "heart",
+      "kind": "heart",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "sin against",
+      "info": "违背；得罪……",
+      "options": {
+       "alarm": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "heart",
+      "action": "shake",
+      "caption": "sin against 违背；得罪……"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "犯罪；犯过错。",
+    "senses",
+    0
+   ],
+   [
+    "sin against 表示违背；得罪……。",
+    "judge",
+    1
+   ]
+  ],
+  "emblem": "heart",
+  "intro": [
+   "judge",
+   0
+  ]
+ },
+ "v000254": {
+  "scenes": [
+   {
+    "id": "belt",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "belt",
+      "kind": "belt",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "belt buckle 皮带扣",
+      "info": "把带子固定住的扣。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "belt",
+      "action": "fasten",
+      "caption": "扣紧：动词 buckle"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "buckle",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "bend",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "girder",
+      "kind": "girder",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "承压变形",
+      "info": "动词：承压后屈服、变形。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "girder",
+      "action": "squash",
+      "caption": "buckle 弯曲变形"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "buckle",
+      "zh": "扣环；扣紧"
+     },
+     {
+      "id": "un",
+      "text": "unbuckle",
+      "zh": "解开搭扣"
+     },
+     {
+      "id": "belt",
+      "text": "belt buckle",
+      "zh": "皮带扣"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "un",
+      "label": "un- 反向"
+     },
+     {
+      "from": "w",
+      "to": "belt",
+      "label": "搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，扣环；搭扣。",
+    "belt",
+    0
+   ],
+   [
+    "名词是把带子固定住的扣；",
+    "belt",
+    0
+   ],
+   [
+    "动词扣紧时直接对应这个动作。",
+    "belt",
+    1
+   ],
+   [
+    "动词亦可指承压后屈服、变形。",
+    "bend",
+    1
+   ],
+   [
+    "unbuckle 是解开搭扣，belt buckle 是皮带扣。",
+    "ph",
+    2
+   ],
+   [
+    "分别记扣带与受力变形。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：belt buckle（皮带扣）。",
+    "belt",
+    0
+   ]
+  ],
+  "emblem": "belt"
+ },
+ "v000255": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "buckle",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "press",
+    "template": "abstract",
+    "kind": "burden",
+    "labels": {
+     "title": "buckle under pressure 在压力下屈服",
+     "load": "压力",
+     "who": "承压者"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "扣紧；弯曲变形。",
+    "senses",
+    0
+   ],
+   [
+    "buckle under pressure 表示在压力下屈服。",
+    "press",
+    1
+   ]
+  ],
+  "emblem": "belt",
+  "intro": [
+   "press",
+   0
+  ]
+ },
+ "v000256": {
+  "scenes": [
+   {
+    "id": "stage",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.8
+      ],
+      "label": "戏台",
+      "info": "服装体现角色、时代。"
+     },
+     {
+      "id": "actor",
+      "kind": "person",
+      "pos": [
+       -0.8,
+       0,
+       -0.6
+      ],
+      "label": "戏服",
+      "info": "舞台角色的服装。",
+      "options": {
+       "color": "#7b2cbf",
+       "hair": "#222",
+       "long": true
+      }
+     },
+     {
+      "id": "folk",
+      "kind": "person",
+      "pos": [
+       0.9,
+       0,
+       -0.6
+      ],
+      "label": "traditional costume",
+      "info": "节庆民族服装。",
+      "options": {
+       "color": "#d62828",
+       "hair": "#4a2c1a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "spin",
+      "caption": "角色 · 时代 · 文化"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "costume",
+      "zh": "服装；戏服"
+     },
+     {
+      "id": "des",
+      "text": "costume designer",
+      "zh": "服装设计师"
+     },
+     {
+      "id": "par",
+      "text": "costume party",
+      "zh": "化装聚会"
+     },
+     {
+      "id": "cl",
+      "text": "clothes",
+      "zh": "一般衣服（对比）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "des",
+      "label": "职业"
+     },
+     {
+      "from": "w",
+      "to": "par",
+      "label": "聚会"
+     },
+     {
+      "from": "w",
+      "to": "cl",
+      "label": "对比"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，服装；戏服。",
+    "stage",
+    0
+   ],
+   [
+    "整词常指服装体现角色、时代或文化。",
+    "stage",
+    1
+   ],
+   [
+    "costume designer 是服装设计师，costume party 是化装聚会。",
+    "ph",
+    2
+   ],
+   [
+    "与 clothes 的一般含义区分，用戏台上的角色和节庆民族服装联想。",
+    "ph",
+    3
+   ],
+   [
+    "常用搭配：traditional costume（传统服装）。",
+    "stage",
+    1
+   ]
+  ],
+  "emblem": "stage"
+ },
+ "v000257": {
+  "scenes": [
+   {
+    "id": "view",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "sun",
+      "kind": "sun",
+      "pos": [
+       0,
+       1.2,
+       -3
+      ],
+      "label": "晚霞",
+      "info": "绝美景色。"
+     },
+     {
+      "id": "mtn",
+      "kind": "mountain",
+      "pos": [
+       0,
+       0,
+       -2.4
+      ],
+      "label": "",
+      "info": "远山。",
+      "scale": 0.8
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1.2
+      ],
+      "label": "行人停下",
+      "info": "只能说一声太美了。",
+      "rot": 3.14
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "tilt",
+      "caption": "gorgeous view 绝美景色"
+     }
+    ],
+    "ground": "#6d597a",
+    "sky": "#f4a261"
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "gorgeous",
+      "zh": "华丽的；极漂亮的"
+     },
+     {
+      "id": "ly",
+      "text": "gorgeously",
+      "zh": "漂亮地"
+     },
+     {
+      "id": "st",
+      "text": "stunning",
+      "zh": "很惊艳的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "+ly"
+     },
+     {
+      "from": "w",
+      "to": "st",
+      "label": "近义"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，华丽的；极漂亮的。",
+    "view",
+    0
+   ],
+   [
+    "表示十分漂亮、华丽。",
+    "view",
+    0
+   ],
+   [
+    "gorgeously 表示漂亮地，stunning 是很惊艳的。",
+    "rel",
+    2
+   ],
+   [
+    "想象行人看到晚霞停下来，只能说一声太美了。",
+    "view",
+    1
+   ],
+   [
+    "常用搭配：gorgeous view（绝美景色）。",
+    "view",
+    1
+   ]
+  ],
+  "emblem": "sun",
+  "derivatives": [
+   {
+    "word": "gorgeously",
+    "zh": "漂亮地"
+   }
+  ]
+ },
+ "v000258": {
+  "scenes": [
+   {
+    "id": "gowns",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "eve",
+      "kind": "gown",
+      "pos": [
+       -1.6,
+       0,
+       0
+      ],
+      "label": "evening gown 晚礼服",
+      "info": "晚会穿的礼服。",
+      "options": {
+       "color": "#9d0208"
+      }
+     },
+     {
+      "id": "grad",
+      "kind": "gown",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "graduation gown 毕业袍",
+      "info": "毕业典礼的长袍。",
+      "options": {
+       "color": "#1d1d1d"
+      }
+     },
+     {
+      "id": "hosp",
+      "kind": "gown",
+      "pos": [
+       1.6,
+       0,
+       0
+      ],
+      "label": "hospital gown 病号服",
+      "info": "医院里的长袍。",
+      "options": {
+       "color": "#a8dadc"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "pulse",
+      "caption": "场合和样式非常不同"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，长袍；礼服。",
+    "gowns",
+    0
+   ],
+   [
+    "指礼服或某种长袍。",
+    "gowns",
+    0
+   ],
+   [
+    "evening gown 是晚礼服，graduation gown 是毕业袍，hospital gown 是病号服。",
+    "gowns",
+    1
+   ],
+   [
+    "都是穿在身上的服装，但场合和样式非常不同。",
+    "gowns",
+    1
+   ],
+   [
+    "常用搭配：evening gown（晚礼服）。",
+    "gowns",
+    0
+   ]
+  ],
+  "emblem": "gown"
+ },
+ "v000259": {
+  "scenes": [
+   {
+    "id": "two",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "us",
+      "kind": "pants",
+      "pos": [
+       -1.1,
+       0,
+       0
+      ],
+      "label": "美式 pants = 长裤",
+      "info": "美式：长裤。",
+      "options": {
+       "color": "#264653"
+      }
+     },
+     {
+      "id": "uk",
+      "kind": "pants",
+      "pos": [
+       1.1,
+       0,
+       0
+      ],
+      "label": "英式 pants = 内裤",
+      "info": "英式：内裤；长裤常说 trousers。",
+      "scale": 0.6,
+      "options": {
+       "short": true,
+       "color": "#e9c46a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "us",
+      "action": "pulse",
+      "caption": "美式：长裤"
+     },
+     {
+      "focus": "uk",
+      "action": "pulse",
+      "caption": "英式：内裤"
+     }
+    ]
+   },
+   {
+    "id": "n",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "pants",
+      "zh": "常用复数"
+     },
+     {
+      "id": "tr",
+      "text": "trousers",
+      "zh": "英式：长裤"
+     },
+     {
+      "id": "pair",
+      "text": "a pair of pants",
+      "zh": "一条裤子"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "tr",
+      "label": "英式说法"
+     },
+     {
+      "from": "w",
+      "to": "pair",
+      "label": "计数方式"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，裤子（美式）；内裤（英式）。",
+    "two",
+    0
+   ],
+   [
+    "常用复数形式。",
+    "n",
+    0
+   ],
+   [
+    "美式 pants 多指长裤，英式通常可指内裤；",
+    "two",
+    1
+   ],
+   [
+    "英式说长裤常用 trousers。",
+    "n",
+    1
+   ],
+   [
+    "a pair of 是计数方式。",
+    "n",
+    2
+   ],
+   [
+    "购物时先确定对方使用的英语地区。",
+    "two",
+    2
+   ],
+   [
+    "常用搭配：a pair of pants（一条裤子）。",
+    "n",
+    2
+   ]
+  ],
+  "emblem": "pants"
+ },
+ "v000260": {
+  "scenes": [
+   {
+    "id": "rag",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rag",
+      "kind": "rag",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "cleaning rag 抹布",
+      "info": "旧棉衫剪下的一角。"
+     },
+     {
+      "id": "shirt",
+      "kind": "shirt",
+      "pos": [
+       -1.6,
+       0,
+       -0.4
+      ],
+      "label": "旧棉衫",
+      "info": "剪下来做擦拭用布。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "rag",
+      "action": "slide",
+      "caption": "变成擦拭用布"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "rag",
+      "zh": "破布；抹布"
+     },
+     {
+      "id": "s",
+      "text": "rags",
+      "zh": "破衣烂衫"
+     },
+     {
+      "id": "ed",
+      "text": "ragged",
+      "zh": "破旧的；参差的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "s",
+      "label": "复数"
+     },
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+ged"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，破布；抹布。",
+    "rag",
+    0
+   ],
+   [
+    "指破布或抹布。",
+    "rag",
+    0
+   ],
+   [
+    "rags 常指破衣烂衫，ragged 表示衣物破旧或边缘参差。",
+    "fam",
+    2
+   ],
+   [
+    "想象旧棉衫剪下来的一角变成擦拭用布。",
+    "rag",
+    1
+   ],
+   [
+    "常用搭配：cleaning rag（清洁抹布）。",
+    "rag",
+    1
+   ]
+  ],
+  "emblem": "rag",
+  "derivatives": [
+   {
+    "word": "rags",
+    "zh": "破衣烂衫"
+   },
+   {
+    "word": "ragged",
+    "zh": "破旧的；参差的"
+   }
+  ]
+ },
+ "v000261": {
+  "scenes": [
+   {
+    "id": "gift",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "box",
+      "kind": "giftbox",
+      "pos": [
+       -1.2,
+       0,
+       0
+      ],
+      "label": "tie with a ribbon",
+      "info": "礼盒上的丝带。"
+     },
+     {
+      "id": "rib",
+      "kind": "ribbon",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "ribbon cutting 剪彩",
+      "info": "开幕剪彩的带子。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "box",
+      "action": "pulse",
+      "caption": "狭长柔软的带子"
+     },
+     {
+      "focus": "rib",
+      "action": "cut",
+      "caption": "ribbon cutting 剪彩仪式"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "ribbon",
+      "zh": "丝带"
+     },
+     {
+      "id": "bow",
+      "text": "ribbon bow",
+      "zh": "丝带结"
+     },
+     {
+      "id": "cut",
+      "text": "ribbon cutting",
+      "zh": "剪彩仪式"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "bow",
+      "label": "扎结"
+     },
+     {
+      "from": "w",
+      "to": "cut",
+      "label": "仪式"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，丝带；缎带。",
+    "gift",
+    1
+   ],
+   [
+    "指狭长柔软的带子。",
+    "gift",
+    1
+   ],
+   [
+    "ribbon bow 是丝带扎的结，ribbon cutting 是剪彩仪式。",
+    "ph",
+    2
+   ],
+   [
+    "把礼盒上的带子和开幕剪彩的带子并排记，注意不是普通绳索。",
+    "gift",
+    2
+   ],
+   [
+    "常用搭配：tie with a ribbon（用丝带系住）。",
+    "gift",
+    1
+   ]
+  ],
+  "emblem": "giftbox"
+ },
+ "v000262": {
+  "scenes": [
+   {
+    "id": "shirt",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shirt",
+      "kind": "shirt",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "long sleeve 长袖",
+      "info": "胳膊穿入衣袖。"
+     },
+     {
+      "id": "vest",
+      "kind": "shirt",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "sleeveless 无袖的",
+      "info": "没有袖子。",
+      "options": {
+       "sleeveless": true,
+       "color": "#e76f51"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "shirt",
+      "action": "pulse",
+      "caption": "袖子 · 套子"
+     },
+     {
+      "focus": "vest",
+      "action": "pulse",
+      "caption": "sleeveless · long-sleeved"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "sleeve",
+      "zh": "袖子；套"
+     },
+     {
+      "id": "less",
+      "text": "sleeveless",
+      "zh": "无袖的"
+     },
+     {
+      "id": "long",
+      "text": "long-sleeved",
+      "zh": "长袖的"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "less",
+      "label": "+less"
+     },
+     {
+      "from": "w",
+      "to": "long",
+      "label": "合成"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，袖子。",
+    "shirt",
+    0
+   ],
+   [
+    "指袖子或用于包裹的套。",
+    "shirt",
+    1
+   ],
+   [
+    "sleeveless 是无袖的，long-sleeved 是长袖的。",
+    "fam",
+    2
+   ],
+   [
+    "可以想象胳膊穿入衣袖，再联想唱片插进 protective sleeve 保护套。",
+    "shirt",
+    2
+   ],
+   [
+    "常用搭配：long sleeve（长袖）。",
+    "shirt",
+    1
+   ]
+  ],
+  "emblem": "shirt"
+ },
+ "v000263": {
+  "scenes": [
+   {
+    "id": "stain",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shirt",
+      "kind": "shirt",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "stain 污渍",
+      "info": "颜色留下的痕迹。",
+      "options": {
+       "stain": true
+      }
+     },
+     {
+      "id": "glass",
+      "kind": "window",
+      "pos": [
+       1.4,
+       0,
+       -0.6
+      ],
+      "label": "stained glass 彩色玻璃",
+      "info": "有意着色。",
+      "scale": 0.6,
+      "options": {
+       "stained": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "shirt",
+      "action": "pulse",
+      "caption": "意外弄脏"
+     },
+     {
+      "focus": "glass",
+      "action": "pulse",
+      "caption": "有意着色"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stain",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "stain",
+      "zh": "污渍；弄脏；染色"
+     },
+     {
+      "id": "rem",
+      "text": "stain remover",
+      "zh": "去污剂"
+     },
+     {
+      "id": "gl",
+      "text": "stained glass",
+      "zh": "彩色玻璃"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "rem",
+      "label": "去除"
+     },
+     {
+      "from": "w",
+      "to": "gl",
+      "label": "着色"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，污渍；斑点。",
+    "stain",
+    0
+   ],
+   [
+    "整词核心是颜色留下了痕迹。",
+    "stain",
+    1
+   ],
+   [
+    "名词是留下的斑点，动词既可指意外弄脏，也可指有意着色。",
+    "senses",
+    1
+   ],
+   [
+    "stain remover 是去污剂，stained glass 是彩色玻璃。",
+    "ph",
+    2
+   ],
+   [
+    "看结果是否刻意。",
+    "stain",
+    2
+   ],
+   [
+    "常用搭配：remove a stain（去除污渍）。",
+    "stain",
+    1
+   ]
+  ],
+  "emblem": "shirt"
+ },
+ "v000264": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stain",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "fabric",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shirt",
+      "kind": "shirt",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "stain the fabric",
+      "info": "把布料染色 / 弄脏。",
+      "scale": 1.3,
+      "options": {
+       "stain": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "shirt",
+      "action": "pulse",
+      "caption": "stain the fabric 把布料染色/弄脏"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "弄脏；染色。",
+    "senses",
+    0
+   ],
+   [
+    "stain the fabric 表示把布料染色/弄脏。",
+    "fabric",
+    1
+   ]
+  ],
+  "emblem": "shirt",
+  "intro": [
+   "fabric",
+   0
+  ]
+ },
+ "v000265": {
+  "scenes": [
+   {
+    "id": "fire",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "hearth",
+      "kind": "stocking",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a pair of stockings",
+      "info": "壁炉旁挂着的圣诞袜。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "hearth",
+      "action": "pulse",
+      "caption": "stocking filler 圣诞袜小礼物"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "stocking",
+    "zh": "长袜",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "sock",
+        "zh": "较短的袜子"
+       }
+      ]
+     },
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "stocking filler",
+        "zh": "英式：圣诞袜小礼物"
+       },
+       {
+        "w": "stocking stuffer",
+        "zh": "美式"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，长袜；长筒袜。",
+    "rel",
+    0
+   ],
+   [
+    "stocking filler（英式）或 stocking stuffer（美式）指放进圣诞袜的小礼物。",
+    "fire",
+    1
+   ]
+  ],
+  "emblem": "stocking"
+ },
+ "v000266": {
+  "scenes": [
+   {
+    "id": "shirt",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "shirt",
+      "kind": "shirt",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "striped shirt 条纹衬衫",
+      "info": "一条条明显的带状颜色。",
+      "scale": 1.3,
+      "options": {
+       "stripes": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "shirt",
+      "action": "spin",
+      "caption": "反复出现的细线"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "stripe",
+      "zh": "条纹"
+     },
+     {
+      "id": "ed",
+      "text": "striped",
+      "zh": "有条纹的"
+     },
+     {
+      "id": "pin",
+      "text": "pinstripe",
+      "zh": "细条纹"
+     },
+     {
+      "id": "strip",
+      "text": "strip",
+      "zh": "长条（另一个词）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+d"
+     },
+     {
+      "from": "w",
+      "to": "pin",
+      "label": "合成"
+     },
+     {
+      "from": "w",
+      "to": "strip",
+      "label": "拼写区分"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，条纹；条带。",
+    "shirt",
+    0
+   ],
+   [
+    "核心是一条明显的带状颜色或图案。",
+    "shirt",
+    1
+   ],
+   [
+    "striped 是有条纹的，pinstripe 是细条纹；stripe 和 strip 要分开拼。",
+    "fam",
+    3
+   ],
+   [
+    "用衬衫上反复出现的细线把名词和形容词联系起来。",
+    "shirt",
+    1
+   ],
+   [
+    "常用搭配：a narrow stripe（一条窄条纹）。",
+    "shirt",
+    0
+   ]
+  ],
+  "emblem": "shirt"
+ },
+ "v000267": {
+  "scenes": [
+   {
+    "id": "bow",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "humble 谦逊的",
+      "info": "不居高自傲。",
+      "options": {
+       "color": "#6c757d"
+      }
+     },
+     {
+      "id": "hut",
+      "kind": "house",
+      "pos": [
+       -2,
+       0,
+       -1
+      ],
+      "label": "humble beginnings",
+      "info": "出身普通、条件不高。",
+      "scale": 0.5
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "tilt",
+      "caption": "放低姿态"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "humble",
+      "zh": "谦逊的；普通的"
+     },
+     {
+      "id": "ity",
+      "text": "humility",
+      "zh": "谦逊"
+     },
+     {
+      "id": "ly",
+      "text": "humbly",
+      "zh": "谦逊地"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ity",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "副词"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "humble",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "形容词，谦逊的；普通的。",
+    "bow",
+    0
+   ],
+   [
+    "核心语境是不居高自傲，也可指地位或条件不高。",
+    "bow",
+    1
+   ],
+   [
+    "humility 是谦逊，humbly 表示谦逊地。",
+    "fam",
+    2
+   ],
+   [
+    "动词 humble 指某事让人放低姿态，想象受挫后重新审视自己。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：humble beginnings（普通的出身）。",
+    "bow",
+    1
+   ]
+  ],
+  "emblem": "house",
+  "derivatives": [
+   {
+    "word": "humility",
+    "zh": "谦逊"
+   },
+   {
+    "word": "humbly",
+    "zh": "谦逊地"
+   }
+  ]
+ },
+ "v000268": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "humble",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "mtn",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "mtn",
+      "kind": "mountain",
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "label": "壮阔的山",
+      "info": "be humbled by：因……而感到谦卑。",
+      "scale": 1.2
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       1.6
+      ],
+      "label": "渺小的人",
+      "info": "在壮阔面前放低姿态。",
+      "scale": 0.6,
+      "rot": 3.14
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "tilt",
+      "caption": "be humbled by 因……而感到谦卑"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "使谦逊；使受挫。",
+    "senses",
+    0
+   ],
+   [
+    "be humbled by 表示因……而感到谦卑。",
+    "mtn",
+    1
+   ]
+  ],
+  "emblem": "mountain",
+  "intro": [
+   "mtn",
+   0
+  ]
+ },
+ "v000269": {
+  "scenes": [
+   {
+    "id": "photo",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "frame",
+      "kind": "frame",
+      "pos": [
+       -0.8,
+       0,
+       0
+      ],
+      "label": "旧照片",
+      "info": "把旧照片小心收好。"
+     },
+     {
+      "id": "chest",
+      "kind": "chest",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "珍藏",
+      "info": "cherish：珍爱并用心保留。",
+      "scale": 0.7
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "chest",
+      "action": "open",
+      "caption": "cherish a memory 珍惜回忆"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "cherish",
+      "zh": "珍爱；珍惜"
+     },
+     {
+      "id": "ed",
+      "text": "cherished",
+      "zh": "珍视的"
+     },
+     {
+      "id": "tr",
+      "text": "treasure",
+      "zh": "珍爱（动词）"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+ed"
+     },
+     {
+      "from": "w",
+      "to": "tr",
+      "label": "近义"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，珍爱；珍惜。",
+    "photo",
+    0
+   ],
+   [
+    "指珍爱并用心保留，cherished 表示珍视的，treasure 也可作动词表示珍爱。",
+    "rel",
+    2
+   ],
+   [
+    "想象把旧照片小心收好，不是单纯觉得照片好看。",
+    "photo",
+    1
+   ],
+   [
+    "常用搭配：cherish a memory（珍惜回忆）。",
+    "photo",
+    1
+   ]
+  ],
+  "emblem": "frame",
+  "derivatives": [
+   {
+    "word": "cherished",
+    "zh": "珍视的"
+   }
+  ]
+ },
+ "v000270": {
+  "scenes": [
+   {
+    "id": "touch",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "rock",
+      "kind": "sandpile",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "rough surface",
+      "info": "表面不平。",
+      "options": {
+       "color": "#8d7b68"
+      }
+     },
+     {
+      "id": "smooth",
+      "kind": "ball",
+      "pos": [
+       1.2,
+       0,
+       0
+      ],
+      "label": "smooth 光滑",
+      "info": "对比：光滑的表面。",
+      "scale": 2.4,
+      "options": {
+       "color": "#adb5bd"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "rock",
+      "action": "pulse",
+      "caption": "不平顺的触感"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "rough",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "rough",
+      "zh": "粗糙的；粗略的"
+     },
+     {
+      "id": "ly",
+      "text": "roughly",
+      "zh": "大约"
+     },
+     {
+      "id": "ness",
+      "text": "roughness",
+      "zh": "粗糙"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ly",
+      "label": "+ly 大约"
+     },
+     {
+      "from": "w",
+      "to": "ness",
+      "label": "+ness"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，粗糙的；不平的。",
+    "touch",
+    0
+   ],
+   [
+    "把不平顺的触感当联想：表面不平，经历不顺，草稿或估算还没雕琢精细。",
+    "senses",
+    2
+   ],
+   [
+    "roughly 常指大约，roughness 是粗糙。",
+    "fam",
+    2
+   ],
+   [
+    "根据它修饰表面、时期还是数字来选义。",
+    "senses",
+    1
+   ],
+   [
+    "常用搭配：rough surface（粗糙表面）。",
+    "touch",
+    1
+   ]
+  ],
+  "emblem": "sandpile",
+  "derivatives": [
+   {
+    "word": "roughly",
+    "zh": "大约"
+   },
+   {
+    "word": "roughness",
+    "zh": "粗糙"
+   }
+  ]
+ },
+ "v000271": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "rough",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "time",
+    "template": "abstract",
+    "kind": "turn",
+    "labels": {
+     "title": "rough time 艰难时期",
+     "start": "生活",
+     "end": "不顺"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "艰难的；恶劣的。",
+    "senses",
+    0
+   ],
+   [
+    "rough time 表示艰难时期。",
+    "time",
+    0
+   ]
+  ],
+  "emblem": "sandpile",
+  "intro": [
+   "time",
+   0
+  ]
+ },
+ "v000272": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "rough",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "est",
+    "template": "abstract",
+    "kind": "estimate",
+    "labels": {
+     "title": "rough estimate 粗略估算",
+     "exact": "精确值",
+     "guess": "≈ 大约"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "粗略的；大致的。",
+    "senses",
+    0
+   ],
+   [
+    "rough estimate 表示粗略估算。",
+    "est",
+    0
+   ]
+  ],
+  "emblem": "chart",
+  "intro": [
+   "est",
+   0
+  ]
+ },
+ "v000273": {
+  "scenes": [
+   {
+    "id": "n",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "s",
+      "text": "singular",
+      "zh": "单数"
+     },
+     {
+      "id": "p",
+      "text": "plural",
+      "zh": "复数"
+     },
+     {
+      "id": "iz",
+      "text": "pluralize",
+      "zh": "使变复数"
+     },
+     {
+      "id": "ity",
+      "text": "plurality",
+      "zh": "多样性；相对多数"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "p",
+      "label": "相对"
+     },
+     {
+      "from": "p",
+      "to": "iz",
+      "label": "+ize"
+     },
+     {
+      "from": "p",
+      "to": "ity",
+      "label": "+ity"
+     }
+    ]
+   },
+   {
+    "id": "ir",
+    "template": "morph",
+    "base": "child",
+    "parts": [],
+    "steps": [
+     {
+      "result": "child",
+      "rule": "单数 singular"
+     },
+     {
+      "result": "children",
+      "rule": "an irregular plural 不规则复数",
+      "highlight": "ren"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，复数形式。",
+    "n",
+    1
+   ],
+   [
+    "plural 与 singular（单数）相对。",
+    "n",
+    1
+   ],
+   [
+    "pluralize 表示使变复数；",
+    "n",
+    2
+   ],
+   [
+    "plurality 可指多样性，也可指相对多数，票数领先时不一定超过总票数的一半。",
+    "n",
+    3
+   ],
+   [
+    "an irregular plural 是一个不规则复数形式。",
+    "ir",
+    1
+   ]
+  ],
+  "emblem": "chart",
+  "derivatives": [
+   {
+    "word": "pluralize",
+    "zh": "使变复数"
+   },
+   {
+    "word": "plurality",
+    "zh": "多样性；相对多数"
+   }
+  ]
+ },
+ "v000274": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "plural",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "ir",
+    "template": "morph",
+    "base": "book",
+    "parts": [],
+    "steps": [
+     {
+      "result": "book",
+      "rule": "单数名词"
+     },
+     {
+      "result": "books",
+      "rule": "plural noun 复数名词",
+      "highlight": "s"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "复数的。",
+    "senses",
+    0
+   ],
+   [
+    "plural noun 表示复数名词。",
+    "ir",
+    1
+   ]
+  ],
+  "emblem": "book",
+  "intro": [
+   "ir",
+   0
+  ]
+ },
+ "v000275": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "reckon",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "reckon",
+      "zh": "认为；估计"
+     },
+     {
+      "id": "ing",
+      "text": "reckoning",
+      "zh": "计算；清算"
+     },
+     {
+      "id": "est",
+      "text": "estimate",
+      "zh": "估计"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "est",
+      "label": "近义"
+     }
+    ]
+   },
+   {
+    "id": "cue",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "reckon"
+     },
+     {
+      "id": "that",
+      "text": "reckon that",
+      "zh": "认为"
+     },
+     {
+      "id": "cost",
+      "text": "reckon the cost",
+      "zh": "估算"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "that",
+      "label": "看到 that"
+     },
+     {
+      "from": "w",
+      "to": "cost",
+      "label": "看到 cost"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，认为；估计。",
+    "senses",
+    0
+   ],
+   [
+    "整词先抓“根据已有信息得出一个判断”，可用于主观认为，也可用于计算。",
+    "senses",
+    1
+   ],
+   [
+    "reckoning 是计算或清算，estimate 是估计。",
+    "fam",
+    2
+   ],
+   [
+    "看到 that 后多指认为，看到 cost 时多指估算。",
+    "cue",
+    2
+   ],
+   [
+    "常用搭配：reckon that（认为……）。",
+    "cue",
+    1
+   ]
+  ],
+  "emblem": "chart",
+  "derivatives": [
+   {
+    "word": "reckoning",
+    "zh": "计算；清算"
+   }
+  ]
+ },
+ "v000276": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "reckon",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "est",
+    "template": "abstract",
+    "kind": "estimate",
+    "labels": {
+     "title": "reckon the cost 估算成本",
+     "exact": "实际成本",
+     "guess": "估算"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "计算；估算。",
+    "senses",
+    0
+   ],
+   [
+    "reckon the cost 表示估算成本。",
+    "est",
+    0
+   ]
+  ],
+  "emblem": "chart",
+  "intro": [
+   "est",
+   0
+  ]
+ },
+ "v000277": {
+  "scenes": [
+   {
+    "id": "raid",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "b",
+      "kind": "building",
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "label": "目标建筑",
+      "info": "对方没有防备。"
+     },
+     {
+      "id": "p1",
+      "kind": "person",
+      "pos": [
+       -2.4,
+       0,
+       1.2
+      ],
+      "label": "police raid",
+      "info": "警方突击搜查。",
+      "options": {
+       "color": "#1d3557"
+      }
+     },
+     {
+      "id": "p2",
+      "kind": "person",
+      "pos": [
+       -1.8,
+       0,
+       1.6
+      ],
+      "label": "",
+      "info": "警员。",
+      "options": {
+       "color": "#1d3557"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "approach",
+      "caption": "没有防备时突然行动"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "raid",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "raid",
+      "zh": "突袭；搜查"
+     },
+     {
+      "id": "er",
+      "text": "raider",
+      "zh": "袭击者"
+     },
+     {
+      "id": "air",
+      "text": "air raid",
+      "zh": "空袭"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "er",
+      "label": "+er 人"
+     },
+     {
+      "from": "w",
+      "to": "air",
+      "label": "搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，突袭；搜查。",
+    "raid",
+    0
+   ],
+   [
+    "整词核心是在对方没有防备时突然采取行动。",
+    "raid",
+    1
+   ],
+   [
+    "可以是警方的行动、军事行动，也可作动词描述突袭。",
+    "senses",
+    1
+   ],
+   [
+    "raider 是袭击者，air raid 是空袭，警方语境不一定有抢劫含义。",
+    "ph",
+    2
+   ],
+   [
+    "常用搭配：police raid（警方突击搜查）。",
+    "raid",
+    1
+   ]
+  ],
+  "emblem": "building",
+  "derivatives": [
+   {
+    "word": "raider",
+    "zh": "袭击者"
+   }
+  ]
+ },
+ "v000278": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "raid",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "raid",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "b",
+      "kind": "building",
+      "pos": [
+       0.6,
+       0,
+       -0.6
+      ],
+      "label": "raid a building",
+      "info": "突袭建筑。"
+     },
+     {
+      "id": "p1",
+      "kind": "person",
+      "pos": [
+       -2.2,
+       0,
+       1
+      ],
+      "label": "",
+      "info": "突袭者。",
+      "options": {
+       "color": "#212529"
+      }
+     },
+     {
+      "id": "p2",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       1.5
+      ],
+      "label": "",
+      "info": "突袭者。",
+      "options": {
+       "color": "#212529"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "approach",
+      "caption": "raid a building 突袭建筑"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "突袭；抢劫。",
+    "senses",
+    0
+   ],
+   [
+    "raid a building 表示突袭建筑。",
+    "raid",
+    1
+   ]
+  ],
+  "emblem": "building",
+  "intro": [
+   "raid",
+   0
+  ]
+ },
+ "v000279": {
+  "scenes": [
+   {
+    "id": "garden",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "hedge",
+      "kind": "hedge",
+      "pos": [
+       0,
+       0,
+       -0.4
+      ],
+      "label": "hedge 树篱",
+      "info": "挡在边界上的树篱。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       -1.8,
+       0,
+       0.8
+      ],
+      "label": "trim a hedge",
+      "info": "修剪树篱。",
+      "scale": 0.8
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "hedge",
+      "action": "pulse",
+      "caption": "挡在边界上"
+     }
+    ],
+    "ground": "#8fb36b"
+   },
+   {
+    "id": "risk",
+    "template": "abstract",
+    "kind": "offset",
+    "labels": {
+     "title": "hedging 对冲：降低风险",
+     "a": "风险",
+     "b": "对冲"
+    }
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "hedge",
+      "zh": "树篱；对冲"
+     },
+     {
+      "id": "ing",
+      "text": "hedging",
+      "zh": "对冲"
+     },
+     {
+      "id": "row",
+      "text": "hedgerow",
+      "zh": "一排树篱"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ing"
+     },
+     {
+      "from": "w",
+      "to": "row",
+      "label": "合成"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，树篱；篱笆。",
+    "garden",
+    0
+   ],
+   [
+    "先记挡在边界上的树篱，再把“挡住不利变化”当成金融风险联想。",
+    "risk",
+    0
+   ],
+   [
+    "hedging 是对冲，hedgerow 是一排树篱。",
+    "fam",
+    2
+   ],
+   [
+    "不是每项 hedge 都消除风险，常只是降低风险。",
+    "risk",
+    1
+   ],
+   [
+    "常用搭配：trim a hedge（修剪树篱）。",
+    "garden",
+    1
+   ]
+  ],
+  "emblem": "hedge",
+  "derivatives": [
+   {
+    "word": "hedging",
+    "zh": "对冲"
+   },
+   {
+    "word": "hedgerow",
+    "zh": "一排树篱"
+   }
+  ]
+ },
+ "v000280": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "hedge",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "risk",
+    "template": "abstract",
+    "kind": "offset",
+    "labels": {
+     "title": "hedge against 对冲……风险",
+     "a": "价格风险",
+     "b": "对冲"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "规避风险；对冲。",
+    "senses",
+    0
+   ],
+   [
+    "hedge against 表示对冲……风险。",
+    "risk",
+    1
+   ]
+  ],
+  "emblem": "hedge",
+  "intro": [
+   "risk",
+   0
+  ]
+ },
+ "v000281": {
+  "scenes": [
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "swell",
+      "zh": "膨胀；肿大"
+     },
+     {
+      "id": "pp",
+      "text": "swollen",
+      "zh": "过去分词 / 形容词"
+     },
+     {
+      "id": "ing",
+      "text": "swelling",
+      "zh": "肿胀"
+     },
+     {
+      "id": "up",
+      "text": "swell up",
+      "zh": "肿起来"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "pp",
+      "label": "过去分词"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "up",
+      "label": "短语"
+     }
+    ]
+   },
+   {
+    "id": "ankle",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "foot",
+      "kind": "feet",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "swollen ankle 肿胀的脚踝",
+      "info": "脚踝肿起来。",
+      "scale": 1.2,
+      "options": {
+       "swollen": true
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "foot",
+      "action": "pulse",
+      "caption": "swell up 肿起来"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "形容词，肿胀的；膨胀的。",
+    "ankle",
+    0
+   ],
+   [
+    "swollen 是 swell（膨胀、肿大）的过去分词，也常作形容词。",
+    "forms",
+    1
+   ],
+   [
+    "swelling 是肿胀，swell up 是肿起来，swollen ankle 是肿胀的脚踝。",
+    "forms",
+    3
+   ]
+  ],
+  "emblem": "feet",
+  "derivatives": [
+   {
+    "word": "swelling",
+    "zh": "肿胀"
+   }
+  ]
+ },
+ "v000282": {
+  "scenes": [
+   {
+    "id": "pop",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "balloon",
+      "kind": "balloon",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pop 砰",
+      "info": "突然响动：借声音联想。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "balloon",
+      "action": "burst",
+      "caption": "砰地一声"
+     }
+    ]
+   },
+   {
+    "id": "clip",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "pp",
+      "text": "popular",
+      "zh": "流行的"
+     },
+     {
+      "id": "p",
+      "text": "pop",
+      "zh": "pop music 流行音乐"
+     }
+    ],
+    "edges": [
+     {
+      "from": "pp",
+      "to": "p",
+      "label": "简称"
+     }
+    ]
+   },
+   {
+    "id": "ph",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "pop",
+      "zh": "突然出现；砰"
+     },
+     {
+      "id": "up",
+      "text": "pop up",
+      "zh": "突然出现"
+     },
+     {
+      "id": "ing",
+      "text": "popping",
+      "zh": "爆裂声；跳动"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "up",
+      "label": "短语"
+     },
+     {
+      "from": "w",
+      "to": "ing",
+      "label": "+ping"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，突然出现；砰地打开。",
+    "pop",
+    0
+   ],
+   [
+    "表示突然响动时可借声音联想；",
+    "pop",
+    1
+   ],
+   [
+    "表示流行音乐的 pop 是 popular 的简称。",
+    "clip",
+    1
+   ],
+   [
+    "pop up 指突然出现，popping 可形容爆裂声或跳动的动作。",
+    "ph",
+    2
+   ],
+   [
+    "常用搭配：pop up（突然出现）。",
+    "ph",
+    1
+   ]
+  ],
+  "emblem": "balloon",
+  "derivatives": [
+   {
+    "word": "popping",
+    "zh": "爆裂声；跳动"
+   }
+  ]
+ },
+ "v000283": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pop",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "stage",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.6
+      ],
+      "label": "pop music",
+      "info": "流行音乐。"
+     },
+     {
+      "id": "singer",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       -0.4
+      ],
+      "label": "歌手",
+      "info": "流行歌手。",
+      "options": {
+       "color": "#ff006e",
+       "hair": "#ffd166"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "singer",
+      "action": "sing",
+      "caption": "pop music 流行音乐"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "流行音乐。",
+    "senses",
+    0
+   ],
+   [
+    "pop music 表示流行音乐。",
+    "stage",
+    1
+   ]
+  ],
+  "emblem": "stage",
+  "intro": [
+   "stage",
+   0
+  ]
+ },
+ "v000284": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pop",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "pop",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "balloon",
+      "kind": "balloon",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "with a pop",
+      "info": "砰的一声。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "balloon",
+      "action": "burst",
+      "caption": "with a pop 砰的一声"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "砰的一声。",
+    "senses",
+    0
+   ],
+   [
+    "with a pop 表示砰的一声。",
+    "pop",
+    1
+   ]
+  ],
+  "emblem": "balloon",
+  "intro": [
+   "pop",
+   0
+  ]
+ },
+ "v000285": {
+  "scenes": [
+   {
+    "id": "fall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "puddle",
+      "kind": "puddle",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "光滑表面",
+      "info": "slippery 滑的。"
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "slip on 滑倒",
+      "info": "在光滑表面上滑倒。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "p",
+      "action": "fall",
+      "caption": "光滑表面带来的滑动"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "slip",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "slip",
+      "zh": "滑倒；疏忽；单据"
+     },
+     {
+      "id": "ery",
+      "text": "slippery",
+      "zh": "滑的"
+     },
+     {
+      "id": "up",
+      "text": "slip-up",
+      "zh": "小疏漏"
+     },
+     {
+      "id": "pay",
+      "text": "pay slip",
+      "zh": "工资单"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ery",
+      "label": "+pery"
+     },
+     {
+      "from": "w",
+      "to": "up",
+      "label": "名词"
+     },
+     {
+      "from": "w",
+      "to": "pay",
+      "label": "单据"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "动词，滑倒；滑落。",
+    "fall",
+    1
+   ],
+   [
+    "先记光滑表面带来的滑动，口误是话没控制住的比喻；",
+    "fall",
+    1
+   ],
+   [
+    "表示小纸片或单据则单独记。",
+    "senses",
+    2
+   ],
+   [
+    "slippery 是滑的，slip-up 是小疏漏。",
+    "fam",
+    2
+   ],
+   [
+    "pay slip 是工资单，不是打滑。",
+    "fam",
+    3
+   ],
+   [
+    "常用搭配：slip on（在……上滑倒）。",
+    "fall",
+    1
+   ]
+  ],
+  "emblem": "puddle",
+  "derivatives": [
+   {
+    "word": "slippery",
+    "zh": "滑的"
+   },
+   {
+    "word": "slip-up",
+    "zh": "小疏漏"
+   }
+  ]
+ },
+ "v000286": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "slip",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "tongue",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "face",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "a slip of the tongue",
+      "info": "话没控制住：口误。",
+      "options": {
+       "mood": "yell"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "face",
+      "action": "shake",
+      "caption": "a slip of the tongue 口误"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "小错误；疏忽。",
+    "senses",
+    0
+   ],
+   [
+    "a slip of the tongue 表示口误。",
+    "tongue",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "tongue",
+   0
+  ]
+ },
+ "v000287": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "slip",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "pay",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "doc",
+      "kind": "document",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pay slip 工资单",
+      "info": "一张小单据。",
+      "scale": 1.2
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "doc",
+      "action": "pop",
+      "caption": "pay slip 工资单"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "纸条；单据。",
+    "senses",
+    0
+   ],
+   [
+    "pay slip 表示工资单。",
+    "pay",
+    1
+   ]
+  ],
+  "emblem": "document",
+  "intro": [
+   "pay",
+   0
+  ]
+ },
+ "v000288": {
+  "scenes": [
+   {
+    "id": "parts",
+    "template": "morph",
+    "base": "disintegrate",
+    "parts": [
+     {
+      "text": "dis-",
+      "kind": "prefix",
+      "meaning": "分离"
+     },
+     {
+      "text": "integrate",
+      "kind": "root",
+      "meaning": "使成整体"
+     }
+    ],
+    "steps": [
+     {
+      "result": "integrate",
+      "rule": "integrate 使成整体"
+     },
+     {
+      "result": "disintegrate",
+      "rule": "dis + integrate：完整的东西裂开",
+      "highlight": "dis"
+     }
+    ]
+   },
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "integr-",
+    "zh": "完整",
+    "branches": [
+     {
+      "word": "integration",
+      "zh": "整合"
+     },
+     {
+      "word": "integrity",
+      "zh": "完整；正直"
+     },
+     {
+      "word": "disintegrate",
+      "zh": "解体"
+     }
+    ]
+   },
+   {
+    "id": "crumble",
+    "template": "abstract",
+    "kind": "crumble",
+    "labels": {
+     "title": "disintegrate into 分解成……",
+     "whole": "老纸",
+     "bits": "细屑"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "动词，碎裂；解体。",
+    "crumble",
+    0
+   ],
+   [
+    "dis 表示分离，integrate 是使成整体；",
+    "parts",
+    1
+   ],
+   [
+    "disintegrate 就是原来完整的东西裂开或解体。",
+    "crumble",
+    1
+   ],
+   [
+    "相关词 integration 是整合，integrity 是完整或正直。",
+    "fam",
+    3
+   ],
+   [
+    "想象老纸一捏就散成细屑。",
+    "crumble",
+    1
+   ],
+   [
+    "常用搭配：disintegrate into（分解成……）。",
+    "crumble",
+    1
+   ]
+  ],
+  "emblem": "document",
+  "derivatives": [
+   {
+    "word": "integration",
+    "zh": "整合"
+   },
+   {
+    "word": "integrity",
+    "zh": "完整；正直"
+   }
+  ]
+ },
+ "v000289": {
+  "scenes": [
+   {
+    "id": "storm",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "cloud",
+      "kind": "cloud",
+      "pos": [
+       0,
+       2.6,
+       0
+      ],
+      "label": "a sense of doom",
+      "info": "像被宣判了不好的结局。",
+      "options": {
+       "storm": true
+      }
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       0.6
+      ],
+      "label": "",
+      "info": "厄运将临。",
+      "scale": 0.8,
+      "options": {
+       "color": "#495057"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cloud",
+      "action": "pulse",
+      "caption": "厄运将临"
+     }
+    ],
+    "ground": "#6c757d",
+    "sky": "#495057"
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "doom",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "doom",
+      "zh": "厄运"
+     },
+     {
+      "id": "ed",
+      "text": "doomed",
+      "zh": "注定失败的"
+     },
+     {
+      "id": "day",
+      "text": "doomsday",
+      "zh": "末日"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "be doomed to"
+     },
+     {
+      "from": "w",
+      "to": "day",
+      "label": "合成"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，厄运；毁灭。",
+    "storm",
+    0
+   ],
+   [
+    "整词抓“像被宣判了不好的结局”。",
+    "storm",
+    1
+   ],
+   [
+    "名词可指厄运，动词常见 be doomed to，表示注定遭到坏结果。",
+    "senses",
+    1
+   ],
+   [
+    "doomsday 是末日，doomed 是注定失败的。",
+    "fam",
+    2
+   ],
+   [
+    "注意语气通常很强。",
+    "storm",
+    1
+   ],
+   [
+    "常用搭配：a sense of doom（厄运将临的感觉）。",
+    "storm",
+    1
+   ]
+  ],
+  "emblem": "cloud",
+  "derivatives": [
+   {
+    "word": "doomed",
+    "zh": "注定失败的"
+   },
+   {
+    "word": "doomsday",
+    "zh": "末日"
+   }
+  ]
+ },
+ "v000290": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "doom",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "down",
+    "template": "abstract",
+    "kind": "curb",
+    "labels": {
+     "title": "be doomed to fail 注定失败",
+     "line": "计划",
+     "flat": "注定失败"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "使注定失败；使毁灭。",
+    "senses",
+    0
+   ],
+   [
+    "be doomed to fail 表示注定失败。",
+    "down",
+    0
+   ]
+  ],
+  "emblem": "cloud",
+  "intro": [
+   "down",
+   0
+  ]
+ },
+ "v000291": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "presume",
+    "zh": "推测",
+    "branches": [
+     {
+      "word": "presumption",
+      "zh": "推定"
+     },
+     {
+      "word": "presumable",
+      "zh": "可推测的"
+     },
+     {
+      "word": "presumably",
+      "zh": "大概；想必",
+      "rule": "-ly 副词"
+     }
+    ]
+   },
+   {
+    "id": "guess",
+    "template": "abstract",
+    "kind": "infer",
+    "labels": {
+     "title": "presumably 大概（未完全证实）",
+     "clues": "现有信息",
+     "guess": "合理判断 ≈ 80%",
+     "sure": "≠ certainly"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "副词，大概；想必。",
+    "guess",
+    0
+   ],
+   [
+    "与 presume 推测、presumption 推定一起记；-ly 把 presumable 转为副词。",
+    "fam",
+    3
+   ],
+   [
+    "它表示根据现有信息做合理判断，但没有完全证实，并不等于 certainly 肯定。",
+    "guess",
+    1
+   ],
+   [
+    "常用搭配：presumably because（大概因为……）。",
+    "guess",
+    1
+   ]
+  ],
+  "emblem": "bulb",
+  "derivatives": [
+   {
+    "word": "presumption",
+    "zh": "推定"
+   }
+  ]
+ },
+ "v000292": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "cosmos",
+    "zh": "宇宙",
+    "branches": [
+     {
+      "word": "cosmic",
+      "zh": "宇宙的"
+     },
+     {
+      "word": "cosmology",
+      "zh": "宇宙学"
+     }
+    ]
+   },
+   {
+    "id": "space",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "solar",
+      "kind": "solar",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "the vast cosmos",
+      "info": "浩瀚有序的宇宙。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "solar",
+      "action": "spin",
+      "caption": "整体起源和演化"
+     }
+    ],
+    "ground": "#1c2541",
+    "sky": "#0b132b"
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "cosmology",
+    "zh": "宇宙学",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "astronomy",
+        "zh": "天文学"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，宇宙；有序世界。",
+    "fam",
+    2
+   ],
+   [
+    "整词与 cosmic 宇宙的、cosmology 宇宙学一起记。",
+    "space",
+    1
+   ],
+   [
+    "可把它和广阔宇宙的画面连起来，宇宙学关注整体起源和演化；",
+    "rel",
+    0
+   ],
+   [
+    "不要把 astronomy 天文学与 cosmology 当成完全同义。",
+    "space",
+    0
+   ]
+  ],
+  "emblem": "solar",
+  "derivatives": [
+   {
+    "word": "cosmic",
+    "zh": "宇宙的"
+   },
+   {
+    "word": "cosmology",
+    "zh": "宇宙学"
+   }
+  ]
+ },
+ "v000293": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "ex",
+      "text": "exterior",
+      "zh": "外部"
+     },
+     {
+      "id": "ext",
+      "text": "external",
+      "zh": "外部的"
+     },
+     {
+      "id": "in",
+      "text": "interior",
+      "zh": "内部"
+     }
+    ],
+    "edges": [
+     {
+      "from": "ex",
+      "to": "ext",
+      "label": "相关"
+     },
+     {
+      "from": "ex",
+      "to": "in",
+      "label": "相对"
+     }
+    ]
+   },
+   {
+    "id": "house",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "house",
+      "kind": "house",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "building exterior 建筑外部",
+      "info": "走出屋门回头看外墙。",
+      "scale": 1.3
+     },
+     {
+      "id": "p",
+      "kind": "person",
+      "pos": [
+       0,
+       0,
+       2.2
+      ],
+      "label": "",
+      "info": "从外面看。",
+      "scale": 0.8,
+      "rot": 3.14
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "house",
+      "action": "spin",
+      "caption": "外墙 exterior · 客厅 interior"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，外部；外表。",
+    "house",
+    0
+   ],
+   [
+    "与 external 外部的、interior 内部一起记。",
+    "fam",
+    2
+   ],
+   [
+    "exterior 作名词指外部部分，作形容词指位于外侧。",
+    "house",
+    1
+   ],
+   [
+    "想象走出屋门回头看外墙，再走进客厅，从内外两侧分辨。",
+    "house",
+    1
+   ],
+   [
+    "常用搭配：building exterior（建筑外部）。",
+    "house",
+    1
+   ]
+  ],
+  "emblem": "house"
+ },
+ "v000294": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "exterior",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "wall",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "house",
+      "kind": "house",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "exterior wall 外墙",
+      "info": "房子外面的墙。",
+      "scale": 1.3
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "house",
+      "action": "pulse",
+      "caption": "exterior wall 外墙"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "外部的；外面的。",
+    "senses",
+    0
+   ],
+   [
+    "exterior wall 表示外墙。",
+    "wall",
+    1
+   ]
+  ],
+  "emblem": "house",
+  "intro": [
+   "wall",
+   0
+  ]
+ },
+ "v000295": {
+  "scenes": [
+   {
+    "id": "ball",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "ball",
+      "kind": "ball",
+      "pos": [
+       0,
+       0.8,
+       0
+      ],
+      "label": "perfect sphere 球体",
+      "info": "完美的球体。",
+      "scale": 4,
+      "options": {
+       "color": "#4ea8de"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "ball",
+      "action": "spin",
+      "caption": "perfect sphere 完美球体"
+     }
+    ]
+   },
+   {
+    "id": "zone",
+    "template": "abstract",
+    "kind": "zone",
+    "labels": {
+     "title": "sphere of influence 影响范围",
+     "centre": "中心",
+     "ring": "影响范围"
+    }
+   },
+   {
+    "id": "fam",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "sphere",
+      "zh": "球体；领域"
+     },
+     {
+      "id": "cal",
+      "text": "spherical",
+      "zh": "球形的"
+     },
+     {
+      "id": "hemi",
+      "text": "hemisphere",
+      "zh": "半球"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "cal",
+      "label": "+ical"
+     },
+     {
+      "from": "w",
+      "to": "hemi",
+      "label": "hemi- 半"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，球体；球形。",
+    "ball",
+    0
+   ],
+   [
+    "球体的空间形象可转成某种范围或领域。",
+    "zone",
+    0
+   ],
+   [
+    "spherical 是球形的，hemisphere 是半球；",
+    "fam",
+    2
+   ],
+   [
+    "sphere of influence 指影响范围，不是真正的球。",
+    "zone",
+    1
+   ],
+   [
+    "想象以一个中心向周围扩展的范围。",
+    "zone",
+    1
+   ],
+   [
+    "常用搭配：perfect sphere（完美球体）。",
+    "ball",
+    1
+   ]
+  ],
+  "emblem": "ball",
+  "derivatives": [
+   {
+    "word": "spherical",
+    "zh": "球形的"
+   },
+   {
+    "word": "hemisphere",
+    "zh": "半球"
+   }
+  ]
+ },
+ "v000296": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sphere",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "zone",
+    "template": "abstract",
+    "kind": "zone",
+    "labels": {
+     "title": "sphere of influence 势力范围",
+     "centre": "中心",
+     "ring": "势力范围"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "领域；范围。",
+    "senses",
+    0
+   ],
+   [
+    "sphere of influence 表示势力范围；影响范围。",
+    "zone",
+    1
+   ]
+  ],
+  "emblem": "ball",
+  "intro": [
+   "zone",
+   0
+  ]
+ },
+ "v000297": {
+  "scenes": [
+   {
+    "id": "fam",
+    "template": "tree3d",
+    "root": "ridicule",
+    "zh": "嘲笑",
+    "branches": [
+     {
+      "word": "ridiculous",
+      "zh": "荒唐可笑的"
+     }
+    ]
+   },
+   {
+    "id": "mock",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "face",
+      "pos": [
+       -1.4,
+       0,
+       -0.4
+      ],
+      "label": "嘲笑的人",
+      "info": "把人当笑柄。",
+      "scale": 0.7,
+      "options": {
+       "mood": "grin"
+      }
+     },
+     {
+      "id": "b",
+      "kind": "face",
+      "pos": [
+       1.4,
+       0,
+       -0.4
+      ],
+      "label": "",
+      "info": "一起嘲弄。",
+      "scale": 0.7,
+      "options": {
+       "mood": "grin"
+      }
+     },
+     {
+      "id": "v",
+      "kind": "face",
+      "pos": [
+       0,
+       0,
+       0.8
+      ],
+      "label": "被嘲笑的人",
+      "info": "subject to ridicule 受到嘲笑。",
+      "scale": 0.8,
+      "options": {
+       "mood": "cry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "bounce",
+      "caption": "当众嘲弄"
+     }
+    ]
+   },
+   {
+    "id": "rel",
+    "template": "relations",
+    "center": "ridicule",
+    "zh": "嘲笑",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "laugh",
+        "zh": "普通的笑"
+       },
+       {
+        "w": "mock",
+        "zh": "嘲弄"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，嘲笑；奚落。",
+    "mock",
+    0
+   ],
+   [
+    "整词跟 ridiculous 荒唐可笑的并记。",
+    "fam",
+    1
+   ],
+   [
+    "ridicule 比普通 laugh 更强调把人或事当笑柄，可能带贬损。",
+    "mock",
+    1
+   ],
+   [
+    "作名词是嘲笑，作动词是当众嘲弄；mock 是相关词。",
+    "rel",
+    0
+   ],
+   [
+    "常用搭配：subject to ridicule（受到嘲笑）。",
+    "mock",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "derivatives": [
+   {
+    "word": "ridiculous",
+    "zh": "荒唐可笑的"
+   }
+  ]
+ },
+ "v000298": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "ridicule",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "mock",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "face",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "ridicule someone for",
+      "info": "因……嘲笑某人。",
+      "scale": 0.8,
+      "options": {
+       "mood": "grin"
+      }
+     },
+     {
+      "id": "v",
+      "kind": "face",
+      "pos": [
+       1,
+       0,
+       0
+      ],
+      "label": "被嘲笑",
+      "info": "被当成笑柄。",
+      "scale": 0.8,
+      "options": {
+       "mood": "cry"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "a",
+      "action": "bounce",
+      "caption": "ridicule someone for 因……嘲笑某人"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "嘲笑；奚落。",
+    "senses",
+    0
+   ],
+   [
+    "ridicule someone for 表示因……嘲笑某人。",
+    "mock",
+    1
+   ]
+  ],
+  "emblem": "face",
+  "intro": [
+   "mock",
+   0
+  ]
+ },
+ "v000299": {
+  "scenes": [
+   {
+    "id": "no",
+    "template": "abstract",
+    "kind": "veto",
+    "labels": {
+     "title": "exercise a veto 行使否决权",
+     "plan": "提案",
+     "stamp": "VETO 否决"
+    }
+   },
+   {
+    "id": "rel",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "veto",
+      "zh": "否决（拉丁：我禁止）"
+     },
+     {
+      "id": "ed",
+      "text": "vetoed",
+      "zh": "已经被否决的"
+     },
+     {
+      "id": "rej",
+      "text": "reject",
+      "zh": "更宽泛的拒绝"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "ed",
+      "label": "+ed"
+     },
+     {
+      "from": "w",
+      "to": "rej",
+      "label": "对比"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "名词，否决；否决权。",
+    "no",
+    0
+   ],
+   [
+    "来自拉丁语表示“我禁止”的形式，现代英语可指正式否决或否决权。",
+    "no",
+    0
+   ],
+   [
+    "vetoed 是已经被否决的，reject 是更宽泛的拒绝。",
+    "rel",
+    2
+   ],
+   [
+    "想象有权者说不同意后提案不能照原样通过。",
+    "no",
+    1
+   ],
+   [
+    "常用搭配：exercise a veto（行使否决权）。",
+    "no",
+    1
+   ]
+  ],
+  "emblem": "document",
+  "derivatives": [
+   {
+    "word": "vetoed",
+    "zh": "已经被否决的"
+   }
+  ]
+ },
+ "v000300": {
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "veto",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "no",
+    "template": "abstract",
+    "kind": "veto",
+    "labels": {
+     "title": "veto a proposal 否决提案",
+     "plan": "proposal",
+     "stamp": "VETO"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "否决。",
+    "senses",
+    0
+   ],
+   [
+    "veto a proposal 表示否决提案。",
+    "no",
+    1
+   ]
+  ],
+  "emblem": "document",
+  "intro": [
+   "no",
+   0
+  ]
+ }
+}

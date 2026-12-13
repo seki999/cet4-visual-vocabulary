@@ -89,20 +89,21 @@ test("3D scene is not blank and the memory palace opens", async ({ page }) => {
   await expect.poll(() => page.evaluate(() => (window as unknown as { __visual: Visual }).__visual.variance()), { timeout: 10_000 }).toBeGreaterThan(20);
 });
 
-test("every step of every List07 entry shows a non-blank scene", async ({ page }) => {
+const sweepLists: [string, number][] = [["list01", 50], ["list02", 50], ["list03", 50], ["list04", 50], ["list05", 50], ["list06", 50], ["list07", 50], ["list08", 37]];
+for (const [listId, count] of sweepLists) test(`every step of every ${listId} entry shows a non-blank scene`, async ({ page }) => {
   test.setTimeout(300_000);
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await fastSpeech(page);
-  await page.goto("/#/learn/list07/roots-visual");
-  await expect(page.locator(".v-list li")).toHaveCount(50, { timeout: 30_000 });
-  const result = await page.evaluate(async () => {
+  await page.goto(`/#/learn/${listId}/roots-visual`);
+  await expect(page.locator(".v-list li")).toHaveCount(count, { timeout: 30_000 });
+  const result = await page.evaluate(async (count) => {
     const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
     const v = (window as unknown as { __visual: Visual & { player: { seekStep(i: number): void; currentSteps(): unknown[] } } }).__visual;
     const problems: unknown[] = [];
     const heap: number[] = [];
     let checked = 0;
-    for (let w = 0; w < 50; w++) {
+    for (let w = 0; w < count; w++) {
       v.player.select(w);
       await sleep(100);
       const n = v.player.currentSteps().length;
@@ -121,9 +122,9 @@ test("every step of every List07 entry shows a non-blank scene", async ({ page }
       if (memory) heap.push(memory.usedJSHeapSize);
     }
     return { problems, checked, heap };
-  });
+  }, count);
   expect(result.problems).toEqual([]);
-  expect(result.checked).toBeGreaterThan(250);
+  expect(result.checked).toBeGreaterThan(count * 4);
   if (result.heap.length > 10) expect(result.heap[result.heap.length - 1]).toBeLessThan(result.heap[5] * 3);
   expect(errors).toEqual([]);
 });
@@ -132,6 +133,8 @@ test("lists without authored visuals are built automatically from existing data"
   const errors: string[] = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await fastSpeech(page);
+  // Every list is authored now: hide the authored file to exercise the fallback.
+  await page.route("**/data/visual/list01.json", (route) => route.fulfill({ status: 404, body: "" }));
   await page.goto("/#/learn/list01/roots-visual");
   await expect(page.locator(".v-list li")).toHaveCount(50, { timeout: 30_000 });
   await expect(page.locator(".visual-stage")).toBeVisible();
