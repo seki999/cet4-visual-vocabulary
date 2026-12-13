@@ -43,9 +43,9 @@ Speaker 1: "bay"
 Speaker 2: 海湾
 Speaker 2: 东京湾；横跨海湾
 Speaker 1: Tokyo Bay; across the bay
-Speaker 2: 渡轮开到哪里？ / 它横穿海湾。
-Speaker 1: Where does the ferry go?
-Speaker 1: It goes across the bay.
+Speaker 2: 渡轮怎么穿过海湾？ / 它直接横穿海湾。
+Speaker 1: How does the ferry cross the bay?
+Speaker 1: It goes straight across the bay.
 Speaker 1: [beɪ]
 Speaker 1: "bay"
 Speaker 2: 隔间；机位；装卸区
@@ -83,8 +83,8 @@ Speaker 1: "spray"
 Speaker 2: 喷洒；喷射
 Speaker 2: 用……喷洒；喷水
 Speaker 1: spray with; spray water
-Speaker 2: 你怎么弄湿幼苗？ / 我给它们喷水。
-Speaker 1: How do you wet the seedlings?
+Speaker 2: 你怎么给幼苗浇水？ / 我给它们喷水。
+Speaker 1: How do you water the seedlings?
 Speaker 1: I spray them with water.
 Speaker 1: [səbˈmɜːrdʒ]
 Speaker 1: "submerge"
@@ -147,9 +147,9 @@ Speaker 1: "berry"
 Speaker 2: 浆果
 Speaker 2: 野生浆果；采摘浆果
 Speaker 1: wild berries; pick berries
-Speaker 2: 你从树林里带回了什么？ / 我摘了些野生浆果。
+Speaker 2: 你从树林里带回了什么？ / 我带回了一些野生浆果。
 Speaker 1: What did you bring from the woods?
-Speaker 1: I picked some wild berries.
+Speaker 1: I brought back some wild berries.
 Speaker 1: [ˈsɪriəl]
 Speaker 1: "cereal"
 Speaker 2: 谷类食品；早餐麦片
@@ -187,9 +187,9 @@ Speaker 1: "crust"
 Speaker 2: 地壳
 Speaker 2: 地壳；大洋地壳
 Speaker 1: Earth's crust; the oceanic crust
-Speaker 2: 海床下面紧挨着的是什么？ / 那是大洋地壳。
-Speaker 1: What lies directly under the seafloor?
-Speaker 1: That's the oceanic crust.
+Speaker 2: 地球最外层的固体层叫什么？ / 叫地壳。
+Speaker 1: What is Earth's outermost solid layer?
+Speaker 1: It's the Earth's crust.
 Speaker 1: [ˈflaʊər]
 Speaker 1: "flour"
 Speaker 2: 面粉
@@ -219,7 +219,7 @@ Speaker 1: "grain"
 Speaker 2: 颗粒；纹理
 Speaker 2: 一粒沙；木纹
 Speaker 1: a grain of sand; wood grain
-Speaker 2: 你为什么不想刷漆？ / 我想保留看得见的木纹。
+Speaker 2: 你为什么不想刷漆？ / 我想让木纹露出来。
 Speaker 1: Why don't you want to paint it?
 Speaker 1: I want to see the grain.
 Speaker 1: [læm]
@@ -249,9 +249,9 @@ Speaker 1: I added some frozen peas.
 Speaker 1: [ˈpepər]
 Speaker 1: "pepper"
 Speaker 2: 胡椒；辣椒
-Speaker 2: 黑胡椒；研磨胡椒粉
+Speaker 2: 黑胡椒；胡椒粉
 Speaker 1: black pepper; ground pepper
-Speaker 2: 还差什么调味料？ / 还需要些研磨胡椒粉。
+Speaker 2: 还差什么调味料？ / 还需要些胡椒粉。
 Speaker 1: What spice is missing?
 Speaker 1: It needs some ground pepper.
 Speaker 1: [ˈsɔːsɪdʒ]

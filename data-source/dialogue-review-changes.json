@@ -1,0 +1,562 @@
+[
+  {
+    "wordId": "v000006",
+    "word": "bay",
+    "before": {
+      "questionEn": "Where does the ferry go?",
+      "contextZh": "渡轮开到哪里？ / 它横穿海湾。",
+      "answerEn": "It goes across the bay."
+    },
+    "after": {
+      "questionEn": "How does the ferry cross the bay?",
+      "contextZh": "渡轮怎么穿过海湾？ / 它直接横穿海湾。",
+      "answerEn": "It goes straight across the bay."
+    }
+  },
+  {
+    "wordId": "v000011",
+    "word": "spray",
+    "before": {
+      "questionEn": "How do you wet the seedlings?",
+      "contextZh": "你怎么弄湿幼苗？ / 我给它们喷水。"
+    },
+    "after": {
+      "questionEn": "How do you water the seedlings?",
+      "contextZh": "你怎么给幼苗浇水？ / 我给它们喷水。"
+    }
+  },
+  {
+    "wordId": "v000019",
+    "word": "berry",
+    "before": {
+      "answerEn": "I picked some wild berries.",
+      "contextZh": "你从树林里带回了什么？ / 我摘了些野生浆果。"
+    },
+    "after": {
+      "answerEn": "I brought back some wild berries.",
+      "contextZh": "你从树林里带回了什么？ / 我带回了一些野生浆果。"
+    }
+  },
+  {
+    "wordId": "v000024",
+    "word": "crust",
+    "before": {
+      "questionEn": "What lies directly under the seafloor?",
+      "answerEn": "That's the oceanic crust.",
+      "contextZh": "海床下面紧挨着的是什么？ / 那是大洋地壳。"
+    },
+    "after": {
+      "questionEn": "What is Earth's outermost solid layer?",
+      "answerEn": "It's the Earth's crust.",
+      "contextZh": "地球最外层的固体层叫什么？ / 叫地壳。"
+    }
+  },
+  {
+    "wordId": "v000028",
+    "word": "grain",
+    "before": {
+      "contextZh": "你为什么不想刷漆？ / 我想保留看得见的木纹。"
+    },
+    "after": {
+      "contextZh": "你为什么不想刷漆？ / 我想让木纹露出来。"
+    }
+  },
+  {
+    "wordId": "v000032",
+    "word": "pepper",
+    "before": {
+      "collocationZh": "黑胡椒；研磨胡椒粉",
+      "contextZh": "还差什么调味料？ / 还需要些研磨胡椒粉。"
+    },
+    "after": {
+      "collocationZh": "黑胡椒；胡椒粉",
+      "contextZh": "还差什么调味料？ / 还需要些胡椒粉。"
+    }
+  },
+  {
+    "wordId": "v000060",
+    "word": "hatch",
+    "before": {
+      "collocationZh": "策划计划；密谋一个计策",
+      "contextZh": "他们为什么在小声说话？ / 他们在策划一个计划。"
+    },
+    "after": {
+      "collocationZh": "暗中拟订计划；密谋计策",
+      "contextZh": "他们为什么在小声说话？ / 他们在暗中拟订计划。"
+    }
+  },
+  {
+    "wordId": "v000068",
+    "word": "beam",
+    "before": {
+      "answerEn": "There's a steel beam above it.",
+      "contextZh": "什么支撑着那个天花板？ / 上面有一根钢梁。"
+    },
+    "after": {
+      "answerEn": "A steel beam holds it up.",
+      "contextZh": "什么支撑着那个天花板？ / 一根钢梁支撑着它。"
+    }
+  },
+  {
+    "wordId": "v000083",
+    "word": "clap",
+    "before": {
+      "meaning": "拍手声；掌声",
+      "collocationZh": "一声响亮的拍手声；一声掌声",
+      "contextZh": "什么打破了安静？ / 我听到了一声掌声。"
+    },
+    "after": {
+      "meaning": "拍手声",
+      "collocationZh": "一声响亮的拍手声；拍一下手的声音",
+      "contextZh": "什么打破了寂静？ / 我听到了一声拍手声。"
+    }
+  },
+  {
+    "wordId": "v000091",
+    "word": "dorm",
+    "before": {
+      "collocationZh": "大学宿舍；共住宿舍房间"
+    },
+    "after": {
+      "collocationZh": "大学宿舍；合住宿舍房间"
+    }
+  },
+  {
+    "wordId": "v000108",
+    "word": "maiden",
+    "before": {
+      "answerEn": "Today is its maiden flight.",
+      "contextZh": "这架新飞机飞过吗？ / 今天是它的首飞。"
+    },
+    "after": {
+      "answerEn": "No, its maiden flight is today.",
+      "contextZh": "这架新飞机以前飞过吗？ / 没有，今天是它的首飞。"
+    }
+  },
+  {
+    "wordId": "v000117",
+    "word": "riot",
+    "before": {
+      "collocationEn": "break out into a riot; a prison riot",
+      "collocationZh": "爆发骚乱；监狱暴乱"
+    },
+    "after": {
+      "collocationEn": "a riot breaks out; a prison riot",
+      "collocationZh": "骚乱爆发；监狱暴乱"
+    }
+  },
+  {
+    "wordId": "v000130",
+    "word": "fable",
+    "before": {
+      "answerEn": "They read an Aesop fable.",
+      "contextZh": "孩子们读了什么？ / 他们读了一则伊索寓言。"
+    },
+    "after": {
+      "answerEn": "They read one of Aesop's fables.",
+      "contextZh": "孩子们读了什么？ / 他们读了一则伊索寓言。"
+    }
+  },
+  {
+    "wordId": "v000140",
+    "word": "hence",
+    "before": {
+      "answerEn": "The road closed, hence the delay.",
+      "contextZh": "包裹为什么还没到？ / 道路关闭了，所以延误了。"
+    },
+    "after": {
+      "answerEn": "The road was closed, hence the delay.",
+      "contextZh": "包裹为什么还没到？ / 道路封闭了，因此耽搁了。"
+    }
+  },
+  {
+    "wordId": "v000170",
+    "word": "petty",
+    "before": {
+      "questionEn": "Why didn't you join the debate?",
+      "contextZh": "你为什么没参与争论？ / 那只是一场无聊的小争执。"
+    },
+    "after": {
+      "questionEn": "Why did you stay out of it?",
+      "contextZh": "你为什么没参与争吵？ / 他们只是在为琐事争吵。"
+    }
+  },
+  {
+    "wordId": "v000190",
+    "word": "grind",
+    "before": {
+      "answerEn": "I escape the daily grind.",
+      "contextZh": "你为什么周末出去玩？ / 我想暂时摆脱日常的辛劳。"
+    },
+    "after": {
+      "answerEn": "To escape the daily grind.",
+      "contextZh": "你为什么周末出去玩？ / 为了暂时摆脱日常辛劳。"
+    }
+  },
+  {
+    "wordId": "v000196",
+    "word": "mould",
+    "before": {
+      "questionEn": "What's the first pottery step?",
+      "contextZh": "做陶器的第一步是什么？ / 用手给黏土塑形。"
+    },
+    "after": {
+      "questionEn": "How should I shape this clay?",
+      "contextZh": "我该怎么给这块黏土塑形？ / 用手给黏土塑形。"
+    }
+  },
+  {
+    "wordId": "v000201",
+    "word": "cornerstone",
+    "before": {
+      "collocationEn": "cornerstone of; a fundamental cornerstone",
+      "collocationZh": "……的基石；根本基石"
+    },
+    "after": {
+      "collocationEn": "cornerstone of; lay the cornerstone",
+      "collocationZh": "……的基石；奠定基石"
+    }
+  },
+  {
+    "wordId": "v000202",
+    "word": "forestry",
+    "before": {
+      "collocationEn": "forestry industry; sustainable forestry",
+      "collocationZh": "林业；可持续林业"
+    },
+    "after": {
+      "collocationEn": "forestry management; sustainable forestry",
+      "collocationZh": "林业管理；可持续林业"
+    }
+  },
+  {
+    "wordId": "v000213",
+    "word": "wit",
+    "before": {
+      "collocationEn": "quick wit; sharp wit",
+      "collocationZh": "机智；敏锐的机智"
+    },
+    "after": {
+      "collocationEn": "quick wit; show wit",
+      "collocationZh": "敏捷的才思；展现机智"
+    }
+  },
+  {
+    "wordId": "v000214",
+    "word": "wit",
+    "before": {
+      "collocationEn": "lose your wits; keep your wits about you",
+      "collocationZh": "慌得失去理智；保持头脑清醒"
+    },
+    "after": {
+      "collocationEn": "gather your wits; keep your wits about you",
+      "collocationZh": "恢复镇定；保持警觉和头脑清醒"
+    }
+  },
+  {
+    "wordId": "v000227",
+    "word": "holy",
+    "before": {
+      "collocationEn": "holy place; holy ground",
+      "collocationZh": "圣地；圣地"
+    },
+    "after": {
+      "collocationEn": "holy ground; a holy day",
+      "collocationZh": "圣地；宗教节日"
+    }
+  },
+  {
+    "wordId": "v000239",
+    "word": "leap",
+    "before": {
+      "collocationEn": "a major leap; a leap forward",
+      "collocationZh": "重大飞跃；一次飞跃"
+    },
+    "after": {
+      "collocationEn": "a leap forward; a leap in sales",
+      "collocationZh": "重大进展；销量跃升"
+    }
+  },
+  {
+    "wordId": "v000253",
+    "word": "sin",
+    "before": {
+      "meaning": "犯罪；犯过错",
+      "questionEn": "What does the sermon warn against?",
+      "answerEn": "It warns against sinning against God.",
+      "contextZh": "布道在警告人们不要做什么？ / 它劝诫人们不要得罪上帝。",
+      "collocationEn": "sin against; sin against God",
+      "collocationZh": "违背、得罪……；得罪上帝"
+    },
+    "after": {
+      "meaning": "犯下宗教意义上的罪；犯过错",
+      "questionEn": "What does the sermon say about lying?",
+      "answerEn": "It says liars sin against God.",
+      "contextZh": "布道中怎样看待说谎？ / 它说，说谎的人是在得罪上帝。",
+      "collocationEn": "sin against God; sin by lying",
+      "collocationZh": "得罪上帝；因说谎而犯下罪过"
+    }
+  },
+  {
+    "wordId": "v000255",
+    "word": "buckle",
+    "before": {
+      "questionEn": "What did the flight attendant ask?",
+      "contextZh": "空乘人员要求做什么？ / 请系好安全带。"
+    },
+    "after": {
+      "questionEn": "What should we do before takeoff?",
+      "contextZh": "起飞前我们应该做什么？ / 请系好安全带。"
+    }
+  },
+  {
+    "wordId": "v000262",
+    "word": "sleeve",
+    "before": {
+      "questionEn": "What should I do before washing?",
+      "contextZh": "洗之前我该做什么？ / 把袖子卷起来。"
+    },
+    "after": {
+      "questionEn": "What should I do before washing dishes?",
+      "contextZh": "洗碗之前我该做什么？ / 把袖子卷起来。"
+    }
+  },
+  {
+    "wordId": "v000289",
+    "word": "doom",
+    "before": {
+      "questionEn": "How does the soundtrack feel?",
+      "contextZh": "配乐给人什么感觉？ / 它让人觉得厄运即将降临。"
+    },
+    "after": {
+      "questionEn": "What mood does the soundtrack create?",
+      "contextZh": "配乐营造了什么气氛？ / 它营造了一种厄运将临的感觉。"
+    }
+  },
+  {
+    "wordId": "v000290",
+    "word": "doom",
+    "before": {
+      "answerEn": "Missing funding doomed the plan.",
+      "contextZh": "什么毁了上线计划？ / 资金短缺让计划泡汤了。"
+    },
+    "after": {
+      "answerEn": "A lack of funding doomed the plan.",
+      "contextZh": "什么毁了上线计划？ / 资金不足让计划泡汤了。"
+    }
+  },
+  {
+    "wordId": "v000302",
+    "word": "sheer",
+    "before": {
+      "collocationZh": "陡峭悬崖；直落的陡坡",
+      "contextZh": "那条小道为什么围起来？ / 那边是一段直落的陡坡。"
+    },
+    "after": {
+      "collocationZh": "陡峭的悬崖；直落的断崖",
+      "contextZh": "那条小道为什么围起来？ / 小道那边紧邻断崖。"
+    }
+  },
+  {
+    "wordId": "v000308",
+    "word": "cracker",
+    "before": {
+      "meaning": "爆竹；鞭炮（英式）",
+      "collocationZh": "圣诞拉炮；拉开彩纸拉炮"
+    },
+    "after": {
+      "meaning": "圣诞纸质拉炮（英式）；爆响物",
+      "collocationZh": "圣诞拉炮；拉开纸质拉炮"
+    }
+  },
+  {
+    "wordId": "v000310",
+    "word": "fry",
+    "before": {
+      "questionEn": "What did the farm release?",
+      "contextZh": "养殖场放了什么？ / 它放了数千尾鱼苗。"
+    },
+    "after": {
+      "questionEn": "What did the hatchery release?",
+      "contextZh": "育苗场放了什么？ / 它放了数千尾鱼苗。"
+    }
+  },
+  {
+    "wordId": "v000314",
+    "word": "bare",
+    "before": {
+      "questionEn": "What were the children wearing?",
+      "answerEn": "They ran with bare feet.",
+      "contextZh": "孩子们穿着什么？ / 他们赤脚跑着。"
+    },
+    "after": {
+      "questionEn": "Were the children wearing shoes?",
+      "answerEn": "No, their feet were bare.",
+      "contextZh": "孩子们穿着鞋吗？ / 没有，他们光着脚。"
+    }
+  },
+  {
+    "wordId": "v000315",
+    "word": "bare",
+    "before": {
+      "questionEn": "How much safety equipment is required?",
+      "answerEn": "We must provide the bare minimum.",
+      "contextZh": "需要多少安全设备？ / 我们必须提供最低限度的设备。"
+    },
+    "after": {
+      "questionEn": "What are you taking on the trip?",
+      "answerEn": "Just the bare necessities.",
+      "contextZh": "这趟旅行你打算带什么？ / 只带必需品。"
+    }
+  },
+  {
+    "wordId": "v000336",
+    "word": "timber",
+    "before": {
+      "answerEn": "It depends on the timber industry.",
+      "contextZh": "什么支撑着当地经济？ / 它依赖木材工业。"
+    },
+    "after": {
+      "answerEn": "The timber industry supports it.",
+      "contextZh": "什么支撑着当地经济？ / 木材工业支撑着它。"
+    }
+  },
+  {
+    "wordId": "v000340",
+    "word": "herd",
+    "before": {
+      "answerEn": "The worker herded them through the gate.",
+      "contextZh": "牛怎么进去的？ / 工人把它们赶进了门。"
+    },
+    "after": {
+      "answerEn": "The worker herded them into the enclosure.",
+      "contextZh": "牛怎么进去的？ / 工人把它们赶进了围栏。"
+    }
+  },
+  {
+    "wordId": "v000349",
+    "word": "drum",
+    "before": {
+      "collocationEn": "drum rules into someone; drum home the importance",
+      "collocationZh": "反复灌输规则；强调重要性"
+    },
+    "after": {
+      "collocationEn": "drum one's fingers; drum rules into someone",
+      "collocationZh": "用手指敲打；向某人反复灌输规则"
+    }
+  },
+  {
+    "wordId": "v000364",
+    "word": "curse",
+    "before": {
+      "contextZh": "故事中的王国面临什么？ / 它受到古老诅咒。"
+    },
+    "after": {
+      "contextZh": "故事中的王国面临什么？ / 它中了一个古老的诅咒。"
+    }
+  },
+  {
+    "wordId": "v000366",
+    "word": "scold",
+    "before": {
+      "questionEn": "Why did the teacher complain?",
+      "contextZh": "老师为什么抱怨？ / 她因为他迟到训斥了他。"
+    },
+    "after": {
+      "questionEn": "How did the teacher respond?",
+      "contextZh": "老师作何反应？ / 她因为他迟到而训斥了他。"
+    }
+  },
+  {
+    "wordId": "v000371",
+    "word": "heap",
+    "before": {
+      "answerEn": "A heap of documents was there.",
+      "contextZh": "桌子上有什么？ / 那里有一堆文件。"
+    },
+    "after": {
+      "answerEn": "There was a heap of documents.",
+      "contextZh": "桌子上有什么？ / 有一堆文件。"
+    }
+  },
+  {
+    "wordId": "v000374",
+    "word": "blur",
+    "before": {
+      "questionEn": "What has this technology changed?",
+      "answerEn": "It has blurred work and personal life.",
+      "contextZh": "这项技术改变了什么？ / 它模糊了工作与私人生活。"
+    },
+    "after": {
+      "questionEn": "How has remote work changed things?",
+      "answerEn": "It's blurred the work-life boundary.",
+      "contextZh": "远程办公带来了什么变化？ / 它模糊了工作与私人生活之间的界限。"
+    }
+  },
+  {
+    "wordId": "v000380",
+    "word": "harsh",
+    "before": {
+      "meaning": "刺耳的；粗糙刺激的",
+      "collocationZh": "刺眼的光；刺耳的噪音"
+    },
+    "after": {
+      "meaning": "刺耳的；刺眼的；粗糙刺激的",
+      "collocationZh": "刺眼的光线；刺耳的噪音"
+    }
+  },
+  {
+    "wordId": "v000382",
+    "word": "triumph",
+    "before": {
+      "collocationEn": "triumph over difficulties; triumph over adversity",
+      "collocationZh": "战胜困难；成功克服"
+    },
+    "after": {
+      "collocationEn": "triumph over adversity; triumph in the final",
+      "collocationZh": "战胜逆境；在决赛中获胜"
+    }
+  },
+  {
+    "wordId": "v000384",
+    "word": "miserable",
+    "before": {
+      "collocationEn": "a miserable amount; miserable wages",
+      "collocationZh": "少得可怜的数量；低得可怜的工资",
+      "answerEn": "No, it was a miserable amount.",
+      "contextZh": "补偿丰厚吗？ / 不，金额少得可怜。"
+    },
+    "after": {
+      "collocationEn": "a miserable sum; miserable wages",
+      "collocationZh": "少得可怜的一笔钱；低得可怜的工资",
+      "answerEn": "No, they offered a miserable sum.",
+      "contextZh": "补偿丰厚吗？ / 不，他们给的钱少得可怜。"
+    }
+  },
+  {
+    "wordId": "v000164",
+    "word": "coronary",
+    "before": {
+      "meaning": "冠状动脉疾病；心脏病发作（非正式）"
+    },
+    "after": {
+      "meaning": "心脏病发作（非正式）"
+    }
+  },
+  {
+    "wordId": "v000217",
+    "word": "crude",
+    "before": {
+      "collocationEn": "crude oil; refine crude oil",
+      "collocationZh": "原油；炼制原油",
+      "answerEn": "It processes crude oil.",
+      "contextZh": "炼油厂加工什么？ / 它加工原油。"
+    },
+    "after": {
+      "collocationEn": "a barrel of crude; refine crude",
+      "collocationZh": "一桶原油；炼制原油",
+      "answerEn": "It processes crude from local wells.",
+      "contextZh": "炼油厂加工什么？ / 它加工当地油井产出的原油。"
+    }
+  }
+]

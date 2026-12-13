@@ -73,9 +73,9 @@ Speaker 1: They should hatch by tomorrow.
 Speaker 1: [hætʃ]
 Speaker 1: "hatch"
 Speaker 2: 策划；密谋
-Speaker 2: 策划计划；密谋一个计策
+Speaker 2: 暗中拟订计划；密谋计策
 Speaker 1: hatch a plan; hatch a scheme
-Speaker 2: 他们为什么在小声说话？ / 他们在策划一个计划。
+Speaker 2: 他们为什么在小声说话？ / 他们在暗中拟订计划。
 Speaker 1: Why are they whispering?
 Speaker 1: They're hatching a plan.
 Speaker 1: [ˈsædl]
@@ -139,9 +139,9 @@ Speaker 1: "beam"
 Speaker 2: 梁；横梁
 Speaker 2: 钢梁；支撑梁
 Speaker 1: steel beam; a support beam
-Speaker 2: 什么支撑着那个天花板？ / 上面有一根钢梁。
+Speaker 2: 什么支撑着那个天花板？ / 一根钢梁支撑着它。
 Speaker 1: What supports that ceiling?
-Speaker 1: There's a steel beam above it.
+Speaker 1: A steel beam holds it up.
 Speaker 1: [biːm]
 Speaker 1: "beam"
 Speaker 2: 光束
@@ -256,10 +256,10 @@ Speaker 1: What should we do when she finishes?
 Speaker 1: Clap loudly for her.
 Speaker 1: [klæp]
 Speaker 1: "clap"
-Speaker 2: 拍手声；掌声
-Speaker 2: 一声响亮的拍手声；一声掌声
+Speaker 2: 拍手声
+Speaker 2: 一声响亮的拍手声；拍一下手的声音
 Speaker 1: a loud clap; a single clap
-Speaker 2: 什么打破了安静？ / 我听到了一声掌声。
+Speaker 2: 什么打破了寂静？ / 我听到了一声拍手声。
 Speaker 1: What broke the silence?
 Speaker 1: I heard a single clap.
 Speaker 1: [klaʊn]
@@ -321,7 +321,7 @@ Speaker 1: I earned my diploma.
 Speaker 1: [dɔːrm]
 Speaker 1: "dorm"
 Speaker 2: 宿舍（非正式）
-Speaker 2: 大学宿舍；共住宿舍房间
+Speaker 2: 大学宿舍；合住宿舍房间
 Speaker 1: college dorm; share a dorm room
 Speaker 2: 你今年住在哪里？ / 我住大学宿舍。
 Speaker 1: Where are you living this year?

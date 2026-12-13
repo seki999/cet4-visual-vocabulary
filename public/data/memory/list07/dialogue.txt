@@ -9,9 +9,9 @@ Speaker 1: No, it was sheer luck.
 Speaker 1: [ʃɪr]
 Speaker 1: "sheer"
 Speaker 2: 陡峭的；垂直的
-Speaker 2: 陡峭悬崖；直落的陡坡
+Speaker 2: 陡峭的悬崖；直落的断崖
 Speaker 1: sheer cliff; a sheer drop
-Speaker 2: 那条小道为什么围起来？ / 那边是一段直落的陡坡。
+Speaker 2: 那条小道为什么围起来？ / 小道那边紧邻断崖。
 Speaker 1: Why is that path fenced off?
 Speaker 1: There's a sheer drop beyond it.
 Speaker 1: [ʃɪr]
@@ -56,8 +56,8 @@ Speaker 1: What snacks did you prepare?
 Speaker 1: We prepared cheese and crackers.
 Speaker 1: /ˈkrækər/
 Speaker 1: "cracker"
-Speaker 2: 爆竹；鞭炮（英式）
-Speaker 2: 圣诞拉炮；拉开彩纸拉炮
+Speaker 2: 圣诞纸质拉炮（英式）；爆响物
+Speaker 2: 圣诞拉炮；拉开纸质拉炮
 Speaker 1: Christmas crackers; pull a cracker
 Speaker 2: 孩子们拉开了什么？ / 他们在晚餐时拉开了圣诞拉炮。
 Speaker 1: What did the children pull?
@@ -75,8 +75,8 @@ Speaker 1: "fry"
 Speaker 2: 鱼苗；幼鱼
 Speaker 2: 鱼苗；一批鱼苗
 Speaker 1: fish fry; a batch of fry
-Speaker 2: 养殖场放了什么？ / 它放了数千尾鱼苗。
-Speaker 1: What did the farm release?
+Speaker 2: 育苗场放了什么？ / 它放了数千尾鱼苗。
+Speaker 1: What did the hatchery release?
 Speaker 1: It released thousands of fish fry.
 Speaker 1: /ˈsaʊər/
 Speaker 1: "sour"
@@ -107,17 +107,17 @@ Speaker 1: "bare"
 Speaker 2: 裸露的；光秃的
 Speaker 2: 赤脚；裸露的皮肤
 Speaker 1: bare feet; bare skin
-Speaker 2: 孩子们穿着什么？ / 他们赤脚跑着。
-Speaker 1: What were the children wearing?
-Speaker 1: They ran with bare feet.
+Speaker 2: 孩子们穿着鞋吗？ / 没有，他们光着脚。
+Speaker 1: Were the children wearing shoes?
+Speaker 1: No, their feet were bare.
 Speaker 1: /ber/
 Speaker 1: "bare"
 Speaker 2: 最基本的；仅有的
 Speaker 2: 最低限度；必需品
 Speaker 1: bare minimum; bare necessities
-Speaker 2: 需要多少安全设备？ / 我们必须提供最低限度的设备。
-Speaker 1: How much safety equipment is required?
-Speaker 1: We must provide the bare minimum.
+Speaker 2: 这趟旅行你打算带什么？ / 只带必需品。
+Speaker 1: What are you taking on the trip?
+Speaker 1: Just the bare necessities.
 Speaker 1: /bʌd/
 Speaker 1: "bud"
 Speaker 2: 花蕾；芽
@@ -283,9 +283,9 @@ Speaker 1: "timber"
 Speaker 2: 木材；原木
 Speaker 2: 木材工业；木材供应
 Speaker 1: timber industry; timber supply
-Speaker 2: 什么支撑着当地经济？ / 它依赖木材工业。
+Speaker 2: 什么支撑着当地经济？ / 木材工业支撑着它。
 Speaker 1: What supports the local economy?
-Speaker 1: It depends on the timber industry.
+Speaker 1: The timber industry supports it.
 Speaker 1: /wiːd/
 Speaker 1: "weed"
 Speaker 2: 杂草
@@ -315,9 +315,9 @@ Speaker 1: "herd"
 Speaker 2: 放牧；驱赶
 Speaker 2: 赶牛；把动物赶进围栏
 Speaker 1: herd cattle; herd animals into an enclosure
-Speaker 2: 牛怎么进去的？ / 工人把它们赶进了门。
+Speaker 2: 牛怎么进去的？ / 工人把它们赶进了围栏。
 Speaker 1: How did the cattle get inside?
-Speaker 1: The worker herded them through the gate.
+Speaker 1: The worker herded them into the enclosure.
 Speaker 1: /ˈflʌktʃueɪt/
 Speaker 1: "fluctuate"
 Speaker 2: 波动；起伏
@@ -385,8 +385,8 @@ Speaker 1: Several empty oil drums are stored there.
 Speaker 1: /drʌm/
 Speaker 1: "drum"
 Speaker 2: 敲打；反复灌输
-Speaker 2: 反复灌输规则；强调重要性
-Speaker 1: drum rules into someone; drum home the importance
+Speaker 2: 用手指敲打；向某人反复灌输规则
+Speaker 1: drum one's fingers; drum rules into someone
 Speaker 2: 教练怎样强调安全？ / 她向我们反复灌输了这些规则。
 Speaker 1: How did the coach stress safety?
 Speaker 1: She drummed the rules into us.

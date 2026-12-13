@@ -104,7 +104,7 @@ Speaker 1: What condition did the doctor mention?
 Speaker 1: He mentioned coronary disease.
 Speaker 1: [ˈkɔːrəneri]
 Speaker 1: "coronary"
-Speaker 2: 冠状动脉疾病；心脏病发作（非正式）
+Speaker 2: 心脏病发作（非正式）
 Speaker 2: 突发心脏病；心脏病发作（非正式）
 Speaker 1: suffer a coronary; have a coronary
 Speaker 2: 他同事说发生了什么？ / 他说菲尔心脏病发作了。
@@ -155,8 +155,8 @@ Speaker 1: "petty"
 Speaker 2: 琐碎的；小气的
 Speaker 2: 琐碎争吵；无关紧要的抱怨
 Speaker 1: petty argument; a petty complaint
-Speaker 2: 你为什么没参与争论？ / 那只是一场无聊的小争执。
-Speaker 1: Why didn't you join the debate?
+Speaker 2: 你为什么没参与争吵？ / 他们只是在为琐事争吵。
+Speaker 1: Why did you stay out of it?
 Speaker 1: It was a petty argument.
 Speaker 1: [ˈtraɪfl]
 Speaker 1: "trifle"
@@ -315,9 +315,9 @@ Speaker 1: "grind"
 Speaker 2: 苦差事；单调繁重的工作
 Speaker 2: 日常苦差事；从日常辛劳中抽身
 Speaker 1: daily grind; escape the daily grind
-Speaker 2: 你为什么周末出去玩？ / 我想暂时摆脱日常的辛劳。
+Speaker 2: 你为什么周末出去玩？ / 为了暂时摆脱日常辛劳。
 Speaker 1: Why do you take weekend trips?
-Speaker 1: I escape the daily grind.
+Speaker 1: To escape the daily grind.
 Speaker 1: [ˈhɑːrnɪs]
 Speaker 1: "harness"
 Speaker 2: 挽具；安全带
@@ -363,8 +363,8 @@ Speaker 1: "mould"
 Speaker 2: 塑造；使成形
 Speaker 2: 塑造成形；给黏土塑形
 Speaker 1: mould into shape; mould the clay
-Speaker 2: 做陶器的第一步是什么？ / 用手给黏土塑形。
-Speaker 1: What's the first pottery step?
+Speaker 2: 我该怎么给这块黏土塑形？ / 用手给黏土塑形。
+Speaker 1: How should I shape this clay?
 Speaker 1: Mould the clay by hand.
 Speaker 1: [ˈrendər]
 Speaker 1: "render"

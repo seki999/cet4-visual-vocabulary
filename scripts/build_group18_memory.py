@@ -1,6 +1,7 @@
 """Build the eighteenth workbook's authored offline memory scripts, preserving older entries."""
 import json
 from pathlib import Path
+from generate_dialogue_lessons import FIELDS as DIALOGUE_FIELDS, SPEAKERS as DIALOGUE_SPEAKERS, load_lessons as load_dialogues
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "public/data"
@@ -17,6 +18,7 @@ def build():
             raise ValueError(f"{word}: expected seven authored scenes")
     entries = source["entries"]
     root_lessons = {row['wordId']: row['text'] for row in json.loads((ROOT / 'data-source/roots-lessons.json').read_text(encoding='utf-8'))['lessons']}
+    dialogue_lessons, _ = load_dialogues()
     for path in sorted(DATA.glob("list*.json")):
         records = json.loads(path.read_text(encoding="utf-8"))["items"]
         if not any(word["id"] in entries for word in records):
@@ -49,11 +51,8 @@ def build():
                     lines += [f"Speaker 1: {word['ipa']['us']}", f"Speaker 1: {quoted}",
                               f"Speaker 2: {root_lessons[word['id']]}"]
                 elif mode == "dialogue":
-                    lines += [f"Speaker 1: {word['ipa']['us']}", f"Speaker 1: {quoted}",
-                              f"Speaker 2: {word['meaning']}", f"Speaker 2: {entry['collocations']['zh']}",
-                              f"Speaker 1: {entry['collocations']['en']}",
-                              f"Speaker 2: {entry['question']['zh']} / {entry['answer']['zh']}",
-                              f"Speaker 1: {entry['question']['en']}", f"Speaker 1: {entry['answer']['en']}"]
+                    lines += [f"Speaker {speaker}: {dialogue_lessons[word['id']][field]}"
+                              for speaker, field in zip(DIALOGUE_SPEAKERS, DIALOGUE_FIELDS)]
                 elif word["word"].lower() not in seen:
                     seen.add(word["word"].lower())
                     meanings = list(dict.fromkeys(w["meaning"] for w in records if w["word"] == word["word"]))

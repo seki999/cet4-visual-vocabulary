@@ -16,12 +16,12 @@ Speaker 1: How was the betrayal viewed?
 Speaker 1: They called it a grave sin.
 Speaker 1: [sɪn]
 Speaker 1: "sin"
-Speaker 2: 犯罪；犯过错
-Speaker 2: 违背、得罪……；得罪上帝
-Speaker 1: sin against; sin against God
-Speaker 2: 布道在警告人们不要做什么？ / 它劝诫人们不要得罪上帝。
-Speaker 1: What does the sermon warn against?
-Speaker 1: It warns against sinning against God.
+Speaker 2: 犯下宗教意义上的罪；犯过错
+Speaker 2: 得罪上帝；因说谎而犯下罪过
+Speaker 1: sin against God; sin by lying
+Speaker 2: 布道中怎样看待说谎？ / 它说，说谎的人是在得罪上帝。
+Speaker 1: What does the sermon say about lying?
+Speaker 1: It says liars sin against God.
 Speaker 1: [ˈbʌkl]
 Speaker 1: "buckle"
 Speaker 2: 扣环；搭扣
@@ -35,8 +35,8 @@ Speaker 1: "buckle"
 Speaker 2: 扣紧；弯曲变形
 Speaker 2: 在压力下屈服；系好安全带
 Speaker 1: buckle under pressure; buckle your seat belt
-Speaker 2: 空乘人员要求做什么？ / 请系好安全带。
-Speaker 1: What did the flight attendant ask?
+Speaker 2: 起飞前我们应该做什么？ / 请系好安全带。
+Speaker 1: What should we do before takeoff?
 Speaker 1: Please buckle your seat belt.
 Speaker 1: [ˈkɑːstuːm]
 Speaker 1: "costume"
@@ -91,8 +91,8 @@ Speaker 1: "sleeve"
 Speaker 2: 袖子
 Speaker 2: 长袖；卷起袖子
 Speaker 1: long sleeve; roll up your sleeves
-Speaker 2: 洗之前我该做什么？ / 把袖子卷起来。
-Speaker 1: What should I do before washing?
+Speaker 2: 洗碗之前我该做什么？ / 把袖子卷起来。
+Speaker 1: What should I do before washing dishes?
 Speaker 1: Roll up your sleeves.
 Speaker 1: [steɪn]
 Speaker 1: "stain"
@@ -307,17 +307,17 @@ Speaker 1: "doom"
 Speaker 2: 厄运；毁灭
 Speaker 2: 厄运将临的感觉；即将到来的厄运
 Speaker 1: a sense of doom; impending doom
-Speaker 2: 配乐给人什么感觉？ / 它让人觉得厄运即将降临。
-Speaker 1: How does the soundtrack feel?
+Speaker 2: 配乐营造了什么气氛？ / 它营造了一种厄运将临的感觉。
+Speaker 1: What mood does the soundtrack create?
 Speaker 1: It creates a sense of doom.
 Speaker 1: [duːm]
 Speaker 1: "doom"
 Speaker 2: 使注定失败；使毁灭
 Speaker 2: 注定失败；使项目注定失败
 Speaker 1: be doomed to fail; doom the project
-Speaker 2: 什么毁了上线计划？ / 资金短缺让计划泡汤了。
+Speaker 2: 什么毁了上线计划？ / 资金不足让计划泡汤了。
 Speaker 1: What ruined the launch plan?
-Speaker 1: Missing funding doomed the plan.
+Speaker 1: A lack of funding doomed the plan.
 Speaker 1: [prɪˈzuːməbli]
 Speaker 1: "presumably"
 Speaker 2: 大概；想必

@@ -1,16 +1,16 @@
 Speaker 1: [ˈkɔːrnərstoʊn]
 Speaker 1: "cornerstone"
 Speaker 2: 基石；基础
-Speaker 2: ……的基石；根本基石
-Speaker 1: cornerstone of; a fundamental cornerstone
+Speaker 2: ……的基石；奠定基石
+Speaker 1: cornerstone of; lay the cornerstone
 Speaker 2: 是什么让合作关系保持牢固？ / 信任是基石。
 Speaker 1: What keeps the partnership strong?
 Speaker 1: Trust is the cornerstone.
 Speaker 1: [ˈfɔːrɪstri]
 Speaker 1: "forestry"
 Speaker 2: 林业；森林管理
-Speaker 2: 林业；可持续林业
-Speaker 1: forestry industry; sustainable forestry
+Speaker 2: 林业管理；可持续林业
+Speaker 1: forestry management; sustainable forestry
 Speaker 2: 那个学位主要学什么？ / 主要学可持续林业。
 Speaker 1: What does that degree cover?
 Speaker 1: It covers sustainable forestry.
@@ -97,16 +97,16 @@ Speaker 1: No, I reject that notion.
 Speaker 1: [wɪt]
 Speaker 1: "wit"
 Speaker 2: 机智；风趣
-Speaker 2: 机智；敏锐的机智
-Speaker 1: quick wit; sharp wit
+Speaker 2: 敏捷的才思；展现机智
+Speaker 1: quick wit; show wit
 Speaker 2: 她为什么这么擅长主持？ / 她反应快又风趣。
 Speaker 1: What makes her such a good host?
 Speaker 1: She has a quick wit.
 Speaker 1: [wɪt]
 Speaker 1: "wit"
 Speaker 2: 理智；头脑
-Speaker 2: 慌得失去理智；保持头脑清醒
-Speaker 1: lose your wits; keep your wits about you
+Speaker 2: 恢复镇定；保持警觉和头脑清醒
+Speaker 1: gather your wits; keep your wits about you
 Speaker 2: 夜间徒步有什么建议？ / 保持警觉，头脑清醒。
 Speaker 1: Any tips for the night hike?
 Speaker 1: Keep your wits about you.
@@ -129,11 +129,11 @@ Speaker 1: They made a crude prototype.
 Speaker 1: [kruːd]
 Speaker 1: "crude"
 Speaker 2: 原油
-Speaker 2: 原油；炼制原油
-Speaker 1: crude oil; refine crude oil
-Speaker 2: 炼油厂加工什么？ / 它加工原油。
+Speaker 2: 一桶原油；炼制原油
+Speaker 1: a barrel of crude; refine crude
+Speaker 2: 炼油厂加工什么？ / 它加工当地油井产出的原油。
 Speaker 1: What does the refinery process?
-Speaker 1: It processes crude oil.
+Speaker 1: It processes crude from local wells.
 Speaker 1: [dɪˈkeɪ]
 Speaker 1: "decay"
 Speaker 2: 腐烂；衰败
@@ -209,8 +209,8 @@ Speaker 1: They chorused, “Good morning!”
 Speaker 1: [ˈhoʊli]
 Speaker 1: "holy"
 Speaker 2: 神圣的；圣洁的
-Speaker 2: 圣地；圣地
-Speaker 1: holy place; holy ground
+Speaker 2: 圣地；宗教节日
+Speaker 1: holy ground; a holy day
 Speaker 2: 为什么必须脱鞋？ / 这里是圣地。
 Speaker 1: Why must we remove our shoes?
 Speaker 1: This is holy ground.
@@ -305,8 +305,8 @@ Speaker 1: It leaped over the puddle.
 Speaker 1: [liːp]
 Speaker 1: "leap"
 Speaker 2: 飞跃；大幅增长
-Speaker 2: 重大飞跃；一次飞跃
-Speaker 1: a major leap; a leap forward
+Speaker 2: 重大进展；销量跃升
+Speaker 1: a leap forward; a leap in sales
 Speaker 2: 这个版本提升大吗？ / 是一次重大飞跃。
 Speaker 1: Is this version a big improvement?
 Speaker 1: It's a major leap forward.

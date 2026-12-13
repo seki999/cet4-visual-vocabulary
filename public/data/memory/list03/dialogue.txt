@@ -59,9 +59,9 @@ Speaker 1: "maiden"
 Speaker 2: 首次的；处女的
 Speaker 2: 首航；首飞
 Speaker 1: maiden voyage; a maiden flight
-Speaker 2: 这架新飞机飞过吗？ / 今天是它的首飞。
+Speaker 2: 这架新飞机以前飞过吗？ / 没有，今天是它的首飞。
 Speaker 1: Has the new aircraft flown before?
-Speaker 1: Today is its maiden flight.
+Speaker 1: No, its maiden flight is today.
 Speaker 1: [ˈwɪdoʊ]
 Speaker 1: "widow"
 Speaker 2: 寡妇；遗孀
@@ -129,8 +129,8 @@ Speaker 1: A funeral procession passed by.
 Speaker 1: [ˈraɪət]
 Speaker 1: "riot"
 Speaker 2: 暴乱；骚乱
-Speaker 2: 爆发骚乱；监狱暴乱
-Speaker 1: break out into a riot; a prison riot
+Speaker 2: 骚乱爆发；监狱暴乱
+Speaker 1: a riot breaks out; a prison riot
 Speaker 2: 为什么增派了警力？ / 夜里发生了骚乱。
 Speaker 1: Why did extra officers arrive?
 Speaker 1: A riot broke out overnight.
@@ -237,7 +237,7 @@ Speaker 2: 伊索寓言；带有道德寓意的寓言
 Speaker 1: Aesop's fables; a moral fable
 Speaker 2: 孩子们读了什么？ / 他们读了一则伊索寓言。
 Speaker 1: What did the children read?
-Speaker 1: They read an Aesop fable.
+Speaker 1: They read one of Aesop's fables.
 Speaker 1: [ˈferi]
 Speaker 1: "fairy"
 Speaker 2: 仙女；小精灵
@@ -315,9 +315,9 @@ Speaker 1: "hence"
 Speaker 2: 因此；由此
 Speaker 2: 因此需要……；因此导致延迟
 Speaker 1: hence the need for; hence the delay
-Speaker 2: 包裹为什么还没到？ / 道路关闭了，所以延误了。
+Speaker 2: 包裹为什么还没到？ / 道路封闭了，因此耽搁了。
 Speaker 1: Why hasn't the parcel arrived?
-Speaker 1: The road closed, hence the delay.
+Speaker 1: The road was closed, hence the delay.
 Speaker 1: [ˈekwɪtəbl]
 Speaker 1: "equitable"
 Speaker 2: 公平的；公正合理的

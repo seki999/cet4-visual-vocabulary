@@ -107,7 +107,7 @@ Speaker 1: "curse"
 Speaker 2: 诅咒；祸害
 Speaker 2: 古老的诅咒；解除诅咒
 Speaker 1: an ancient curse; lift a curse
-Speaker 2: 故事中的王国面临什么？ / 它受到古老诅咒。
+Speaker 2: 故事中的王国面临什么？ / 它中了一个古老的诅咒。
 Speaker 1: What threatened the kingdom in the story?
 Speaker 1: It was under an ancient curse.
 Speaker 1: /kɜːrs/
@@ -123,8 +123,8 @@ Speaker 1: "scold"
 Speaker 2: 责骂；训斥
 Speaker 2: 因迟到训斥；严厉训斥
 Speaker 1: scold someone for lateness; scold severely
-Speaker 2: 老师为什么抱怨？ / 她因为他迟到训斥了他。
-Speaker 1: Why did the teacher complain?
+Speaker 2: 老师作何反应？ / 她因为他迟到而训斥了他。
+Speaker 1: How did the teacher respond?
 Speaker 1: She scolded him for being late.
 Speaker 1: /ˈtɔːrtʃər/
 Speaker 1: "torture"
@@ -163,9 +163,9 @@ Speaker 1: "heap"
 Speaker 2: 一堆；大量
 Speaker 2: 一堆文件；一堆衣服
 Speaker 1: a heap of documents; a heap of clothes
-Speaker 2: 桌子上有什么？ / 那里有一堆文件。
+Speaker 2: 桌子上有什么？ / 有一堆文件。
 Speaker 1: What was on the desk?
-Speaker 1: A heap of documents was there.
+Speaker 1: There was a heap of documents.
 Speaker 1: /hiːp/
 Speaker 1: "heap"
 Speaker 2: 堆积；大量给予
@@ -187,9 +187,9 @@ Speaker 1: "blur"
 Speaker 2: 使模糊；混淆
 Speaker 2: 模糊界限；模糊区别
 Speaker 1: blur the boundary; blur the distinction
-Speaker 2: 这项技术改变了什么？ / 它模糊了工作与私人生活。
-Speaker 1: What has this technology changed?
-Speaker 1: It has blurred work and personal life.
+Speaker 2: 远程办公带来了什么变化？ / 它模糊了工作与私人生活之间的界限。
+Speaker 1: How has remote work changed things?
+Speaker 1: It's blurred the work-life boundary.
 Speaker 1: /dɪm/
 Speaker 1: "dim"
 Speaker 2: 昏暗的；微弱的
@@ -232,8 +232,8 @@ Speaker 1: How was the report received?
 Speaker 1: It received harsh criticism.
 Speaker 1: /hɑːrʃ/
 Speaker 1: "harsh"
-Speaker 2: 刺耳的；粗糙刺激的
-Speaker 2: 刺眼的光；刺耳的噪音
+Speaker 2: 刺耳的；刺眼的；粗糙刺激的
+Speaker 2: 刺眼的光线；刺耳的噪音
 Speaker 1: harsh light; harsh noise
 Speaker 2: 你为什么拉上窗帘？ / 光线太刺眼了。
 Speaker 1: Why did you close the curtain?
@@ -249,8 +249,8 @@ Speaker 1: It was a triumph over adversity.
 Speaker 1: /ˈtraɪʌmf/
 Speaker 1: "triumph"
 Speaker 2: 获胜；成功
-Speaker 2: 战胜困难；成功克服
-Speaker 1: triumph over difficulties; triumph over adversity
+Speaker 2: 战胜逆境；在决赛中获胜
+Speaker 1: triumph over adversity; triumph in the final
 Speaker 2: 团队解决问题了吗？ / 是的，他们战胜了每项挑战。
 Speaker 1: Did the team solve the problems?
 Speaker 1: Yes, they triumphed over every challenge.
@@ -265,11 +265,11 @@ Speaker 1: It made him feel miserable.
 Speaker 1: /ˈmɪzrəbl/
 Speaker 1: "miserable"
 Speaker 2: 糟糕的；少得可怜的
-Speaker 2: 少得可怜的数量；低得可怜的工资
-Speaker 1: a miserable amount; miserable wages
-Speaker 2: 补偿丰厚吗？ / 不，金额少得可怜。
+Speaker 2: 少得可怜的一笔钱；低得可怜的工资
+Speaker 1: a miserable sum; miserable wages
+Speaker 2: 补偿丰厚吗？ / 不，他们给的钱少得可怜。
 Speaker 1: Was the compensation generous?
-Speaker 1: No, it was a miserable amount.
+Speaker 1: No, they offered a miserable sum.
 Speaker 1: /ræk/
 Speaker 1: "rack"
 Speaker 2: 架子；搁架

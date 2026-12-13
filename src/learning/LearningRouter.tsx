@@ -217,15 +217,15 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
             {list?.title ?? listId} {selected ? " / " + selected.zh : ""}
           </span>
           {loaded && (
-            <div className="learn-actions">
+            <div className="learning-list-switcher" role="group" aria-label="切换 List">
               <button
                 disabled={index <= 0}
                 onClick={() => navigate(route(loaded.lists[index - 1].id))}
               >
                 上一个 List
               </button>
-              <label>
-                切换 List
+              <label className="learning-list-select">
+                <span>切换 List</span>
                 <select
                   value={listId}
                   onChange={(e) => navigate(route(e.target.value))}
