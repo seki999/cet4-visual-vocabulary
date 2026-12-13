@@ -21,6 +21,8 @@ export interface HostContent {
   sky?: string;
   /** Distance multiplier for the overview camera. */
   zoom?: number;
+  /** Direction from the target to the overview camera. */
+  view?: [number, number, number];
 }
 
 export function webglAvailable() {
@@ -171,7 +173,7 @@ export class ThreeHost {
     const size = box.getSize(new THREE.Vector3()).length();
     const distance = Math.max(3, size * (id ? 1.5 : 1.15) * zoom);
     this.goalTarget.copy(center);
-    this.goalPos.copy(center).add(new THREE.Vector3(0.55, 0.45, 1).normalize().multiplyScalar(distance));
+    this.goalPos.copy(center).add(new THREE.Vector3(...(id ? [0.55, 0.45, 1] : this.content.view ?? [0.55, 0.45, 1])).normalize().multiplyScalar(distance));
     this.highlight(id ? target : undefined);
     if (immediate) {
       this.camera.position.copy(this.goalPos);

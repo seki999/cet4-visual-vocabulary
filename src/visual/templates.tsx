@@ -203,10 +203,13 @@ export function Relations({ scene }: TemplateProps<"relations">) {
         </g>
       ))}
       {nodes.map((n, i) => (
-        <g key={n.id} className={"rel-node rel-" + n.type} transform={`translate(${n.x},${n.y})`} style={{ animationDelay: i * 150 + "ms" }}>
-          <rect x={-78} y={n.zh ? -30 : -20} width={156} height={n.zh ? 60 : 40} rx={12} />
-          <text y={n.zh ? -6 : 6} className="en">{n.w}</text>
-          {n.zh && <text y={18} className="zh rel-zh">{n.zh.length > 12 ? n.zh.slice(0, 12) + "…" : n.zh}</text>}
+        // The CSS entry animation animates transform, so position on an outer group.
+        <g key={n.id} transform={`translate(${n.x},${n.y})`}>
+          <g className={"rel-node rel-" + n.type} style={{ animationDelay: i * 150 + "ms" }}>
+            <rect x={-78} y={n.zh ? -30 : -20} width={156} height={n.zh ? 60 : 40} rx={12} />
+            <text y={n.zh ? -6 : 6} className="en">{n.w}</text>
+            {n.zh && <text y={18} className="zh rel-zh">{n.zh.length > 12 ? n.zh.slice(0, 12) + "…" : n.zh}</text>}
+          </g>
         </g>
       ))}
     </svg>
@@ -319,12 +322,12 @@ export function Fallback3D({ scene, beat }: TemplateProps<"object3d" | "action3d
         const x = 400 + (m.pos?.[0] ?? 0) * 110, y = 250 + (m.pos?.[2] ?? 0) * 25 - (m.pos?.[1] ?? 0) * 40;
         const on = focus == null || focus === m.id;
         return (
-          <g key={m.id} className={"fb-model" + (on ? " on" : "")} transform={`translate(${x},${y})`} style={{ animationDelay: i * 200 + "ms" }}>
+          <g key={m.id} transform={`translate(${x},${y})`}><g className={"fb-model" + (on ? " on" : "")} style={{ animationDelay: i * 200 + "ms" }}>
             <ellipse cx="0" cy="48" rx={50 * (m.scale ?? 1)} ry="10" opacity="0.2" />
             <rect x={-45 * (m.scale ?? 1)} y={-50 * (m.scale ?? 1)} width={90 * (m.scale ?? 1)} height={95 * (m.scale ?? 1)} rx="18" />
             <text y="4" className="fb-kind">{m.kind}</text>
             {m.label && <text y={-62 * (m.scale ?? 1)} className="fb-label">{m.label}</text>}
-          </g>
+          </g></g>
         );
       })}
     </svg>

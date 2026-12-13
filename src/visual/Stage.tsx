@@ -1,7 +1,7 @@
 // Centre stage: shows the scene bound to the current step. 3D scenes share one WebGL host.
 import { useEffect, useRef, useState } from "react";
 import { ThreeHost, webglAvailable } from "./three/host.ts";
-import { buildEntityScene, buildPalace, buildRootTree, type Live3D } from "./three/scenes.ts";
+import { buildEntityScene, buildPalace, buildRelations3D, buildRootTree, type Live3D } from "./three/scenes.ts";
 import { Fallback3D } from "./templates.tsx";
 import { isThree, templateFor } from "./registry.ts";
 import type { SceneSpec, VisualWord } from "./types.ts";
@@ -49,6 +49,7 @@ export function Stage({ word, words, index, scene, beat, playing, auto, view, on
       const next =
         view === "palace" ? buildPalace(words, index)
         : scene.template === "tree3d" ? buildRootTree(scene)
+        : scene.template === "relations" ? buildRelations3D(scene, word.emblem)
         : scene.template === "object3d" || scene.template === "action3d" ? buildEntityScene(scene)
         : undefined;
       if (!next) return;
@@ -93,7 +94,7 @@ export function Stage({ word, words, index, scene, beat, playing, auto, view, on
       {!useThree && view === "palace" && (
         <ol className="palace-fallback">{words.map((w, i) => <li key={w.id}><button className={i === index ? "on" : ""} onClick={() => onSelect(i)}>{w.word} · {w.meaning}</button></li>)}</ol>
       )}
-      {!three && Component && <Component key={word.id + scene.id} scene={scene} beat={beat} word={word} playing={playing} />}
+      {!useThree && view !== "palace" && Component && <Component key={word.id + scene.id} scene={scene} beat={beat} word={word} playing={playing} />}
       <span className="stage-chip">{entry.zh}{useThree && " · 拖动旋转 · 滚轮缩放 · 点击物体"}</span>
       {info && (
         <div className="stage-info" role="dialog" aria-label={info.title}>

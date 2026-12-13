@@ -30,7 +30,8 @@ registerTemplate({ id: "tree3d", zh: "3D 词根生长树", renderer: "three" });
 registerTemplate({ id: "flow", zh: "拼写与词形变化流程", renderer: "dom", component: Flow });
 registerTemplate({ id: "polysemy", zh: "多义词分支", renderer: "dom", component: Polysemy });
 registerTemplate({ id: "homophone", zh: "同音与读音对比", renderer: "dom", component: Homophone });
-registerTemplate({ id: "relations", zh: "近反义关系图", renderer: "dom", component: Relations });
+// Drawn in 3D around the word's own object; the D3 graph is the fallback without WebGL.
+registerTemplate({ id: "relations", zh: "近反义 3D 关系图", renderer: "three", component: Relations });
 registerTemplate({ id: "object3d", zh: "3D 实体场景", renderer: "three" });
 registerTemplate({ id: "action3d", zh: "3D 动作场景", renderer: "three" });
 registerTemplate({ id: "abstract", zh: "抽象概念动画", renderer: "dom", component: Abstract });

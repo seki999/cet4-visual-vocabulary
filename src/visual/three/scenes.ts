@@ -199,3 +199,129 @@ export function buildPalace(words: VisualWord[], current: number): Live3D & { se
   };
   return live;
 }
+
+const relationStyle: Record<string, { color: string; zh: string; side: number; dashed: boolean }> = {
+  synonym: { color: "#2f9e5b", zh: "同义", side: -1, dashed: false },
+  antonym: { color: "#c0392b", zh: "反义", side: 1, dashed: true },
+  contrast: { color: "#e08a00", zh: "对比区分", side: 1, dashed: true },
+  relative: { color: "#5d6b7b", zh: "同源/派生", side: 0, dashed: false },
+  related: { color: "#335cbe", zh: "相关", side: 0, dashed: false },
+};
+
+/** Beam between two points: solid cylinder, or short segments for antonym / contrast links. */
+function beam(from: THREE.Vector3, to: THREE.Vector3, color: string, dashed: boolean) {
+  const g = new THREE.Group();
+  const material = new THREE.MeshStandardMaterial({ color, emissive: color, emissiveIntensity: 0.25 });
+  const length = from.distanceTo(to);
+  const pieces = dashed ? Math.max(3, Math.round(length / 0.32)) : 1;
+  for (let i = 0; i < pieces; i++) {
+    if (dashed && i % 2) continue;
+    const a = i / pieces, b = (i + 1) / pieces;
+    const p = from.clone().lerp(to, (a + b) / 2);
+    const piece = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, length / pieces, 8), material);
+    piece.position.copy(p);
+    piece.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), to.clone().sub(from).normalize());
+    g.add(piece);
+  }
+  return g;
+}
+
+/**
+ * Synonym / antonym / contrast network in 3D. The word's own object stands in the centre;
+ * synonyms gather on the left with green beams, antonyms and contrasts on the right with red or
+ * orange dashed beams, derived words behind. Cards appear group by group, as the narration names them.
+ */
+export function buildRelations3D(spec: Extract<SceneSpec, { template: "relations" }>, emblem?: string): Live3D {
+  const root = new THREE.Group();
+  const centre = new THREE.Group();
+  centre.position.y = 0;
+  const pedestal = new THREE.Mesh(new THREE.CylinderGeometry(0.9, 1.05, 0.5, 32), new THREE.MeshStandardMaterial({ color: "#f8f5ef" }));
+  pedestal.position.y = 0.25;
+  pedestal.receiveShadow = pedestal.castShadow = true;
+  centre.add(pedestal);
+  let model: ReturnType<typeof buildModel> | undefined;
+  if (emblem) {
+    try {
+      model = buildModel(emblem);
+      const box = new THREE.Box3().setFromObject(model.object);
+      const size = box.getSize(new THREE.Vector3());
+      const scale = 2.4 / Math.max(size.x, size.y, size.z, 0.01);
+      model.object.scale.setScalar(scale);
+      model.object.position.y = 0.5 - box.min.y * scale;
+      centre.add(model.object);
+    } catch {
+      model = undefined;
+    }
+  }
+  const title = card(spec.center, spec.zh.length > 14 ? spec.zh.slice(0, 14) + "…" : spec.zh, "#335cbe", 3);
+  title.position.y = emblem ? 3.8 : 1.8;
+  centre.add(title);
+  centre.userData.pick = { title: spec.center, info: spec.zh };
+  root.add(centre);
+
+  const hub = new THREE.Vector3(0, emblem ? 1.7 : 1, 0);
+  const groups = spec.groups.filter((g) => g.words.length);
+  const cards: { object: THREE.Group; group: number }[] = [];
+  groups.forEach((g, gi) => {
+    const style = relationStyle[g.type] ?? relationStyle.related;
+    g.words.forEach((word, i) => {
+      const n = g.words.length;
+      const spread = (i - (n - 1) / 2) * 1.5;
+      const pos = style.side === 0
+        ? new THREE.Vector3(spread * 3.4, 0.35, 1.8)
+        : new THREE.Vector3(style.side * 4.6, 2.4 - (i - (n - 1) / 2) * 1.5, 0);
+      const holder = new THREE.Group();
+      const sprite = card(word.w, word.zh ? word.zh : style.zh, style.color, 2.9);
+      sprite.position.copy(pos);
+      const orb = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshStandardMaterial({ color: style.color, emissive: style.color, emissiveIntensity: 0.5 }));
+      const end = pos.clone().add(new THREE.Vector3(-style.side * 1.5, 0, 0));
+      if (style.side === 0) end.copy(pos).add(new THREE.Vector3(0, 0.6, 0));
+      orb.position.copy(end);
+      holder.add(beam(hub, end, style.color, style.dashed), orb, sprite);
+      holder.userData.pick = { title: `${style.zh}：${word.w}`, info: `${spec.center} 的${style.zh}词：${word.w}${word.zh ? "（" + word.zh + "）" : ""}` };
+      holder.scale.setScalar(0.001);
+      root.add(holder);
+      cards.push({ object: holder, group: gi });
+    });
+  });
+  const tag = (text: string, color: string, x: number, z: number) => {
+    const t = card(text, "", color, 1.8);
+    t.position.set(x, 4.6, z);
+    root.add(t);
+    return t;
+  };
+  for (const type of new Set(groups.map((g) => g.type))) {
+    const style = relationStyle[type] ?? relationStyle.related;
+    if (style.side !== 0) tag(style.zh, style.color, style.side * 4.6, 0);
+  }
+
+  // Invisible frame so the overview camera fits the cards before they have grown in.
+  const frame = new THREE.Mesh(new THREE.BoxGeometry(12, 5, 4), new THREE.MeshBasicMaterial({ visible: false }));
+  frame.position.set(0, 2.5, 0.6);
+  root.add(frame);
+  let start = 0;
+  return {
+    content: {
+      root,
+      labels: [],
+      pickables: [centre, ...cards.map((c) => c.object)],
+      focus: { centre },
+      ground: "#e8edf3",
+      sky: "#f4f7fb",
+      zoom: 0.64,
+      view: [0, 0.3, 1],
+      update: (t, dt) => {
+        if (!start) start = t;
+        const elapsed = t - start;
+        model?.update?.({ t, bt: elapsed, action: undefined, focused: false });
+        cards.forEach((c, i) => {
+          const appear = elapsed > 0.4 + c.group * 1.6 + i * 0.15;
+          const goal = appear ? 1 : 0.001;
+          c.object.scale.setScalar(c.object.scale.x + (goal - c.object.scale.x) * Math.min(1, dt * 5));
+          c.object.position.y = Math.sin(t * 1.4 + i) * 0.06;
+        });
+      },
+    },
+    setBeat: () => null,
+  };
+}
