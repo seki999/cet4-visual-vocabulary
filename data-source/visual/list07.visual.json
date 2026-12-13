@@ -1,0 +1,4162 @@
+{
+ "v000301": {
+  "emblem": "cliff",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sheer",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "luck",
+    "template": "abstract",
+    "kind": "luck",
+    "labels": {
+     "title": "sheer luck 纯属运气",
+     "whole": "完全依靠运气",
+     "part": "运气 100%"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "形容词，纯粹的",
+    "senses",
+    0
+   ],
+   [
+    "sheer luck",
+    "luck",
+    0
+   ],
+   [
+    "它也可修饰",
+    "senses",
+    1
+   ],
+   [
+    "通过各自的搭配",
+    "senses",
+    2
+   ]
+  ]
+ },
+ "v000302": {
+  "emblem": "cliff",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sheer",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "cliff",
+    "template": "object3d",
+    "ground": "#7a9a62",
+    "models": [
+     {
+      "id": "cliff",
+      "kind": "cliff",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "sheer cliff 陡峭悬崖",
+      "info": "几乎垂直的岩壁：sheer 表示陡峭的、垂直的。"
+     },
+     {
+      "id": "path",
+      "kind": "path",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "The path runs along a sheer cliff.",
+      "info": "小路沿着陡峭悬崖延伸。"
+     },
+     {
+      "id": "walker",
+      "kind": "person",
+      "pos": [
+       -1.6,
+       0,
+       1.3
+      ],
+      "scale": 0.7,
+      "label": "行人",
+      "info": "沿崖边小路行走的人，衬托崖壁的垂直高度。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cliff",
+      "action": "walk"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "陡峭的",
+    "senses",
+    0
+   ],
+   [
+    "sheer cliff",
+    "cliff",
+    1
+   ]
+  ],
+  "intro": [
+   "cliff",
+   0
+  ]
+ },
+ "v000303": {
+  "emblem": "curtain",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sheer",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "curtain",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "window",
+      "kind": "window",
+      "pos": [
+       0,
+       0,
+       -0.2
+      ],
+      "label": "窗外的光",
+      "info": "光线可以透过轻薄的布料。"
+     },
+     {
+      "id": "fabric",
+      "kind": "curtain",
+      "pos": [
+       0,
+       0,
+       0.2
+      ],
+      "label": "sheer fabric 轻薄透明的布料",
+      "info": "The curtain is made of sheer fabric. 窗帘由轻薄透明的布料制成。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "fabric",
+      "action": "wave"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "轻薄透明的。",
+    "senses",
+    0
+   ],
+   [
+    "sheer fabric",
+    "curtain",
+    1
+   ]
+  ],
+  "intro": [
+   "curtain",
+   0
+  ]
+ },
+ "v000304": {
+  "emblem": "olive",
+  "scenes": [
+   {
+    "id": "coast",
+    "template": "object3d",
+    "ground": "#d9c48f",
+    "sky": "#9fd3f2",
+    "models": [
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       0,
+       -2.2
+      ],
+      "label": "蓝色海面",
+      "info": "地中海的海域：the Mediterranean Sea。"
+     },
+     {
+      "id": "olive",
+      "kind": "olive",
+      "pos": [
+       -1.6,
+       0,
+       1.1
+      ],
+      "label": "沿岸橄榄树",
+      "info": "沿岸橄榄树：联想 Mediterranean climate 地中海气候。"
+     },
+     {
+      "id": "olive2",
+      "kind": "olive",
+      "pos": [
+       1.7,
+       0,
+       1.4
+      ],
+      "scale": 0.8,
+      "label": "",
+      "info": "沿岸橄榄树。"
+     },
+     {
+      "id": "sun",
+      "kind": "sun",
+      "pos": [
+       2.6,
+       3.4,
+       -3
+      ],
+      "label": "气候 climate",
+      "info": "作形容词修饰 climate：Mediterranean climate 地中海气候。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "olive",
+      "caption": "气候 climate · 海岸 coast"
+     },
+     {
+      "focus": "sea",
+      "caption": "海域 the Mediterranean"
+     }
+    ]
+   },
+   {
+    "id": "pos",
+    "template": "polysemy",
+    "center": "Mediterranean",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "use",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "w",
+      "text": "Mediterranean"
+     },
+     {
+      "id": "adj",
+      "text": "adj. + climate / coast",
+      "zh": "地中海的"
+     },
+     {
+      "id": "n",
+      "text": "the Mediterranean",
+      "zh": "地中海"
+     }
+    ],
+    "edges": [
+     {
+      "from": "w",
+      "to": "adj",
+      "label": "作形容词修饰名词"
+     },
+     {
+      "from": "w",
+      "to": "n",
+      "label": "作名词常与 the 连用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "地中海的。",
+    "coast",
+    0
+   ],
+   [
+    "可作形容词和名词",
+    "pos",
+    0
+   ],
+   [
+    "作形容词修饰",
+    "use",
+    2
+   ],
+   [
+    "用一幅沿岸",
+    "coast",
+    1
+   ]
+  ]
+ },
+ "v000305": {
+  "emblem": "ship",
+  "scenes": [
+   {
+    "id": "pos",
+    "template": "polysemy",
+    "center": "Mediterranean",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "sea",
+    "template": "action3d",
+    "ground": "#d9c48f",
+    "sky": "#9fd3f2",
+    "models": [
+     {
+      "id": "sea",
+      "kind": "sea",
+      "pos": [
+       0,
+       0,
+       -1
+      ],
+      "scale": 1.4,
+      "label": "the Mediterranean Sea 地中海",
+      "info": "地中海是被陆地环绕的海。"
+     },
+     {
+      "id": "ship",
+      "kind": "ship",
+      "pos": [
+       -2.5,
+       0.05,
+       -1
+      ],
+      "label": "They crossed the Mediterranean by ship.",
+      "info": "他们乘船横渡地中海。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "sea"
+     },
+     {
+      "focus": "ship",
+      "action": "sail"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "地中海。",
+    "pos",
+    0
+   ],
+   [
+    "the Mediterranean Sea",
+    "sea",
+    1
+   ]
+  ],
+  "intro": [
+   "sea",
+   0
+  ]
+ },
+ "v000306": {
+  "emblem": "flame",
+  "derivatives": [
+   {
+    "word": "caloric",
+    "zh": "热量的"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "energy",
+    "template": "abstract",
+    "kind": "burn",
+    "labels": {
+     "title": "calorie 热量单位",
+     "in": "calorie intake 热量摄入",
+     "out": "burn calories 消耗热量"
+    }
+   },
+   {
+    "id": "unit",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "k",
+      "text": "1 kilocalorie",
+      "zh": "1 千卡"
+     },
+     {
+      "id": "c",
+      "text": "1,000 calories",
+      "zh": "一千小卡"
+     },
+     {
+      "id": "u",
+      "text": "calorie",
+      "zh": "营养和运动语境中通常指千卡"
+     }
+    ],
+    "edges": [
+     {
+      "from": "k",
+      "to": "c",
+      "label": "相当于"
+     },
+     {
+      "from": "u",
+      "to": "k",
+      "label": "通常指"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "calorie",
+    "steps": [
+     {
+      "result": "calorie",
+      "rule": "名词：卡路里，热量单位"
+     },
+     {
+      "result": "caloric",
+      "rule": "caloric 表示热量的",
+      "highlight": "ic"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "卡路里",
+    "energy",
+    0
+   ],
+   [
+    "千卡",
+    "unit",
+    2
+   ],
+   [
+    "burn calories",
+    "energy",
+    1
+   ],
+   [
+    "caloric",
+    "form",
+    1
+   ]
+  ]
+ },
+ "v000307": {
+  "emblem": "cracker",
+  "scenes": [
+   {
+    "id": "snack",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "plate",
+      "kind": "plate",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "cheese and crackers 奶酪配饼干",
+      "info": "We prepared cheese and crackers as a snack."
+     },
+     {
+      "id": "cracker",
+      "kind": "cracker",
+      "pos": [
+       -0.5,
+       0.12,
+       0.1
+      ],
+      "label": "薄脆饼干",
+      "info": "cracker：薄脆饼干，咬下去发出脆响。"
+     },
+     {
+      "id": "cheese",
+      "kind": "cheese",
+      "pos": [
+       0.6,
+       0.12,
+       0
+      ],
+      "label": "奶酪",
+      "info": "cheese 奶酪。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cracker",
+      "action": "crunch"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "crack",
+    "steps": [
+     {
+      "result": "crack",
+      "rule": "crack：发出清脆声"
+     },
+     {
+      "result": "cracker",
+      "rule": "联系 crack 和 -er 的词形",
+      "highlight": "er"
+     }
+    ]
+   },
+   {
+    "id": "xmas",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "xc",
+      "kind": "xcracker",
+      "pos": [
+       0,
+       0.5,
+       0
+      ],
+      "label": "Christmas cracker 圣诞拉炮",
+      "info": "节庆餐桌上的纸质拉炮，拉开会发出响声，里面常放小礼物。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "xc",
+      "action": "pull"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "薄脆饼干",
+    "snack",
+    0
+   ],
+   [
+    "可联系 crack",
+    "form",
+    1
+   ],
+   [
+    "Christmas cracker",
+    "xmas",
+    0
+   ]
+  ]
+ },
+ "v000308": {
+  "emblem": "xcracker",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "cracker",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "xmas",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "xc",
+      "kind": "xcracker",
+      "pos": [
+       0,
+       0.5,
+       0
+      ],
+      "label": "Christmas cracker 圣诞拉炮",
+      "info": "The children pulled Christmas crackers at dinner."
+     },
+     {
+      "id": "kid1",
+      "kind": "person",
+      "pos": [
+       -2.2,
+       0,
+       0
+      ],
+      "scale": 0.6,
+      "label": "",
+      "info": "拉炮的孩子。"
+     },
+     {
+      "id": "kid2",
+      "kind": "person",
+      "pos": [
+       2.2,
+       0,
+       0
+      ],
+      "scale": 0.6,
+      "label": "",
+      "info": "拉炮的孩子。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "xc"
+     },
+     {
+      "focus": "xc",
+      "action": "pull"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "拉炮；爆响物",
+    "senses",
+    0
+   ],
+   [
+    "Christmas cracker",
+    "xmas",
+    1
+   ]
+  ],
+  "intro": [
+   "xmas",
+   0
+  ]
+ },
+ "v000309": {
+  "emblem": "pan",
+  "derivatives": [
+   {
+    "word": "fried",
+    "zh": "过去式"
+   },
+   {
+    "word": "frying",
+    "zh": "现在分词"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "two",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "pan",
+      "kind": "pan",
+      "pos": [
+       -1.6,
+       0,
+       0
+      ],
+      "label": "平底锅 fry an egg",
+      "info": "动词 fry：油炸、煎。I fried an egg for breakfast."
+     },
+     {
+      "id": "pond",
+      "kind": "pond",
+      "pos": [
+       1.8,
+       0,
+       0
+      ],
+      "label": "育苗池 fish fry",
+      "info": "名词 fry：鱼苗、幼鱼。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "pan",
+      "action": "fry"
+     },
+     {
+      "focus": "pond",
+      "action": "swim"
+     },
+     {
+      "focus": null,
+      "action": "fry"
+     }
+    ]
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "fry",
+      "text": "fry"
+     },
+     {
+      "id": "fried",
+      "text": "fried",
+      "zh": "y → i + ed"
+     },
+     {
+      "id": "frying",
+      "text": "frying",
+      "zh": "保留 y + ing"
+     }
+    ],
+    "edges": [
+     {
+      "from": "fry",
+      "to": "fried",
+      "label": "过去式"
+     },
+     {
+      "from": "fry",
+      "to": "frying",
+      "label": "现在分词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "油炸；煎",
+    "two",
+    0
+   ],
+   [
+    "过去式 fried",
+    "forms",
+    1
+   ],
+   [
+    "现在分词 frying",
+    "forms",
+    2
+   ],
+   [
+    "另一个名词义",
+    "two",
+    1
+   ],
+   [
+    "用平底锅",
+    "two",
+    2
+   ]
+  ]
+ },
+ "v000310": {
+  "emblem": "pond",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "fry",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "pond",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "pond",
+      "kind": "pond",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "scale": 1.5,
+      "options": {
+       "count": 40
+      },
+      "label": "fish fry 鱼苗",
+      "info": "The farm released a large number of fish fry. 养殖场放流了大量鱼苗。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "pond",
+      "action": "swim"
+     },
+     {
+      "focus": "pond",
+      "action": "release"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "鱼苗；幼鱼",
+    "senses",
+    0
+   ],
+   [
+    "fish fry",
+    "pond",
+    1
+   ]
+  ],
+  "intro": [
+   "pond",
+   0
+  ]
+ },
+ "v000311": {
+  "emblem": "lemon",
+  "derivatives": [
+   {
+    "word": "sourness",
+    "zh": "酸味；不快"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "lemon",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "lemon",
+      "kind": "lemon",
+      "pos": [
+       0,
+       0.6,
+       0
+      ],
+      "label": "sour taste 酸味",
+      "info": "This lemon has a very sour taste. 这个柠檬很酸。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "lemon",
+      "action": "squeeze"
+     }
+    ]
+   },
+   {
+    "id": "link",
+    "template": "abstract",
+    "kind": "sour",
+    "labels": {
+     "a": "一方",
+     "b": "另一方",
+     "good": "关系良好",
+     "bad": "relations soured 关系恶化"
+    }
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "sour",
+    "steps": [
+     {
+      "result": "sour",
+      "rule": "形容词 酸的 / 动词 变酸、恶化"
+     },
+     {
+      "result": "sourness",
+      "rule": "sourness 表示酸味或不快",
+      "highlight": "ness"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "酸的；酸味的",
+    "lemon",
+    0
+   ],
+   [
+    "也可作动词",
+    "link",
+    0
+   ],
+   [
+    "sourness",
+    "form",
+    1
+   ],
+   [
+    "relations soured",
+    "link",
+    1
+   ],
+   [
+    "酸涩的感受",
+    "link",
+    1
+   ]
+  ]
+ },
+ "v000312": {
+  "emblem": "building",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sour",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "rel",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "a",
+      "kind": "building",
+      "pos": [
+       -2,
+       0,
+       0
+      ],
+      "label": "公司 A",
+      "info": "两家公司之间的关系。"
+     },
+     {
+      "id": "b",
+      "kind": "building",
+      "pos": [
+       2,
+       0,
+       0
+      ],
+      "options": {
+       "color": "#7c8fb0"
+      },
+      "label": "公司 B",
+      "info": "两家公司之间的关系。"
+     },
+     {
+      "id": "bridge",
+      "kind": "bond",
+      "pos": [
+       0,
+       1.6,
+       0
+      ],
+      "label": "relations sour 关系恶化",
+      "info": "Relations between the two companies gradually soured. 关系逐渐恶化。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "bridge",
+      "action": "sour"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "变坏；恶化",
+    "senses",
+    0
+   ],
+   [
+    "relations sour",
+    "rel",
+    1
+   ]
+  ],
+  "intro": [
+   "rel",
+   0
+  ]
+ },
+ "v000313": {
+  "emblem": "bamboo",
+  "scenes": [
+   {
+    "id": "grove",
+    "template": "object3d",
+    "ground": "#6f9a58",
+    "models": [
+     {
+      "id": "bamboo",
+      "kind": "bamboo",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bamboo 竹子",
+      "info": "一节节的竹竿。"
+     },
+     {
+      "id": "forest",
+      "kind": "bamboo",
+      "pos": [
+       -2,
+       0,
+       -1.4
+      ],
+      "options": {
+       "count": 9
+      },
+      "label": "bamboo forest 竹林",
+      "info": "There is a bamboo forest at the foot of the mountain."
+     },
+     {
+      "id": "stool",
+      "kind": "stool",
+      "pos": [
+       1.8,
+       0,
+       0.8
+      ],
+      "label": "bamboo furniture 竹制家具",
+      "info": "用竹子制作的家具。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "bamboo",
+      "action": "grow"
+     },
+     {
+      "focus": null,
+      "action": "grow"
+     },
+     {
+      "focus": "bamboo"
+     }
+    ]
+   },
+   {
+    "id": "spell",
+    "template": "morph",
+    "base": "bamboo",
+    "steps": [
+     {
+      "result": "bamboo",
+      "rule": "末尾 oo 读长元音 /uː/",
+      "highlight": "oo"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "竹子。",
+    "grove",
+    0
+   ],
+   [
+    "bamboo forest",
+    "grove",
+    1
+   ],
+   [
+    "末尾 oo",
+    "spell",
+    0
+   ]
+  ]
+ },
+ "v000314": {
+  "emblem": "feet",
+  "derivatives": [
+   {
+    "word": "barely",
+    "zh": "仅仅；几乎不"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "beach",
+    "template": "object3d",
+    "ground": "#e8d4a2",
+    "sky": "#a8d8f0",
+    "models": [
+     {
+      "id": "feet",
+      "kind": "feet",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "bare feet 赤脚",
+      "info": "The children ran on the beach with bare feet. 没有鞋袜覆盖的脚。"
+     },
+     {
+      "id": "prints",
+      "kind": "prints",
+      "pos": [
+       0,
+       0.01,
+       1.2
+      ],
+      "label": "沙滩脚印",
+      "info": "赤脚在沙滩上留下的脚印。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "feet",
+      "action": "uncover"
+     },
+     {
+      "focus": "prints"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "bare",
+    "steps": [
+     {
+      "result": "bare",
+      "rule": "完整词：没有覆盖"
+     },
+     {
+      "result": "barely",
+      "rule": "barely 仅仅、几乎不：相关派生形式，不能替换 bare",
+      "highlight": "ly"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "裸露的",
+    "beach",
+    0
+   ],
+   [
+    "bare 是完整词",
+    "form",
+    0
+   ],
+   [
+    "bare feet",
+    "beach",
+    1
+   ],
+   [
+    "barely",
+    "form",
+    1
+   ]
+  ]
+ },
+ "v000315": {
+  "emblem": "feet",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bare",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "min",
+    "template": "abstract",
+    "kind": "minimum",
+    "labels": {
+     "title": "bare minimum 最低限度",
+     "line": "安全要求的最低限度"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "最基本的",
+    "senses",
+    0
+   ],
+   [
+    "bare minimum",
+    "min",
+    0
+   ]
+  ],
+  "intro": [
+   "min",
+   0
+  ]
+ },
+ "v000316": {
+  "emblem": "branch",
+  "derivatives": [
+   {
+    "word": "budding",
+    "zh": "发芽中的"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "branch",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "branch",
+      "kind": "branch",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "flower bud 花蕾",
+      "info": "New flower buds appeared on the branches in spring."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "branch",
+      "action": "swell"
+     },
+     {
+      "focus": "branch",
+      "action": "open"
+     }
+    ]
+   },
+   {
+    "id": "pos",
+    "template": "polysemy",
+    "center": "bud",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "a",
+      "text": "bud"
+     },
+     {
+      "id": "b",
+      "text": "budd",
+      "zh": "双写 d"
+     },
+     {
+      "id": "c",
+      "text": "budding",
+      "zh": "+ ing"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": "双写 d"
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "加 ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "花蕾；芽",
+    "branch",
+    0
+   ],
+   [
+    "短小整词",
+    "pos",
+    0
+   ],
+   [
+    "budding",
+    "forms",
+    2
+   ],
+   [
+    "把枝头鼓起",
+    "branch",
+    1
+   ]
+  ]
+ },
+ "v000317": {
+  "emblem": "branch",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "bud",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "warm",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "tree",
+      "kind": "branch",
+      "pos": [
+       -0.6,
+       0,
+       0
+      ],
+      "label": "begin to bud 开始发芽",
+      "info": "The trees began to bud as the temperature rose."
+     },
+     {
+      "id": "temp",
+      "kind": "thermometer",
+      "pos": [
+       1.8,
+       0,
+       0.3
+      ],
+      "label": "气温上升",
+      "info": "随着气温上升，树木开始发芽。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "tree",
+      "action": "warm"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "发芽。",
+    "senses",
+    0
+   ],
+   [
+    "begin to bud",
+    "warm",
+    1
+   ]
+  ],
+  "intro": [
+   "warm",
+   0
+  ]
+ },
+ "v000318": {
+  "emblem": "cane",
+  "scenes": [
+   {
+    "id": "three",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "walk",
+      "kind": "cane",
+      "pos": [
+       -2,
+       0,
+       0
+      ],
+      "label": "walking cane 手杖",
+      "info": "The elderly man uses a walking cane. 走路支撑用的手杖。"
+     },
+     {
+      "id": "sugar",
+      "kind": "sugarcane",
+      "pos": [
+       0,
+       0,
+       -0.4
+      ],
+      "label": "sugar cane 甘蔗",
+      "info": "sugar cane 是甘蔗。"
+     },
+     {
+      "id": "chair",
+      "kind": "chair",
+      "pos": [
+       2,
+       0,
+       0.2
+      ],
+      "label": "cane furniture 藤制家具",
+      "info": "cane furniture 可指藤制家具。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "walk"
+     },
+     {
+      "focus": null,
+      "action": "line"
+     },
+     {
+      "focus": null,
+      "action": "glow"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "cane",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "手杖；藤条",
+    "three",
+    0
+   ],
+   [
+    "walking cane",
+    "three",
+    1
+   ],
+   [
+    "细长杆状",
+    "three",
+    2
+   ],
+   [
+    "结合修饰词",
+    "senses",
+    0
+   ]
+  ]
+ },
+ "v000319": {
+  "emblem": "sugarcane",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "cane",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "field",
+    "template": "object3d",
+    "ground": "#8a7a4a",
+    "models": [
+     {
+      "id": "cane",
+      "kind": "sugarcane",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "options": {
+       "count": 12
+      },
+      "label": "sugar cane 甘蔗",
+      "info": "Sugar cane is widely grown in this region. 甘蔗在这一地区广泛种植。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "cane",
+      "action": "grow"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "甘蔗。",
+    "senses",
+    0
+   ],
+   [
+    "sugar cane",
+    "field",
+    1
+   ]
+  ],
+  "intro": [
+   "field",
+   0
+  ]
+ },
+ "v000320": {
+  "emblem": "hay",
+  "scenes": [
+   {
+    "id": "farm",
+    "template": "action3d",
+    "ground": "#9bb36a",
+    "models": [
+     {
+      "id": "barn",
+      "kind": "barn",
+      "pos": [
+       1.8,
+       0,
+       -1.2
+      ],
+      "label": "谷仓 barn",
+      "info": "存放干草的谷仓。"
+     },
+     {
+      "id": "bale",
+      "kind": "hay",
+      "pos": [
+       -1.6,
+       0,
+       0.6
+      ],
+      "label": "a bale of hay 一捆干草",
+      "info": "The farmer moved a bale of hay into the barn."
+     },
+     {
+      "id": "farmer",
+      "kind": "person",
+      "pos": [
+       -2.4,
+       0,
+       0.6
+      ],
+      "options": {
+       "color": "#3d6fb3"
+      },
+      "label": "农夫",
+      "info": "把一捆干草搬进谷仓的农夫。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "bale"
+     },
+     {
+      "focus": "bale",
+      "action": "carry"
+     }
+    ]
+   },
+   {
+    "id": "count",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "h",
+      "text": "hay",
+      "zh": "晒干、常作饲料的草"
+     },
+     {
+      "id": "u",
+      "text": "通常不可数"
+     },
+     {
+      "id": "b",
+      "text": "a bale of hay",
+      "zh": "一捆干草"
+     }
+    ],
+    "edges": [
+     {
+      "from": "h",
+      "to": "u",
+      "label": "可数性"
+     },
+     {
+      "from": "u",
+      "to": "b",
+      "label": "用量词计量"
+     }
+    ]
+   },
+   {
+    "id": "vs",
+    "template": "relations",
+    "center": "hay",
+    "zh": "干草：晒干、常作饲料的草",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "straw",
+        "zh": "谷物收割后留下的秆"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "干草。",
+    "farm",
+    0
+   ],
+   [
+    "通常不可数",
+    "count",
+    2
+   ],
+   [
+    "对比 straw",
+    "vs",
+    0
+   ],
+   [
+    "想象农夫",
+    "farm",
+    1
+   ]
+  ]
+ },
+ "v000321": {
+  "emblem": "rope",
+  "derivatives": [
+   {
+    "word": "knotted",
+    "zh": "过去式"
+   },
+   {
+    "word": "knotting",
+    "zh": "现在分词"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "rope",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "rope",
+      "kind": "rope",
+      "pos": [
+       0,
+       0.8,
+       0
+      ],
+      "label": "tie a knot 打结",
+      "info": "Please tie a secure knot in the rope."
+     },
+     {
+      "id": "rope2",
+      "kind": "rope",
+      "pos": [
+       0,
+       0.8,
+       1.2
+      ],
+      "options": {
+       "pair": true
+      },
+      "label": "knot two ropes together",
+      "info": "把两根绳子系在一起。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "rope",
+      "action": "tie"
+     },
+     {
+      "focus": "rope2",
+      "action": "join"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "knot",
+      "ipa": "/nɑːt/",
+      "zh": "结；打结（k 不发音）"
+     },
+     {
+      "text": "not",
+      "ipa": "/nɑːt/",
+      "zh": "不"
+     }
+    ],
+    "same": true,
+    "note": "词首 k 不发音，knot 与 not 同音"
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "k",
+      "text": "knot"
+     },
+     {
+      "id": "a",
+      "text": "knotted",
+      "zh": "双写 t + ed"
+     },
+     {
+      "id": "b",
+      "text": "knotting",
+      "zh": "双写 t + ing"
+     }
+    ],
+    "edges": [
+     {
+      "from": "k",
+      "to": "a",
+      "label": "过去式"
+     },
+     {
+      "from": "k",
+      "to": "b",
+      "label": "现在分词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "结；绳结",
+    "rope",
+    0
+   ],
+   [
+    "k 不发音",
+    "sound",
+    0
+   ],
+   [
+    "名词是结",
+    "forms",
+    2
+   ],
+   [
+    "记住一段绳子",
+    "rope",
+    1
+   ]
+  ]
+ },
+ "v000322": {
+  "emblem": "rope",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "knot",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "join",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "ropes",
+      "kind": "rope",
+      "pos": [
+       0,
+       0.8,
+       0
+      ],
+      "options": {
+       "pair": true
+      },
+      "label": "knot together 系在一起",
+      "info": "He knotted the two ropes together."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "ropes"
+     },
+     {
+      "focus": "ropes",
+      "action": "join"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "打结；缠结",
+    "senses",
+    0
+   ],
+   [
+    "knot together",
+    "join",
+    1
+   ]
+  ],
+  "intro": [
+   "join",
+   0
+  ]
+ },
+ "v000323": {
+  "emblem": "vase",
+  "scenes": [
+   {
+    "id": "vase",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "vase",
+      "kind": "vase",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "options": {
+       "count": 1
+      },
+      "label": "a white lily 一朵白百合",
+      "info": "There are several white lilies in the vase."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "vase"
+     },
+     {
+      "focus": "vase",
+      "action": "count"
+     }
+    ]
+   },
+   {
+    "id": "plural",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "a",
+      "text": "lily"
+     },
+     {
+      "id": "b",
+      "text": "lil‿",
+      "zh": "去掉 y"
+     },
+     {
+      "id": "c",
+      "text": "lilies",
+      "zh": "+ ies"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": "结尾 y"
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "改为 ies"
+     }
+    ]
+   },
+   {
+    "id": "names",
+    "template": "relations",
+    "center": "lily",
+    "zh": "百合花",
+    "groups": [
+     {
+      "type": "related",
+      "words": [
+       {
+        "w": "white lily",
+        "zh": "白百合"
+       },
+       {
+        "w": "water lily",
+        "zh": "睡莲：相关名称，不是同一种植物"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "百合花。",
+    "vase",
+    0
+   ],
+   [
+    "复数 lilies",
+    "plural",
+    2
+   ],
+   [
+    "white lily",
+    "names",
+    0
+   ],
+   [
+    "用花瓶中的白花",
+    "vase",
+    1
+   ]
+  ]
+ },
+ "v000324": {
+  "emblem": "pine",
+  "derivatives": [
+   {
+    "word": "pining",
+    "zh": "现在分词"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "forest",
+    "template": "object3d",
+    "ground": "#6d8f57",
+    "models": [
+     {
+      "id": "pine",
+      "kind": "pine",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pine tree 松树",
+      "info": "The hillside is covered with pine trees."
+     },
+     {
+      "id": "hill",
+      "kind": "pine",
+      "pos": [
+       -2.2,
+       0,
+       -1.6
+      ],
+      "options": {
+       "count": 6
+      },
+      "label": "",
+      "info": "山坡上的松林。"
+     },
+     {
+      "id": "frame",
+      "kind": "frame",
+      "pos": [
+       2.2,
+       0,
+       0.8
+      ],
+      "label": "故乡松林照片",
+      "info": "联想：离乡的人望着故乡松林照片，pine for home 思念家乡。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "pine"
+     },
+     {
+      "focus": "frame",
+      "action": "long"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pine",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "a",
+      "text": "pine"
+     },
+     {
+      "id": "b",
+      "text": "pin",
+      "zh": "去掉词尾 e"
+     },
+     {
+      "id": "c",
+      "text": "pining",
+      "zh": "+ ing"
+     }
+    ],
+    "edges": [
+     {
+      "from": "a",
+      "to": "b",
+      "label": "去 e"
+     },
+     {
+      "from": "b",
+      "to": "c",
+      "label": "加 ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "松树。",
+    "forest",
+    0
+   ],
+   [
+    "可表示松树或思念",
+    "senses",
+    0
+   ],
+   [
+    "pine tree 是松树",
+    "senses",
+    1
+   ],
+   [
+    "pining",
+    "forms",
+    2
+   ],
+   [
+    "可想象离乡",
+    "forest",
+    1
+   ]
+  ]
+ },
+ "v000325": {
+  "emblem": "frame",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "pine",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "long",
+    "template": "abstract",
+    "kind": "longing",
+    "labels": {
+     "title": "pine for 渴望；思念",
+     "person": "他",
+     "home": "家乡 hometown"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "思念；渴望",
+    "senses",
+    0
+   ],
+   [
+    "pine for",
+    "long",
+    0
+   ]
+  ],
+  "intro": [
+   "long",
+   0
+  ]
+ },
+ "v000326": {
+  "emblem": "peach",
+  "derivatives": [
+   {
+    "word": "ripen",
+    "zh": "使成熟；变熟"
+   },
+   {
+    "word": "ripeness",
+    "zh": "成熟状态"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "peach",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "green",
+      "kind": "peach",
+      "pos": [
+       -1.2,
+       0.5,
+       0
+      ],
+      "options": {
+       "ripe": false
+      },
+      "label": "硬青桃",
+      "info": "还没成熟的桃子：硬、青。"
+     },
+     {
+      "id": "ripe",
+      "kind": "peach",
+      "pos": [
+       1.2,
+       0.5,
+       0
+      ],
+      "options": {
+       "ripe": true
+      },
+      "label": "ripe fruit 熟桃",
+      "info": "These peaches are ripe and ready to eat."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "ripe"
+     },
+     {
+      "focus": null,
+      "action": "ripen"
+     }
+    ]
+   },
+   {
+    "id": "tree",
+    "template": "tree3d",
+    "root": "ripe",
+    "zh": "成熟的",
+    "branches": [
+     {
+      "word": "ripen",
+      "zh": "使成熟；变熟",
+      "rule": "+ en 动词线索"
+     },
+     {
+      "word": "ripeness",
+      "zh": "成熟状态",
+      "rule": "+ ness"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "成熟的；熟透的",
+    "peach",
+    0
+   ],
+   [
+    "相关动词 ripen",
+    "tree",
+    2
+   ],
+   [
+    "en 可作为动词",
+    "tree",
+    1
+   ],
+   [
+    "用硬青桃",
+    "peach",
+    1
+   ]
+  ]
+ },
+ "v000327": {
+  "emblem": "flower",
+  "derivatives": [
+   {
+    "word": "scented",
+    "zh": "有香味的"
+   },
+   {
+    "word": "scentless",
+    "zh": "无气味的"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "garden",
+    "template": "action3d",
+    "ground": "#7fa968",
+    "models": [
+     {
+      "id": "flower",
+      "kind": "flower",
+      "pos": [
+       -1.5,
+       0,
+       0
+      ],
+      "label": "pleasant scent 怡人的香味",
+      "info": "A pleasant floral scent filled the garden."
+     },
+     {
+      "id": "deer",
+      "kind": "deer",
+      "pos": [
+       1.6,
+       0,
+       0.3
+      ],
+      "label": "动物嗅到危险",
+      "info": "动词 scent：嗅到、察觉。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "flower",
+      "action": "scent"
+     },
+     {
+      "focus": "deer",
+      "action": "sniff"
+     }
+    ]
+   },
+   {
+    "id": "pos",
+    "template": "polysemy",
+    "center": "scent",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "tree",
+    "template": "tree3d",
+    "root": "scent",
+    "zh": "气味",
+    "branches": [
+     {
+      "word": "scented",
+      "zh": "有香味的",
+      "rule": "+ ed"
+     },
+     {
+      "word": "scentless",
+      "zh": "无气味的",
+      "rule": "+ less"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "scent",
+      "ipa": "/sent/",
+      "zh": "气味；嗅到"
+     },
+     {
+      "text": "sent",
+      "ipa": "/sent/",
+      "zh": "send 的过去式"
+     }
+    ],
+    "same": true,
+    "note": "同音，但拼写和意思不同"
+   }
+  ],
+  "binds": [
+   [
+    "气味；香味",
+    "garden",
+    0
+   ],
+   [
+    "作为名词是气味",
+    "pos",
+    0
+   ],
+   [
+    "scented",
+    "tree",
+    2
+   ],
+   [
+    "与 sent 同音",
+    "sound",
+    0
+   ],
+   [
+    "把闻到花香",
+    "garden",
+    1
+   ]
+  ]
+ },
+ "v000328": {
+  "emblem": "deer",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "scent",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "danger",
+    "template": "action3d",
+    "ground": "#7fa968",
+    "models": [
+     {
+      "id": "deer",
+      "kind": "deer",
+      "pos": [
+       -1,
+       0,
+       0
+      ],
+      "label": "scent danger 察觉危险",
+      "info": "Animals can quickly scent danger. 动物能很快察觉危险。"
+     },
+     {
+      "id": "wolf",
+      "kind": "wolf",
+      "pos": [
+       2.4,
+       0,
+       -1.4
+      ],
+      "label": "危险",
+      "info": "远处的危险气味。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "deer"
+     },
+     {
+      "focus": "deer",
+      "action": "sniff"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "闻到；察觉",
+    "senses",
+    0
+   ],
+   [
+    "scent danger",
+    "danger",
+    1
+   ]
+  ],
+  "intro": [
+   "danger",
+   0
+  ]
+ },
+ "v000329": {
+  "emblem": "furrows",
+  "derivatives": [
+   {
+    "word": "sowed",
+    "zh": "过去式"
+   },
+   {
+    "word": "sown",
+    "zh": "过去分词"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "field",
+    "template": "action3d",
+    "ground": "#7a5a3a",
+    "models": [
+     {
+      "id": "soil",
+      "kind": "furrows",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "sow seeds 播种",
+      "info": "Farmers sow wheat seeds in spring."
+     },
+     {
+      "id": "farmer",
+      "kind": "person",
+      "pos": [
+       -1.8,
+       0,
+       0.6
+      ],
+      "options": {
+       "color": "#4f7d3a"
+      },
+      "label": "农民",
+      "info": "撒播种子的农民。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "soil",
+      "action": "sow"
+     }
+    ]
+   },
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "sow (v.)",
+      "ipa": "/soʊ/",
+      "zh": "播种；散布"
+     },
+     {
+      "text": "sow (n.)",
+      "ipa": "/saʊ/",
+      "zh": "母猪"
+     }
+    ],
+    "same": false,
+    "note": "同一拼写，按词性分两种读音"
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "s",
+      "text": "sow"
+     },
+     {
+      "id": "p",
+      "text": "sowed",
+      "zh": "过去式"
+     },
+     {
+      "id": "pp",
+      "text": "sown / sowed",
+      "zh": "过去分词"
+     },
+     {
+      "id": "d",
+      "text": "sow doubt",
+      "zh": "散布怀疑"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "p",
+      "label": "过去式"
+     },
+     {
+      "from": "s",
+      "to": "pp",
+      "label": "过去分词"
+     },
+     {
+      "from": "s",
+      "to": "d",
+      "label": "搭配"
+     }
+    ]
+   },
+   {
+    "id": "pig",
+    "template": "object3d",
+    "ground": "#9bb36a",
+    "models": [
+     {
+      "id": "sow",
+      "kind": "pig",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "sow /saʊ/ 母猪",
+      "info": "名词 sow 读 /saʊ/，复数 sows。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "sow"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "播种。",
+    "field",
+    0
+   ],
+   [
+    "按词性分发音",
+    "sound",
+    0
+   ],
+   [
+    "动词播种读",
+    "forms",
+    3
+   ],
+   [
+    "名词母猪",
+    "pig",
+    0
+   ],
+   [
+    "不要因拼写相同",
+    "sound",
+    2
+   ]
+  ]
+ },
+ "v000330": {
+  "emblem": "furrows",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "sow",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "doubt",
+    "template": "abstract",
+    "kind": "spread",
+    "labels": {
+     "title": "sow doubt 散布怀疑",
+     "seed": "传言 rumor",
+     "team": "团队"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "散布；播下",
+    "senses",
+    0
+   ],
+   [
+    "sow doubt",
+    "doubt",
+    0
+   ]
+  ],
+  "intro": [
+   "doubt",
+   0
+  ]
+ },
+ "v000331": {
+  "emblem": "pig",
+  "scenes": [
+   {
+    "id": "sound",
+    "template": "homophone",
+    "cards": [
+     {
+      "text": "sow (n.)",
+      "ipa": "/saʊ/",
+      "zh": "母猪"
+     },
+     {
+      "text": "sow (v.)",
+      "ipa": "/soʊ/",
+      "zh": "播种"
+     }
+    ],
+    "same": false,
+    "note": "本条义项：名词母猪，读 /saʊ/"
+   },
+   {
+    "id": "farm",
+    "template": "object3d",
+    "ground": "#9bb36a",
+    "models": [
+     {
+      "id": "sow",
+      "kind": "pig",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "breeding sow 繁殖母猪",
+      "info": "The farm keeps several breeding sows."
+     },
+     {
+      "id": "p1",
+      "kind": "pig",
+      "pos": [
+       1.4,
+       0,
+       0.8
+      ],
+      "scale": 0.45,
+      "label": "",
+      "info": "小猪。"
+     },
+     {
+      "id": "p2",
+      "kind": "pig",
+      "pos": [
+       -1.3,
+       0,
+       0.9
+      ],
+      "scale": 0.45,
+      "rot": 2.4,
+      "label": "",
+      "info": "小猪。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "sow"
+     },
+     {
+      "focus": null,
+      "action": "walk"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "母猪。",
+    "sound",
+    0
+   ],
+   [
+    "breeding sow",
+    "farm",
+    1
+   ]
+  ],
+  "intro": [
+   "farm",
+   0
+  ]
+ },
+ "v000332": {
+  "emblem": "stem",
+  "derivatives": [
+   {
+    "word": "stemmed",
+    "zh": "过去式"
+   },
+   {
+    "word": "stemming",
+    "zh": "现在分词"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "plant",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "stem",
+      "kind": "stem",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "plant stem 植物茎",
+      "info": "Water moves upward through the plant stem."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "stem",
+      "action": "water"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stem",
+    "senses": [
+     {
+      "label": "plant stem",
+      "zh": "茎；梗",
+      "note": "n."
+     },
+     {
+      "label": "stem the spread",
+      "zh": "遏制传播",
+      "note": "v."
+     },
+     {
+      "label": "stem from",
+      "zh": "源于",
+      "note": "v."
+     }
+    ],
+    "active": 0
+   },
+   {
+    "id": "forms",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "s",
+      "text": "stem"
+     },
+     {
+      "id": "a",
+      "text": "stemmed",
+      "zh": "双写 m + ed"
+     },
+     {
+      "id": "b",
+      "text": "stemming",
+      "zh": "双写 m + ing"
+     }
+    ],
+    "edges": [
+     {
+      "from": "s",
+      "to": "a",
+      "label": "过去式"
+     },
+     {
+      "from": "s",
+      "to": "b",
+      "label": "现在分词"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "茎；梗",
+    "plant",
+    0
+   ],
+   [
+    "名词义是植物的茎",
+    "senses",
+    1
+   ],
+   [
+    "stemmed",
+    "forms",
+    2
+   ],
+   [
+    "stem from",
+    "senses",
+    2
+   ]
+  ]
+ },
+ "v000333": {
+  "emblem": "stem",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "stem",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "block",
+    "template": "abstract",
+    "kind": "block",
+    "labels": {
+     "title": "stem the spread of 遏制……的传播",
+     "barrier": "措施",
+     "spread": "疾病传播"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "阻止；遏制",
+    "senses",
+    0
+   ],
+   [
+    "stem the spread",
+    "block",
+    0
+   ]
+  ],
+  "intro": [
+   "block",
+   0
+  ]
+ },
+ "v000334": {
+  "emblem": "strawbale",
+  "scenes": [
+   {
+    "id": "two",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "bales",
+      "kind": "strawbale",
+      "pos": [
+       -1.7,
+       0,
+       0
+      ],
+      "label": "a straw bale 一捆稻草（不可数）",
+      "info": "Several straw bales were stacked in the barn."
+     },
+     {
+      "id": "cup",
+      "kind": "cup",
+      "pos": [
+       1.7,
+       0,
+       0
+      ],
+      "label": "a paper straw 一根纸吸管（可数）",
+      "info": "指饮料吸管时可数。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "bales"
+     },
+     {
+      "focus": "cup",
+      "action": "sip"
+     },
+     {
+      "focus": null
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "straw",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "稻草；麦秆",
+    "two",
+    0
+   ],
+   [
+    "通常不可数",
+    "senses",
+    0
+   ],
+   [
+    "指饮料吸管",
+    "two",
+    1
+   ],
+   [
+    "a straw bale",
+    "two",
+    2
+   ],
+   [
+    "想象空心细杆",
+    "two",
+    2
+   ]
+  ]
+ },
+ "v000335": {
+  "emblem": "cup",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "straw",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "cup",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "cup",
+      "kind": "cup",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "scale": 1.3,
+      "label": "drinking straw 饮料吸管",
+      "info": "The shop provides paper drinking straws."
+     }
+    ],
+    "beats": [
+     {
+      "focus": "cup"
+     },
+     {
+      "focus": "cup",
+      "action": "sip"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "吸管。",
+    "senses",
+    0
+   ],
+   [
+    "drinking straw",
+    "cup",
+    1
+   ]
+  ],
+  "intro": [
+   "cup",
+   0
+  ]
+ },
+ "v000336": {
+  "emblem": "logs",
+  "scenes": [
+   {
+    "id": "mill",
+    "template": "action3d",
+    "ground": "#9b8a6a",
+    "models": [
+     {
+      "id": "logs",
+      "kind": "logs",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "原木 timber",
+      "info": "timber 指用于建筑等用途的木材，通常不可数。"
+     },
+     {
+      "id": "planks",
+      "kind": "planks",
+      "pos": [
+       1.6,
+       0,
+       0.2
+      ],
+      "label": "加工木板",
+      "info": "锯木厂把原木加工成木板。timber industry 木材工业。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "logs"
+     },
+     {
+      "focus": null,
+      "action": "saw"
+     }
+    ]
+   },
+   {
+    "id": "uses",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "t",
+      "text": "timber",
+      "zh": "木材（不可数）"
+     },
+     {
+      "id": "i",
+      "text": "timber industry",
+      "zh": "木材工业"
+     },
+     {
+      "id": "s",
+      "text": "timber supply",
+      "zh": "木材供应"
+     }
+    ],
+    "edges": [
+     {
+      "from": "t",
+      "to": "i",
+      "label": "搭配"
+     },
+     {
+      "from": "t",
+      "to": "s",
+      "label": "搭配"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "木材；原木",
+    "mill",
+    0
+   ],
+   [
+    "timber industry",
+    "uses",
+    2
+   ],
+   [
+    "用锯木厂",
+    "mill",
+    1
+   ]
+  ]
+ },
+ "v000337": {
+  "emblem": "garden",
+  "derivatives": [
+   {
+    "word": "weeding",
+    "zh": "除草动作"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "garden",
+    "template": "action3d",
+    "ground": "#7a6a4a",
+    "models": [
+     {
+      "id": "bed",
+      "kind": "garden",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "pull weeds 拔草",
+      "info": "I pulled the weeds in the garden at the weekend. 拔去影响花苗生长的杂草。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "bed"
+     },
+     {
+      "focus": "bed",
+      "action": "pull"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "weed",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "filter",
+    "template": "abstract",
+    "kind": "filter",
+    "labels": {
+     "title": "weed out 剔除",
+     "keep": "保留",
+     "drop": "剔除"
+    }
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "weed",
+    "steps": [
+     {
+      "result": "weed",
+      "rule": "名词 杂草 / 动词 除草"
+     },
+     {
+      "result": "weeding",
+      "rule": "weeding 是除草动作",
+      "highlight": "ing"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "杂草。",
+    "garden",
+    0
+   ],
+   [
+    "名词是杂草",
+    "senses",
+    0
+   ],
+   [
+    "weed out",
+    "filter",
+    0
+   ],
+   [
+    "weeding",
+    "form",
+    1
+   ],
+   [
+    "把拔去",
+    "garden",
+    1
+   ]
+  ]
+ },
+ "v000338": {
+  "emblem": "garden",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "weed",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "filter",
+    "template": "abstract",
+    "kind": "filter",
+    "labels": {
+     "title": "weed out 淘汰；剔除",
+     "keep": "保留的选项",
+     "drop": "表现差的选项"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "除草；淘汰",
+    "senses",
+    0
+   ],
+   [
+    "weed out",
+    "filter",
+    0
+   ]
+  ],
+  "intro": [
+   "filter",
+   0
+  ]
+ },
+ "v000339": {
+  "emblem": "cow",
+  "derivatives": [
+   {
+    "word": "herder",
+    "zh": "放牧人"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "field",
+    "template": "action3d",
+    "ground": "#8fb56a",
+    "models": [
+     {
+      "id": "herd",
+      "kind": "cow",
+      "pos": [
+       -1.2,
+       0,
+       0.4
+      ],
+      "options": {
+       "count": 5
+      },
+      "label": "a herd of cattle 一群牛",
+      "info": "A herd of cattle is grazing in the field."
+     },
+     {
+      "id": "fence",
+      "kind": "fence",
+      "pos": [
+       1.8,
+       0,
+       -0.6
+      ],
+      "label": "围栏",
+      "info": "围栏与入口。"
+     },
+     {
+      "id": "herder",
+      "kind": "person",
+      "pos": [
+       -3,
+       0,
+       1.2
+      ],
+      "options": {
+       "color": "#a0522d"
+      },
+      "label": "herder 牧人",
+      "info": "herder 指放牧或驱赶动物的人。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "herd",
+      "action": "graze"
+     },
+     {
+      "focus": null,
+      "action": "herd"
+     }
+    ]
+   },
+   {
+    "id": "pos",
+    "template": "polysemy",
+    "center": "herd",
+    "senses": [],
+    "active": 0
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "herd",
+    "steps": [
+     {
+      "result": "herd",
+      "rule": "名词 畜群 / 动词 驱赶"
+     },
+     {
+      "result": "herder",
+      "rule": "加 er 指放牧或驱赶动物的人",
+      "highlight": "er"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "兽群；畜群",
+    "field",
+    0
+   ],
+   [
+    "名词是畜群",
+    "pos",
+    0
+   ],
+   [
+    "herder",
+    "form",
+    1
+   ],
+   [
+    "a herd of cattle",
+    "field",
+    0
+   ],
+   [
+    "用围栏外",
+    "field",
+    1
+   ]
+  ]
+ },
+ "v000340": {
+  "emblem": "cow",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "herd",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "drive",
+    "template": "action3d",
+    "ground": "#8fb56a",
+    "models": [
+     {
+      "id": "herd",
+      "kind": "cow",
+      "pos": [
+       -1.2,
+       0,
+       0.4
+      ],
+      "options": {
+       "count": 5
+      },
+      "label": "herd cattle 赶牛",
+      "info": "The herder drove the cattle back into the enclosure."
+     },
+     {
+      "id": "fence",
+      "kind": "fence",
+      "pos": [
+       1.8,
+       0,
+       -0.6
+      ],
+      "label": "enclosure 围栏",
+      "info": "牛被赶回围栏。"
+     },
+     {
+      "id": "herder",
+      "kind": "person",
+      "pos": [
+       -3,
+       0,
+       1.2
+      ],
+      "options": {
+       "color": "#a0522d"
+      },
+      "label": "牧人",
+      "info": "驱赶牛群的人。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "herd"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "放牧；驱赶",
+    "senses",
+    0
+   ],
+   [
+    "herd cattle",
+    "drive",
+    1
+   ]
+  ],
+  "intro": [
+   "drive",
+   0
+  ]
+ },
+ "v000341": {
+  "emblem": "chart",
+  "derivatives": [
+   {
+    "word": "fluctuation",
+    "zh": "波动"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "wave",
+    "template": "abstract",
+    "kind": "wave",
+    "labels": {
+     "title": "fluctuate 波动；起伏",
+     "y": "能源价格",
+     "wide": "fluctuate widely 大幅波动",
+     "between": "between 在两值之间"
+    }
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "fluctuate",
+    "steps": [
+     {
+      "result": "fluctuate",
+      "rule": "动词：波动"
+     },
+     {
+      "result": "fluctuation",
+      "rule": "相关名词 fluctuation 波动",
+      "highlight": "ion"
+     }
+    ]
+   },
+   {
+    "id": "vs",
+    "template": "relations",
+    "center": "fluctuate",
+    "zh": "上下起伏",
+    "groups": [
+     {
+      "type": "contrast",
+      "words": [
+       {
+        "w": "rise",
+        "zh": "只向上"
+       },
+       {
+        "w": "fall",
+        "zh": "只向下"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "波动；起伏",
+    "wave",
+    0
+   ],
+   [
+    "fluctuate 是动词",
+    "form",
+    0
+   ],
+   [
+    "相关名词",
+    "form",
+    1
+   ],
+   [
+    "widely",
+    "wave",
+    1
+   ],
+   [
+    "用上下起伏",
+    "vs",
+    0
+   ]
+  ]
+ },
+ "v000342": {
+  "emblem": "chart",
+  "scenes": [
+   {
+    "id": "decline",
+    "template": "abstract",
+    "kind": "decline",
+    "labels": {
+     "title": "economic recession 经济衰退",
+     "activity": "经济活动",
+     "jobs": "招聘",
+     "zone": "enter a recession"
+    }
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "recession",
+    "steps": [
+     {
+      "result": "recession",
+      "rule": "词尾 ion 提示常见名词形式",
+      "highlight": "ion"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "经济衰退。",
+    "decline",
+    0
+   ],
+   [
+    "enter a recession",
+    "decline",
+    1
+   ],
+   [
+    "招聘减少",
+    "decline",
+    2
+   ],
+   [
+    "词尾 ion",
+    "form",
+    0
+   ]
+  ]
+ },
+ "v000343": {
+  "emblem": "junkbox",
+  "scenes": [
+   {
+    "id": "three",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "box",
+      "kind": "junkbox",
+      "pos": [
+       -2,
+       0,
+       0
+      ],
+      "label": "杂物箱 junk",
+      "info": "junk 通常指废旧杂物。"
+     },
+     {
+      "id": "mail",
+      "kind": "mailbox",
+      "pos": [
+       0,
+       0,
+       -0.4
+      ],
+      "label": "junk mail 垃圾邮件",
+      "info": "My inbox receives a lot of junk mail every day. 不是实体垃圾。"
+     },
+     {
+      "id": "tray",
+      "kind": "tray",
+      "pos": [
+       2,
+       0,
+       0
+      ],
+      "label": "junk food 垃圾食品",
+      "info": "低营养的垃圾食品。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "box"
+     },
+     {
+      "focus": null
+     },
+     {
+      "focus": "mail",
+      "action": "mail"
+     }
+    ]
+   },
+   {
+    "id": "mod",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "j",
+      "text": "junk",
+      "zh": "作修饰语"
+     },
+     {
+      "id": "m",
+      "text": "junk mail",
+      "zh": "垃圾邮件"
+     },
+     {
+      "id": "f",
+      "text": "junk food",
+      "zh": "低营养的垃圾食品"
+     }
+    ],
+    "edges": [
+     {
+      "from": "j",
+      "to": "m",
+      "label": "+ mail"
+     },
+     {
+      "from": "j",
+      "to": "f",
+      "label": "+ food"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "废旧物；垃圾",
+    "three",
+    0
+   ],
+   [
+    "作修饰语",
+    "mod",
+    0
+   ],
+   [
+    "junk mail 是垃圾邮件",
+    "mod",
+    2
+   ],
+   [
+    "把杂物箱",
+    "three",
+    2
+   ]
+  ]
+ },
+ "v000344": {
+  "emblem": "tray",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "junk",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "food",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "tray",
+      "kind": "tray",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "scale": 1.4,
+      "label": "junk food 垃圾食品",
+      "info": "Eating junk food frequently is unhealthy. 经常吃垃圾食品不健康。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "tray"
+     },
+     {
+      "focus": "tray",
+      "action": "warn"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "垃圾的；低质量的",
+    "senses",
+    0
+   ],
+   [
+    "junk food",
+    "food",
+    1
+   ]
+  ],
+  "intro": [
+   "food",
+   0
+  ]
+ },
+ "v000345": {
+  "emblem": "trumpet",
+  "scenes": [
+   {
+    "id": "metal",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "fit",
+      "kind": "fitting",
+      "pos": [
+       -1.5,
+       0.4,
+       0
+      ],
+      "label": "brass fitting 黄铜配件",
+      "info": "The pipe is connected with a brass fitting."
+     },
+     {
+      "id": "trumpet",
+      "kind": "trumpet",
+      "pos": [
+       1.6,
+       0.8,
+       0
+      ],
+      "label": "小号（铜管乐器）",
+      "info": "brass 也可集合地指铜管乐器。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "fit",
+      "action": "shine"
+     },
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "shine"
+     }
+    ]
+   },
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "brass",
+    "senses": [],
+    "active": 0
+   }
+  ],
+  "binds": [
+   [
+    "黄铜。",
+    "metal",
+    0
+   ],
+   [
+    "也可集合地指",
+    "senses",
+    0
+   ],
+   [
+    "brass fitting",
+    "metal",
+    1
+   ],
+   [
+    "金黄色金属管件",
+    "metal",
+    2
+   ]
+  ]
+ },
+ "v000346": {
+  "emblem": "trumpet",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "brass",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "band",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "t1",
+      "kind": "trumpet",
+      "pos": [
+       -1.8,
+       0.8,
+       0
+      ],
+      "label": "trumpet",
+      "info": "铜管组中的小号。"
+     },
+     {
+      "id": "t2",
+      "kind": "trombone",
+      "pos": [
+       0,
+       0.8,
+       0
+      ],
+      "label": "trombone",
+      "info": "铜管组中的长号。"
+     },
+     {
+      "id": "t3",
+      "kind": "tuba",
+      "pos": [
+       1.9,
+       0,
+       0
+      ],
+      "label": "tuba",
+      "info": "铜管组中的大号。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": null,
+      "action": "play"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "铜管乐器",
+    "senses",
+    0
+   ],
+   [
+    "brass section",
+    "band",
+    1
+   ]
+  ],
+  "intro": [
+   "band",
+   0
+  ]
+ },
+ "v000347": {
+  "emblem": "drum",
+  "derivatives": [
+   {
+    "word": "drummer",
+    "zh": "鼓手"
+   },
+   {
+    "word": "drumming",
+    "zh": "敲鼓；敲打"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "two",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "drum",
+      "kind": "drum",
+      "pos": [
+       -1.4,
+       0,
+       0
+      ],
+      "label": "play the drums 打鼓",
+      "info": "He has played the drums since childhood."
+     },
+     {
+      "id": "oil",
+      "kind": "oildrum",
+      "pos": [
+       1.6,
+       0,
+       0
+      ],
+      "label": "圆桶 drum",
+      "info": "drum 名词也可指圆桶。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "drum",
+      "action": "beat"
+     },
+     {
+      "focus": null
+     }
+    ]
+   },
+   {
+    "id": "tree",
+    "template": "tree3d",
+    "root": "drum",
+    "zh": "鼓；敲打",
+    "branches": [
+     {
+      "word": "drummer",
+      "zh": "鼓手",
+      "rule": "双写 m + er"
+     },
+     {
+      "word": "drumming",
+      "zh": "敲鼓；敲打",
+      "rule": "双写 m + ing"
+     }
+    ]
+   },
+   {
+    "id": "into",
+    "template": "abstract",
+    "kind": "repeat",
+    "labels": {
+     "title": "drum something into someone 反复灌输",
+     "message": "一遍遍敲击"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "鼓。",
+    "two",
+    0
+   ],
+   [
+    "鼓或圆桶",
+    "two",
+    1
+   ],
+   [
+    "drummer",
+    "tree",
+    1
+   ],
+   [
+    "drumming",
+    "tree",
+    2
+   ],
+   [
+    "反复灌输",
+    "into",
+    0
+   ]
+  ]
+ },
+ "v000348": {
+  "emblem": "oildrum",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "drum",
+    "senses": [],
+    "active": 1
+   },
+   {
+    "id": "store",
+    "template": "object3d",
+    "ground": "#8d8f94",
+    "models": [
+     {
+      "id": "drums",
+      "kind": "oildrum",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "options": {
+       "count": 6
+      },
+      "label": "oil drum 油桶",
+      "info": "Several empty oil drums are stored in the warehouse."
+     }
+    ],
+    "beats": [
+     {
+      "focus": null
+     },
+     {
+      "focus": "drums",
+      "action": "roll"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "圆桶；滚筒",
+    "senses",
+    0
+   ],
+   [
+    "oil drum",
+    "store",
+    1
+   ]
+  ],
+  "intro": [
+   "store",
+   0
+  ]
+ },
+ "v000349": {
+  "emblem": "drum",
+  "scenes": [
+   {
+    "id": "senses",
+    "template": "polysemy",
+    "center": "drum",
+    "senses": [],
+    "active": 2
+   },
+   {
+    "id": "into",
+    "template": "abstract",
+    "kind": "repeat",
+    "labels": {
+     "title": "drum into 反复灌输",
+     "message": "安全规则 safety rules"
+    }
+   }
+  ],
+  "binds": [
+   [
+    "敲打；反复灌输",
+    "senses",
+    0
+   ],
+   [
+    "drum into",
+    "into",
+    0
+   ]
+  ],
+  "intro": [
+   "into",
+   0
+  ]
+ },
+ "v000350": {
+  "emblem": "stage",
+  "derivatives": [
+   {
+    "word": "operatic",
+    "zh": "歌剧的"
+   }
+  ],
+  "scenes": [
+   {
+    "id": "house",
+    "template": "action3d",
+    "models": [
+     {
+      "id": "stage",
+      "kind": "stage",
+      "pos": [
+       0,
+       0,
+       -0.5
+      ],
+      "label": "opera house 歌剧院",
+      "info": "We watched an opera at the opera house last night."
+     },
+     {
+      "id": "singer",
+      "kind": "person",
+      "pos": [
+       0,
+       0.5,
+       0
+      ],
+      "scale": 0.8,
+      "options": {
+       "color": "#9b2d4a"
+      },
+      "label": "演员以歌唱推动剧情",
+      "info": "歌剧：以歌唱为主的舞台表演。"
+     }
+    ],
+    "beats": [
+     {
+      "focus": "stage"
+     },
+     {
+      "focus": "singer",
+      "action": "sing"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "opera",
+    "steps": [
+     {
+      "result": "opera",
+      "rule": "名词：歌剧"
+     },
+     {
+      "result": "operatic",
+      "rule": "operatic 是形容词，表示歌剧的",
+      "highlight": "tic"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "歌剧。",
+    "house",
+    0
+   ],
+   [
+    "operatic",
+    "form",
+    1
+   ],
+   [
+    "opera house",
+    "house",
+    0
+   ],
+   [
+    "联想演员以歌唱",
+    "house",
+    1
+   ]
+  ]
+ }
+}

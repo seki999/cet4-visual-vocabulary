@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { asset, type List, type Manifest } from "../types";
 import { loadWords } from "../drafts";
@@ -15,6 +15,16 @@ import { ScenarioLearning } from "./Scenarios";
 import { parseScenarios, scenarioPrompt, scenarioTypes } from "./scenarioFormat";
 import { ToeicPractice } from "./Toeic";
 import "./learning.css";
+
+const VisualRoots = lazy(() => import("../visual/VisualRoots"));
+function RootsViews({ listId, visual }: { listId: string; visual: boolean }) {
+  return (
+    <nav className="roots-view-switch" aria-label="词根词缀记忆方式">
+      <Link className={visual ? "" : "selected"} to={`/learn/${listId}/roots`}>文本朗读</Link>
+      <Link className={visual ? "selected" : ""} to={`/learn/${listId}/roots-visual`}>动态可视化记忆</Link>
+    </nav>
+  );
+}
 
 async function resources(listId: string) {
   const response = await fetch(asset("data/manifest.json"));
@@ -190,7 +200,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
   }, [listId]);
   const list = loaded?.lists.find((row) => row.id === listId);
   const phonetics = useMemo(() => Object.fromEntries((list?.items ?? []).map(word => [word.word.toLowerCase(), word.ipa.us])), [list]);
-  const selected = modes.find((row) => row.id === mode);
+  const selected = modes.find((row) => row.id === (mode === "roots-visual" ? "roots" : mode));
   const index = loaded?.lists.findIndex((row) => row.id === listId) ?? -1;
   const route = (id: string) => `/learn/${id}${mode ? "/" + mode : ""}`;
   return (
@@ -251,7 +261,7 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
             {modes.map((row) => (
               <Link
                 key={row.id}
-                className={mode === row.id ? "selected" : ""}
+                className={(mode === "roots-visual" ? "roots" : mode) === row.id ? "selected" : ""}
                 to={`/learn/${listId}/${row.id}`}
               >
                 {row.zh}
@@ -278,7 +288,17 @@ function Workspace({ listId, mode }: { listId: string; mode: string }) {
         ) : mode === "speaking" ? (
           <Speaking list={list} />
         ) : mode === "roots" ? (
-          <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} phonetics={phonetics} />
+          <>
+            <RootsViews listId={list.id} visual={false} />
+            <CustomText listId={list.id} mode="roots" words={list.items.map(word => word.word)} phonetics={phonetics} />
+          </>
+        ) : mode === "roots-visual" ? (
+          <>
+            <RootsViews listId={list.id} visual />
+            <Suspense fallback={<p role="status">正在加载动态可视化引擎…</p>}>
+              <VisualRoots list={list} data={loaded.data} />
+            </Suspense>
+          </>
         ) : mode === "dialogue" ? (
           <CustomText listId={list.id} mode="dialogue" words={list.items.map(word => word.word)} />
         ) : mode === "scenarios" ? (

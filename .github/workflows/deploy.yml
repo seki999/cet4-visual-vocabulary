@@ -39,6 +39,7 @@ jobs:
           python scripts/test_roots_lessons.py
           python scripts/test_dialogue_lessons.py
           python scripts/validate_group18.py
+          node scripts/visual-data.ts validate
       - name: Typecheck lint unit test and production build
         run: pnpm typecheck && pnpm lint && pnpm test && pnpm build
       - uses: actions/configure-pages@v5

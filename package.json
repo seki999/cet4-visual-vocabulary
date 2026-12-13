@@ -15,22 +15,29 @@
     "import": "python scripts/import_excel.py",
     "validate": "python scripts/validate_data.py",
     "learning:generate": "python scripts/generate_learning.py",
-    "learning:validate": "python scripts/validate_learning.py"
+    "learning:validate": "python scripts/validate_learning.py",
+    "visual:generate": "node scripts/visual-data.ts generate",
+    "visual:validate": "node scripts/visual-data.ts validate",
+    "visual:missing": "node scripts/visual-data.ts missing"
   },
   "dependencies": {
+    "d3": "^7.9.2",
     "idb": "^8.0.0",
     "jszip": "^3.10.1",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.0.0",
+    "three": "^0.187.0",
     "zustand": "^5.0.0"
   },
   "devDependencies": {
     "@playwright/test": "^1.50.0",
+    "@types/d3": "^7.4.3",
     "@types/node": "^26.6.5",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "^4.3.0",
     "eslint": "^9.0.0",
     "fake-indexeddb": "^6.0.0",
