@@ -89,7 +89,7 @@ test("3D scene is not blank and the memory palace opens", async ({ page }) => {
   await expect.poll(() => page.evaluate(() => (window as unknown as { __visual: Visual }).__visual.variance()), { timeout: 10_000 }).toBeGreaterThan(20);
 });
 
-const sweepLists: [string, number][] = [["list01", 50], ["list02", 50], ["list03", 50], ["list04", 50], ["list05", 50], ["list06", 50], ["list07", 50], ["list08", 37]];
+const sweepLists: [string, number][] = [["list01", 50], ["list02", 50], ["list03", 50], ["list04", 50], ["list05", 50], ["list06", 50], ["list07", 50], ["list08", 50], ["list09", 50], ["list10", 13]];
 for (const [listId, count] of sweepLists) test(`every step of every ${listId} entry shows a non-blank scene`, async ({ page }) => {
   test.setTimeout(300_000);
   const errors: string[] = [];

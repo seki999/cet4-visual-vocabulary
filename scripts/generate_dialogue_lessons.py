@@ -29,7 +29,9 @@ def build():
     for group in vocab:
         lines = [f'Speaker {speaker}: {lessons[word["id"]][field]}'
                  for word in group['items'] for speaker, field in zip(SPEAKERS, FIELDS)]
-        (ROOT / 'public/data/memory' / group['id'] / 'dialogue.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+        folder = ROOT / 'public/data/memory' / group['id']
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'dialogue.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print(f'Built {len(lessons)} dialogue lessons; all sense records preserved.')
 
 

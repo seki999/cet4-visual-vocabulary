@@ -1,4 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+const lists = JSON.parse(readFileSync('public/data/manifest.json', 'utf8')).lists as {id:string}[];
+const lastList = lists.at(-1)!.id, previousList = lists.at(-2)!.id;
 
 for (const width of [360, 768, 1440]) {
   test(`List switcher stays aligned and works at ${width}px`, async ({ page }) => {
@@ -27,10 +30,10 @@ for (const width of [360, 768, 1440]) {
     }
     await next.click();
     await expect(page).toHaveURL(/list02\/dialogue$/);
-    await select.selectOption('list08');
-    await expect(page).toHaveURL(/list08\/dialogue$/);
+    await select.selectOption(lastList);
+    await expect(page).toHaveURL(new RegExp(lastList + '/dialogue$'));
     await expect(next).toBeDisabled();
     await previous.click();
-    await expect(page).toHaveURL(/list07\/dialogue$/);
+    await expect(page).toHaveURL(new RegExp(previousList + '/dialogue$'));
   });
 }

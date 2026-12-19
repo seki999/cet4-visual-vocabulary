@@ -22,9 +22,10 @@ def segments(list_id):
 def author(list_id):
     visual_dsl.ENTRIES.clear()
     path = ROOT / "data-source" / "visual" / "authoring" / f"{list_id}.py"
-    spec = importlib.util.spec_from_file_location(f"authoring_{list_id}", path)
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+    if path.exists():
+        spec = importlib.util.spec_from_file_location(f"authoring_{list_id}", path)
+        module = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
     segs = segments(list_id)
     result, problems = {}, []
     for wid, entry in visual_dsl.ENTRIES.items():
@@ -58,6 +59,13 @@ def author(list_id):
         if entry["d"]:
             row["derivatives"] = [{"word": w, "zh": z} for w, z in entry["d"]]
         result[wid] = row
+    extension = ROOT / 'data-source/visual/group19' / f'{list_id}.json'
+    if extension.exists():
+        extra = json.loads(extension.read_text(encoding='utf-8'))
+        overlap = set(result) & set(extra)
+        if overlap:
+            problems.append(f'{list_id}: duplicate extension entries {sorted(overlap)}')
+        result.update(extra)
     missing = [w for w in segs if w not in result]
     if missing:
         problems.append(f"{list_id}: no authoring for {', '.join(missing)}")

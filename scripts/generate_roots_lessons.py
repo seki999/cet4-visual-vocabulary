@@ -29,7 +29,9 @@ def build():
             lines += [f"Speaker 1: {word['ipa']['us']}",
                       'Speaker 1: ' + json.dumps(word['word'], ensure_ascii=False),
                       'Speaker 2: ' + lessons[word['id']]['text']]
-        (ROOT / 'public/data/memory' / group['id'] / 'roots.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+        folder = ROOT / 'public/data/memory' / group['id']
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / 'roots.txt').write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print(f'Built {len(lessons)} roots lessons; all sense records preserved.')
 
 

@@ -27,7 +27,7 @@ export function LearnImage({ src, alt }: { src?: string; alt: string }) {
     };
   }, [src]);
   if (!src || failed)
-    return <div className="learning-image-fallback">此条目暂无可用图片</div>;
+    return <div className="learning-image-fallback">{src ? '图片暂时无法加载' : '配图待生成'}</div>;
   return (
     <img
       className="learning-image"

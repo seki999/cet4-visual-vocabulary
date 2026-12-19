@@ -3144,6 +3144,623 @@
       "text": "悲剧；惨剧。tragedy 可指生活中的惨剧，也可指文学或戏剧中的悲剧，与 comedy（喜剧）相对。tragic 是悲惨的，tragically 是悲惨地。personal tragedy 指个人遭遇的悲剧。",
       "firstOccurrence": true,
       "sharedWith": null
+    },
+    {
+      "wordId": "v000388",
+      "word": "bowel",
+      "listId": "list08",
+      "text": "bowel 指肠道，常用复数 bowels。bowel movement 是排便，医生问诊时常询问 bowel movements。把这个词与肠道模型及问诊场景联系起来。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000389",
+      "word": "breast",
+      "listId": "list08",
+      "text": "breast 可指胸部、乳房，也可指禽类胸肉。breast tissue 是乳房组织，chicken breast 是鸡胸肉。通过医疗问诊与餐桌两个场景区分不同用法。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000390",
+      "word": "breast",
+      "listId": "list08",
+      "text": "禽类胸肉。chicken breast 表示鸡胸肉。",
+      "firstOccurrence": false,
+      "sharedWith": "v000389"
+    },
+    {
+      "wordId": "v000391",
+      "word": "brow",
+      "listId": "list08",
+      "text": "brow 可指额头或眉部。furrow one's brow 是皱眉，wipe one's brow 是擦额头。联想遇到难题时额头出现皱纹的表情。eyebrow 由 eye 和 brow 组成，表示眉毛。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000392",
+      "word": "chest",
+      "listId": "list08",
+      "text": "chest 既可指胸部，也可指储物箱。chest pain 是胸痛，wooden chest 是木箱，chest of drawers 是抽屉柜。分别联想人体胸部和带盖的大木箱。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000393",
+      "word": "chest",
+      "listId": "list08",
+      "text": "箱子；柜子。wooden chest 表示木箱。",
+      "firstOccurrence": false,
+      "sharedWith": "v000392"
+    },
+    {
+      "wordId": "v000394",
+      "word": "curl",
+      "listId": "list08",
+      "text": "curl 作动词表示卷曲，curl up 可指蜷缩；作名词表示卷发或卷曲物。curly 是卷曲的，curled 是卷起的。联想蜷成一团的猫和额头上的一绺卷发。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000395",
+      "word": "curl",
+      "listId": "list08",
+      "text": "卷发；卷曲物。a curl of hair 表示一缕卷发。",
+      "firstOccurrence": false,
+      "sharedWith": "v000394"
+    },
+    {
+      "wordId": "v000396",
+      "word": "elbow",
+      "listId": "list08",
+      "text": "elbow 名词是肘部，bend your elbow 是弯曲手肘。作动词时可表示用肘推挤，elbow one's way through 是用肘在人群中挤过去。通过手臂弯曲与挤过人群的动作记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000397",
+      "word": "elbow",
+      "listId": "list08",
+      "text": "用肘推挤。elbow one's way through 表示用肘挤过。",
+      "firstOccurrence": false,
+      "sharedWith": "v000396"
+    },
+    {
+      "wordId": "v000398",
+      "word": "eyebrow",
+      "listId": "list08",
+      "text": "由 eye（眼睛）与 brow（眉部）组成，指眉毛。raise an eyebrow 是挑眉，常表达惊讶或怀疑。联想听到意外价格后挑起一边眉毛的表情。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000399",
+      "word": "flesh",
+      "listId": "list08",
+      "text": "flesh 指身体的肉或软组织。flesh and blood 既可强调血肉之躯，也可指骨肉亲人；in the flesh 表示本人、亲自。联想员工需要休息，是因为他们都是有血有肉的人。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000400",
+      "word": "gut",
+      "listId": "list08",
+      "text": "gut 可指肠道，gut health 是肠道健康；也可指直觉，a gut feeling 是直觉。guts 还可表示勇气。身体义联想肠道模型，直觉义联想没有详细推理却产生的判断。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000401",
+      "word": "gut",
+      "listId": "list09",
+      "text": "gut 可指肠道，gut health 是肠道健康；也可指直觉，a gut feeling 是直觉。guts 还可表示勇气。身体义联想肠道模型，直觉义联想没有详细推理却产生的判断。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000402",
+      "word": "jaw",
+      "listId": "list09",
+      "text": "jaw 指颌或颌骨，upper jaw 是上颌，lower jaw 是下颌。jaw bone 常写作 jawbone。clench your jaw 表示咬紧牙关，可以联想人在紧张时下颌收紧的样子。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000403",
+      "word": "lame",
+      "listId": "list09",
+      "text": "lame 描述腿部有问题而行走困难；lame excuse 则指蹩脚、缺乏说服力的借口。go lame 表示变跛。通过受伤的马与站不住脚的解释两个语境记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000404",
+      "word": "lame",
+      "listId": "list09",
+      "text": "蹩脚的；站不住脚的。lame excuse 表示蹩脚借口。",
+      "firstOccurrence": false,
+      "sharedWith": "v000403"
+    },
+    {
+      "wordId": "v000405",
+      "word": "lap",
+      "listId": "list09",
+      "text": "坐姿时腰腹与膝盖之间承托物品的部位叫 lap，sit on someone's lap 是坐在某人大腿上。跑道或泳池的一圈也叫 a lap，complete a lap 是完成一圈。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000406",
+      "word": "lap",
+      "listId": "list09",
+      "text": "一圈；一段赛程。complete a lap 表示跑完一圈。",
+      "firstOccurrence": false,
+      "sharedWith": "v000405"
+    },
+    {
+      "wordId": "v000407",
+      "word": "limb",
+      "listId": "list09",
+      "text": "limb 可指手臂或腿，也可指树的大枝。upper limbs 是上肢，lower limbs 是下肢，artificial limb 是假肢。联想从躯干伸出的四肢，有助于记住这个词。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000408",
+      "word": "liver",
+      "listId": "list09",
+      "text": "liver 是肝脏，liver function 是肝功能，liver function test 是肝功能检查。把它与医生开检查单的场景联系起来，注意与 live（生活）的拼写和读音分别记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000409",
+      "word": "palm",
+      "listId": "list09",
+      "text": "palm 可指手掌，也可指棕榈树。the palm of your hand 是手掌心，palm tree 是棕榈树。可以联想展开的手掌与向外展开的棕榈叶，作为形状上的记忆联想。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000410",
+      "word": "palm",
+      "listId": "list09",
+      "text": "棕榈树。palm tree 表示棕榈树。",
+      "firstOccurrence": false,
+      "sharedWith": "v000409"
+    },
+    {
+      "wordId": "v000411",
+      "word": "rib",
+      "listId": "list09",
+      "text": "rib 是肋骨，rib cage 是胸廓。作动词还可指善意取笑，rib someone about something 是拿某事逗某人。ribbed 是带棱纹的，也可为 rib 的过去式和过去分词。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000412",
+      "word": "rib",
+      "listId": "list09",
+      "text": "善意地取笑。rib someone about 表示拿……打趣某人。",
+      "firstOccurrence": false,
+      "sharedWith": "v000411"
+    },
+    {
+      "wordId": "v000413",
+      "word": "wrist",
+      "listId": "list09",
+      "text": "wrist 是手腕，连接前臂与手。wrist injury 是手腕受伤，wrist support 是护腕，wristwatch 是手表。联想停下打字、活动手腕的动作。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000414",
+      "word": "buck",
+      "listId": "list09",
+      "text": "buck 在口语中可指一美元，也可指雄鹿等雄性动物。作动词可表示反抗，buck the trend 是逆势而行。几美元的咖啡、林间雄鹿和逆势增长的公司分别对应三种用法。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000415",
+      "word": "buck",
+      "listId": "list09",
+      "text": "雄鹿；雄性动物。a young buck 表示年轻的雄鹿。",
+      "firstOccurrence": false,
+      "sharedWith": "v000414"
+    },
+    {
+      "wordId": "v000416",
+      "word": "buck",
+      "listId": "list09",
+      "text": "反抗；抵制。buck the trend 表示逆势而行。",
+      "firstOccurrence": false,
+      "sharedWith": "v000414"
+    },
+    {
+      "wordId": "v000417",
+      "word": "coinage",
+      "listId": "list09",
+      "text": "由 coin 与名词后缀 -age 构成。coin 可表示硬币，也可表示创造词语。coinage 因而可指铸币或硬币总称，也可指新造词或造词行为。ancient coinage 是古代硬币，a recent coinage 是近期新造的词。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000418",
+      "word": "coinage",
+      "listId": "list09",
+      "text": "新造词；词语创造。the coinage of a term 表示一个术语的创造。",
+      "firstOccurrence": false,
+      "sharedWith": "v000417"
+    },
+    {
+      "wordId": "v000419",
+      "word": "copper",
+      "listId": "list09",
+      "text": "copper 是铜，典型颜色为红褐色。copper wire 是铜线，a copper coin 是铜币；copper 也可指铜币本身。copper 在英式口语中还可指警察，通过上下文辨义。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000420",
+      "word": "copper",
+      "listId": "list09",
+      "text": "铜币；警察（英式口语）。a copper coin 表示一枚铜币。",
+      "firstOccurrence": false,
+      "sharedWith": "v000419"
+    },
+    {
+      "wordId": "v000421",
+      "word": "dime",
+      "listId": "list09",
+      "text": "dime 是美国和加拿大的十分钱硬币。a dime a dozen 是习语，表示非常常见、不稀奇，并非报价。联想摊位上大量同款小配件；save every dime 则强调节省每一分钱。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000422",
+      "word": "nickel",
+      "listId": "list09",
+      "text": "nickel 可指金属镍，也可指美国或加拿大的五分钱硬币。nickel alloy 是镍合金，a nickel 指一枚五分钱硬币。把车间的金属零件与口袋中的硬币分开记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000423",
+      "word": "nickel",
+      "listId": "list09",
+      "text": "五美分硬币。a nickel and a dime 表示一枚五美分和一枚十美分硬币。",
+      "firstOccurrence": false,
+      "sharedWith": "v000422"
+    },
+    {
+      "wordId": "v000424",
+      "word": "heartfelt",
+      "listId": "list09",
+      "text": "由 heart（心）与 felt（feel 的过去分词）组成，表示发自内心的。heartfelt thanks 是衷心的感谢，a heartfelt apology 是真诚的道歉。联想亲口向帮助过自己的同事致谢。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000425",
+      "word": "impulse",
+      "listId": "list09",
+      "text": "impulse 可指一时冲动，也可指电脉冲或神经冲动。on impulse 是一时冲动地，electrical impulse 是电脉冲。impulsive 是冲动的，impulsively 是冲动地。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000426",
+      "word": "impulse",
+      "listId": "list09",
+      "text": "脉冲；神经冲动。electrical impulse 表示电脉冲。",
+      "firstOccurrence": false,
+      "sharedWith": "v000425"
+    },
+    {
+      "wordId": "v000427",
+      "word": "alphabet",
+      "listId": "list09",
+      "text": "alphabet 指一种语言的字母表，the English alphabet 是英语字母表。alphabetical 是按字母顺序的，alphabetically 表示按字母顺序地。联想把名单从 A 到 Z 排列。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000428",
+      "word": "colon",
+      "listId": "list09",
+      "text": "colon 可指冒号，也可指结肠。标点中的 colon 是上下两个点，用来引出列表、说明等；semicolon 是分号。人体语境中的 colon 指结肠，colonic 表示结肠的。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000429",
+      "word": "colon",
+      "listId": "list09",
+      "text": "结肠。colon cancer 表示结肠癌。",
+      "firstOccurrence": false,
+      "sharedWith": "v000428"
+    },
+    {
+      "wordId": "v000430",
+      "word": "idiom",
+      "listId": "list09",
+      "text": "idiom 是习语，整体含义往往不能靠逐词直译得出。idiomatic 是符合语言习惯的、地道的。a common English idiom 是常见英语习语，注意结合完整语境理解。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000431",
+      "word": "irony",
+      "listId": "list09",
+      "text": "irony 可指讽刺，也可指具有讽刺意味的反差。ironic 是讽刺的，ironically 是具有讽刺意味地。the irony is that 引出与预期相反的结果，如安全系统本身失灵。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000432",
+      "word": "narrate",
+      "listId": "list09",
+      "text": "narrate 表示叙述、讲述。narration 是叙述，narrator 是叙述者或旁白。narrate an experience 是讲述一段经历，联想学生按时间顺序向老师讲清事情经过。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000433",
+      "word": "proverb",
+      "listId": "list09",
+      "text": "proverb 是谚语，通常用简短固定的话概括经验。as the proverb goes 是正如谚语所说，proverbial 是谚语中的或众所周知的。可与 practice makes perfect（熟能生巧）联记。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000434",
+      "word": "riddle",
+      "listId": "list09",
+      "text": "riddle 名词指谜语或难题，solve a riddle 是解谜。作动词时常见 be riddled with，表示充满问题或缺陷，如 riddled with errors。通过孩子解谜与检查错误两个情境记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000435",
+      "word": "riddle",
+      "listId": "list09",
+      "text": "使充满（问题、漏洞等）。be riddled with 表示充满……。",
+      "firstOccurrence": false,
+      "sharedWith": "v000434"
+    },
+    {
+      "wordId": "v000436",
+      "word": "hardship",
+      "listId": "list09",
+      "text": "hard 在这里表示艰难，-ship 构成表示状态的名词。hardship 指困苦、艰难处境。financial hardship 是经济困难，endure hardship 是经受艰苦，常见复数 hardships 指各种磨难。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000437",
+      "word": "dignity",
+      "listId": "list09",
+      "text": "dignity 指尊严，也可指庄严。dignified 是有尊严的、庄重的。maintain your dignity 是保持尊严，treat someone with dignity 是尊重地对待某人。联想人在困境中仍平静自持的姿态。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000438",
+      "word": "ally",
+      "listId": "list09",
+      "text": "ally 名词指盟友，复数是 allies；作动词表示结盟，常与 with 连用。a strategic ally 是战略盟友，ally with another company 是与另一家公司结盟。alliance 是联盟。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000439",
+      "word": "ally",
+      "listId": "list09",
+      "text": "结盟；联合。ally with 表示与……结盟。",
+      "firstOccurrence": false,
+      "sharedWith": "v000438"
+    },
+    {
+      "wordId": "v000440",
+      "word": "cement",
+      "listId": "list09",
+      "text": "cement 名词是水泥；作动词可指巩固、加强。cement a relationship 是巩固关系。可以用水泥使材料牢固结合的画面，帮助联想合作项目让双方关系更加稳固。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000441",
+      "word": "cement",
+      "listId": "list09",
+      "text": "巩固；加强。cement a relationship 表示巩固关系。",
+      "firstOccurrence": false,
+      "sharedWith": "v000440"
+    },
+    {
+      "wordId": "v000442",
+      "word": "rally",
+      "listId": "list09",
+      "text": "rally 名词可指集会，也可指行情回升；动词可指重新振作或反弹。hold a rally 是举行集会，a market rally 是行情回升，prices rallied 表示价格反弹。通过人群聚集和价格恢复两种场景记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000443",
+      "word": "rally",
+      "listId": "list09",
+      "text": "（价格、股市）回升。market rally 表示市场反弹。",
+      "firstOccurrence": false,
+      "sharedWith": "v000442"
+    },
+    {
+      "wordId": "v000444",
+      "word": "rally",
+      "listId": "list09",
+      "text": "重新振作；反弹。rally after a decline 表示下跌后反弹。",
+      "firstOccurrence": false,
+      "sharedWith": "v000442"
+    },
+    {
+      "wordId": "v000445",
+      "word": "appropriate",
+      "listId": "list09",
+      "text": "appropriate 作形容词表示合适的，美式词尾通常读 /ət/；作动词表示拨款、占用等，词尾读 /eɪt/。appropriate measures 是适当措施，appropriate funds 是拨款。根据词性和句型区分读音与含义。",
+      "firstOccurrence": true,
+      "sharedWith": null,
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/appropriate"
+      ]
+    },
+    {
+      "wordId": "v000446",
+      "word": "appropriate",
+      "listId": "list09",
+      "text": "拨款；挪用；占用。appropriate funds 表示拨款；挪用资金。",
+      "firstOccurrence": false,
+      "sharedWith": "v000445",
+      "sources": [
+        "https://dictionary.cambridge.org/dictionary/english/appropriate"
+      ]
+    },
+    {
+      "wordId": "v000447",
+      "word": "awe",
+      "listId": "list09",
+      "text": "awe 名词表示敬畏或惊叹，in awe of 是对……感到敬畏。作动词表示使惊叹，be awed by 是被……震撼。awed 表示感到惊叹的，awe-inspiring 表示令人敬畏的。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000448",
+      "word": "awe",
+      "listId": "list09",
+      "text": "使惊叹；使敬畏。be awed by 表示被……震撼。",
+      "firstOccurrence": false,
+      "sharedWith": "v000447"
+    },
+    {
+      "wordId": "v000449",
+      "word": "irrational",
+      "listId": "list09",
+      "text": "ir- 是否定前缀 in- 在 r 前的常见形式，rational 表示理性的。irrational 是不理性的；irrationally 是不理性地，irrationality 是不理性。an irrational fear 是不合乎理性的恐惧。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000450",
+      "word": "paradox",
+      "listId": "list09",
+      "text": "paradox 指看似矛盾的说法或情况，有时细想后却有道理。paradoxical 是看似矛盾的，paradoxically 是看似矛盾地。联想工具增加了，操作负担反而增大、效率未必提高的情形。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000451",
+      "word": "rigid",
+      "listId": "list10",
+      "text": "rigid 可指材料坚硬、不易弯曲，也可指规则僵化、不灵活。rigidity 是僵硬或僵化，rigidly 是严格不变地。rigid frame 是坚固框架，rigid rules 是死板规则。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000452",
+      "word": "rigid",
+      "listId": "list10",
+      "text": "僵化的；死板的。rigid rules 表示僵硬的规则。",
+      "firstOccurrence": false,
+      "sharedWith": "v000451"
+    },
+    {
+      "wordId": "v000453",
+      "word": "aisle",
+      "listId": "list10",
+      "text": "aisle 是座位排、货架等之间的过道，s 不发音，读音与 I'll 相同。an aisle seat 是靠过道的座位，walk down the aisle 是沿过道走。联想飞机中间供人通行的空间。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000454",
+      "word": "alley",
+      "listId": "list10",
+      "text": "alley 是小巷或狭窄通道，a narrow alley 是狭窄小巷，a back alley 是后巷。读音与表示室内过道的 aisle 不同，联想两栋建筑夹着的小街。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000455",
+      "word": "lavatory",
+      "listId": "list10",
+      "text": "lavatory 是厕所、洗手间，常见于飞机等场所。aircraft lavatory 是飞机洗手间，lavatories 是复数。联想机舱尾部的小洗手间；日常也常用 toilet 或 restroom。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000456",
+      "word": "Celsius",
+      "listId": "list10",
+      "text": "Celsius 表示摄氏温标，首字母通常大写。twenty-five degrees Celsius 是摄氏二十五度，零度是 zero degrees Celsius。联想温度计上标有 °C 的刻度，并与 Fahrenheit（华氏）区分。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000457",
+      "word": "damp",
+      "listId": "list10",
+      "text": "damp 形容词指微湿、潮湿。作动词可指减弱或抑制，damp enthusiasm 是削弱热情；dampen 也常用于这一意思。dampness 是潮湿，联想未晾干的衣服与热情减弱两个情境。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000458",
+      "word": "damp",
+      "listId": "list10",
+      "text": "抑制；减弱。damp enthusiasm 表示打击热情。",
+      "firstOccurrence": false,
+      "sharedWith": "v000457"
+    },
+    {
+      "wordId": "v000459",
+      "word": "dew",
+      "listId": "list10",
+      "text": "dew 是露水，通常为不可数名词。drops of dew 是露珠，morning dew 是晨露，dewy 是带露水的。联想清晨草叶表面的小水珠，注意它们与悬在空气中的雾不同。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000460",
+      "word": "haze",
+      "listId": "list10",
+      "text": "haze 名词可指薄雾或霾，hazy 是朦胧的。作动词还可指对新人进行欺凌式戏弄，hazing 是这种行为。通过模糊的城市天际线和学校反欺凌规定分别记忆。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000461",
+      "word": "haze",
+      "listId": "list10",
+      "text": "戏弄；欺凌（新人等）。haze new recruits 表示欺凌新成员。",
+      "firstOccurrence": false,
+      "sharedWith": "v000460"
+    },
+    {
+      "wordId": "v000462",
+      "word": "rainbow",
+      "listId": "list10",
+      "text": "由 rain（雨）与 bow（弓形）组成，指彩虹。a rainbow appears 是彩虹出现，see a rainbow 是看见彩虹。可以联想雨后天空中弯成弓形的彩色光带。",
+      "firstOccurrence": true,
+      "sharedWith": null
+    },
+    {
+      "wordId": "v000463",
+      "word": "thermometer",
+      "listId": "list10",
+      "text": "thermo- 表示热或温度，-meter 表示测量仪器。thermometer 是温度计，digital thermometer 是数字温度计或体温计。联想读取仪器显示的温度数值；temperature 是温度。",
+      "firstOccurrence": true,
+      "sharedWith": null,
+      "sources": [
+        "https://www.etymonline.com/word/thermometer"
+      ]
     }
   ]
 }

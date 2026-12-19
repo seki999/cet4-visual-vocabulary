@@ -116,7 +116,8 @@ export interface Scenario {
   id: string;
   title: string;
   kind: string;
-  image: string;
+  image?: string;
+  imagePending?: boolean;
   lines: BilingualLine[];
   notes: { wordId: string; text: string }[];
   questions: {
@@ -130,6 +131,7 @@ export interface LearningData {
   schemaVersion: 1;
   listId: string;
   reviewed: boolean;
+  pendingParts?: number[];
   roots: RootEntry[];
   dialogues: Dialogue[];
   scenarios: Scenario[];

@@ -102,6 +102,11 @@ ANNOUNCEMENTS = {
 
 
 def build():
+    extra_path = ROOT / 'data-source/learning-exams-extra.json'
+    if extra_path.exists():
+        extra = json.loads(extra_path.read_text(encoding='utf-8'))
+        for name, table in [('photo', PHOTO), ('responses', RESPONSES), ('announcements', ANNOUNCEMENTS)]:
+            table.update(extra.get(name, {}))
     lists = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "public/data").glob("list*.json"))]
     words = {w["id"]: w for row in lists for w in row["items"]}
     authored = json.loads((ROOT / "data-source/learning-stories.json").read_text(encoding="utf-8"))
@@ -118,7 +123,9 @@ def build():
                           wordIds=[wid(number) for number in line[2]], scene=scene["title"])
                      for k, line in enumerate(scene["lines"])]
             ids = list(dict.fromkeys(word_id for line in lines for word_id in line["wordIds"]))
-            scenes.append(dict(id=sid, title=scene["title"], kind=scene["kind"], image=words[wid(scene["image"])]["images"][0]["src"],
+            scene_images = words[wid(scene['image'])]['images']
+            scenes.append(dict(id=sid, title=scene["title"], kind=scene["kind"],
+                               **({'image': scene_images[0]['src']} if scene_images else {'imagePending': True}),
                                lines=lines, notes=[dict(wordId=i, text=f"{words[i]['meaning']}。常用搭配 {words[i]['collocation']['en']}，对应 {words[i]['collocation']['zh']}。") for i in ids],
                                questions=[scene["question"]]))
         roots = []
@@ -132,9 +139,13 @@ def build():
         number, statement, wrong = PHOTO[lid]
         options = [statement] + wrong
         transcript = [dict(id=f"{lid}-photo-audio-{n}", speaker="1", en=f"{chr(65+n)}. {text}", zh="", wordIds=[wid(number)] if n == 0 else []) for n, text in enumerate(options)]
-        qs.append(question(lid + "-p1", 1, "Which statement best describes the photograph?", options, 0, "选择最符合照片的陈述。",
+        pending_parts = []
+        if words[wid(number)]['images']:
+            qs.append(question(lid + "-p1", 1, "Which statement best describes the photograph?", options, 0, "选择最符合照片的陈述。",
                            f"照片中的活动与 {words[wid(number)]['word']}（{words[wid(number)]['meaning']}）相符。其他选项描述了画面中没有的主要活动。",
-                           [wid(number)], transcript=transcript, image=words[wid(number)]["images"][0]["src"]))
+                               [wid(number)], transcript=transcript, image=words[wid(number)]["images"][0]["src"]))
+        else:
+            pending_parts.append(1)
         number, prompt, options, zh, reason = RESPONSES[lid]
         transcript = [dict(id=lid+"-response-question", speaker="1", en=prompt, zh=zh, wordIds=[wid(number)])]
         transcript += [dict(id=f"{lid}-response-{n}", speaker="2", en=f"{chr(65+n)}. {text}", zh="", wordIds=[]) for n, text in enumerate(options)]
@@ -168,6 +179,9 @@ def build():
                             notes=["对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。", "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
                                    f"已核查词源 {sum(row['reviewed'] for row in roots)}/{len(roots)}，其余提供例句联想并明确显示待校审。",
                                    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"])
+        if pending_parts:
+            outputs[lid]['pendingParts'] = pending_parts
+            outputs[lid]['notes'].append('Part 1 图片题等待配图，当前 Part 2–7 可用。')
     for lid, data in outputs.items():
         target = ROOT / "public/data/learning" / f"{lid}.json"
         target.parent.mkdir(parents=True, exist_ok=True)

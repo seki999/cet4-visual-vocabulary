@@ -75,7 +75,10 @@ def validate():
                         coverage[word_id]["dialogueLines"] += 1
         for scene in data["scenarios"]:
             unique(scene["id"])
-            check_image(scene["image"])
+            if scene.get('image'):
+                check_image(scene['image'])
+            elif scene.get('imagePending') is not True:
+                errors.append(f'{lid}: missing scene image must be explicitly pending')
             counts = {}
             for line in scene["lines"]:
                 unique(line["id"])
@@ -129,7 +132,8 @@ def validate():
                 errors.append(f"{lid}: dialogue omission {word_id} {row['word']}")
             if not row["testedQuestions"]:
                 errors.append(f"{lid}: target not actually assessed {word_id} {row['word']}")
-        if parts != set(range(1, 8)):
+        pending_parts = set(data.get('pendingParts', []))
+        if pending_parts - {1} or pending_parts & parts or parts | pending_parts != set(range(1, 8)):
             errors.append(f"{lid}: TOEIC Parts 1–7 not all available")
         if not any("TOEIC" in scene["kind"] for scene in data["scenarios"]):
             errors.append(f"{lid}: no business scenario")
@@ -139,6 +143,7 @@ def validate():
                             scenarioCovered=sum(bool(row["scenes"]) for row in coverage.values()),
                             testedCovered=sum(bool(row["testedQuestions"]) for row in coverage.values()),
                             questions=len(data["toeic"]), parts=sorted(parts),
+                            pendingParts=sorted(pending_parts), pendingSceneImages=sum(s.get('imagePending', False) for s in data['scenarios']),
                             pendingEditorialQuestions=sum(not q["reviewed"] for q in data["toeic"]),
                             vocabulary=list(coverage.values())))
     report = dict(schemaVersion=1, lists=reports, totalWords=sum(row["words"] for row in reports),

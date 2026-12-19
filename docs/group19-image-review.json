@@ -1,0 +1,462 @@
+{
+  "reviewed": 40,
+  "pending": 36,
+  "items": [
+    {
+      "wordId": "v000388",
+      "status": "reviewed",
+      "sha256": "75d6735b0ea9915f0dda2645fd3b0479ecaa1d9219d95d96996fe04503e71676",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000389",
+      "status": "reviewed",
+      "sha256": "7b858834dabfd4dfd4161f012b40fb6fe9c6aa3865b49790af5111d0db77845c",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000390",
+      "status": "reviewed",
+      "sha256": "25105e5c95b655d6b9e8b36fe3a1b60614767b4f6f1931429da922c7aa7e29fc",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000391",
+      "status": "reviewed",
+      "sha256": "cc325829cab1fd334bb834f51b4e541adf1498c2b66af38e0ac7430a79ee4932",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000392",
+      "status": "reviewed",
+      "sha256": "43361e2e38efe49466d1331fadd746aa093b86f8d527b9f2a5281652319ad2a3",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000393",
+      "status": "reviewed",
+      "sha256": "359bf7adf7c4375cac79cc68afed111a2c0a11b38a5b556eefb0d91aa3a3c1e3",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000394",
+      "status": "reviewed",
+      "sha256": "53de613bf92d29aef716c26f6cb53e6bb95740cbf012bd15c4f7fea3e8227b97",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000395",
+      "status": "reviewed",
+      "sha256": "80bdc2285d7763915be27c9e71750904a0e60fb4c37eb3fd19583b70baf4b6b5",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000396",
+      "status": "reviewed",
+      "sha256": "f3017f3c9aac496bcc01ed3e0872fda1b2c05a933ce05ed3fc89dc55c966676b",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000397",
+      "status": "reviewed",
+      "sha256": "3b1e543c0c0a9ddd1f8a984ce8c02532cf3e49c50fba64c9f69de6dd550f4a05",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000398",
+      "status": "reviewed",
+      "sha256": "aa558feb15f3a41615c555c144375342156edf1dcd9820f223bfb8fd171f7835",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000399",
+      "status": "reviewed",
+      "sha256": "5a85036d073d9bff5663d9410d55d4d8aa3f317adf847575c2e34847dc344b2f",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000400",
+      "status": "reviewed",
+      "sha256": "e5791108ecfde59ab4978dd8839e58c8ba22797c86769d65b55b9e9b65924140",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000401",
+      "status": "reviewed",
+      "sha256": "8095c0aadaede0f8214a78920a35a0ebaf3ce31d5b619121787c839b42bad646",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000402",
+      "status": "reviewed",
+      "sha256": "8b407f3b3cd153b9ede509a54c2d4f0d5dd0776735c9db88ab5fa79f07bf501b",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000403",
+      "status": "reviewed",
+      "sha256": "ba8258e89384e0d99c9700254ce8895f39a615119614dff9e3595b18cdfaa6fd",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000404",
+      "status": "reviewed",
+      "sha256": "1d75a39faed4ddaee4e1fded728e8ad7d86448c937c5d674315326b13e3e7ddc",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000405",
+      "status": "reviewed",
+      "sha256": "c11b64764d724945dbed8730d5d1f20eaf15c4dfa098a52989c20b0c8717afa4",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000406",
+      "status": "reviewed",
+      "sha256": "847d1007f39567a53ae1bb6b5c11f9de62ad04253c42f62f23fda95bc6a64c53",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000407",
+      "status": "reviewed",
+      "sha256": "a363dfa0e09b56445055026c729e0d90b4cf7dddcbd8261bdbf7b12fc4bf0df3",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000408",
+      "status": "reviewed",
+      "sha256": "73d1e877466255d5f88df0939d85fcc19da1b7bdd76dad381df6df75fba4a6b0",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000409",
+      "status": "reviewed",
+      "sha256": "5f6d34cc30389d3d3129ad44405429fdf9f5501403c1548d394d9aa07caac2f1",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000410",
+      "status": "reviewed",
+      "sha256": "8a265127de4894d72af8f3b6a04b360a4ba576dc957f16bc5480f4844f5785c0",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000411",
+      "status": "reviewed",
+      "sha256": "900108cabdb889936359266aa4a645a922a927486935efaeeb03dbc85645684d",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000412",
+      "status": "reviewed",
+      "sha256": "0c0ef054d28428206700befb99142ce2900dd91664fc3fb4122df1a7947de6d1",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000413",
+      "status": "reviewed",
+      "sha256": "e9111775815f865bd8d6e4c78821c3ea9db364bbb73e77a1c3e8ea78a05cfaf2",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000414",
+      "status": "reviewed",
+      "sha256": "b8621c8c2f526d08cab3c924f335438a3770e00e79be6b905ddf0496e078aebe",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000415",
+      "status": "reviewed",
+      "sha256": "8652d93bfad8a73aea37a60a48be0c5fb4eb149e9fd0f2bb5eac158ca3f8e8ff",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000416",
+      "status": "reviewed",
+      "sha256": "964384a78dd6492587296b7538bee4d966167284d63746dac11d2f8c588311da",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000417",
+      "status": "reviewed",
+      "sha256": "6fd34f3830b71e7816481ea3d22500a6c0b35fe242e666f04f9d270f1098ef11",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000418",
+      "status": "reviewed",
+      "sha256": "5270806f4b235045460f07ce3301d9bf4e546d856e6405ec5a98d11dcf68ae32",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000419",
+      "status": "reviewed",
+      "sha256": "14fbbe7c8d55213a38e5403a18247ff62a821c0fef15879f10b8caf8ffa4323c",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000420",
+      "status": "reviewed",
+      "sha256": "9663ef36595be9d5f5a922b0209b8b49440ae47d7b68c61ea2ab62aeb698eed4",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000421",
+      "status": "reviewed",
+      "sha256": "5572839ae184cfb4aebaa827cc3234300a6c8e2cb42a4e3f8e8e6bb67b84bc88",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000422",
+      "status": "reviewed",
+      "sha256": "e28c494b6b48242ce6f15ee66b7a6c4f203c9aab0ee4a56cb0369429dff259ea",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000423",
+      "status": "reviewed",
+      "sha256": "e889bb983a3635e69324c5b7730b221528bc1f65b9cb5304d013bf1f8a01c15e",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000424",
+      "status": "reviewed",
+      "sha256": "0944530aa3c72a76efb5285e50616f40f4f44e45519ac6d4a9cfb631d1689d61",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000425",
+      "status": "reviewed",
+      "sha256": "56a26e28a16d05e93deb5de59c809f28d380cdfa1dfa2b929e81cabd43604b35",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000426",
+      "status": "reviewed",
+      "sha256": "6a99ddf19fd1e92d09186e12726c7a3f68476a7a58a700c04f99b7a9b9280bf2",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000427",
+      "status": "reviewed",
+      "sha256": "9421d9262b3355d8adb506b900fcaead53ef564334835c91298bbe98bdcd8083",
+      "reason": "画面与例句主要人物、动作或物体含义对应。"
+    },
+    {
+      "wordId": "v000428",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000429",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000430",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000431",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000432",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000433",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000434",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000435",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000436",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000437",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000438",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000439",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000440",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000441",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000442",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000443",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000444",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000445",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000446",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000447",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000448",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000449",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000450",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000451",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000452",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000453",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000454",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000455",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000456",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000457",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000458",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000459",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000460",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000461",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000462",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    },
+    {
+      "wordId": "v000463",
+      "status": "pending",
+      "sha256": null,
+      "reason": "图片服务额度限制，未生成；保留提示词。"
+    }
+  ]
+}

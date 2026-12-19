@@ -1,0 +1,14 @@
+{
+  "photo": {
+    "list09": [402,"A clinician is discussing a jaw injury.",["A passenger is boarding a train.","A chef is slicing vegetables.","A horse is crossing a field."]],
+    "list10": [453,"A passenger has chosen an aisle seat.",["A worker is mixing cement outdoors.","A cyclist is repairing a wheel.","A crowd is attending a rally."]]
+  },
+  "responses": {
+    "list09": [424,"How can we express our heartfelt thanks?",["Send the volunteers a personal note.","It is made of copper.","The next flight leaves tomorrow.","There are five coins."],"我们怎样表达衷心的感谢？","问句在征求表达感谢的方法，给志愿者写私人感谢便条最贴合。"],
+    "list10": [455,"Is the aircraft lavatory available?",["No, it is temporarily out of service.","The alley is very narrow.","The meeting begins at noon.","I prefer the blue one."],"飞机洗手间可以用吗？","问句询问设施是否可用，第一项直接说明暂时无法使用。"]
+  },
+  "announcements": {
+    "list09": [422,"Production update. The nickel alloy components will arrive on Thursday. Please leave the inspection bench clear and report any damage before accepting the delivery.","生产通知：镍合金部件将在星期四抵达。请清空检查工作台，并在收货前报告任何损坏。","When will the components arrive?",["On Thursday.","Next month.","On Monday morning.","After the museum closes permanently."]],
+    "list10": [457,"Visitor notice. Please leave damp coats on the drying rack near reception. The first welcome activity will take place indoors while we wait for the rain to stop.","访客通知：请把潮湿外套放到接待区附近的晾衣架上。等雨停期间，第一项迎新活动将在室内举行。","Where should visitors put their damp coats?",["On the drying rack near reception.","Inside the display cabinet.","On the airplane aisle.","Beside the wet garden path."]]
+  }
+}

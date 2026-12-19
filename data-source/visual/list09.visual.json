@@ -1,0 +1,2846 @@
+{
+ "v000401": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "gut",
+      "zh": "直觉；本能"
+     },
+     {
+      "id": "collocation",
+      "text": "gut feeling",
+      "zh": "直觉"
+     },
+     {
+      "id": "context",
+      "text": "My gut feeling tells me this plan is risky.",
+      "zh": "我的直觉告诉我这个方案有风险。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000402": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "jaw",
+      "zh": "下巴；颌骨"
+     },
+     {
+      "id": "collocation",
+      "text": "jaw bone",
+      "zh": "颌骨"
+     },
+     {
+      "id": "context",
+      "text": "The accident injured his jaw bone.",
+      "zh": "事故导致他颌骨受伤。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000403": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "lame",
+      "zh": "跛的；行走困难的"
+     },
+     {
+      "id": "collocation",
+      "text": "go lame",
+      "zh": "变跛；腿瘸"
+     },
+     {
+      "id": "context",
+      "text": "The horse went lame after the injury.",
+      "zh": "那匹马受伤后走路一瘸一拐。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "horse",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "行走困难的马",
+      "info": "变跛；腿瘸",
+      "options": {
+       "color": "#9a704e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "go lame"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "horse"
+ },
+ "v000404": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "lame",
+      "zh": "蹩脚的；站不住脚的"
+     },
+     {
+      "id": "collocation",
+      "text": "lame excuse",
+      "zh": "蹩脚借口"
+     },
+     {
+      "id": "context",
+      "text": "The explanation sounds like a lame excuse.",
+      "zh": "这个解释听起来像一个蹩脚借口。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000405": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "lap",
+      "zh": "大腿上部（坐姿时）"
+     },
+     {
+      "id": "collocation",
+      "text": "sit on someone's lap",
+      "zh": "坐在某人腿上"
+     },
+     {
+      "id": "context",
+      "text": "The child sat on his father's lap and listened to a story.",
+      "zh": "小孩坐在父亲腿上听故事。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "chair",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "坐姿时把孩子放在腿上",
+      "info": "坐在某人腿上",
+      "options": {
+       "color": "#936d46"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "sit on someone's lap"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "chair"
+ },
+ "v000406": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "lap",
+      "zh": "一圈；一段赛程"
+     },
+     {
+      "id": "collocation",
+      "text": "complete a lap",
+      "zh": "跑完一圈"
+     },
+     {
+      "id": "context",
+      "text": "She completed a lap in just two minutes.",
+      "zh": "她只用了两分钟就跑完一圈。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000407": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "limb",
+      "zh": "肢体；手臂或腿"
+     },
+     {
+      "id": "collocation",
+      "text": "artificial limb",
+      "zh": "假肢"
+     },
+     {
+      "id": "context",
+      "text": "The new artificial limb helped the patient regain mobility.",
+      "zh": "新型假肢帮助患者恢复行动能力。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000408": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "liver",
+      "zh": "肝脏"
+     },
+     {
+      "id": "collocation",
+      "text": "liver function",
+      "zh": "肝功能"
+     },
+     {
+      "id": "context",
+      "text": "The doctor ordered a liver function test.",
+      "zh": "医生安排了肝功能检查。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000409": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "palm",
+      "zh": "手掌"
+     },
+     {
+      "id": "collocation",
+      "text": "palm of one's hand",
+      "zh": "手掌心"
+     },
+     {
+      "id": "context",
+      "text": "He placed the coin in the palm of his hand.",
+      "zh": "他把硬币放在手掌心。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "hands",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "掌心托着小物件",
+      "info": "手掌心",
+      "options": {
+       "color": "#e9b89b"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "palm of one's hand"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "hands"
+ },
+ "v000410": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "palm",
+      "zh": "棕榈树"
+     },
+     {
+      "id": "collocation",
+      "text": "palm tree",
+      "zh": "棕榈树"
+     },
+     {
+      "id": "context",
+      "text": "Many palm trees grow beside the beach.",
+      "zh": "海滩旁种着很多棕榈树。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000411": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "rib",
+      "zh": "肋骨"
+     },
+     {
+      "id": "collocation",
+      "text": "broken rib",
+      "zh": "肋骨骨折"
+     },
+     {
+      "id": "context",
+      "text": "He suffered a broken rib in the fall.",
+      "zh": "跌倒使他断了一根肋骨。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000412": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "rib",
+      "zh": "善意地取笑"
+     },
+     {
+      "id": "collocation",
+      "text": "rib someone about",
+      "zh": "拿……打趣某人"
+     },
+     {
+      "id": "context",
+      "text": "His colleagues ribbed him about his old phone.",
+      "zh": "同事们拿他的旧手机开玩笑。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000413": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "wrist",
+      "zh": "手腕"
+     },
+     {
+      "id": "collocation",
+      "text": "wrist injury",
+      "zh": "手腕受伤"
+     },
+     {
+      "id": "context",
+      "text": "Long hours of typing caused discomfort in his wrist.",
+      "zh": "长时间打字让他的手腕不舒服。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "hands",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "连接手与前臂的手腕",
+      "info": "手腕受伤",
+      "options": {
+       "color": "#e9b89b"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "wrist injury"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "hands"
+ },
+ "v000414": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "buck",
+      "zh": "美元（口语）"
+     },
+     {
+      "id": "collocation",
+      "text": "a few bucks",
+      "zh": "几美元"
+     },
+     {
+      "id": "context",
+      "text": "This coffee costs just a few bucks.",
+      "zh": "这杯咖啡只要几美元。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000415": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "buck",
+      "zh": "雄鹿；雄性动物"
+     },
+     {
+      "id": "collocation",
+      "text": "a young buck",
+      "zh": "年轻的雄鹿"
+     },
+     {
+      "id": "context",
+      "text": "A young buck crossed the forest clearing.",
+      "zh": "一只年轻的雄鹿走过林间空地。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "deer",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "雄鹿",
+      "info": "年轻的雄鹿",
+      "options": {
+       "color": "#9a704e"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "a young buck"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "deer"
+ },
+ "v000416": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "buck",
+      "zh": "反抗；抵制"
+     },
+     {
+      "id": "collocation",
+      "text": "buck the trend",
+      "zh": "逆势而行"
+     },
+     {
+      "id": "context",
+      "text": "The company bucked the trend and grew during the industry downturn.",
+      "zh": "这家公司在行业低迷时逆势增长。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000417": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "coinage",
+      "zh": "铸币；硬币总称"
+     },
+     {
+      "id": "collocation",
+      "text": "ancient coinage",
+      "zh": "古代钱币"
+     },
+     {
+      "id": "context",
+      "text": "The museum has a large collection of ancient coinage.",
+      "zh": "博物馆收藏了大量古代钱币。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "coinage",
+    "parts": [
+     {
+      "text": "coin",
+      "kind": "base",
+      "meaning": "硬币；造词"
+     },
+     {
+      "text": "-age",
+      "kind": "suffix",
+      "meaning": "构成名词"
+     }
+    ],
+    "steps": [
+     {
+      "result": "coinage",
+      "rule": "coin + -age",
+      "highlight": "coinage"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "form",
+   0
+  ]
+ },
+ "v000418": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "coinage",
+      "zh": "新造词；词语创造"
+     },
+     {
+      "id": "collocation",
+      "text": "the coinage of a term",
+      "zh": "一个术语的创造"
+     },
+     {
+      "id": "context",
+      "text": "The coinage of the new term reflects technological progress.",
+      "zh": "这个新术语的出现反映了技术进步。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "coinage",
+    "parts": [
+     {
+      "text": "coin",
+      "kind": "base",
+      "meaning": "硬币；造词"
+     },
+     {
+      "text": "-age",
+      "kind": "suffix",
+      "meaning": "构成名词"
+     }
+    ],
+    "steps": [
+     {
+      "result": "coinage",
+      "rule": "coin + -age",
+      "highlight": "coinage"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "form",
+   0
+  ]
+ },
+ "v000419": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "copper",
+      "zh": "铜"
+     },
+     {
+      "id": "collocation",
+      "text": "copper wire",
+      "zh": "铜线"
+     },
+     {
+      "id": "context",
+      "text": "This cable uses copper wire to conduct electricity.",
+      "zh": "这根电缆使用铜线导电。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "coil",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "卷绕的铜线",
+      "info": "铜线",
+      "options": {
+       "color": "#b87333"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "copper wire"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "coil"
+ },
+ "v000420": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "copper",
+      "zh": "铜币；警察（英式口语）"
+     },
+     {
+      "id": "collocation",
+      "text": "a copper coin",
+      "zh": "一枚铜币"
+     },
+     {
+      "id": "context",
+      "text": "He found an old copper coin in the drawer.",
+      "zh": "他在抽屉里找到了一枚旧铜币。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000421": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "dime",
+      "zh": "十美分硬币"
+     },
+     {
+      "id": "collocation",
+      "text": "a dime a dozen",
+      "zh": "十分常见；不值钱"
+     },
+     {
+      "id": "context",
+      "text": "These phone accessories are a dime a dozen nowadays.",
+      "zh": "这类手机配件现在十分常见。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000422": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "nickel",
+      "zh": "镍；镍金属"
+     },
+     {
+      "id": "collocation",
+      "text": "nickel alloy",
+      "zh": "镍合金"
+     },
+     {
+      "id": "context",
+      "text": "The part is made from a corrosion-resistant nickel alloy.",
+      "zh": "这种零件由耐腐蚀的镍合金制成。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "fitting",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "镍合金部件",
+      "info": "镍合金",
+      "options": {
+       "color": "#adb2bb"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "nickel alloy"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "fitting"
+ },
+ "v000423": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "nickel",
+      "zh": "五美分硬币"
+     },
+     {
+      "id": "collocation",
+      "text": "a nickel and a dime",
+      "zh": "一枚五美分和一枚十美分硬币"
+     },
+     {
+      "id": "context",
+      "text": "He found a nickel in his pocket.",
+      "zh": "他在口袋里找出了一枚五美分硬币。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000424": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "heartfelt",
+      "zh": "衷心的；真诚的"
+     },
+     {
+      "id": "collocation",
+      "text": "heartfelt thanks",
+      "zh": "衷心感谢"
+     },
+     {
+      "id": "context",
+      "text": "I offer heartfelt thanks to the colleagues who helped me.",
+      "zh": "我向帮助过我的同事表示衷心感谢。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "heartfelt",
+    "parts": [
+     {
+      "text": "heart",
+      "kind": "base",
+      "meaning": "心"
+     },
+     {
+      "text": "felt",
+      "kind": "base",
+      "meaning": "feel 的过去分词"
+     }
+    ],
+    "steps": [
+     {
+      "result": "heartfelt",
+      "rule": "heart + felt",
+      "highlight": "heartfelt"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "form",
+   0
+  ]
+ },
+ "v000425": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "impulse",
+      "zh": "冲动；一时念头"
+     },
+     {
+      "id": "collocation",
+      "text": "on impulse",
+      "zh": "一时冲动"
+     },
+     {
+      "id": "context",
+      "text": "I bought the book on impulse.",
+      "zh": "我一时冲动买下了这本书。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "book",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "冲动买下的书",
+      "info": "一时冲动",
+      "options": {
+       "color": "#e0a64a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "on impulse"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "book"
+ },
+ "v000426": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "impulse",
+      "zh": "脉冲；神经冲动"
+     },
+     {
+      "id": "collocation",
+      "text": "electrical impulse",
+      "zh": "电脉冲"
+     },
+     {
+      "id": "context",
+      "text": "The sensor sends an electrical impulse to the controller.",
+      "zh": "传感器向控制器发送电脉冲。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "generator",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "发送电信号的装置",
+      "info": "电脉冲",
+      "options": {
+       "color": "#4c7bb2"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "electrical impulse"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "generator"
+ },
+ "v000427": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "alphabet",
+      "zh": "字母表"
+     },
+     {
+      "id": "collocation",
+      "text": "the English alphabet",
+      "zh": "英语字母表"
+     },
+     {
+      "id": "context",
+      "text": "The English alphabet has twenty-six letters.",
+      "zh": "英语字母表有二十六个字母。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "book",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "学习字母表",
+      "info": "英语字母表",
+      "options": {
+       "color": "#4c7bb2"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "the English alphabet"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "book"
+ },
+ "v000428": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "colon",
+      "zh": "冒号（标点）"
+     },
+     {
+      "id": "collocation",
+      "text": "use a colon",
+      "zh": "使用冒号"
+     },
+     {
+      "id": "context",
+      "text": "You can use a colon before a list of items.",
+      "zh": "在列举项目之前可以使用冒号。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000429": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "colon",
+      "zh": "结肠"
+     },
+     {
+      "id": "collocation",
+      "text": "colon cancer",
+      "zh": "结肠癌"
+     },
+     {
+      "id": "context",
+      "text": "The doctor explained the importance of colon cancer screening.",
+      "zh": "医生向他解释了结肠癌筛查的重要性。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000430": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "idiom",
+      "zh": "习语；惯用语"
+     },
+     {
+      "id": "collocation",
+      "text": "common English idiom",
+      "zh": "常见英语习语"
+     },
+     {
+      "id": "context",
+      "text": "This idiom is common in everyday English conversation.",
+      "zh": "这个习语在日常英语会话中很常见。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000431": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "irony",
+      "zh": "讽刺；具有讽刺意味的事"
+     },
+     {
+      "id": "collocation",
+      "text": "the irony is that",
+      "zh": "讽刺的是……"
+     },
+     {
+      "id": "context",
+      "text": "The irony is that the security system itself failed.",
+      "zh": "讽刺的是，安全系统本身出了故障。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000432": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "narrate",
+      "zh": "叙述；讲述"
+     },
+     {
+      "id": "collocation",
+      "text": "narrate a story",
+      "zh": "讲述故事"
+     },
+     {
+      "id": "context",
+      "text": "The teacher asked the student to narrate the experience in English.",
+      "zh": "老师让学生用英语讲述这段经历。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "book",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "叙述一段故事",
+      "info": "讲述故事",
+      "options": {
+       "color": "#e0a64a"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "narrate a story"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "book"
+ },
+ "v000433": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "proverb",
+      "zh": "谚语"
+     },
+     {
+      "id": "collocation",
+      "text": "as the proverb goes",
+      "zh": "正如谚语所说"
+     },
+     {
+      "id": "context",
+      "text": "As the proverb goes, practice makes perfect.",
+      "zh": "正如谚语所说，熟能生巧。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000434": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "riddle",
+      "zh": "谜语；难题"
+     },
+     {
+      "id": "collocation",
+      "text": "solve a riddle",
+      "zh": "解开谜语"
+     },
+     {
+      "id": "context",
+      "text": "The children spent a long time solving the riddle.",
+      "zh": "孩子们花了很久才解开谜语。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000435": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "riddle",
+      "zh": "使充满（问题、漏洞等）"
+     },
+     {
+      "id": "collocation",
+      "text": "be riddled with",
+      "zh": "充满……"
+     },
+     {
+      "id": "context",
+      "text": "The old system is riddled with security vulnerabilities.",
+      "zh": "这个旧系统充满了安全漏洞。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000436": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "hardship",
+      "zh": "艰难；困苦"
+     },
+     {
+      "id": "collocation",
+      "text": "financial hardship",
+      "zh": "经济困难"
+     },
+     {
+      "id": "context",
+      "text": "Unemployment caused financial hardship for the family.",
+      "zh": "失业给家庭带来了经济困难。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "hardship",
+    "parts": [
+     {
+      "text": "hard",
+      "kind": "base",
+      "meaning": "艰难的"
+     },
+     {
+      "text": "-ship",
+      "kind": "suffix",
+      "meaning": "状态"
+     }
+    ],
+    "steps": [
+     {
+      "result": "hardship",
+      "rule": "hard + -ship",
+      "highlight": "hardship"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "form",
+   0
+  ]
+ },
+ "v000437": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "dignity",
+      "zh": "尊严；庄严"
+     },
+     {
+      "id": "collocation",
+      "text": "maintain one's dignity",
+      "zh": "保持尊严"
+     },
+     {
+      "id": "context",
+      "text": "He maintained his dignity even in difficult circumstances.",
+      "zh": "即使在困难中，他仍保持尊严。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000438": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "ally",
+      "zh": "盟友；支持者"
+     },
+     {
+      "id": "collocation",
+      "text": "close ally",
+      "zh": "亲密盟友"
+     },
+     {
+      "id": "context",
+      "text": "The two companies became close strategic allies.",
+      "zh": "两家公司成为战略合作盟友。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000439": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "ally",
+      "zh": "结盟；联合"
+     },
+     {
+      "id": "collocation",
+      "text": "ally with",
+      "zh": "与……结盟"
+     },
+     {
+      "id": "context",
+      "text": "The startup decided to ally with a larger company.",
+      "zh": "这家创业公司决定与大型企业合作。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000440": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "cement",
+      "zh": "水泥"
+     },
+     {
+      "id": "collocation",
+      "text": "cement mixture",
+      "zh": "水泥混合物"
+     },
+     {
+      "id": "context",
+      "text": "The workers are preparing a cement mixture.",
+      "zh": "工人正在搅拌水泥混合物。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "object",
+    "template": "object3d",
+    "models": [
+     {
+      "id": "focus",
+      "kind": "bucket",
+      "pos": [
+       0,
+       0,
+       0
+      ],
+      "label": "装有水泥混合料的桶",
+      "info": "水泥混合物",
+      "options": {
+       "color": "#888888"
+      }
+     }
+    ],
+    "beats": [
+     {
+      "focus": "focus",
+      "caption": "cement mixture"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "object",
+   0
+  ],
+  "emblem": "bucket"
+ },
+ "v000441": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "cement",
+      "zh": "巩固；加强"
+     },
+     {
+      "id": "collocation",
+      "text": "cement a relationship",
+      "zh": "巩固关系"
+     },
+     {
+      "id": "context",
+      "text": "The joint project helped cement their relationship.",
+      "zh": "联合项目进一步巩固了双方的关系。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000442": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "rally",
+      "zh": "集会；群众大会"
+     },
+     {
+      "id": "collocation",
+      "text": "hold a rally",
+      "zh": "举行集会"
+     },
+     {
+      "id": "context",
+      "text": "Thousands of people attended a rally in the city center.",
+      "zh": "数千人在市中心参加了集会。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000443": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "rally",
+      "zh": "（价格、股市）回升"
+     },
+     {
+      "id": "collocation",
+      "text": "market rally",
+      "zh": "市场反弹"
+     },
+     {
+      "id": "context",
+      "text": "Technology stocks drove this week's market rally.",
+      "zh": "科技股推动了本周的市场反弹。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000444": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "rally",
+      "zh": "重新振作；反弹"
+     },
+     {
+      "id": "collocation",
+      "text": "rally after a decline",
+      "zh": "下跌后反弹"
+     },
+     {
+      "id": "context",
+      "text": "The share price rallied after several days of declines.",
+      "zh": "股价在连续下跌后开始反弹。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000445": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "appropriate",
+      "zh": "适当的；合适的"
+     },
+     {
+      "id": "collocation",
+      "text": "appropriate measures",
+      "zh": "适当措施"
+     },
+     {
+      "id": "context",
+      "text": "We need to take appropriate measures to protect the data.",
+      "zh": "我们需要采取适当措施保护数据。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000446": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "appropriate",
+      "zh": "拨款；挪用；占用"
+     },
+     {
+      "id": "collocation",
+      "text": "appropriate funds",
+      "zh": "拨款；挪用资金"
+     },
+     {
+      "id": "context",
+      "text": "The legislature appropriated funds for the new hospital.",
+      "zh": "议会批准拨款用于新医院。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000447": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "awe",
+      "zh": "敬畏；惊叹"
+     },
+     {
+      "id": "collocation",
+      "text": "in awe of",
+      "zh": "对……肃然起敬"
+     },
+     {
+      "id": "context",
+      "text": "We were in awe of the magnificent natural scenery.",
+      "zh": "我们对壮丽的自然风景感到敬畏。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000448": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "awe",
+      "zh": "使惊叹；使敬畏"
+     },
+     {
+      "id": "collocation",
+      "text": "be awed by",
+      "zh": "被……震撼"
+     },
+     {
+      "id": "context",
+      "text": "The audience was awed by her performance.",
+      "zh": "观众被她的演奏深深震撼。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ },
+ "v000449": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "irrational",
+      "zh": "不理性的；无理的"
+     },
+     {
+      "id": "collocation",
+      "text": "irrational fear",
+      "zh": "无理的恐惧"
+     },
+     {
+      "id": "context",
+      "text": "He has an irrational fear of flying.",
+      "zh": "他对飞行有一种不理性的恐惧。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   },
+   {
+    "id": "form",
+    "template": "morph",
+    "base": "irrational",
+    "parts": [
+     {
+      "text": "ir-",
+      "kind": "prefix",
+      "meaning": "不"
+     },
+     {
+      "text": "rational",
+      "kind": "base",
+      "meaning": "理性的"
+     }
+    ],
+    "steps": [
+     {
+      "result": "irrational",
+      "rule": "ir- + rational",
+      "highlight": "irrational"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "form",
+   0
+  ]
+ },
+ "v000450": {
+  "scenes": [
+   {
+    "id": "meaning",
+    "template": "flow",
+    "nodes": [
+     {
+      "id": "word",
+      "text": "paradox",
+      "zh": "悖论；自相矛盾的情况"
+     },
+     {
+      "id": "collocation",
+      "text": "the paradox is that",
+      "zh": "矛盾的是……"
+     },
+     {
+      "id": "context",
+      "text": "The paradox is that more tools do not necessarily mean greater efficiency.",
+      "zh": "矛盾的是，工具越多，效率不一定越高。"
+     }
+    ],
+    "edges": [
+     {
+      "from": "word",
+      "to": "collocation",
+      "label": "本义项常用搭配"
+     },
+     {
+      "from": "collocation",
+      "to": "context",
+      "label": "句中应用"
+     }
+    ]
+   }
+  ],
+  "binds": [
+   [
+    "",
+    "meaning",
+    0
+   ]
+  ],
+  "intro": [
+   "meaning",
+   0
+  ]
+ }
+}

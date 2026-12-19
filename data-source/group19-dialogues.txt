@@ -1,0 +1,76 @@
+388|bowel movement; bowel problems|排便；肠道问题|What did the doctor ask about?|医生问了什么？|He asked about my bowel movements.|他询问了我的排便情况。
+389|breast screening; breast tissue|乳腺筛查；乳房组织|What appointment did she book?|她预约了什么？|She booked a breast screening appointment.|她预约了乳腺筛查。
+390|chicken breast; sliced breast meat|鸡胸肉；切片胸肉|What did you have for lunch?|你午饭吃了什么？|I had grilled chicken breast.|我吃了烤鸡胸肉。
+391|furrow one's brow; wipe one's brow|皱眉；擦额头|How did he look while thinking?|他思考时是什么样子？|He furrowed his brow.|他皱起了眉头。
+392|chest pain; a chest examination|胸痛；胸部检查|Why did he seek medical help?|他为什么去就医？|He had chest pain.|他胸部疼痛。
+393|a wooden chest; a treasure chest|木箱；藏宝箱|What did you find upstairs?|你在楼上发现了什么？|I found an old wooden chest.|我发现了一个旧木箱。
+394|curl up; curl around|蜷缩；卷绕在……周围|Where did the cat fall asleep?|猫在哪里睡着了？|It curled up on the sofa.|它蜷缩在沙发上睡着了。
+395|a curl of hair; loose curls|一绺卷发；松散的卷发|What fell across her forehead?|什么垂在了她的额头上？|A curl of hair fell there.|一绺卷发垂在那里。
+396|elbow joint; bend your elbow|肘关节；弯曲手肘|What did he injure during training?|他训练时哪里受伤了？|He injured his elbow.|他的手肘受伤了。
+397|elbow one's way through; elbow someone aside|用肘挤过去；用肘把某人挤到一边|How did he get through the crowd?|他怎么挤过人群的？|He elbowed his way through.|他用肘挤了过去。
+398|raise an eyebrow; thick eyebrows|挑眉；浓眉|How did she react to the price?|她听到价格后作何反应？|She raised an eyebrow.|她挑起了一边眉毛。
+399|flesh and blood; in the flesh|血肉之躯；亲自、本人|Why do employees need proper breaks?|员工为什么需要适当休息？|They're flesh and blood, like everyone.|他们和所有人一样都是血肉之躯。
+400|gut health; gut bacteria|肠道健康；肠道细菌|What topic did the nutritionist discuss?|营养师谈了什么话题？|She discussed gut health.|她谈了肠道健康。
+401|a gut feeling; trust your gut|直觉；相信自己的直觉|Why are you unsure about this plan?|你为什么对这个计划没有把握？|My gut feeling says it's risky.|我的直觉告诉我它有风险。
+402|jaw bone; a clenched jaw|颌骨；咬紧的牙关|What did the accident injure?|那次事故伤到了哪里？|It injured his jaw.|事故伤到了他的颌骨。
+403|go lame; a lame horse|变跛；一匹跛脚的马|Why isn't the horse running today?|这匹马今天为什么不跑了？|It went lame after an injury.|它受伤后跛了。
+404|a lame excuse; a lame explanation|蹩脚的借口；站不住脚的解释|Do you believe his explanation?|你相信他的解释吗？|No, it's a lame excuse.|不，那是个蹩脚的借口。
+405|sit on someone's lap; a lap blanket|坐在某人大腿上；盖在腿上的毯子|Where did the child sit?|孩子坐在哪里？|He sat on his father's lap.|他坐在父亲的大腿上。
+406|complete a lap; the final lap|跑完一圈；最后一圈|How far did she run?|她跑了多远？|She completed one lap.|她跑完了一圈。
+407|an artificial limb; upper limbs|假肢；上肢|What helped the patient walk again?|什么帮助患者重新行走？|An artificial limb helped him.|假肢帮助了他。
+408|liver function; liver disease|肝功能；肝脏疾病|What test did the doctor order?|医生开了什么检查？|She ordered a liver function test.|她开了肝功能检查。
+409|the palm of your hand; open your palm|手掌心；摊开手掌|Where did he put the coin?|他把硬币放在哪里？|He put it in his palm.|他把硬币放在手掌心。
+410|a palm tree; a coconut palm|棕榈树；椰子树|What grows beside the beach?|海滩旁边长着什么？|Palm trees grow there.|那里长着棕榈树。
+411|a broken rib; the rib cage|断裂的肋骨；胸廓|What injury did the fall cause?|摔倒造成了什么伤？|He suffered a broken rib.|他摔断了一根肋骨。
+412|rib someone about; good-naturedly rib someone|拿某事善意取笑某人；善意地逗某人|How did his colleagues joke with him?|同事们怎么和他开玩笑的？|They ribbed him about his old phone.|他们拿他的旧手机打趣。
+413|a wrist injury; a wrist support|手腕受伤；护腕|Why did he pause his typing?|他为什么暂停打字？|His wrist was uncomfortable.|他的手腕不舒服。
+414|a few bucks; ten bucks|几美元；十美元|Was that coffee expensive?|那杯咖啡贵吗？|No, it cost a few bucks.|不，只花了几美元。
+415|a young buck; a buck deer|年轻雄鹿；雄鹿|What crossed the forest clearing?|什么穿过了林间空地？|A young buck crossed it.|一只年轻雄鹿穿过了那里。
+416|buck the trend; buck the system|逆势而行；反抗体制|Did the company follow the downturn?|这家公司也跟着衰退了吗？|No, it bucked the trend.|没有，它逆势而上。
+417|ancient coinage; silver coinage|古代硬币；银币总称|What does the museum display?|博物馆展出什么？|It displays ancient coinage.|它展出古代硬币。
+418|the coinage of a term; a recent coinage|术语的创造；近期新造的词|Is that expression an old one?|那个表达很古老吗？|No, it's a recent coinage.|不，那是个近期新造的词。
+419|copper wire; copper tubing|铜线；铜管|What material does this cable use?|这根电缆使用什么材料？|It uses copper wire.|它使用铜线。
+420|a copper coin; a friendly copper|一枚铜币；一位友善的警察（英式口语）|What did he find in the drawer?|他在抽屉里找到了什么？|He found an old copper coin.|他找到了一枚旧铜币。
+421|a dime a dozen; save every dime|不稀奇、随处可见；省下每一分钱|Are those accessories hard to find?|那些配件难找吗？|No, they're a dime a dozen.|不，它们随处可见。
+422|nickel alloy; nickel plating|镍合金；镀镍层|What is this component made from?|这个部件用什么制成？|It's made from a nickel alloy.|它用镍合金制成。
+423|a nickel and a dime; a five-cent nickel|五美分和十美分硬币；一枚五美分硬币|What did he find in his pocket?|他在口袋里找到了什么？|He found a nickel.|他找到了一枚五美分硬币。
+424|heartfelt thanks; a heartfelt apology|衷心的感谢；真诚的道歉|How did she thank the volunteers?|她怎样感谢志愿者？|She offered heartfelt thanks.|她表达了衷心的感谢。
+425|on impulse; resist an impulse|一时冲动；克制冲动|Was that book on your shopping list?|那本书在你的购物清单上吗？|No, I bought it on impulse.|不，我是一时冲动买的。
+426|an electrical impulse; a nerve impulse|电脉冲；神经冲动|What does the sensor send?|传感器发送什么？|It sends an electrical impulse.|它发送电脉冲。
+427|the English alphabet; in alphabetical order|英语字母表；按字母顺序|What are the children learning?|孩子们在学什么？|They're learning the English alphabet.|他们在学英语字母表。
+428|use a colon; put a colon before|使用冒号；在……前加冒号|What punctuation introduces this list?|这份列表前面用什么标点？|A colon introduces the list.|用冒号引出列表。
+429|the colon; colon screening|结肠；结肠筛查|What did the doctor explain?|医生解释了什么？|She explained the colon screening procedure.|她解释了结肠筛查流程。
+430|a common idiom; an idiomatic expression|常见习语；地道的表达|Is that phrase used very often?|那个短语经常用吗？|Yes, it's a common English idiom.|是的，它是个常见英语习语。
+431|the irony is that; a sense of irony|讽刺之处在于；讽刺感|What is surprising about the failure?|这次故障有什么出人意料之处？|The irony is that security failed.|讽刺的是，安全防护本身失灵了。
+432|narrate a story; narrate an experience|讲故事；叙述一段经历|What did the teacher ask you?|老师让你做什么？|She asked me to narrate my experience.|她让我叙述自己的经历。
+433|as the proverb goes; an old proverb|正如谚语所说；一句古老谚语|Where does that advice come from?|那个建议来自哪里？|It comes from an old proverb.|它来自一句古老谚语。
+434|solve a riddle; a tricky riddle|解开谜语；难解的谜语|What kept the children busy?|孩子们在忙什么？|They were solving a tricky riddle.|他们在解一道难猜的谜语。
+435|be riddled with errors; be riddled with flaws|错误百出；缺陷重重|Why does the system need replacing?|为什么要更换这个系统？|It's riddled with security flaws.|它满是安全漏洞。
+436|financial hardship; endure hardship|经济困难；经受艰苦|What did unemployment cause?|失业造成了什么？|It caused financial hardship.|它造成了经济困难。
+437|maintain your dignity; treat someone with dignity|保持尊严；尊重地对待某人|How did he handle the setback?|他如何面对那次挫折？|He maintained his dignity.|他保持了自己的尊严。
+438|a close ally; a strategic ally|亲密盟友；战略盟友|What did the two firms become?|两家公司形成了什么关系？|They became close strategic allies.|它们成了紧密的战略盟友。
+439|ally with; ally yourself with|与……结盟；使自己与……联合|Who will the startup work with?|这家初创公司将与谁合作？|It will ally with a larger company.|它将与一家更大的公司结盟。
+440|a cement mixture; a bag of cement|水泥混合料；一袋水泥|What are the workers mixing?|工人们在搅拌什么？|They're preparing a cement mixture.|他们在准备水泥混合料。
+441|cement a relationship; cement an alliance|巩固关系；巩固联盟|What did the joint project achieve?|联合项目达成了什么？|It cemented their relationship.|它巩固了他们的关系。
+442|hold a rally; attend a rally|举行集会；参加集会|Where did everyone gather?|大家在哪里集合？|They attended a rally downtown.|他们参加了市中心的集会。
+443|a market rally; a stock-market rally|行情回升；股市反弹|What drove this week's recovery?|是什么推动了本周的回升？|Technology stocks drove the market rally.|科技股推动了行情回升。
+444|rally after a decline; rally strongly|下跌后反弹；强劲反弹|Did the share price keep falling?|股价一直在跌吗？|No, it rallied after the decline.|没有，它在下跌后反弹了。
+445|appropriate measures; appropriate for|适当的措施；适合……|Are these measures suitable for children?|这些措施适合儿童吗？|Yes, they're appropriate for children.|是的，它们适合儿童。
+446|appropriate funds; appropriate money for|拨款；为……拨出款项|What did the legislature approve?|立法机构批准了什么？|It appropriated funds for the hospital.|它为医院拨了款。
+447|in awe of; stand in awe|敬畏、惊叹于；肃然惊叹|How did you feel about the scenery?|你对那片风景感觉如何？|We were in awe of it.|我们为之惊叹。
+448|be awed by; awe an audience|被……震撼；使观众惊叹|How did her performance affect everyone?|她的表演给大家什么感受？|It awed the whole audience.|它使全场观众惊叹。
+449|an irrational fear; irrational behavior|不理性的恐惧；不理性的行为|Why does he avoid flying?|他为什么不愿坐飞机？|He has an irrational fear of flying.|他对飞行有不理性的恐惧。
+450|the paradox is that; a seeming paradox|悖论在于；看似矛盾的情况|Do more tools always improve efficiency?|工具越多效率就越高吗？|No, that's the paradox.|不，矛盾恰恰在这里。
+451|a rigid frame; rigid material|坚固不易弯曲的框架；硬质材料|Does this frame bend easily?|这个框架容易弯曲吗？|No, it's a rigid metal frame.|不，它是个坚硬的金属框架。
+452|rigid rules; a rigid schedule|死板的规则；僵化的日程|Why can't the team adapt?|团队为什么无法调整？|The rules are too rigid.|规则太死板了。
+453|an aisle seat; walk down the aisle|靠过道的座位；沿过道走|Which seat did you choose?|你选了哪个座位？|I chose an aisle seat.|我选了靠过道的座位。
+454|a narrow alley; a back alley|狭窄的小巷；后巷|Where is that little restaurant?|那家小餐馆在哪里？|It's tucked away in an alley.|它藏在一条小巷里。
+455|an aircraft lavatory; a public lavatory|飞机洗手间；公共厕所|Why can't we use that door?|为什么不能用那扇门？|The lavatory is out of service.|洗手间暂停使用。
+456|degrees Celsius; the Celsius scale|摄氏度；摄氏温标|What is today's high temperature?|今天的最高气温是多少？|It's twenty-five degrees Celsius.|是摄氏二十五度。
+457|damp clothes; a damp towel|潮湿的衣服；微湿的毛巾|Can I put these clothes away?|我可以把这些衣服收起来吗？|No, they're still damp.|不，它们还湿着。
+458|damp enthusiasm; damp hopes|削弱热情；使希望减弱|How did the changes affect morale?|这些变更如何影响士气？|They damped the team's enthusiasm.|它们削弱了团队的热情。
+459|morning dew; drops of dew|晨露；露珠|What covered the grass this morning?|今天早晨草地上有什么？|It was covered in dew.|草地上满是露水。
+460|a layer of haze; a thick haze|一层薄雾；浓重的霾|Why is the skyline hard to see?|为什么看不清天际线？|A layer of haze obscures it.|一层薄雾遮住了它。
+461|haze new recruits; prohibit hazing|欺凌新人；禁止欺凌式迎新|What does the school strictly prohibit?|学校严禁什么？|It prohibits hazing new students.|它禁止欺凌式对待新生。
+462|see a rainbow; a rainbow appears|看见彩虹；彩虹出现|What did you see after the rain?|雨后你看见了什么？|We saw a beautiful rainbow.|我们看见了一道美丽的彩虹。
+463|a digital thermometer; read a thermometer|数字温度计；读取温度计|How did you measure your temperature?|你怎么量体温的？|I used a digital thermometer.|我用了数字体温计。

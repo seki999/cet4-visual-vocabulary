@@ -1,0 +1,761 @@
+{
+  "v000388": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "bowel",
+            "zh": "肠；肠道"
+          },
+          {
+            "id": "collocation",
+            "text": "bowel movement",
+            "zh": "排便"
+          },
+          {
+            "id": "context",
+            "text": "The doctor asked about his bowel movements.",
+            "zh": "医生询问了他的排便情况。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000389": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "breast",
+            "zh": "乳房；胸部"
+          },
+          {
+            "id": "collocation",
+            "text": "breast cancer",
+            "zh": "乳腺癌"
+          },
+          {
+            "id": "context",
+            "text": "Regular screening can help detect breast cancer early.",
+            "zh": "定期检查有助于早期发现乳腺癌。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000390": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "breast",
+            "zh": "禽类胸肉"
+          },
+          {
+            "id": "collocation",
+            "text": "chicken breast",
+            "zh": "鸡胸肉"
+          },
+          {
+            "id": "context",
+            "text": "I had grilled chicken breast for lunch.",
+            "zh": "午饭我吃了烤鸡胸肉。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "template": "object3d",
+        "models": [
+          {
+            "id": "focus",
+            "kind": "meat",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "label": "鸡胸肉",
+            "info": "鸡胸肉",
+            "options": {
+              "color": "#e8b995"
+            }
+          }
+        ],
+        "beats": [
+          {
+            "focus": "focus",
+            "caption": "chicken breast"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "object",
+      0
+    ],
+    "emblem": "meat"
+  },
+  "v000391": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "brow",
+            "zh": "额头；眉部"
+          },
+          {
+            "id": "collocation",
+            "text": "furrow one's brow",
+            "zh": "皱起眉头"
+          },
+          {
+            "id": "context",
+            "text": "He furrowed his brow while thinking.",
+            "zh": "他思考问题时皱起了眉头。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "template": "object3d",
+        "models": [
+          {
+            "id": "focus",
+            "kind": "face",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "label": "眉部与额头",
+            "info": "皱起眉头",
+            "options": {
+              "color": "#e9b89b"
+            }
+          }
+        ],
+        "beats": [
+          {
+            "focus": "focus",
+            "caption": "furrow one's brow"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "object",
+      0
+    ],
+    "emblem": "face"
+  },
+  "v000392": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "chest",
+            "zh": "胸部；胸腔"
+          },
+          {
+            "id": "collocation",
+            "text": "chest pain",
+            "zh": "胸痛"
+          },
+          {
+            "id": "context",
+            "text": "He went to the hospital because of chest pain.",
+            "zh": "他因为胸痛去了医院。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000393": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "chest",
+            "zh": "箱子；柜子"
+          },
+          {
+            "id": "collocation",
+            "text": "wooden chest",
+            "zh": "木箱"
+          },
+          {
+            "id": "context",
+            "text": "There is an old wooden chest in the attic.",
+            "zh": "阁楼里有一个旧木箱。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "template": "object3d",
+        "models": [
+          {
+            "id": "focus",
+            "kind": "chest",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "label": "带盖木箱",
+            "info": "木箱",
+            "options": {
+              "color": "#996540"
+            }
+          }
+        ],
+        "beats": [
+          {
+            "focus": "focus",
+            "caption": "wooden chest"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "object",
+      0
+    ],
+    "emblem": "chest"
+  },
+  "v000394": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "curl",
+            "zh": "卷曲；蜷缩"
+          },
+          {
+            "id": "collocation",
+            "text": "curl up",
+            "zh": "蜷缩起来"
+          },
+          {
+            "id": "context",
+            "text": "The cat curled up on the sofa and fell asleep.",
+            "zh": "猫蜷缩在沙发上睡着了。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000395": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "curl",
+            "zh": "卷发；卷曲物"
+          },
+          {
+            "id": "collocation",
+            "text": "a curl of hair",
+            "zh": "一缕卷发"
+          },
+          {
+            "id": "context",
+            "text": "A curl of hair fell across her forehead.",
+            "zh": "一缕卷发垂在她的额头上。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000396": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "elbow",
+            "zh": "肘；肘部"
+          },
+          {
+            "id": "collocation",
+            "text": "elbow joint",
+            "zh": "肘关节"
+          },
+          {
+            "id": "context",
+            "text": "He injured his elbow joint during training.",
+            "zh": "他在训练中伤到了肘关节。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000397": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "elbow",
+            "zh": "用肘推挤"
+          },
+          {
+            "id": "collocation",
+            "text": "elbow one's way through",
+            "zh": "用肘挤过"
+          },
+          {
+            "id": "context",
+            "text": "He elbowed his way through the crowd.",
+            "zh": "他挤过拥挤的人群。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  },
+  "v000398": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "eyebrow",
+            "zh": "眉毛"
+          },
+          {
+            "id": "collocation",
+            "text": "raise an eyebrow",
+            "zh": "扬起眉毛；表示惊讶"
+          },
+          {
+            "id": "context",
+            "text": "She raised an eyebrow when she heard the price.",
+            "zh": "听到这个价格，她惊讶地扬起眉毛。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "template": "object3d",
+        "models": [
+          {
+            "id": "focus",
+            "kind": "face",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "label": "眉毛与表情",
+            "info": "扬起眉毛；表示惊讶",
+            "options": {
+              "color": "#e9b89b"
+            }
+          }
+        ],
+        "beats": [
+          {
+            "focus": "focus",
+            "caption": "raise an eyebrow"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "object",
+      0
+    ],
+    "emblem": "face"
+  },
+  "v000399": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "flesh",
+            "zh": "肉；肌肉组织"
+          },
+          {
+            "id": "collocation",
+            "text": "flesh and blood",
+            "zh": "有血有肉的人；亲人"
+          },
+          {
+            "id": "context",
+            "text": "Employees are flesh and blood and need rest.",
+            "zh": "员工也是有血有肉的人，需要休息。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      },
+      {
+        "id": "object",
+        "template": "object3d",
+        "models": [
+          {
+            "id": "focus",
+            "kind": "person",
+            "pos": [
+              0,
+              0,
+              0
+            ],
+            "label": "需要休息的员工",
+            "info": "有血有肉的人；亲人",
+            "options": {
+              "color": "#4c7bb2"
+            }
+          }
+        ],
+        "beats": [
+          {
+            "focus": "focus",
+            "caption": "flesh and blood"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "object",
+      0
+    ],
+    "emblem": "person"
+  },
+  "v000400": {
+    "scenes": [
+      {
+        "id": "meaning",
+        "template": "flow",
+        "nodes": [
+          {
+            "id": "word",
+            "text": "gut",
+            "zh": "肠；内脏"
+          },
+          {
+            "id": "collocation",
+            "text": "gut health",
+            "zh": "肠道健康"
+          },
+          {
+            "id": "context",
+            "text": "A balanced diet helps maintain gut health.",
+            "zh": "均衡饮食有助于维持肠道健康。"
+          }
+        ],
+        "edges": [
+          {
+            "from": "word",
+            "to": "collocation",
+            "label": "本义项常用搭配"
+          },
+          {
+            "from": "collocation",
+            "to": "context",
+            "label": "句中应用"
+          }
+        ]
+      }
+    ],
+    "binds": [
+      [
+        "",
+        "meaning",
+        0
+      ]
+    ],
+    "intro": [
+      "meaning",
+      0
+    ]
+  }
+}

@@ -6,7 +6,7 @@
 - **目标部署地址**：https://seki999.github.io/cet4-visual-vocabulary/
 - **本地存储隔离**：使用独立的 LocalStorage（`cet4-settings-v1`）与 IndexedDB（`cet4-drafts`）命名空间，默认开发端口为 `5174`，与原 `toeic-visual-vocabulary` 网站完全隔离、互不影响。
 
-- **2026-12-12 更新**：第十八组 84 条已追加；当前 8 个 List、387 条词义记录。新增独立例句配图、四种记忆脚本、双语故事与 TOEIC 练习。详见 [第十八组导入报告](docs/group18-import.md)。下方首批词库章节保留最初导入过程说明。
+- **第十九组更新**：追加 76 条，当前 10 个 List、463 条词义记录。配套记忆文本、动态场景及练习已导入；例句配图完成 40 张，另外 36 张因图片服务额度限制明确标记待补。详见 [第十九组导入报告](docs/group19-import.md)。下方首批词库章节保留最初导入过程说明。
 
 ---
 
@@ -145,7 +145,7 @@ npm run visual:validate
 npm run visual:missing
 ```
 
-`validate` 检查词条顺序、音标与讲解是否与源数据一致、模板/模型/抽象动画是否已注册、每个场景是否被讲解片段使用、派生词是否出现在讲解中；`missing` 列出尚无人工场景的 List 与词条。当前 List01–List08 全部 387 条记录已完成人工场景。
+`validate` 检查词条顺序、音标与讲解是否与源数据一致、模板/模型/抽象动画是否已注册、每个场景是否被讲解片段使用、派生词是否出现在讲解中；`missing` 列出尚无人工场景的 List 与词条。当前 List01–List10 全部 463 条记录已有场景数据。
 
 List07 的场景直接写在 JSON 中；其他 List 使用 Python 编写 DSL（`scripts/visual_dsl.py`），每个 List 一个文件 `data-source/visual/authoring/<list>.py`，由 `scripts/visual_author.py` 编译成 `data-source/visual/<list>.visual.json`。片段编号来自 `scripts/visual-brief.ts`，它会打印每个词条的释义、搭配、构词、近反义和编号后的讲解片段：
 
