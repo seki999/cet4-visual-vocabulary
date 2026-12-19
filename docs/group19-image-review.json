@@ -6,457 +6,533 @@
       "wordId": "v000388",
       "status": "reviewed",
       "sha256": "75d6735b0ea9915f0dda2645fd3b0479ecaa1d9219d95d96996fe04503e71676",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "医生与患者交谈，桌上肠道模型辅助定位 bowel，符合询问排便情况的问诊。",
+      "action": "retain"
     },
     {
       "wordId": "v000389",
       "status": "reviewed",
       "sha256": "7b858834dabfd4dfd4161f012b40fb6fe9c6aa3865b49790af5111d0db77845c",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "乳腺筛查设备、医务人员和就诊者构成筛查场景，未把该义项画成禽肉。",
+      "action": "retain"
     },
     {
       "wordId": "v000390",
       "status": "reviewed",
       "sha256": "25105e5c95b655d6b9e8b36fe3a1b60614767b4f6f1931429da922c7aa7e29fc",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "餐盘中是有烤纹的鸡胸肉，符合午餐吃烤鸡胸肉。",
+      "action": "retain"
     },
     {
       "wordId": "v000391",
       "status": "reviewed",
       "sha256": "cc325829cab1fd334bb834f51b4e541adf1498c2b66af38e0ac7430a79ee4932",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "男子思考拼图时额头和眉间明显皱起，体现 furrow one's brow。",
+      "action": "retain"
     },
     {
       "wordId": "v000392",
       "status": "reviewed",
       "sha256": "43361e2e38efe49466d1331fadd746aa093b86f8d527b9f2a5281652319ad2a3",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "男子在医院前台护着胸口，医务人员接待，符合因胸痛就医。",
+      "action": "retain"
     },
     {
       "wordId": "v000393",
       "status": "reviewed",
       "sha256": "359bf7adf7c4375cac79cc68afed111a2c0a11b38a5b556eefb0d91aa3a3c1e3",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "旧木箱位于斜屋顶阁楼，材质和位置与例句一致。",
+      "action": "retain"
     },
     {
       "wordId": "v000394",
       "status": "reviewed",
       "sha256": "53de613bf92d29aef716c26f6cb53e6bb95740cbf012bd15c4f7fea3e8227b97",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "猫蜷成一团睡在沙发上，动作、状态和地点均对应例句。",
+      "action": "retain"
     },
     {
       "wordId": "v000395",
       "status": "reviewed",
       "sha256": "80bdc2285d7763915be27c9e71750904a0e60fb4c37eb3fd19583b70baf4b6b5",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "一绺明显卷曲的头发落到额头前，符合 a curl of hair。",
+      "action": "retain"
     },
     {
       "wordId": "v000396",
       "status": "reviewed",
       "sha256": "f3017f3c9aac496bcc01ed3e0872fda1b2c05a933ce05ed3fc89dc55c966676b",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "运动场边的男子护着肘部，训练装备和照护人员支持运动受伤情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000397",
       "status": "reviewed",
       "sha256": "3b1e543c0c0a9ddd1f8a984ce8c02532cf3e49c50fba64c9f69de6dd550f4a05",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "男子在拥挤人群中以弯曲的手肘挤出空间，体现 elbowed his way through。",
+      "action": "retain"
     },
     {
       "wordId": "v000398",
       "status": "reviewed",
       "sha256": "aa558feb15f3a41615c555c144375342156edf1dcd9820f223bfb8fd171f7835",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "顾客对店员显出惊讶和挑眉表情，符合听到价格后的反应。",
+      "action": "retain"
     },
     {
       "wordId": "v000399",
       "status": "reviewed",
       "sha256": "5a85036d073d9bff5663d9410d55d4d8aa3f317adf847575c2e34847dc344b2f",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "办公室员工停下工作伸展休息，体现员工是需要休息的血肉之躯。",
+      "action": "retain"
     },
     {
       "wordId": "v000400",
       "status": "reviewed",
       "sha256": "e5791108ecfde59ab4978dd8839e58c8ba22797c86769d65b55b9e9b65924140",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "均衡食物与肠道模型同时出现，清楚关联饮食和肠道健康。",
+      "action": "retain"
     },
     {
       "wordId": "v000401",
       "status": "reviewed",
       "sha256": "8095c0aadaede0f8214a78920a35a0ebaf3ce31d5b619121787c839b42bad646",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "讨论方案的团队中有人犹疑，符合对计划风险的直觉判断情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000402",
       "status": "reviewed",
       "sha256": "8b407f3b3cd153b9ede509a54c2d4f0d5dd0776735c9db88ab5fa79f07bf501b",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "男子颌部有支撑固定，医生在诊室说明颌骨情况，符合颌骨受伤。",
+      "action": "retain"
     },
     {
       "wordId": "v000403",
       "status": "reviewed",
       "sha256": "ba8258e89384e0d99c9700254ce8895f39a615119614dff9e3595b18cdfaa6fd",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "马抬起受伤的一条腿，由人员观察照护，体现受伤后行走困难。",
+      "action": "retain"
     },
     {
       "wordId": "v000404",
       "status": "reviewed",
       "sha256": "1d75a39faed4ddaee4e1fded728e8ad7d86448c937c5d674315326b13e3e7ddc",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "解释者摊手，听者明显怀疑，体现缺乏说服力的借口。",
+      "action": "retain"
     },
     {
       "wordId": "v000405",
       "status": "reviewed",
       "sha256": "c11b64764d724945dbed8730d5d1f20eaf15c4dfa098a52989c20b0c8717afa4",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "孩子坐在父亲腿上看书听故事，人物关系和动作明确。",
+      "action": "retain"
     },
     {
       "wordId": "v000406",
       "status": "reviewed",
       "sha256": "847d1007f39567a53ae1bb6b5c11f9de62ad04253c42f62f23fda95bc6a64c53",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "女跑者完成跑道一圈，教练持秒表计时，符合计时跑圈场景。",
+      "action": "retain"
     },
     {
       "wordId": "v000407",
       "status": "reviewed",
       "sha256": "a363dfa0e09b56445055026c729e0d90b4cf7dddcbd8261bdbf7b12fc4bf0df3",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "患者借助可见假肢恢复行走，旁有康复人员，符合恢复活动能力。",
+      "action": "retain"
     },
     {
       "wordId": "v000408",
       "status": "reviewed",
       "sha256": "73d1e877466255d5f88df0939d85fcc19da1b7bdd76dad381df6df75fba4a6b0",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "医生在诊室书写检查安排，肝脏模型明确了肝功能检查主题。",
+      "action": "retain"
     },
     {
       "wordId": "v000409",
       "status": "reviewed",
       "sha256": "5f6d34cc30389d3d3129ad44405429fdf9f5501403c1548d394d9aa07caac2f1",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "一枚硬币放在摊开的手掌心，位置与动作准确。",
+      "action": "retain"
     },
     {
       "wordId": "v000410",
       "status": "reviewed",
       "sha256": "8a265127de4894d72af8f3b6a04b360a4ba576dc957f16bc5480f4844f5785c0",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "多株棕榈树紧邻海滩，符合 palm trees beside the beach。",
+      "action": "retain"
     },
     {
       "wordId": "v000411",
       "status": "reviewed",
-      "sha256": "900108cabdb889936359266aa4a645a922a927486935efaeeb03dbc85645684d",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "sha256": "fca05e2af4ff9c5b2a9607d90227d0fc4536ae3f39e060c4a96dccc2da88fd2e",
+      "reason": "重生成：跌倒后在诊室就诊，男子护住肋部、医生说明胸片，去掉不自然的户外模型。",
+      "action": "regenerated"
     },
     {
       "wordId": "v000412",
       "status": "reviewed",
       "sha256": "0c0ef054d28428206700befb99142ce2900dd91664fc3fb4122df1a7947de6d1",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "同事们围着旧手机善意打趣，被打趣者也在笑，符合 ribbed 的非恶意语气。",
+      "action": "retain"
     },
     {
       "wordId": "v000413",
       "status": "reviewed",
       "sha256": "e9111775815f865bd8d6e4c78821c3ea9db364bbb73e77a1c3e8ea78a05cfaf2",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "电脑键盘旁的人停下打字揉护手腕，体现长时间打字后的不适。",
+      "action": "retain"
     },
     {
       "wordId": "v000414",
       "status": "reviewed",
       "sha256": "b8621c8c2f526d08cab3c924f335438a3770e00e79be6b905ddf0496e078aebe",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "咖啡旁摆少量美元现金，符合花费几美元的日常咖啡消费。",
+      "action": "retain"
     },
     {
       "wordId": "v000415",
       "status": "reviewed",
       "sha256": "8652d93bfad8a73aea37a60a48be0c5fb4eb149e9fd0f2bb5eac158ca3f8e8ff",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "有角的年轻雄鹿穿过林间空地，动物性别特征及环境正确。",
+      "action": "retain"
     },
     {
       "wordId": "v000416",
       "status": "reviewed",
-      "sha256": "964384a78dd6492587296b7538bee4d966167284d63746dac11d2f8c588311da",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "sha256": "6fa9b7ced7db78284e6baacb9bf2cc810a4dc33c86361323b70895092328f05b",
+      "reason": "重生成：实体报告上公司绿线上升、行业红线下降，背景有打包订单，明确表现逆势增长。",
+      "action": "regenerated"
     },
     {
       "wordId": "v000417",
       "status": "reviewed",
       "sha256": "6fd34f3830b71e7816481ea3d22500a6c0b35fe242e666f04f9d270f1098ef11",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "博物馆玻璃展柜陈列大量古旧硬币，符合 ancient coinage 收藏。",
+      "action": "retain"
     },
     {
       "wordId": "v000418",
       "status": "reviewed",
-      "sha256": "5270806f4b235045460f07ce3301d9bf4e546d856e6405ec5a98d11dcf68ae32",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "sha256": "025f4fb7e52bb0f01fa5a64527112ed0588683a332a1a73a61c5bf0f36da351a",
+      "reason": "重生成：研究人员在白板写新词并指向传感器原型，明确技术进步推动造词；新词仅为画面示意。",
+      "action": "regenerated"
     },
     {
       "wordId": "v000419",
       "status": "reviewed",
       "sha256": "14fbbe7c8d55213a38e5403a18247ff62a821c0fef15879f10b8caf8ffa4323c",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "电缆剖面清楚露出红铜导线，符合铜线导电主题。",
+      "action": "retain"
     },
     {
       "wordId": "v000420",
       "status": "reviewed",
       "sha256": "9663ef36595be9d5f5a922b0209b8b49440ae47d7b68c61ea2ab62aeb698eed4",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "男子在打开的旧抽屉旁发现铜色旧硬币，对应物体、地点和动作。",
+      "action": "retain"
     },
     {
       "wordId": "v000421",
       "status": "reviewed",
-      "sha256": "5572839ae184cfb4aebaa827cc3234300a6c8e2cb42a4e3f8e8e6bb67b84bc88",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "sha256": "3a20af2b68f93265b51329f343657256916b0407559b8424a7212ec34a15e219",
+      "reason": "重生成：大量同类手机壳和线缆表现常见、易得，取消硬币，避免把习语误当价格。",
+      "action": "regenerated"
     },
     {
       "wordId": "v000422",
       "status": "reviewed",
       "sha256": "e28c494b6b48242ce6f15ee66b7a6c4f203c9aab0ee4a56cb0369429dff259ea",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "车间人员展示金属合金部件，符合工业镍合金零件语境；照片本身不承担材料检测功能。",
+      "action": "retain"
     },
     {
       "wordId": "v000423",
       "status": "reviewed",
-      "sha256": "e889bb983a3635e69324c5b7730b221528bc1f65b9cb5304d013bf1f8a01c15e",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "sha256": "52daf974aa72d78066107423e4f30d5c2e68bb1b5f4b434092fa520f68236382",
+      "reason": "重生成：五美分币反面的 FIVE CENTS 清晰可读，并保留从口袋取出硬币的动作。",
+      "action": "regenerated"
     },
     {
       "wordId": "v000424",
       "status": "reviewed",
       "sha256": "0944530aa3c72a76efb5285e50616f40f4f44e45519ac6d4a9cfb631d1689d61",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "向协助自己的同事真诚握手致谢，人物表情与 heartfelt thanks 一致。",
+      "action": "retain"
     },
     {
       "wordId": "v000425",
       "status": "reviewed",
       "sha256": "56a26e28a16d05e93deb5de59c809f28d380cdfa1dfa2b929e81cabd43604b35",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "书店顾客临时拿起书而露出兴奋表情，符合一时冲动买书。",
+      "action": "retain"
     },
     {
       "wordId": "v000426",
       "status": "reviewed",
       "sha256": "6a99ddf19fd1e92d09186e12726c7a3f68476a7a58a700c04f99b7a9b9280bf2",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "传感器、控制器连线和示波器脉冲共同表现 electrical impulse。",
+      "action": "retain"
     },
     {
       "wordId": "v000427",
       "status": "reviewed",
       "sha256": "9421d9262b3355d8adb506b900fcaead53ef564334835c91298bbe98bdcd8083",
-      "reason": "画面与例句主要人物、动作或物体含义对应。"
+      "reason": "字母板按序显示完整 A–Z，共 26 个不同字母，没有缺字或重复。",
+      "action": "retain"
     },
     {
       "wordId": "v000428",
       "status": "reviewed",
       "sha256": "6ba98fd4e0d7ee2943f71c7da243c34816ffd22e4889d4dc4c87962c2fcfd491",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "笔记中可见冒号位于物品列表之前，标点形状和用法正确。",
+      "action": "retain"
     },
     {
       "wordId": "v000429",
       "status": "reviewed",
       "sha256": "fe73222dc106c8cd92e95b72ab0bc1e316fd045ff12b70115e8136de278ba5a7",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "医生指着结肠模型向就诊者解释，符合结肠筛查说明情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000430",
       "status": "reviewed",
       "sha256": "a6d9024389458f807a68bab75e38452a36659997ab106b272550cd49a81bf2e4",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "两人在日常咖啡馆自然交谈，支持 everyday English conversation 中的习语交流。",
+      "action": "retain"
     },
     {
       "wordId": "v000431",
       "status": "reviewed",
       "sha256": "dd96979dae8e14af9d1db722e499dee1cd81449564d170f5dec4beaeda3d8ec0",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "安全摄像头及监控设备本身损坏，保安困惑，体现安全系统反而失效的讽刺。",
+      "action": "retain"
     },
     {
       "wordId": "v000432",
       "status": "reviewed",
       "sha256": "43329629eec083e320b48d84f757be0a4ada8fc0c1b89c210bf87ee83d4b99b1",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "学生面对老师和同学讲述，符合课堂叙述经历的情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000433",
       "status": "reviewed",
       "sha256": "f77568148f1be478666b7bafb8e53210ce87dd5474c2983945f36363721bf26f",
-      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
+      "reason": "学生在老师指导下反复练琴，形象表达 practice makes perfect 的谚语含义。",
+      "action": "retain"
     },
     {
       "wordId": "v000434",
       "status": "reviewed",
       "sha256": "bc441b18a53b563ebc919f36a1317b471e0d6d298883c7a9b72af258fab92f68",
-      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
+      "reason": "孩子们围着谜语卡思考，旁有计时道具，符合花时间解谜。",
+      "action": "retain"
     },
     {
       "wordId": "v000435",
       "status": "reviewed",
       "sha256": "fbffe7517e56e5bcc2e8a3bd10a8517bd1bbdfbbb07e5c1f0b1c9ab562cc69a0",
-      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
+      "reason": "老旧电脑及多个警告提示表现系统问题重重，没有展示利用漏洞的操作。",
+      "action": "retain"
     },
     {
       "wordId": "v000436",
       "status": "reviewed",
       "sha256": "9c944f1c746559a0fd45d324013180684cde1caf7b9dfb50263c595a0d0b245f",
-      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
+      "reason": "家庭在账单前忧虑并计算开支，体现经济困难的处境。",
+      "action": "retain"
     },
     {
       "wordId": "v000437",
       "status": "reviewed",
       "sha256": "04838346d4fa514084d2434e488e2460613b62415194d1864986f3853961904e",
-      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
+      "reason": "衣着朴素的人在困难的办事场景中保持平静和端正，体现保持尊严。",
+      "action": "retain"
     },
     {
       "wordId": "v000438",
       "status": "reviewed",
       "sha256": "bb190a04419c687f0690098c20b2e58acd4dbd8c62922f52466cc084063bf6bd",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "两家公司代表在团队见证下友好握手，符合紧密战略合作。",
+      "action": "retain"
     },
     {
       "wordId": "v000439",
       "status": "reviewed",
       "sha256": "3aaca79adf5203cafae3499d8bc57c35ba8d19492849955b522a872d776b4f7a",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "年轻创业团队与较大公司的代表开会协商，符合创业公司寻求结盟。",
+      "action": "retain"
     },
     {
       "wordId": "v000440",
       "status": "reviewed",
       "sha256": "1a4e6171afd08a041e3d69c57691a19818ac3709d7d78178248c39967217f400",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "工人用水和水泥材料搅拌混合料，动作和施工环境匹配。",
+      "action": "retain"
     },
     {
       "wordId": "v000441",
       "status": "reviewed",
       "sha256": "783c64711fd18ed1ce22e0e61834fd787e731913e14ef911ed577c8c41e1fe9c",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "共同项目完成后双方团队在成果旁握手，体现巩固关系的比喻义。",
+      "action": "retain"
     },
     {
       "wordId": "v000442",
       "status": "reviewed",
       "sha256": "df67fdc3871226f1ff4ea1cb56e63926f869c8d9c45b6ab00e4ccd3ceea6a6e2",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "城市中心广场聚集大量和平与会者，符合数千人参加集会。",
+      "action": "retain"
     },
     {
       "wordId": "v000443",
       "status": "reviewed",
       "sha256": "b0d4298cda10e419a3f699060f5d9d9677c6aafc6866122cfc837666207251b7",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "科技设备背景与上行市场图表支持科技股带动行情回升的情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000444",
       "status": "reviewed",
       "sha256": "2b9beb89ea2f1fbd345cbe597fe387876f8f0453d5db84c14a6a59fb4d80e371",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "图表先连续下跌后明显上行，符合跌后反弹，而非持续增长。",
+      "action": "retain"
     },
     {
       "wordId": "v000445",
       "status": "reviewed",
       "sha256": "afb9c449eeec614ad34321543e3e6368b8b03e7e42b452f549a16e5d4158517a",
-      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
+      "reason": "锁好资料柜和使用实体安全密钥构成保护数据的措施情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000446",
       "status": "reviewed",
       "sha256": "b6293aacdd2f294c1f67ef247a30f3c23c4fcca103f6c9a4e6f23b3f77276d85",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "立法会议表决，桌上有医院模型与预算资料，符合为新医院拨款。",
+      "action": "retain"
     },
     {
       "wordId": "v000447",
       "status": "reviewed",
       "sha256": "8afd2e7cd25dbba7b082fb40a1a160420d7cf787bb28e84e0619da42149484fe",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "人物在广阔山谷和瀑布前驻足惊叹，符合 awe 与自然美景。",
+      "action": "retain"
     },
     {
       "wordId": "v000448",
       "status": "reviewed",
       "sha256": "20d19fe495cf51def325cc82f3cf5da6ece572c1fa2d3b17a83cb31554752ccb",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "观众面向女演奏者露出赞叹表情，符合被表演震撼。",
+      "action": "retain"
     },
     {
       "wordId": "v000449",
       "status": "reviewed",
       "sha256": "cf6096e3830c245de5c433f88bafebae462de82e449c8156807d1ba74d87a708",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "男子在正常飞机客舱中紧张抓扶手，符合害怕飞行的情境。",
+      "action": "retain"
     },
     {
       "wordId": "v000450",
       "status": "reviewed",
       "sha256": "437dd821587015fafa6e3aeafb100ff60589f6221ec8b7cac675c0c0f5026bae",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "多设备、多界面和未完成工作令人员忙乱，体现工具增多不一定提升效率。",
+      "action": "retain"
     },
     {
       "wordId": "v000451",
       "status": "reviewed",
       "sha256": "869bc7f66ce72073565a435bc1682204e6c8e5fdc59530d5d2bfc2a7e362d17b",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "设备有可见的硬质金属框架，符合 rigid 的物理义。",
+      "action": "retain"
     },
     {
       "wordId": "v000452",
       "status": "reviewed",
       "sha256": "b71fe8328f120c4ba0363cfd01e7ff070b8257cfd9b73df77a70afc696955fb5",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "繁复审批队列和重复盖章阻塞工作，体现僵化规则降低效率。",
+      "action": "retain"
     },
     {
       "wordId": "v000453",
       "status": "reviewed",
       "sha256": "301891465797e6b78fc69b4c6e6973529eeefc74acc0073318a5ce492672e27f",
-      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
+      "reason": "乘客明确坐在座位排靠过道的一侧，符合例句，也符合 Part1 正确选项。",
+      "action": "retain"
     },
     {
       "wordId": "v000454",
       "status": "reviewed",
       "sha256": "994e48a222b75129f933663eef7ff278af81b1839742cbc8aecdc589e85c4e6a",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "小餐馆入口藏在狭窄巷道内，符合 tucked away in a narrow alley。",
+      "action": "retain"
     },
     {
       "wordId": "v000455",
       "status": "reviewed",
       "sha256": "17f0330f0ad41dba4292050f2c99c3c920fe3fb7ef566462f2c04073719b4aa9",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "飞机洗手间入口被临时阻挡，乘务员指引别处，符合 temporarily out of service。",
+      "action": "retain"
     },
     {
       "wordId": "v000456",
       "status": "reviewed",
       "sha256": "10bb4a427011251f45eaa34dc49eafaa237a6aed4ed211f42f7be715f587cd7b",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "摄氏温标与约 25°C 的读数清楚可辨，支持当日气温场景。",
+      "action": "retain"
     },
     {
       "wordId": "v000457",
       "status": "reviewed",
       "sha256": "74f90fb5f2145edee82d6e4c6ea4c71318d96d9e14f3c2c700711997af7b3bff",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "人员在衣柜前检查尚有湿痕的衣物，旁有晾衣设施，符合不要把湿衣服放进衣柜。",
+      "action": "retain"
     },
     {
       "wordId": "v000458",
       "status": "reviewed",
       "sha256": "41842056d933af624267bb30c6328deb1d713d437445904edf3b7eb11f9d2c8a",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "经理又带来修订文件，团队明显疲惫失望，体现需求频繁变化削弱热情。",
+      "action": "retain"
     },
     {
       "wordId": "v000459",
       "status": "reviewed",
       "sha256": "d41d45e8a3a43fdfed119d4690214674a4add925d435068ed30c464e8fdf5e7d",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "清晨光照下草叶覆盖露珠，符合 morning dew。",
+      "action": "retain"
     },
     {
       "wordId": "v000460",
       "status": "reviewed",
       "sha256": "e4dd3b7c81b611ee18f0e7b0e4fa726830fd0a1e04f0e8733c6c91cd66295eb0",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "城市远近楼宇被灰色薄雾遮蔽，符合 haze hung over the city。",
+      "action": "retain"
     },
     {
       "wordId": "v000461",
       "status": "reviewed",
       "sha256": "e92ca32b4543a87ba979d216d34aba7626337240f3c031dbe3756f27360ae227",
-      "reason": "已查看：校方为成年大学新生讲解尊重他人和 No hazing 行为守则，准确表达禁止欺凌式迎新的例句。"
+      "reason": "校方向成年新生展示含 No hazing 的行为守则，清楚表达禁止欺凌式迎新。",
+      "action": "retain"
     },
     {
       "wordId": "v000462",
       "status": "reviewed",
       "sha256": "737d76cfd59650decc58a7b3f1f6d661829a76cd9445a739aa96adbc20d23318",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "雨后湿润道路、放晴天空和彩虹同时可见，符合雨后看到彩虹。",
+      "action": "retain"
     },
     {
       "wordId": "v000463",
       "status": "reviewed",
       "sha256": "81ed893cb176e46350a88170b3d7467f09a2d6e0105a5ef412aecc26124942b5",
-      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
+      "reason": "人物使用数字式体温计测量体温，仪器和动作明确。",
+      "action": "retain"
     }
   ]
 }

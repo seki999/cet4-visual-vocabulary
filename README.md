@@ -6,7 +6,7 @@
 - **目标部署地址**：https://seki999.github.io/cet4-visual-vocabulary/
 - **本地存储隔离**：使用独立的 LocalStorage（`cet4-settings-v1`）与 IndexedDB（`cet4-drafts`）命名空间，默认开发端口为 `5174`，与原 `toeic-visual-vocabulary` 网站完全隔离、互不影响。
 
-- **第十九组更新**：追加 76 条，当前 10 个 List、463 条词义记录。配套记忆文本、动态场景及练习已导入；76 张独立例句配图全部完成，List10 的 TOEIC Part1–7 已补齐。详见 [第十九组导入报告](docs/group19-import.md)。下方首批词库章节保留最初导入过程说明。
+- **第十九组更新**：追加 76 条，当前 10 个 List、463 条词义记录。配套记忆文本、动态场景及练习已导入；76 张独立例句配图全部完成，逐图复核并优化 5 张，List10 的 TOEIC Part1–7 已补齐。详见 [第十九组导入报告](docs/group19-import.md)。下方首批词库章节保留最初导入过程说明。
 
 ---
 

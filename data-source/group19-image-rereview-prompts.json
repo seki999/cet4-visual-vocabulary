@@ -1,0 +1,22 @@
+{
+  "v000411": {
+    "reason": "原图在户外现场摆放大型肋骨模型，不像自然的跌倒后就诊情境。",
+    "scene": "A realistic clinic after a fall: a fully clothed adult man sitting beside a doctor, one hand gently guarding the side of his ribcage, light supportive wrap under an open outer shirt. A diagnostic chest radiograph is naturally displayed on the doctor's monitor and the doctor indicates one rib. Ordinary clinical consultation, no anatomical model brought outdoors, no blood or exposed wounds. Focus on rib pain after a fall."
+  },
+  "v000416": {
+    "reason": "原图只显示公司忙碌，缺少行业衰退而公司增长的反向趋势。",
+    "scene": "Editorial business photograph in a small company office adjoining its busy packing floor. A manager reviews a printed performance chart with exactly two clearly differentiated lines: one green line rising labeled COMPANY, one red line falling labeled INDUSTRY, sharing the same time axis. Workers packing new orders are visible behind. The physical report and real business activity together clearly show this company growing while its industry declines; not a standalone infographic."
+  },
+  "v000418": {
+    "reason": "原图仅有研究人员讨论设备，没有可辨识的创造新术语动作。",
+    "scene": "Two technology researchers beside a newly developed small network of tiny sensor prototypes, actively inventing a name for the technology. One researcher writes the hypothetical newly coined term 'sensorweave' on a physical whiteboard under the short heading 'NEW TERM', with a simple arrow pointing to the connected prototype sensors on the bench. The other researcher suggests the name with a thoughtful gesture. Emphasize the visible act of coining a new word in response to technological progress, not merely discussing an existing device."
+  },
+  "v000421": {
+    "reason": "原图前景突出一枚硬币，容易把习语 a dime a dozen 理解为字面金额。",
+    "scene": "Photorealistic view of a modern mobile accessory market with an overwhelming abundance of ordinary interchangeable phone cases and charging cables. Multiple neighboring stalls carry the same common generic accessories, with racks of repeated phone cases and baskets of identical packaged cables, casually browsing shoppers. The abundance and sameness should make them feel commonplace and easy to find. No coins, no cash, no price tags, no money close-up, no literal dozen arrangement. Illustrate the idiomatic sense 'extremely common and not special', never ten-cent pricing."
+  },
+  "v000423": {
+    "reason": "原图硬币正面面额不够明确，改为清楚显示五美分币反面以减少混淆。",
+    "scene": "Close-up editorial photograph of an adult man discovering a single US five-cent nickel in his trouser pocket, one hand at the pocket and the other holding the coin toward the viewer. Show the reverse of an ordinary circulated United States nickel: Monticello building centered and the denomination FIVE CENTS clearly readable on the metal coin. Smooth plain coin edge, normal nickel size, physically believable fingers. The denomination must be five cents, not a quarter, dime, euro, or an invented portrait coin. Natural daylight, no extra coins, no graphic labels or captions."
+  }
+}

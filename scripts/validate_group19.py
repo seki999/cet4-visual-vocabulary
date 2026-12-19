@@ -54,6 +54,18 @@ def validate(check_preserved=False):
         assert path.relative_to(ROOT).as_posix() == job['output']
         hashes.add(sha)
     assert not pending, f'Group 19 requires all 76 reviewed images; still pending: {pending}'
+    rereview_path = ROOT / 'docs/group19-image-rereview.json'
+    if rereview_path.exists():
+        rereview = json.loads(rereview_path.read_text(encoding='utf-8'))
+        assert {r['wordId'] for r in rereview['items']} == {w['id'] for w in words}
+        for row in rereview['items']:
+            assert row['status'] in ('reviewed', 'regenerated_reviewed'), row['wordId']
+            current = audit[row['wordId']]
+            assert row['finalSha256'] == current['sha256'] and row['finalOutput'] == current['output'], row['wordId']
+            original = (ROOT / row['originalOutput']).resolve()
+            assert original.is_relative_to((ROOT / 'public/images').resolve())
+            assert hashlib.sha256(original.read_bytes()).hexdigest() == row['originalSha256'], row['wordId']
+            assert (row['originalSha256'] == row['finalSha256']) == (row['action'] == 'retain'), row['wordId']
     report = dict(records=76, preservationChecked=check_preserved, preservedRecords=len(baseline['words']) if check_preserved else None,
                   imagesCompleted=len(hashes), imagesPending=len(pending), pendingWordIds=pending)
     (ROOT / 'docs/group19-coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

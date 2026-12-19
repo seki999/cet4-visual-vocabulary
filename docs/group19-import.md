@@ -4,9 +4,9 @@
 
 ## 配图：76 张全部完成
 
-v000388–v000463 的 76 条例句均已使用内置 image_gen 独立生成照片并逐图查看。图片转换为 2100×900、WebP quality85，保存于 `public/images/list08/`、`public/images/list09/` 和 `public/images/list10/`。此前待补的 36 张现已全部完成，无重复图片代用，无缺图条目。
+v000388–v000463 的 76 条例句均已使用内置 image_gen 独立生成照片并逐图查看。图片转换为 2100×900、WebP quality85，保存于 `public/images/list08/`、`public/images/list09/` 和 `public/images/list10/`。此前待补的 36 张已全部完成，无缺图条目。再次逐图复核后保留 71 张，重生成 5 张并改用 -v2 文件名，详见 [逐图复核报告](group19-image-rereview.md)。
 
-全部文件约 14.79 MiB，单张约 64–492 KiB，未人为填充文件。完整提示词、内置工具原图路径和最终哈希见 `vocabulary-images-group19.json`，逐图结果见 `group19-image-review.json`。迎新规则图以面向成年新生的行为守则讲解呈现，清楚表达禁止欺凌式迎新。
+全部文件约 14.88 MiB，单张约 64–492 KiB，未人为填充文件。完整提示词、内置工具原图路径和最终哈希见 `vocabulary-images-group19.json`，逐图结果见 `group19-image-review.json`。迎新规则图以面向成年新生的行为守则讲解呈现，清楚表达禁止欺凌式迎新。
 
 List10 的 TOEIC Part1 已补齐飞机过道座位照片、四个听力选项、中译、正确答案和详细解析。所有 List 均提供 Part1–7，原先标为 pending 的 10 张结构化场景配图也已补齐。
 

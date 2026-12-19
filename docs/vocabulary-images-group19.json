@@ -399,16 +399,18 @@
       "word": "rib",
       "meaning": "肋骨",
       "example": "He suffered a broken rib in the fall.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"He suffered a broken rib in the fall.\" Target sense: rib, 肋骨. Fully clothed adult man sitting after a fall with a hand gently protecting his side over the ribs, clinician showing a clean ribcage model. No exposed injury. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
-      "output": "public/images/list09/v000411.webp",
+      "prompt": "Generate a completely new independent photorealistic vocabulary photograph illustrating exactly: \"He suffered a broken rib in the fall.\" A realistic clinic after a fall: a fully clothed adult man sitting beside a doctor, one hand gently guarding the side of his ribcage, light supportive wrap under an open outer shirt. A diagnostic chest radiograph is naturally displayed on the doctor's monitor and the doctor indicates one rib. Ordinary clinical consultation, no anatomical model brought outdoors, no blood or exposed wounds. Focus on rib pain after a fall. Ultra-wide 21:9 landscape, safe composition for a 2100x900 crop with main subjects complete and centered. Natural camera photography, believable human anatomy and objects. No overlaid captions, watermarks, borders or collage. Any essential words belong naturally on a physical document or object, not as a graphic overlay. Do not reuse any previous image or continue its people or setting.",
+      "output": "public/images/list09/v000411-v2.webp",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-28d702c7-e579-4d82-bda9-aa0f0e525e62.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-989a2f52-b4b6-49d3-b969-c9e965745352.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 232100,
-      "sha256": "900108cabdb889936359266aa4a645a922a927486935efaeeb03dbc85645684d"
+      "bytes": 194584,
+      "sha256": "fca05e2af4ff9c5b2a9607d90227d0fc4536ae3f39e060c4a96dccc2da88fd2e",
+      "replacementFor": "public/images/list09/v000411.webp",
+      "revisionReason": "原图在户外现场摆放大型肋骨模型，不像自然的跌倒后就诊情境。"
     },
     {
       "id": "v000412",
@@ -484,16 +486,18 @@
       "word": "buck",
       "meaning": "反抗；抵制",
       "example": "The company bucked the trend and grew during the industry downturn.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The company bucked the trend and grew during the industry downturn.\" Target sense: buck, 反抗；抵制. A thriving small company's busy production room with new orders being packed and staff expanding operations while neighboring premises outside are shuttered. Realistic business resilience, no charts or text. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
-      "output": "public/images/list09/v000416.webp",
+      "prompt": "Generate a completely new independent photorealistic vocabulary photograph illustrating exactly: \"The company bucked the trend and grew during the industry downturn.\" Editorial business photograph in a small company office adjoining its busy packing floor. A manager reviews a printed performance chart with exactly two clearly differentiated lines: one green line rising labeled COMPANY, one red line falling labeled INDUSTRY, sharing the same time axis. Workers packing new orders are visible behind. The physical report and real business activity together clearly show this company growing while its industry declines; not a standalone infographic. Ultra-wide 21:9 landscape, safe composition for a 2100x900 crop with main subjects complete and centered. Natural camera photography, believable human anatomy and objects. No overlaid captions, watermarks, borders or collage. Any essential words belong naturally on a physical document or object, not as a graphic overlay. Do not reuse any previous image or continue its people or setting.",
+      "output": "public/images/list09/v000416-v2.webp",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-4fb269ba-0091-4007-8aa8-8bf7b57f7fc2.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-5d30a512-f387-4d94-8cbb-a630ae110b65.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 234202,
-      "sha256": "964384a78dd6492587296b7538bee4d966167284d63746dac11d2f8c588311da"
+      "bytes": 188526,
+      "sha256": "6fa9b7ced7db78284e6baacb9bf2cc810a4dc33c86361323b70895092328f05b",
+      "replacementFor": "public/images/list09/v000416.webp",
+      "revisionReason": "原图只显示公司忙碌，缺少行业衰退而公司增长的反向趋势。"
     },
     {
       "id": "v000417",
@@ -518,16 +522,18 @@
       "word": "coinage",
       "meaning": "新造词；词语创造",
       "example": "The coinage of the new term reflects technological progress.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The coinage of the new term reflects technological progress.\" Target sense: coinage, 新造词；词语创造. Technology researchers discussing a newly coined term for a small futuristic device, one thoughtfully writing in a notebook while others point to the prototype. No invented readable lettering. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
-      "output": "public/images/list09/v000418.webp",
+      "prompt": "Generate a completely new independent photorealistic vocabulary photograph illustrating exactly: \"The coinage of the new term reflects technological progress.\" Two technology researchers beside a newly developed small network of tiny sensor prototypes, actively inventing a name for the technology. One researcher writes the hypothetical newly coined term 'sensorweave' on a physical whiteboard under the short heading 'NEW TERM', with a simple arrow pointing to the connected prototype sensors on the bench. The other researcher suggests the name with a thoughtful gesture. Emphasize the visible act of coining a new word in response to technological progress, not merely discussing an existing device. Ultra-wide 21:9 landscape, safe composition for a 2100x900 crop with main subjects complete and centered. Natural camera photography, believable human anatomy and objects. No overlaid captions, watermarks, borders or collage. Any essential words belong naturally on a physical document or object, not as a graphic overlay. Do not reuse any previous image or continue its people or setting.",
+      "output": "public/images/list09/v000418-v2.webp",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-987022e0-67b3-4eee-9aae-fd91894fa813.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-09763eaf-ebcc-4142-bcc4-d6da8a46339a.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 153284,
-      "sha256": "5270806f4b235045460f07ce3301d9bf4e546d856e6405ec5a98d11dcf68ae32"
+      "bytes": 171922,
+      "sha256": "025f4fb7e52bb0f01fa5a64527112ed0588683a332a1a73a61c5bf0f36da351a",
+      "replacementFor": "public/images/list09/v000418.webp",
+      "revisionReason": "原图仅有研究人员讨论设备，没有可辨识的创造新术语动作。"
     },
     {
       "id": "v000419",
@@ -569,16 +575,18 @@
       "word": "dime",
       "meaning": "十美分硬币",
       "example": "These phone accessories are a dime a dozen nowadays.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"These phone accessories are a dime a dozen nowadays.\" Target sense: dime, 十美分硬币. Market stall overflowing with many nearly identical inexpensive phone cases and charging accessories, abundance and commonplace availability clearly visible, no price lettering. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
-      "output": "public/images/list09/v000421.webp",
+      "prompt": "Generate a completely new independent photorealistic vocabulary photograph illustrating exactly: \"These phone accessories are a dime a dozen nowadays.\" Photorealistic view of a modern mobile accessory market with an overwhelming abundance of ordinary interchangeable phone cases and charging cables. Multiple neighboring stalls carry the same common generic accessories, with racks of repeated phone cases and baskets of identical packaged cables, casually browsing shoppers. The abundance and sameness should make them feel commonplace and easy to find. No coins, no cash, no price tags, no money close-up, no literal dozen arrangement. Illustrate the idiomatic sense 'extremely common and not special', never ten-cent pricing. Ultra-wide 21:9 landscape, safe composition for a 2100x900 crop with main subjects complete and centered. Natural camera photography, believable human anatomy and objects. No overlaid captions, watermarks, borders or collage. Any essential words belong naturally on a physical document or object, not as a graphic overlay. Do not reuse any previous image or continue its people or setting.",
+      "output": "public/images/list09/v000421-v2.webp",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-e1ee7247-a7b7-4a21-b0bc-48a9b9f32c6d.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-8e40a369-c37a-4675-9f08-09f67b02056c.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 286830,
-      "sha256": "5572839ae184cfb4aebaa827cc3234300a6c8e2cb42a4e3f8e8e6bb67b84bc88"
+      "bytes": 411710,
+      "sha256": "3a20af2b68f93265b51329f343657256916b0407559b8424a7212ec34a15e219",
+      "replacementFor": "public/images/list09/v000421.webp",
+      "revisionReason": "原图前景突出一枚硬币，容易把习语 a dime a dozen 理解为字面金额。"
     },
     {
       "id": "v000422",
@@ -603,16 +611,18 @@
       "word": "nickel",
       "meaning": "五美分硬币",
       "example": "He found a nickel in his pocket.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"He found a nickel in his pocket.\" Target sense: nickel, 五美分硬币. A man retrieving a United States five-cent nickel coin from his trouser pocket, coin featured clearly in his fingers, natural close-up. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
-      "output": "public/images/list09/v000423.webp",
+      "prompt": "Generate a completely new independent photorealistic vocabulary photograph illustrating exactly: \"He found a nickel in his pocket.\" Close-up editorial photograph of an adult man discovering a single US five-cent nickel in his trouser pocket, one hand at the pocket and the other holding the coin toward the viewer. Show the reverse of an ordinary circulated United States nickel: Monticello building centered and the denomination FIVE CENTS clearly readable on the metal coin. Smooth plain coin edge, normal nickel size, physically believable fingers. The denomination must be five cents, not a quarter, dime, euro, or an invented portrait coin. Natural daylight, no extra coins, no graphic labels or captions. Ultra-wide 21:9 landscape, safe composition for a 2100x900 crop with main subjects complete and centered. Natural camera photography, believable human anatomy and objects. No overlaid captions, watermarks, borders or collage. Any essential words belong naturally on a physical document or object, not as a graphic overlay. Do not reuse any previous image or continue its people or setting.",
+      "output": "public/images/list09/v000423-v2.webp",
       "status": "completed",
-      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-629d56e4-ab8e-4de1-89a3-3e6c3f3f306a.png",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-503add8f-f639-4cb1-8942-5e8b630e8741.png",
       "actualSize": [
         2100,
         900
       ],
-      "bytes": 145432,
-      "sha256": "e889bb983a3635e69324c5b7730b221528bc1f65b9cb5304d013bf1f8a01c15e"
+      "bytes": 173784,
+      "sha256": "52daf974aa72d78066107423e4f30d5c2e68bb1b5f4b434092fa520f68236382",
+      "replacementFor": "public/images/list09/v000423.webp",
+      "revisionReason": "原图硬币正面面额不够明确，改为清楚显示五美分币反面以减少混淆。"
     },
     {
       "id": "v000424",
