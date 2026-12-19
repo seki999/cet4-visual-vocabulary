@@ -992,7 +992,21 @@
         "zh": "在列举项目之前可以使用冒号。"
       },
       "id": "v000428",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000428",
+          "src": "images/list09/v000428.webp",
+          "alt": "You can use a colon before a list of items.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "f28c5c134328d7429e6890e6ba64a069859a4634f8d8419351823f7c6eb2b215"
@@ -1014,7 +1028,21 @@
         "zh": "医生向他解释了结肠癌筛查的重要性。"
       },
       "id": "v000429",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000429",
+          "src": "images/list09/v000429.webp",
+          "alt": "The doctor explained the importance of colon cancer screening.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "df2b10eb99805eeedda35b0a54943359394942e3826e58ac0d609ba8e0fe1acd"
@@ -1036,7 +1064,21 @@
         "zh": "这个习语在日常英语会话中很常见。"
       },
       "id": "v000430",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000430",
+          "src": "images/list09/v000430.webp",
+          "alt": "This idiom is common in everyday English conversation.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "8db90d00df24ef5ec0c2fa090411ac688c69e9e1056c6a706c666714ad4da608"
@@ -1058,7 +1100,21 @@
         "zh": "讽刺的是，安全系统本身出了故障。"
       },
       "id": "v000431",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000431",
+          "src": "images/list09/v000431.webp",
+          "alt": "The irony is that the security system itself failed.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "8af262a29206aa84fa3ec0be39be2474e7732c5f6c92bc5345e5cd1e7b424368"
@@ -1080,7 +1136,21 @@
         "zh": "老师让学生用英语讲述这段经历。"
       },
       "id": "v000432",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000432",
+          "src": "images/list09/v000432.webp",
+          "alt": "The teacher asked the student to narrate the experience in English.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "50f474da3c87918d5bdb511693d4d6f9bf89f61a7a2338ce0fa53f0a158090ca"
@@ -1102,7 +1172,21 @@
         "zh": "正如谚语所说，熟能生巧。"
       },
       "id": "v000433",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000433",
+          "src": "images/list09/v000433.webp",
+          "alt": "As the proverb goes, practice makes perfect.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "6efbcfd7d7033e0f88063b5ef976fd71340794aa9ca1c7676189e35cc69b12d4"
@@ -1124,7 +1208,21 @@
         "zh": "孩子们花了很久才解开谜语。"
       },
       "id": "v000434",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000434",
+          "src": "images/list09/v000434.webp",
+          "alt": "The children spent a long time solving the riddle.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "da7a3fc36bc040d9ab78c33a550d0e5c87b0e1c854e69f86fa1362abd1e90d6d"
@@ -1146,7 +1244,21 @@
         "zh": "这个旧系统充满了安全漏洞。"
       },
       "id": "v000435",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000435",
+          "src": "images/list09/v000435.webp",
+          "alt": "The old system is riddled with security vulnerabilities.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "0819c9bf934b2219fd6bf2a64ae3ab8d1fec72bb250c691a42af9e33b113dae1"
@@ -1168,7 +1280,21 @@
         "zh": "失业给家庭带来了经济困难。"
       },
       "id": "v000436",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000436",
+          "src": "images/list09/v000436.webp",
+          "alt": "Unemployment caused financial hardship for the family.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "1634a351755a4aa1b14f7e57de6358056065daef6763fa818acb5eb73010a03f"
@@ -1190,7 +1316,21 @@
         "zh": "即使在困难中，他仍保持尊严。"
       },
       "id": "v000437",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000437",
+          "src": "images/list09/v000437.webp",
+          "alt": "He maintained his dignity even in difficult circumstances.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "81990491867d09bb00c1afae01e69572acb145ed0c2cf2d40f6f592f9a658872"
@@ -1212,7 +1352,21 @@
         "zh": "两家公司成为战略合作盟友。"
       },
       "id": "v000438",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000438",
+          "src": "images/list09/v000438.webp",
+          "alt": "The two companies became close strategic allies.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "cffb6e8e556aca690b6e341ab1ce6f4aaa0857b924c1f13b215d5951c4e246a9"
@@ -1234,7 +1388,21 @@
         "zh": "这家创业公司决定与大型企业合作。"
       },
       "id": "v000439",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000439",
+          "src": "images/list09/v000439.webp",
+          "alt": "The startup decided to ally with a larger company.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "314c1106918f862ac32df17ba0a634210a6ef5eeebd038c903cbc37035c7d505"
@@ -1256,7 +1424,21 @@
         "zh": "工人正在搅拌水泥混合物。"
       },
       "id": "v000440",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000440",
+          "src": "images/list09/v000440.webp",
+          "alt": "The workers are preparing a cement mixture.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "213df626fc09da24dcb0a1efc37a7498e20d68c098444a7fb86724b94910ce56"
@@ -1278,7 +1460,21 @@
         "zh": "联合项目进一步巩固了双方的关系。"
       },
       "id": "v000441",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000441",
+          "src": "images/list09/v000441.webp",
+          "alt": "The joint project helped cement their relationship.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "182acc064fea806c8fb28bcea2511f06e512a327188707c7bce954e3a1d8f87a"
@@ -1300,7 +1496,21 @@
         "zh": "数千人在市中心参加了集会。"
       },
       "id": "v000442",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000442",
+          "src": "images/list09/v000442.webp",
+          "alt": "Thousands of people attended a rally in the city center.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "9a4307d135f4c72f9a706266ea36c6f9c54494f79bd2c96873a879d7944af68f"
@@ -1322,7 +1532,21 @@
         "zh": "科技股推动了本周的市场反弹。"
       },
       "id": "v000443",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000443",
+          "src": "images/list09/v000443.webp",
+          "alt": "Technology stocks drove this week's market rally.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "2a04b3af76e339095d6ba5ad2a436b18bd74ab5b9e15b49c53ef17ec24a9eb8f"
@@ -1344,7 +1568,21 @@
         "zh": "股价在连续下跌后开始反弹。"
       },
       "id": "v000444",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000444",
+          "src": "images/list09/v000444.webp",
+          "alt": "The share price rallied after several days of declines.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "f785fc5a6e8d488b2dd8638d1b3c883d31fc2375c626cb39c3c9dce7cc5b763e"
@@ -1366,7 +1604,21 @@
         "zh": "我们需要采取适当措施保护数据。"
       },
       "id": "v000445",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000445",
+          "src": "images/list09/v000445.webp",
+          "alt": "We need to take appropriate measures to protect the data.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "4b62d024c991741e3e630ca02f1e9f936cf0ab2c7cfc9df2228cbd4ef13c5b92"
@@ -1388,7 +1640,21 @@
         "zh": "议会批准拨款用于新医院。"
       },
       "id": "v000446",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000446",
+          "src": "images/list09/v000446.webp",
+          "alt": "The legislature appropriated funds for the new hospital.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "9b358d9efed31a26b6b7f0afe882f6cd4c3fa11ae4b70b29378d957bcb9b201c"
@@ -1410,7 +1676,21 @@
         "zh": "我们对壮丽的自然风景感到敬畏。"
       },
       "id": "v000447",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000447",
+          "src": "images/list09/v000447.webp",
+          "alt": "We were in awe of the magnificent natural scenery.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "8fd5ca4dc03a5ebcacc3b1c9a0aa42c47501874b751fb36beb34d36abf1daafb"
@@ -1432,7 +1712,21 @@
         "zh": "观众被她的演奏深深震撼。"
       },
       "id": "v000448",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000448",
+          "src": "images/list09/v000448.webp",
+          "alt": "The audience was awed by her performance.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "a6587755eca64bd6d64bc2bbf668914cc60554906f6edf0b83e8282c391262d7"
@@ -1454,7 +1748,21 @@
         "zh": "他对飞行有一种不理性的恐惧。"
       },
       "id": "v000449",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000449",
+          "src": "images/list09/v000449.webp",
+          "alt": "He has an irrational fear of flying.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "33407f6f071742780bc1f21b18e760e88fcf08a250051856803dd5128a75dae5"
@@ -1476,7 +1784,21 @@
         "zh": "矛盾的是，工具越多，效率不一定越高。"
       },
       "id": "v000450",
-      "images": [],
+      "images": [
+        {
+          "id": "generated-v000450",
+          "src": "images/list09/v000450.webp",
+          "alt": "The paradox is that more tools do not necessarily mean greater efficiency.",
+          "widthPercent": 100,
+          "height": 330,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "cover",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
       "tags": [],
       "notes": "",
       "sourceKey": "91570bc11fd1a8c2b088f29f82c2e50b995eb05c73154e1374fda5660b040d6b"

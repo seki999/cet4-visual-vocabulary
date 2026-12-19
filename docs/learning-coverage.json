@@ -6761,7 +6761,7 @@
         7
       ],
       "pendingParts": [],
-      "pendingSceneImages": 3,
+      "pendingSceneImages": 0,
       "pendingEditorialQuestions": 50,
       "vocabulary": [
         {
@@ -7575,8 +7575,9 @@
       "dialogueCovered": 13,
       "scenarioCovered": 13,
       "testedCovered": 13,
-      "questions": 18,
+      "questions": 19,
       "parts": [
+        1,
         2,
         3,
         4,
@@ -7584,10 +7585,8 @@
         6,
         7
       ],
-      "pendingParts": [
-        1
-      ],
-      "pendingSceneImages": 7,
+      "pendingParts": [],
+      "pendingSceneImages": 0,
       "pendingEditorialQuestions": 13,
       "vocabulary": [
         {
@@ -7634,8 +7633,8 @@
             }
           ],
           "dialogueLines": 1,
-          "mentionedQuestions": 3,
-          "testedQuestions": 1,
+          "mentionedQuestions": 4,
+          "testedQuestions": 2,
           "reviewedEtymology": false
         },
         {

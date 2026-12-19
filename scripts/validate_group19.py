@@ -53,6 +53,7 @@ def validate(check_preserved=False):
         assert sha == job['sha256'] == review[word['id']]['sha256'] and sha not in hashes
         assert path.relative_to(ROOT).as_posix() == job['output']
         hashes.add(sha)
+    assert not pending, f'Group 19 requires all 76 reviewed images; still pending: {pending}'
     report = dict(records=76, preservationChecked=check_preserved, preservedRecords=len(baseline['words']) if check_preserved else None,
                   imagesCompleted=len(hashes), imagesPending=len(pending), pendingWordIds=pending)
     (ROOT / 'docs/group19-coverage.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')

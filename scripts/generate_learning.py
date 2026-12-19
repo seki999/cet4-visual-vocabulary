@@ -102,6 +102,7 @@ ANNOUNCEMENTS = {
 
 
 def build():
+    extra = {}
     extra_path = ROOT / 'data-source/learning-exams-extra.json'
     if extra_path.exists():
         extra = json.loads(extra_path.read_text(encoding='utf-8'))
@@ -138,11 +139,14 @@ def build():
         qs = [cloze(word) for word in vocab["items"]]
         number, statement, wrong = PHOTO[lid]
         options = [statement] + wrong
-        transcript = [dict(id=f"{lid}-photo-audio-{n}", speaker="1", en=f"{chr(65+n)}. {text}", zh="", wordIds=[wid(number)] if n == 0 else []) for n, text in enumerate(options)]
+        photo_notes = extra.get('photoNotes', {}).get(lid, {})
+        photo_translations = photo_notes.get('optionTranslations', [''] * len(options))
+        assert len(photo_translations) == len(options), f'{lid}: mismatched photograph option translations'
+        transcript = [dict(id=f"{lid}-photo-audio-{n}", speaker="1", en=f"{chr(65+n)}. {text}", zh=photo_translations[n], wordIds=[wid(number)] if n == 0 else []) for n, text in enumerate(options)]
         pending_parts = []
         if words[wid(number)]['images']:
-            qs.append(question(lid + "-p1", 1, "Which statement best describes the photograph?", options, 0, "选择最符合照片的陈述。",
-                           f"照片中的活动与 {words[wid(number)]['word']}（{words[wid(number)]['meaning']}）相符。其他选项描述了画面中没有的主要活动。",
+            qs.append(question(lid + "-p1", 1, "Which statement best describes the photograph?", options, 0, photo_notes.get('translation', '选择最符合照片的陈述。'),
+                           photo_notes.get('explanation', f"照片中的活动与 {words[wid(number)]['word']}（{words[wid(number)]['meaning']}）相符。其他选项描述了画面中没有的主要活动。"),
                                [wid(number)], transcript=transcript, image=words[wid(number)]["images"][0]["src"]))
         else:
             pending_parts.append(1)

@@ -14,7 +14,7 @@ def prepare():
     jobs = []
     for p in sorted((ROOT / 'public/data').glob('list*.json')):
         for word in json.loads(p.read_text(encoding='utf-8'))['items']:
-            if int(word['id'][1:]) < 388:
+            if not 388 <= int(word['id'][1:]) <= 463:
                 continue
             prompt = (f'One new independent photorealistic vocabulary learning photograph illustrating exactly: "{word["example"]["en"]}" '
                       f'Target sense: {word["word"]}, {word["meaning"]}. {scenes[str(int(word["id"][1:]))]} '
@@ -36,6 +36,7 @@ def register(word_id, source):
     target = ROOT / job['output']
     job.update(status='completed', sourceImage=str(source), actualSize=[2100, 900], bytes=target.stat().st_size,
                sha256=hashlib.sha256(target.read_bytes()).hexdigest())
+    job.pop('blockedReason', None)
     audit_temp = AUDIT.with_suffix('.tmp')
     audit_temp.write_text(json.dumps(audit, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     audit_temp.replace(AUDIT)

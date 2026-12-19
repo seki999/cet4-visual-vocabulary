@@ -1,6 +1,6 @@
 {
-  "reviewed": 40,
-  "pending": 36,
+  "reviewed": 76,
+  "pending": 0,
   "items": [
     {
       "wordId": "v000388",
@@ -244,219 +244,219 @@
     },
     {
       "wordId": "v000428",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "6ba98fd4e0d7ee2943f71c7da243c34816ffd22e4889d4dc4c87962c2fcfd491",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000429",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "fe73222dc106c8cd92e95b72ab0bc1e316fd045ff12b70115e8136de278ba5a7",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000430",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "a6d9024389458f807a68bab75e38452a36659997ab106b272550cd49a81bf2e4",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000431",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "dd96979dae8e14af9d1db722e499dee1cd81449564d170f5dec4beaeda3d8ec0",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000432",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "43329629eec083e320b48d84f757be0a4ada8fc0c1b89c210bf87ee83d4b99b1",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000433",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "f77568148f1be478666b7bafb8e53210ce87dd5474c2983945f36363721bf26f",
+      "reason": "已查看：主体、动作或具体情境与英语例句对应，结肠与标点冒号分别呈现。"
     },
     {
       "wordId": "v000434",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "bc441b18a53b563ebc919f36a1317b471e0d6d298883c7a9b72af258fab92f68",
+      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
     },
     {
       "wordId": "v000435",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "fbffe7517e56e5bcc2e8a3bd10a8517bd1bbdfbbb07e5c1f0b1c9ab562cc69a0",
+      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
     },
     {
       "wordId": "v000436",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "9c944f1c746559a0fd45d324013180684cde1caf7b9dfb50263c595a0d0b245f",
+      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
     },
     {
       "wordId": "v000437",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "04838346d4fa514084d2434e488e2460613b62415194d1864986f3853961904e",
+      "reason": "已查看：解谜、老旧系统问题、家庭经济困难及困境中保持尊严的场景分别对应原例句。"
     },
     {
       "wordId": "v000438",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "bb190a04419c687f0690098c20b2e58acd4dbd8c62922f52466cc084063bf6bd",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000439",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "3aaca79adf5203cafae3499d8bc57c35ba8d19492849955b522a872d776b4f7a",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000440",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "1a4e6171afd08a041e3d69c57691a19818ac3709d7d78178248c39967217f400",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000441",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "783c64711fd18ed1ce22e0e61834fd787e731913e14ef911ed577c8c41e1fe9c",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000442",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "df67fdc3871226f1ff4ea1cb56e63926f869c8d9c45b6ab00e4ccd3ceea6a6e2",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000443",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "b0d4298cda10e419a3f699060f5d9d9677c6aafc6866122cfc837666207251b7",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000444",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "2b9beb89ea2f1fbd345cbe597fe387876f8f0453d5db84c14a6a59fb4d80e371",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000445",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "afb9c449eeec614ad34321543e3e6368b8b03e7e42b452f549a16e5d4158517a",
+      "reason": "已查看：结盟、水泥、巩固合作、集会、行情回升、价格反弹及数据保护分别对应例句的词义和情境。"
     },
     {
       "wordId": "v000446",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "b6293aacdd2f294c1f67ef247a30f3c23c4fcca103f6c9a4e6f23b3f77276d85",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000447",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "8afd2e7cd25dbba7b082fb40a1a160420d7cf787bb28e84e0619da42149484fe",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000448",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "20d19fe495cf51def325cc82f3cf5da6ece572c1fa2d3b17a83cb31554752ccb",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000449",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "cf6096e3830c245de5c433f88bafebae462de82e449c8156807d1ba74d87a708",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000450",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "437dd821587015fafa6e3aeafb100ff60589f6221ec8b7cac675c0c0f5026bae",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000451",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "869bc7f66ce72073565a435bc1682204e6c8e5fdc59530d5d2bfc2a7e362d17b",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000452",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "b71fe8328f120c4ba0363cfd01e7ff070b8257cfd9b73df77a70afc696955fb5",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000453",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "301891465797e6b78fc69b4c6e6973529eeefc74acc0073318a5ce492672e27f",
+      "reason": "已查看：拨款、惊叹、飞行恐惧、工具过多的矛盾、坚硬框架和僵化规则均对应例句；v000453 乘客明确紧邻飞机过道，符合 Part1 正确选项。"
     },
     {
       "wordId": "v000454",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "994e48a222b75129f933663eef7ff278af81b1839742cbc8aecdc589e85c4e6a",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000455",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "17f0330f0ad41dba4292050f2c99c3c920fe3fb7ef566462f2c04073719b4aa9",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000456",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "10bb4a427011251f45eaa34dc49eafaa237a6aed4ed211f42f7be715f587cd7b",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000457",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "74f90fb5f2145edee82d6e4c6ea4c71318d96d9e14f3c2c700711997af7b3bff",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000458",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "41842056d933af624267bb30c6328deb1d713d437445904edf3b7eb11f9d2c8a",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000459",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "d41d45e8a3a43fdfed119d4690214674a4add925d435068ed30c464e8fdf5e7d",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000460",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "e4dd3b7c81b611ee18f0e7b0e4fa726830fd0a1e04f0e8733c6c91cd66295eb0",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000461",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "e92ca32b4543a87ba979d216d34aba7626337240f3c031dbe3756f27360ae227",
+      "reason": "已查看：校方为成年大学新生讲解尊重他人和 No hazing 行为守则，准确表达禁止欺凌式迎新的例句。"
     },
     {
       "wordId": "v000462",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "737d76cfd59650decc58a7b3f1f6d661829a76cd9445a739aa96adbc20d23318",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     },
     {
       "wordId": "v000463",
-      "status": "pending",
-      "sha256": null,
-      "reason": "图片服务额度限制，未生成；保留提示词。"
+      "status": "reviewed",
+      "sha256": "81ed893cb176e46350a88170b3d7467f09a2d6e0105a5ef412aecc26124942b5",
+      "reason": "已查看：小巷餐馆、停用的飞机洗手间、摄氏温度、湿衣服、热情减弱、晨露、城市薄雾、雨后彩虹及数字体温计分别对应例句。"
     }
   ]
 }

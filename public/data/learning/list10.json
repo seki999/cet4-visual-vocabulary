@@ -386,7 +386,7 @@
       "id": "list10-scene01",
       "title": "Changing the arrival plan / 调整抵达安排",
       "kind": "TOEIC 商务旅行安排",
-      "imagePending": true,
+      "image": "images/list10/v000453.webp",
       "lines": [
         {
           "id": "list10-scene01-line00",
@@ -441,7 +441,7 @@
       "id": "list10-scene02",
       "title": "Finding the restaurant / 找到餐馆",
       "kind": "旅行与生活",
-      "imagePending": true,
+      "image": "images/list10/v000454.webp",
       "lines": [
         {
           "id": "list10-scene02-line00",
@@ -491,7 +491,7 @@
       "id": "list10-scene03",
       "title": "Checking the weather / 查看天气",
       "kind": "科学与日常",
-      "imagePending": true,
+      "image": "images/list10/v000456.webp",
       "lines": [
         {
           "id": "list10-scene03-line00",
@@ -540,7 +540,7 @@
       "id": "list10-scene04",
       "title": "Keeping enthusiasm alive / 保持热情",
       "kind": "工作与沟通",
-      "imagePending": true,
+      "image": "images/list10/v000458.webp",
       "lines": [
         {
           "id": "list10-scene04-line00",
@@ -584,7 +584,7 @@
       "id": "list10-scene05",
       "title": "A morning walk / 清晨散步",
       "kind": "自然与观察",
-      "imagePending": true,
+      "image": "images/list10/v000459.webp",
       "lines": [
         {
           "id": "list10-scene05-line00",
@@ -633,7 +633,7 @@
       "id": "list10-scene06",
       "title": "A respectful welcome / 尊重每位新生",
       "kind": "校园与人际",
-      "imagePending": true,
+      "image": "images/list10/v000461.webp",
       "lines": [
         {
           "id": "list10-scene06-line00",
@@ -677,7 +677,7 @@
       "id": "list10-scene07",
       "title": "A brighter ending / 明亮的结尾",
       "kind": "社区与旅行",
-      "imagePending": true,
+      "image": "images/list10/v000462.webp",
       "lines": [
         {
           "id": "list10-scene07-line00",
@@ -1051,6 +1051,63 @@
       "reviewed": false
     },
     {
+      "id": "list10-p1",
+      "part": 1,
+      "prompt": "Which statement best describes the photograph?",
+      "transcript": [
+        {
+          "id": "list10-photo-audio-0",
+          "speaker": "1",
+          "en": "A. A passenger is sitting in an aisle seat.",
+          "zh": "一名乘客坐在靠过道的座位上。",
+          "wordIds": [
+            "v000453"
+          ]
+        },
+        {
+          "id": "list10-photo-audio-1",
+          "speaker": "1",
+          "en": "B. A worker is mixing cement outdoors.",
+          "zh": "一名工人在户外搅拌水泥。",
+          "wordIds": []
+        },
+        {
+          "id": "list10-photo-audio-2",
+          "speaker": "1",
+          "en": "C. A cyclist is repairing a wheel.",
+          "zh": "一名骑行者正在修理车轮。",
+          "wordIds": []
+        },
+        {
+          "id": "list10-photo-audio-3",
+          "speaker": "1",
+          "en": "D. A crowd is attending a rally.",
+          "zh": "一群人正在参加集会。",
+          "wordIds": []
+        }
+      ],
+      "passage": "",
+      "options": [
+        "A passenger is sitting in an aisle seat.",
+        "A worker is mixing cement outdoors.",
+        "A cyclist is repairing a wheel.",
+        "A crowd is attending a rally."
+      ],
+      "answer": 0,
+      "translation": "哪一句最符合照片？A：一名乘客坐在靠过道的座位上。B：一名工人在户外搅拌水泥。C：一名骑行者正在修理车轮。D：一群人正在参加集会。",
+      "explanation": "照片中乘客坐在座位排靠过道的一侧，因此 A 正确。aisle seat 指靠过道的座位。其余选项分别描述搅拌水泥、修理车轮和参加集会，均未出现在照片中。",
+      "wordIds": [
+        "v000453"
+      ],
+      "testedWordIds": [
+        "v000453"
+      ],
+      "difficulty": "B1",
+      "application": "照片中乘客坐在座位排靠过道的一侧，因此 A 正确。aisle seat 指靠过道的座位。其余选项分别描述搅拌水泥、修理车轮和参加集会，均未出现在照片中。",
+      "reviewed": true,
+      "image": "images/list10/v000453.webp"
+    },
+    {
       "id": "list10-p2",
       "part": 2,
       "prompt": "Choose the best response to the spoken question.",
@@ -1251,10 +1308,6 @@
     "对话、场景及理解题为本项目原创内容，配图复用现有词汇图片。",
     "自动 Part 5 补句题使用原始例句和实际词形，已做结构与覆盖校验，仍需教学编辑校审。",
     "已核查词源 0/13，其余提供例句联想并明确显示待校审。",
-    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。",
-    "Part 1 图片题等待配图，当前 Part 2–7 可用。"
-  ],
-  "pendingParts": [
-    1
+    "覆盖以稳定 wordId 关联，词形计数只检查英语正文，TOEIC 实际考查单独统计 testedWordIds。"
   ]
 }

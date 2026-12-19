@@ -690,8 +690,14 @@
       "example": "You can use a colon before a list of items.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"You can use a colon before a list of items.\" Target sense: colon, 冒号（标点）. Close-up of a writer's notebook with a very simple neatly handwritten list introduced by a visibly clear colon consisting of two vertically aligned dots, pen pointing to the colon. Keep other writing minimal. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000428.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-7c51fd15-dc91-46b9-bdfa-2e151a5e2f02.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 125392,
+      "sha256": "6ba98fd4e0d7ee2943f71c7da243c34816ffd22e4889d4dc4c87962c2fcfd491"
     },
     {
       "id": "v000429",
@@ -701,8 +707,14 @@
       "example": "The doctor explained the importance of colon cancer screening.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The doctor explained the importance of colon cancer screening.\" Target sense: colon, 结肠. Doctor explaining colon screening to a fully clothed adult patient using a small clearly shaped anatomical colon model on the desk. Calm respectful non-graphic consultation. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000429.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-89ad11b3-6173-4e7b-9e73-719e0e331ac2.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 155332,
+      "sha256": "fe73222dc106c8cd92e95b72ab0bc1e316fd045ff12b70115e8136de278ba5a7"
     },
     {
       "id": "v000430",
@@ -712,8 +724,14 @@
       "example": "This idiom is common in everyday English conversation.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"This idiom is common in everyday English conversation.\" Target sense: idiom, 习语；惯用语. Two friends casually conversing in English at a cafe, one using a lively hand gesture and the other recognizing an expression with a smile, natural conversation scene without text bubbles. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000430.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d9343a05-f80d-40bf-a474-b895b7ba7a9c.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 196148,
+      "sha256": "a6d9024389458f807a68bab75e38452a36659997ab106b272550cd49a81bf2e4"
     },
     {
       "id": "v000431",
@@ -723,8 +741,14 @@
       "example": "The irony is that the security system itself failed.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The irony is that the security system itself failed.\" Target sense: irony, 讽刺；具有讽刺意味的事. Ironic security failure: a visibly broken security camera and inactive access reader at an office security desk, a surprised guard examining the very equipment meant to protect the building. No intrusion or attack details. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000431.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c65bb2f7-2aba-44c2-bffd-490760355cbd.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 173872,
+      "sha256": "dd96979dae8e14af9d1db722e499dee1cd81449564d170f5dec4beaeda3d8ec0"
     },
     {
       "id": "v000432",
@@ -734,8 +758,14 @@
       "example": "The teacher asked the student to narrate the experience in English.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The teacher asked the student to narrate the experience in English.\" Target sense: narrate, 叙述；讲述. A student standing in an English classroom recounting a personal experience aloud to an attentive teacher and classmates, confident storytelling gestures, no writing on board. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000432.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-cdb62de3-81b9-4e49-acfe-e53af7adb548.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 118390,
+      "sha256": "43329629eec083e320b48d84f757be0a4ada8fc0c1b89c210bf87ee83d4b99b1"
     },
     {
       "id": "v000433",
@@ -745,8 +775,14 @@
       "example": "As the proverb goes, practice makes perfect.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"As the proverb goes, practice makes perfect.\" Target sense: proverb, 谚语. Practice makes perfect: a young adult practicing piano carefully with the same short exercise sheet, focused posture and patient teacher observing. Single photographic moment, no collage. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000433.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-cf4c0f1a-6529-46a2-a575-f0f6b82a500f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 136390,
+      "sha256": "f77568148f1be478666b7bafb8e53210ce87dd5474c2983945f36363721bf26f"
     },
     {
       "id": "v000434",
@@ -756,8 +792,14 @@
       "example": "The children spent a long time solving the riddle.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The children spent a long time solving the riddle.\" Target sense: riddle, 谜语；难题. Children together at a table spending time puzzling over a riddle card, thoughtful faces, one tentatively raising a finger with an idea, no legible card text. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000434.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-54114213-14d8-4f3b-a693-551f754175fa.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 218136,
+      "sha256": "bc441b18a53b563ebc919f36a1317b471e0d6d298883c7a9b72af258fab92f68"
     },
     {
       "id": "v000435",
@@ -767,8 +809,14 @@
       "example": "The old system is riddled with security vulnerabilities.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The old system is riddled with security vulnerabilities.\" Target sense: riddle, 使充满（问题、漏洞等）. IT administrators concerned about an aging computer system, obsolete hardware and many warning indicators on a monitor, discussing necessary replacement. No exploit code or readable security instructions. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000435.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0fe92ff3-ff23-42c1-ad97-b78cf7654963.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 226292,
+      "sha256": "fbffe7517e56e5bcc2e8a3bd10a8517bd1bbdfbbb07e5c1f0b1c9ab562cc69a0"
     },
     {
       "id": "v000436",
@@ -778,8 +826,14 @@
       "example": "Unemployment caused financial hardship for the family.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Unemployment caused financial hardship for the family.\" Target sense: hardship, 艰难；困苦. A family experiencing financial hardship after unemployment, parents reviewing household bills at a modest kitchen table, a child quietly nearby, realistic respectful non-sensational scene. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000436.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-15ce8672-4079-49d2-b385-47ad6d47d58f.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 183030,
+      "sha256": "9c944f1c746559a0fd45d324013180684cde1caf7b9dfb50263c595a0d0b245f"
     },
     {
       "id": "v000437",
@@ -789,8 +843,14 @@
       "example": "He maintained his dignity even in difficult circumstances.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"He maintained his dignity even in difficult circumstances.\" Target sense: dignity, 尊严；庄严. A dignified adult in worn but neat clothing standing upright and calmly addressing a difficult administrative appointment, composed expression and respectful interaction. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000437.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-2c1c131b-ac9e-4e38-b865-53eb3117a4c5.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 117266,
+      "sha256": "04838346d4fa514084d2434e488e2460613b62415194d1864986f3853961904e"
     },
     {
       "id": "v000438",
@@ -800,8 +860,14 @@
       "example": "The two companies became close strategic allies.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The two companies became close strategic allies.\" Target sense: ally, 盟友；支持者. Two company leaders becoming strategic allies, warm handshake at a project meeting with their teams and a shared prototype behind them, natural editorial business photography. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000438.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-010fc8ae-9d3f-4d2a-9572-af1a56119655.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 167594,
+      "sha256": "bb190a04419c687f0690098c20b2e58acd4dbd8c62922f52466cc084063bf6bd"
     },
     {
       "id": "v000439",
@@ -811,8 +877,14 @@
       "example": "The startup decided to ally with a larger company.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The startup decided to ally with a larger company.\" Target sense: ally, 结盟；联合. A small startup team meeting a larger company's representatives to form a partnership, founders presenting their prototype across a conference table, collaborative mood. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000439.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-5840786f-4a14-40a6-aa6b-13afc9a5133b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 193700,
+      "sha256": "3aaca79adf5203cafae3499d8bc57c35ba8d19492849955b522a872d776b4f7a"
     },
     {
       "id": "v000440",
@@ -822,8 +894,14 @@
       "example": "The workers are preparing a cement mixture.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The workers are preparing a cement mixture.\" Target sense: cement, 水泥. Construction workers mixing gray cement mixture in a wheelbarrow using a shovel, dry cement sack and water bucket nearby, outdoor building site and protective equipment. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000440.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-57cea423-85c1-4152-80ce-df9c44d6600e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 360356,
+      "sha256": "1a4e6171afd08a041e3d69c57691a19818ac3709d7d78178248c39967217f400"
     },
     {
       "id": "v000441",
@@ -833,8 +911,14 @@
       "example": "The joint project helped cement their relationship.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The joint project helped cement their relationship.\" Target sense: cement, 巩固；加强. Two teams who have completed a joint project celebrating together beside their finished community installation, strengthened professional relationship, friendly handshakes and smiles. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000441.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f449a259-d102-421a-8433-ef6c9b08ae81.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 315724,
+      "sha256": "783c64711fd18ed1ce22e0e61834fd787e731913e14ef911ed577c8c41e1fe9c"
     },
     {
       "id": "v000442",
@@ -844,8 +928,14 @@
       "example": "Thousands of people attended a rally in the city center.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Thousands of people attended a rally in the city center.\" Target sense: rally, 集会；群众大会. A large peaceful public rally filling a city center square, thousands of people seen in a wide view, stage in distance, placards blank or turned away, no political logos. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000442.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-9d92f54a-ddd5-4ae0-a1c5-8dbb78d9db41.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 465352,
+      "sha256": "df67fdc3871226f1ff4ea1cb56e63926f869c8d9c45b6ab00e4ccd3ceea6a6e2"
     },
     {
       "id": "v000443",
@@ -855,8 +945,14 @@
       "example": "Technology stocks drove this week's market rally.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Technology stocks drove this week's market rally.\" Target sense: rally, （价格、股市）回升. Finance office after a market recovery, analysts watching a rising stock-market line beside a technology-sector server display, relieved expressions, no ticker text or invented numbers required. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000443.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-2cfda2e5-1a60-48e9-914d-7cb27247754b.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 163008,
+      "sha256": "b0d4298cda10e419a3f699060f5d9d9677c6aafc6866122cfc837666207251b7"
     },
     {
       "id": "v000444",
@@ -866,8 +962,14 @@
       "example": "The share price rallied after several days of declines.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The share price rallied after several days of declines.\" Target sense: rally, 重新振作；反弹. Stock analyst looking at a simple chart that first declines for several days and then clearly rebounds upward, thoughtful hopeful expression, clean finance desk, no text overlays. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000444.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-0907ca9b-b5a2-48dd-af37-edfd922e582d.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 146894,
+      "sha256": "2b9beb89ea2f1fbd345cbe597fe387876f8f0453d5db84c14a6a59fb4d80e371"
     },
     {
       "id": "v000445",
@@ -877,8 +979,14 @@
       "example": "We need to take appropriate measures to protect the data.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"We need to take appropriate measures to protect the data.\" Target sense: appropriate, 适当的；合适的. Data protection team taking appropriate protective measures: employee locking a physical confidential file cabinet while colleague enables a security key on a work laptop, no readable code or instructions. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000445.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3bc4fd35-322f-4c8c-aaff-df280d9aafc0.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 105724,
+      "sha256": "afb9c449eeec614ad34321543e3e6368b8b03e7e42b452f549a16e5d4158517a"
     },
     {
       "id": "v000446",
@@ -888,8 +996,14 @@
       "example": "The legislature appropriated funds for the new hospital.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The legislature appropriated funds for the new hospital.\" Target sense: appropriate, 拨款；挪用；占用. Legislators at a formal committee meeting approving funding for a new hospital, architectural hospital model and budget folders on the table, civic setting, no readable documents. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000446.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-470967d1-3aef-4c53-a07f-03cab6bd2b07.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 231250,
+      "sha256": "b6293aacdd2f294c1f67ef247a30f3c23c4fcca103f6c9a4e6f23b3f77276d85"
     },
     {
       "id": "v000447",
@@ -899,8 +1013,14 @@
       "example": "We were in awe of the magnificent natural scenery.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"We were in awe of the magnificent natural scenery.\" Target sense: awe, 敬畏；惊叹. Travelers standing in awe before a magnificent vast mountain valley and waterfall, people small in the foreground, expansive realistic natural landscape. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000447.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-94967f25-1743-4905-95d9-c286d4d285a8.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 503936,
+      "sha256": "8afd2e7cd25dbba7b082fb40a1a160420d7cf787bb28e84e0619da42149484fe"
     },
     {
       "id": "v000448",
@@ -910,8 +1030,14 @@
       "example": "The audience was awed by her performance.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The audience was awed by her performance.\" Target sense: awe, 使惊叹；使敬畏. An audience visibly awed by a female violinist's brilliant performance on a concert stage, front-row faces astonished and attentive, musician in dignified concert clothing. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000448.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-a25e239f-279c-4275-9a19-a0921f8bd778.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 173470,
+      "sha256": "20d19fe495cf51def325cc82f3cf5da6ece572c1fa2d3b17a83cb31554752ccb"
     },
     {
       "id": "v000449",
@@ -921,8 +1047,14 @@
       "example": "He has an irrational fear of flying.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"He has an irrational fear of flying.\" Target sense: irrational, 不理性的；无理的. Fully clothed nervous adult seated inside an airplane cabin, gripping the armrest with a worried expression despite calm fellow passengers and normal flight conditions, respectful anxiety portrayal. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000449.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-99acfe11-5dbb-4ec2-a4a4-d1544818cad6.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 141918,
+      "sha256": "cf6096e3830c245de5c433f88bafebae462de82e449c8156807d1ba74d87a708"
     },
     {
       "id": "v000450",
@@ -932,8 +1064,14 @@
       "example": "The paradox is that more tools do not necessarily mean greater efficiency.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The paradox is that more tools do not necessarily mean greater efficiency.\" Target sense: paradox, 悖论；自相矛盾的情况. A worker overwhelmed by too many digital tools on multiple screens and devices, confused and less productive at a cluttered desk while an unfinished task remains, realistic office photograph, no readable UI. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list09/v000450.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-d4b30a0b-797b-47c6-aacf-ec3cd034c5ce.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 153812,
+      "sha256": "437dd821587015fafa6e3aeafb100ff60589f6221ec8b7cac675c0c0f5026bae"
     },
     {
       "id": "v000451",
@@ -943,8 +1081,14 @@
       "example": "The device uses a rigid metal frame.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The device uses a rigid metal frame.\" Target sense: rigid, 坚硬的；不易弯曲的. Close-up of a device's strong rigid metal frame on a workbench, square unbending structure holding components securely, technician checking alignment. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000451.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c5f45937-45c0-4f01-b2b7-011f42f088a7.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 148002,
+      "sha256": "869bc7f66ce72073565a435bc1682204e6c8e5fdc59530d5d2bfc2a7e362d17b"
     },
     {
       "id": "v000452",
@@ -954,8 +1098,14 @@
       "example": "Overly rigid rules can reduce productivity.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Overly rigid rules can reduce productivity.\" Target sense: rigid, 僵化的；死板的. Office team delayed by overly rigid procedures, a queue of staff waiting for a manager to stamp many approval folders, visibly stalled work and frustrated but calm expressions. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000452.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-ab88ca54-2b70-4b23-9b18-0fe9eb48b4b1.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 165092,
+      "sha256": "b71fe8328f120c4ba0363cfd01e7ff070b8257cfd9b73df77a70afc696955fb5"
     },
     {
       "id": "v000453",
@@ -965,8 +1115,14 @@
       "example": "I chose an aisle seat on the plane.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"I chose an aisle seat on the plane.\" Target sense: aisle, （商店、飞机等）过道. Airplane cabin with a traveler sitting specifically in the aisle seat, open aisle directly beside their seat and window seat across the row, clear cabin layout. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000453.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-eb5b6762-7caa-4179-bb1d-41b5d4ac87b5.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 164512,
+      "sha256": "301891465797e6b78fc69b4c6e6973529eeefc74acc0073318a5ce492672e27f"
     },
     {
       "id": "v000454",
@@ -976,8 +1132,14 @@
       "example": "The restaurant is tucked away in a narrow alley.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The restaurant is tucked away in a narrow alley.\" Target sense: alley, 小巷；胡同. A small inviting restaurant entrance tucked into a narrow urban alley, closely spaced old buildings and warm doorway light, no readable signs. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000454.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-fe26eee6-6c09-4c9b-833b-41352bd5e4ba.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 371962,
+      "sha256": "994e48a222b75129f933663eef7ff278af81b1839742cbc8aecdc589e85c4e6a"
     },
     {
       "id": "v000455",
@@ -987,8 +1149,14 @@
       "example": "The aircraft lavatory is temporarily out of service.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The aircraft lavatory is temporarily out of service.\" Target sense: lavatory, 卫生间；厕所. Airplane aisle leading to a closed aircraft lavatory door temporarily blocked with a small maintenance barrier and an attendant indicating another restroom, neutral no text necessary. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000455.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-3d5e360c-34ad-49b8-8a31-84bc27e1b2c5.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 130262,
+      "sha256": "17f0330f0ad41dba4292050f2c99c3c920fe3fb7ef566462f2c04073719b4aa9"
     },
     {
       "id": "v000456",
@@ -998,8 +1166,14 @@
       "example": "Today's high temperature is twenty-five degrees Celsius.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Today's high temperature is twenty-five degrees Celsius.\" Target sense: Celsius, 摄氏的. A pleasant mild day in a town park with a realistic outdoor thermometer clearly indicating 25 degrees Celsius, people in light clothing, device display only if accurate, no caption. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000456.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-947031d3-1d65-4b13-a7ad-8e717435c533.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 342984,
+      "sha256": "10bb4a427011251f45eaa34dc49eafaa237a6aed4ed211f42f7be715f587cd7b"
     },
     {
       "id": "v000457",
@@ -1009,8 +1183,14 @@
       "example": "Please do not put damp clothes in the wardrobe.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Please do not put damp clothes in the wardrobe.\" Target sense: damp, 潮湿的；微湿的. A person noticing damp clothes in a laundry basket and holding them away from an open wardrobe, moist fabric texture and drying rack nearby, everyday home scene. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000457.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-f2b681f0-25cc-4b49-8241-4953d0610dad.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 197132,
+      "sha256": "74f90fb5f2145edee82d6e4c6ea4c71318d96d9e14f3c2c700711997af7b3bff"
     },
     {
       "id": "v000458",
@@ -1020,8 +1200,14 @@
       "example": "Frequent requirement changes damped the team's enthusiasm.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"Frequent requirement changes damped the team's enthusiasm.\" Target sense: damp, 抑制；减弱. A previously enthusiastic project team now discouraged by frequent requirement changes, manager bringing another stack of revised papers, tired disappointed faces at a project board, no readable text. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000458.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-eb662635-144b-48c7-9991-8c0632d6a386.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 148448,
+      "sha256": "41842056d933af624267bb30c6328deb1d713d437445904edf3b7eb11f9d2c8a"
     },
     {
       "id": "v000459",
@@ -1031,8 +1217,14 @@
       "example": "The grass was covered in morning dew.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The grass was covered in morning dew.\" Target sense: dew, 露水. Macro photograph of fresh morning dew droplets covering green grass blades, low sunrise light sparkling through the droplets, natural garden background. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000459.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-a385725d-02d1-4085-83c1-2b5e5d6ab7c6.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 283822,
+      "sha256": "d41d45e8a3a43fdfed119d4690214674a4add925d435068ed30c464e8fdf5e7d"
     },
     {
       "id": "v000460",
@@ -1042,8 +1234,14 @@
       "example": "A layer of haze hung over the city.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"A layer of haze hung over the city.\" Target sense: haze, 薄雾；霾. A realistic city skyline partly obscured by a continuous layer of gray atmospheric haze, distant buildings fading softly while foreground remains clearer, no dramatic smoke source. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000460.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-5e47fdb7-61bb-4572-a1fd-190eb6fcc64e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 65996,
+      "sha256": "e4dd3b7c81b611ee18f0e7b0e4fa726830fd0a1e04f0e8733c6c91cd66295eb0"
     },
     {
       "id": "v000461",
@@ -1051,10 +1249,17 @@
       "word": "haze",
       "meaning": "戏弄；欺凌（新人等）",
       "example": "The school strictly prohibits hazing new students.",
-      "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"The school strictly prohibits hazing new students.\" Target sense: haze, 戏弄；欺凌（新人等）. School safeguarding scene: a staff member firmly stopping older students from pressuring a new student during initiation, fully clothed teens at respectful distance, no violence or humiliation depicted. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
+      "prompt": "Create one independent photorealistic educational photograph illustrating the English sentence: \"The school strictly prohibits hazing new students.\" Show a university orientation meeting for adults: a professional campus adviser calmly explaining respectful conduct rules to a small group of clearly adult first-year students aged 20 to 25. A welcome handbook is on the table, the adviser indicates a simple code-of-conduct sheet, everyone is comfortable and listening. The image is about prevention and a respectful welcome. No harmful initiation, no humiliation, no aggression, no distressed children. Natural realistic campus room and daylight. Ultra-wide 21:9 landscape, all essential people and objects within the central 80% for a 2100x900 crop. No overlaid captions, watermarks, logos, collage, or connection to previous images.",
       "output": "public/images/list10/v000461.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "revisionReason": "原场景生成未成功，调整为面向成年新生的尊重守则与禁止欺凌讲解。",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c9a639ab-1d99-48fb-8b9d-e00517bf398e.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 211428,
+      "sha256": "e92ca32b4543a87ba979d216d34aba7626337240f3c031dbe3756f27360ae227"
     },
     {
       "id": "v000462",
@@ -1064,8 +1269,14 @@
       "example": "We saw a beautiful rainbow after the rain.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"We saw a beautiful rainbow after the rain.\" Target sense: rainbow, 彩虹. A beautiful physically natural rainbow arching across the sky after rain, wet ground reflecting sunlight, clearing clouds and fresh countryside. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000462.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-5b5edc8f-b1da-4569-9d97-989e79b5ec94.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 314376,
+      "sha256": "737d76cfd59650decc58a7b3f1f6d661829a76cd9445a739aa96adbc20d23318"
     },
     {
       "id": "v000463",
@@ -1075,8 +1286,14 @@
       "example": "I measured my temperature with a digital thermometer.",
       "prompt": "One new independent photorealistic vocabulary learning photograph illustrating exactly: \"I measured my temperature with a digital thermometer.\" Target sense: thermometer, 温度计；体温计. Adult measuring their temperature with a small digital clinical thermometer held correctly near the mouth, calm home setting and clear device, no unreliable diagnostic labels. Ultra-wide landscape 21:9, all essential subjects in the central 80% for a 2100x900 crop. Natural editorial camera photography, believable anatomy and physical objects. No captions, labels, overlaid text, watermarks, borders, collage or continuation from earlier images.",
       "output": "public/images/list10/v000463.webp",
-      "status": "pending",
-      "blockedReason": "image_generation_usage_limit_reached"
+      "status": "completed",
+      "sourceImage": "C:\\Users\\seki9\\.codex\\generated_images\\01a1e228-0714-7472-a6e5-dc62bbef9f63\\exec-c4076ce5-8c87-469c-9f1b-565861ed6406.png",
+      "actualSize": [
+        2100,
+        900
+      ],
+      "bytes": 157258,
+      "sha256": "81ed893cb176e46350a88170b3d7467f09a2d6e0105a5ef412aecc26124942b5"
     }
   ]
 }

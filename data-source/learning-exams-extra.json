@@ -1,7 +1,14 @@
 {
   "photo": {
     "list09": [402,"A clinician is discussing a jaw injury.",["A passenger is boarding a train.","A chef is slicing vegetables.","A horse is crossing a field."]],
-    "list10": [453,"A passenger has chosen an aisle seat.",["A worker is mixing cement outdoors.","A cyclist is repairing a wheel.","A crowd is attending a rally."]]
+    "list10": [453,"A passenger is sitting in an aisle seat.",["A worker is mixing cement outdoors.","A cyclist is repairing a wheel.","A crowd is attending a rally."]]
+  },
+  "photoNotes": {
+    "list10": {
+      "translation": "哪一句最符合照片？A：一名乘客坐在靠过道的座位上。B：一名工人在户外搅拌水泥。C：一名骑行者正在修理车轮。D：一群人正在参加集会。",
+      "optionTranslations": ["一名乘客坐在靠过道的座位上。", "一名工人在户外搅拌水泥。", "一名骑行者正在修理车轮。", "一群人正在参加集会。"],
+      "explanation": "照片中乘客坐在座位排靠过道的一侧，因此 A 正确。aisle seat 指靠过道的座位。其余选项分别描述搅拌水泥、修理车轮和参加集会，均未出现在照片中。"
+    }
   },
   "responses": {
     "list09": [424,"How can we express our heartfelt thanks?",["Send the volunteers a personal note.","It is made of copper.","The next flight leaves tomorrow.","There are five coins."],"我们怎样表达衷心的感谢？","问句在征求表达感谢的方法，给志愿者写私人感谢便条最贴合。"],
