@@ -1,6 +1,6 @@
 // SVG / D3 / Canvas / CSS visualisation templates. 3D templates live in Stage (shared WebGL host).
 import { useEffect, useMemo, useRef, useState } from "react";
-import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY, linkHorizontal, type SimulationNodeDatum } from "d3";
+import { forceCollide, forceLink, forceManyBody, forceSimulation, forceX, forceY, type SimulationNodeDatum } from "d3";
 import { drawAbstract, type Palette } from "./abstract.ts";
 import type { SceneSpec, VisualWord } from "./types.ts";
 
@@ -46,48 +46,40 @@ export function Morph({ scene, beat }: TemplateProps<"morph">) {
   );
 }
 
-/** 3. Spelling and inflection flow chart: layered layout, edges drawn with d3 link paths. */
+/** 3. Layered flow cards use natural text layout, including full example sentences. */
 export function Flow({ scene, beat }: TemplateProps<"flow">) {
-  const layout = useMemo(() => {
+  const layers = useMemo(() => {
     const depth = new Map<string, number>();
     const incoming = new Set(scene.edges.map((e) => e.to));
     scene.nodes.filter((n) => !incoming.has(n.id)).forEach((n) => depth.set(n.id, 0));
     for (let pass = 0; pass < scene.nodes.length; pass++)
-      for (const e of scene.edges) if (depth.has(e.from)) depth.set(e.to, Math.max(depth.get(e.to) ?? 0, depth.get(e.from)! + 1));
-    const columns = new Map<number, string[]>();
-    scene.nodes.forEach((n) => columns.set(depth.get(n.id) ?? 0, [...(columns.get(depth.get(n.id) ?? 0) ?? []), n.id]));
-    const cols = Math.max(...columns.keys()) + 1;
-    const pos = new Map<string, { x: number; y: number }>();
-    columns.forEach((ids, d) => ids.forEach((id, i) => pos.set(id, { x: cols > 1 ? 120 + d * (560 / (cols - 1)) : 400, y: 200 + (i - (ids.length - 1) / 2) * 120 })));
-    return pos;
+      for (const e of scene.edges) if (depth.has(e.from) && !depth.has(e.to)) depth.set(e.to, depth.get(e.from)! + 1);
+    const levels = [...new Set(scene.nodes.map((n) => depth.get(n.id) ?? 0))].sort((a, b) => a - b);
+    return levels.map((level) => scene.nodes.filter((n) => (depth.get(n.id) ?? 0) === level));
   }, [scene]);
   const shownEdges = scene.edges.slice(0, beat);
   const visible = new Set([...scene.nodes.filter((n) => !scene.edges.some((e) => e.to === n.id)).map((n) => n.id), ...shownEdges.map((e) => e.to)]);
-  const link = linkHorizontal<{ source: [number, number]; target: [number, number] }, [number, number]>();
   return (
-    <svg className="tpl-flow" viewBox="0 0 800 400" role="img" aria-label="拼写与词形变化流程图">
-      <defs><marker id="flow-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" /></marker></defs>
-      {shownEdges.map((e, i) => {
-        const a = layout.get(e.from)!, b = layout.get(e.to)!;
-        const d = link({ source: [a.x + 85, a.y], target: [b.x - 85, b.y] }) ?? "";
-        return (
-          <g key={i} className="flow-edge">
-            <path d={d} pathLength={1} markerEnd="url(#flow-arrow)" />
-            <text x={(a.x + b.x) / 2} y={(a.y + b.y) / 2 - 12} className="zh">{e.label}</text>
-          </g>
-        );
-      })}
-      {scene.nodes.map((n) => {
-        const p = layout.get(n.id)!;
-        return (
-          <g key={n.id} className={"flow-node" + (visible.has(n.id) ? " on" : "")} transform={`translate(${p.x},${p.y})`}>
-            <rect x={-85} y={-34} width={170} height={68} rx={14} />
-            <text y={n.zh ? -4 : 6} className="en flow-word">{n.text}</text>
-            {n.zh && <text y={20} className="zh flow-zh">{n.zh}</text>}
-          </g>
-        );
-      })}
-    </svg>
+    <div className="tpl-flow" role="group" aria-label="拼写与词形变化流程图">
+      <div className="flow-layers">
+        {layers.map((nodes, layer) => (
+          <div className="flow-layer" key={layer}>
+            {nodes.map((n) => (
+              <div key={n.id} className={"flow-node" + (visible.has(n.id) ? " on" : "")} data-node-id={n.id}>
+                {scene.edges.filter((edge) => edge.to === n.id).map((edge, i) => (
+                  <div className="flow-connection" key={i}>
+                    <span className="en">{scene.nodes.find((source) => source.id === edge.from)?.text}</span>
+                    <span aria-hidden="true"> → </span><span className="zh">{edge.label}</span>
+                  </div>
+                ))}
+                <strong className="en flow-word">{n.text}</strong>
+                {n.zh && <span className="zh flow-zh">{n.zh}</span>}
+              </div>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
   );
 }
 
